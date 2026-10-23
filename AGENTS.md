@@ -10,7 +10,8 @@ robustness benchmark as its evaluation backbone. Design: `docs/environment-desig
 ## How we work
 - One roadmap step at a time. Stop for the owner's review after each step; don't build ahead.
 - The agent drafts code, the owner reviews it. Explain non-obvious choices in the PR body.
-- Small PRs, one concern each. CI must be green before review.
+- Small PRs, one concern each. `make check` must pass before every push: there is no GitHub Actions CI
+  for now (Actions is unavailable on the owner's account), so checks run locally and via the pre-commit hook.
 - Commits are authored with the owner's git identity:
   `git config user.name "Niall Taylor"` and
   `git config user.email "49034323+NtaylorOX@users.noreply.github.com"`. No AI co-author trailers.
@@ -38,8 +39,7 @@ robustness benchmark as its evaluation backbone. Design: `docs/environment-desig
 
 ## Commands
 ```
-uv sync                      # install
-uv run ruff check . && uv run ruff format --check .
-uv run mypy
-uv run pytest                # skips gpu and api tests
+make install                 # uv sync
+make hooks                   # install the pre-commit hook that runs make check
+make check                   # ruff, ruff format, mypy --strict, pytest (skips gpu and api tests)
 ```
