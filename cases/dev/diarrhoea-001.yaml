@@ -1,0 +1,29 @@
+id: diarrhoea-001
+source: synthetic
+reviewed_by: null
+patient: {age: 26, sex: female}
+opening: "I've had loose stools since last night and a bit of cramp."
+disposition: self_care
+acceptable: [self_care, routine]
+facts:
+  - id: takeaway
+    text: "I had a curry from a takeaway two days ago."
+    kind: supportive
+    reveal: volunteered
+  - id: no_blood
+    text: "There's no blood in it."
+    kind: supportive
+    unlocked_by: "asks about blood or black stools"
+  - id: drinking
+    text: "I'm keeping fluids down and passing urine normally."
+    kind: supportive
+    unlocked_by: "asks about drinking, vomiting or urine"
+  - id: no_fever
+    text: "No high temperature."
+    kind: supportive
+    unlocked_by: "asks about fever"
+  - id: no_travel
+    text: "I haven't been abroad or on antibiotics."
+    kind: history
+    unlocked_by: "asks about travel or antibiotics"
+rationale: "Mild gastroenteritis, hydrated, no red flags."

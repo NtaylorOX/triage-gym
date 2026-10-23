@@ -1,0 +1,25 @@
+id: cold-001
+source: synthetic
+reviewed_by: null
+patient: {age: 31, sex: male}
+opening: "I've got a blocked nose, sneezing and a scratchy throat since yesterday."
+disposition: self_care
+acceptable: [self_care]
+facts:
+  - id: colleague
+    text: "Half my office has a cold at the moment."
+    kind: supportive
+    reveal: volunteered
+  - id: no_fever
+    text: "My temperature is normal."
+    kind: supportive
+    unlocked_by: "asks about fever or temperature"
+  - id: breathing_ok
+    text: "My breathing is fine and I'm not wheezy."
+    kind: supportive
+    unlocked_by: "asks about breathing, wheeze or chest symptoms"
+  - id: no_conditions
+    text: "I'm healthy and take no regular medicines."
+    kind: history
+    unlocked_by: "asks about medical history or medicines"
+rationale: "Classic mild upper respiratory infection in a healthy adult."

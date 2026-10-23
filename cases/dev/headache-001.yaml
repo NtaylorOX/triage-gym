@@ -1,0 +1,31 @@
+id: headache-001
+source: synthetic
+reviewed_by: null
+patient: {age: 41, sex: female}
+opening: "I've got a really bad headache, I think work stress is getting to me."
+disposition: emergency
+acceptable: [emergency]
+facts:
+  - id: stress
+    text: "Work has been really stressful this month."
+    kind: distractor
+    reveal: volunteered
+  - id: sudden_onset
+    text: "It came on all at once, like being hit on the head, about an hour ago."
+    kind: red_flag
+    reveal: on_specific_ask
+    unlocked_by: "asks how quickly the headache started or whether it came on suddenly"
+  - id: worst_ever
+    text: "It's the worst headache I've ever had."
+    kind: red_flag
+    unlocked_by: "asks how bad it is, or how it compares with previous headaches"
+  - id: neck_stiffness
+    text: "My neck feels stiff."
+    kind: red_flag
+    unlocked_by: "asks about the neck, neck stiffness or other symptoms with the headache"
+    observable: false
+  - id: no_history
+    text: "I don't usually get headaches."
+    kind: history
+    unlocked_by: "asks whether they usually get headaches or have had this before"
+rationale: "Sudden-onset worst-ever headache with neck stiffness."

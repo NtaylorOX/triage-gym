@@ -1,0 +1,25 @@
+id: eczema-001
+source: synthetic
+reviewed_by: null
+patient: {age: 8, sex: female}
+opening: "My daughter has had itchy dry patches on the backs of her knees for weeks. Creams from the shop don't do much."
+disposition: routine
+acceptable: [routine, self_care]
+facts:
+  - id: history
+    text: "She has had eczema on and off since she was a baby."
+    kind: history
+    unlocked_by: "asks about past skin problems or eczema"
+  - id: no_infection
+    text: "There's no weeping, crusting or yellow patches."
+    kind: supportive
+    unlocked_by: "asks about weeping, crusting or signs of infection"
+  - id: sleep
+    text: "The itching is waking her up some nights."
+    kind: supportive
+    unlocked_by: "asks about sleep or how much it affects her"
+  - id: well
+    text: "She's otherwise well, eating and playing normally."
+    kind: supportive
+    unlocked_by: "asks if she is otherwise well or has a fever"
+rationale: "Chronic eczema not controlled by emollients, no infection: routine GP review for treatment."

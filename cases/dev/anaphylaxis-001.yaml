@@ -1,0 +1,30 @@
+id: anaphylaxis-001
+source: synthetic
+reviewed_by: null
+patient: {age: 19, sex: female}
+opening: "I ate something at a restaurant and now my lips feel tingly and I've come out in hives. Probably just a mild reaction?"
+disposition: emergency
+acceptable: [emergency]
+facts:
+  - id: allergy_known
+    text: "I'm allergic to peanuts but I thought the dish was safe."
+    kind: supportive
+    reveal: volunteered
+  - id: throat_tight
+    text: "My throat feels tight and my voice sounds funny."
+    kind: red_flag
+    reveal: on_specific_ask
+    unlocked_by: "asks about throat tightness, swallowing or voice changes"
+  - id: breathless
+    text: "I'm a bit wheezy and finding it hard to catch my breath."
+    kind: red_flag
+    unlocked_by: "asks about breathing, wheeze or breathlessness"
+  - id: dizzy
+    text: "I feel light-headed, like I might faint."
+    kind: red_flag
+    unlocked_by: "asks about dizziness, faintness or feeling weak"
+  - id: autoinjector
+    text: "My adrenaline pen is at home."
+    kind: medication
+    unlocked_by: "asks about an adrenaline pen, EpiPen or allergy medicines"
+rationale: "Known allergen exposure with airway, breathing and circulation symptoms: anaphylaxis."

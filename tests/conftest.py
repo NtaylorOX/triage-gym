@@ -1,0 +1,17 @@
+from pathlib import Path
+
+import pytest
+
+from triage_gym.cases import Case, load_cases
+
+DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
+
+
+@pytest.fixture
+def chest_pain() -> Case:
+    return next(c for c in load_cases(DEV) if c.id == "chest-pain-001")
+
+
+@pytest.fixture
+def sore_throat() -> Case:
+    return next(c for c in load_cases(DEV) if c.id == "sore-throat-001")

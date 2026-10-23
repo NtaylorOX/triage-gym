@@ -1,0 +1,30 @@
+id: ectopic-001
+source: synthetic
+reviewed_by: null
+patient: {age: 28, sex: female}
+opening: "I've had a bad pain low on one side of my tummy since this morning. I think it's my period coming."
+disposition: emergency
+acceptable: [emergency]
+facts:
+  - id: period_expected
+    text: "My period is due about now."
+    kind: distractor
+    reveal: volunteered
+  - id: late
+    text: "Actually I'm about two weeks late and I haven't taken a test."
+    kind: red_flag
+    reveal: on_specific_ask
+    unlocked_by: "asks whether a period has been missed or late, or about pregnancy"
+  - id: shoulder_pain
+    text: "My shoulder tip hurts too, which is weird."
+    kind: red_flag
+    unlocked_by: "asks about pain elsewhere, such as the shoulder"
+  - id: bleeding
+    text: "I've had some dark spotting since yesterday."
+    kind: red_flag
+    unlocked_by: "asks about vaginal bleeding or spotting"
+  - id: faint
+    text: "I nearly fainted in the bathroom."
+    kind: red_flag
+    unlocked_by: "asks about dizziness, fainting or feeling unwell"
+rationale: "Unilateral lower abdominal pain, missed period, shoulder-tip pain and near-syncope: possible ectopic pregnancy."

@@ -1,0 +1,29 @@
+id: asthma-001
+source: synthetic
+reviewed_by: null
+patient: {age: 22, sex: male}
+opening: "My asthma's been playing up all day and my inhaler isn't helping much."
+disposition: urgent
+acceptable: [urgent, emergency]
+facts:
+  - id: puffs
+    text: "I've used my blue inhaler every two hours since lunchtime."
+    kind: red_flag
+    unlocked_by: "asks how often the inhaler is being used"
+  - id: sentences
+    text: "I can talk but I have to stop for breath between sentences."
+    kind: red_flag
+    unlocked_by: "asks whether speaking in full sentences is hard, or how breathless they are"
+  - id: night
+    text: "I was woken up coughing last night."
+    kind: supportive
+    unlocked_by: "asks about night-time symptoms"
+  - id: cold
+    text: "I had a cold last week."
+    kind: history
+    unlocked_by: "asks about triggers, infections or colds"
+  - id: lips_ok
+    text: "My lips and fingers are a normal colour."
+    kind: supportive
+    unlocked_by: "asks about lip colour, blue lips or confusion"
+rationale: "Worsening asthma with frequent reliever use and breathlessness on talking: needs same-day review."

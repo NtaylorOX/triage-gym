@@ -1,0 +1,29 @@
+id: dvt-001
+source: synthetic
+reviewed_by: null
+patient: {age: 47, sex: female}
+opening: "My left calf has been aching since I got back from a long flight. I guess I pulled a muscle."
+disposition: urgent
+acceptable: [urgent]
+facts:
+  - id: flight
+    text: "I flew back from Australia four days ago."
+    kind: red_flag
+    reveal: volunteered
+  - id: swelling
+    text: "My left calf looks bigger than the right and feels tight."
+    kind: red_flag
+    unlocked_by: "asks about swelling, or whether one leg looks different"
+  - id: warm_red
+    text: "The skin there is warm and a bit red."
+    kind: supportive
+    unlocked_by: "asks about warmth, redness or skin changes"
+  - id: no_breath
+    text: "My breathing is fine and I have no chest pain."
+    kind: supportive
+    unlocked_by: "asks about breathing or chest pain"
+  - id: pill
+    text: "I take the contraceptive pill."
+    kind: red_flag
+    unlocked_by: "asks about medicines, hormones or the contraceptive pill"
+rationale: "Unilateral calf swelling after long-haul travel on oestrogen: possible DVT, needs same-day assessment."

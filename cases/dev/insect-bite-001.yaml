@@ -1,0 +1,25 @@
+id: insect-bite-001
+source: synthetic
+reviewed_by: null
+patient: {age: 40, sex: male}
+opening: "Something bit me on the arm yesterday in the garden and it's red and itchy."
+disposition: self_care
+acceptable: [self_care]
+facts:
+  - id: small
+    text: "The red patch is about the size of a two pound coin."
+    kind: supportive
+    unlocked_by: "asks how big the red area is or whether it is spreading"
+  - id: no_spread
+    text: "It hasn't got bigger since this morning."
+    kind: supportive
+    unlocked_by: "asks whether it is spreading"
+  - id: no_systemic
+    text: "I feel well, no fever, no swelling of my face or lips."
+    kind: supportive
+    unlocked_by: "asks about fever, feeling unwell, or swelling of the face or lips"
+  - id: no_breath
+    text: "My breathing is normal."
+    kind: supportive
+    unlocked_by: "asks about breathing or wheeze"
+rationale: "Local reaction to an insect bite with no sign of infection or allergic reaction."
