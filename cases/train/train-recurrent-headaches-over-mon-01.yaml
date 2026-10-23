@@ -1,0 +1,59 @@
+id: train-recurrent-headaches-over-mon-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been getting these headaches on and off for months now, they're really
+  wearing me down.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: headache_pattern
+  text: They come and go, maybe a few times a week, usually in the afternoon.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_character
+  text: It's like a tight band around my head, not throbbing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked to describe the pain quality
+  observable: true
+- id: stress_link
+  text: Work's been really stressful lately, long hours at the computer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Asked about triggers or patterns
+  observable: true
+- id: otc_use
+  text: I take ibuprofen most days, helps a bit but I don't like relying on it.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Asked about pain relief or medication use
+  observable: true
+- id: sleep_quality
+  text: Sleep's not great, waking up tired even after 7 hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked about sleep
+  observable: true
+- id: vision_changes
+  text: No vision changes, no flashing lights or anything like that.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Asked specifically about visual symptoms
+  observable: true
+- id: neck_stiffness
+  text: My neck gets stiff sometimes, especially after sitting at my desk all day.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Asked about neck or shoulder symptoms
+  observable: true
+rationale: Recurrent tension-type headache pattern over months with clear stress/ergonomic
+  triggers, no red flags (no thunderclap onset, no focal neurology, no papilloedema
+  signs, no systemic features). Manageable in primary care with lifestyle advice,
+  analgesia review, and physiotherapy referral if needed.

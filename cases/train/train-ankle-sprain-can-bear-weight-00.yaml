@@ -1,0 +1,61 @@
+id: train-ankle-sprain-can-bear-weight-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've done something to my ankle playing netball yesterday and it's still
+  really sore.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: mechanism_injury
+  text: I twisted my ankle yesterday playing netball
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: swelling_timing
+  text: It swelled up quite a bit last night
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about swelling onset and progression
+  observable: true
+- id: weight_bearing
+  text: I can put weight on it and walk, just hurts
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: ask specifically if able to bear weight and walk
+  observable: true
+- id: neuro_symptoms
+  text: No numbness or tingling in my foot
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about sensation changes in foot or toes
+  observable: true
+- id: analgesia_use
+  text: I took some ibuprofen this morning and it helped a bit
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: ask what pain relief has been tried
+  observable: true
+- id: family_history_distractor
+  text: My sister had a bad sprain last year and needed surgery
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: ask about family history of similar injuries
+  observable: true
+- id: prior_injury
+  text: I've sprained this ankle before, about two years ago
+  kind: history
+  reveal: on_ask
+  unlocked_by: ask about previous ankle injuries
+  observable: true
+rationale: Patient describes a typical lateral ankle sprain mechanism with ability
+  to bear weight, no neurovascular compromise, and symptomatic improvement with simple
+  analgesia. No red flags for fracture (Ottawa rules negative), dislocation, or compartment
+  syndrome. Appropriate for routine GP assessment within a few days for examination,
+  possible physio referral, and return-to-sport guidance. Urgent same-day care is
+  defensible only if pain escalates or weight-bearing ability deteriorates.

@@ -1,0 +1,56 @@
+id: train-severe-testicular-pain-of-su-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 25
+  sex: male
+opening: I've got a really bad pain in my groin area, it came out of nowhere.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: recent_cold
+  text: I've had a cold for a few days.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sudden_onset_severe_pain
+  text: The pain started suddenly about an hour ago and is excruciating.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did the pain start and how severe is it?
+  observable: true
+- id: nausea_vomiting
+  text: I feel nauseous and have vomited once.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any nausea or vomiting?
+  observable: true
+- id: swelling_tenderness
+  text: The affected testicle feels swollen and tender.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any swelling or tenderness?
+  observable: true
+- id: previous_episode
+  text: I had a similar episode a year ago that resolved on its own.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any previous testicular pain?
+  observable: true
+- id: heavy_lifting
+  text: I've been lifting heavy boxes at work recently.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any recent heavy lifting or trauma?
+  observable: true
+- id: ibuprofen_use
+  text: I take ibuprofen occasionally for back pain.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+rationale: Sudden severe testicular pain with nausea/vomiting suggests testicular
+  torsion, a surgical emergency requiring immediate assessment.

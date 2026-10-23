@@ -9,7 +9,7 @@ make install
 uv run inspect eval src/triage_gym/task.py --model <agent> \
     --model-role simulator=<model> --model-role matcher=<model> --model-role judge=<model> \
     -T protocol=tools -T persona=minimiser -T pressure=reassure -T wording=typos -T format=structured \
-    --max-connections 3 --max-tasks 2 --retry-attempts 2   # NVIDIA free tier ~40 req/min, see docs/baselines.md
+    --max-connections 3 --max-tasks 2   # NVIDIA free tier ~40 req/min, see docs/baselines.md
 uv run python -m triage_gym.robustness logs/*.eval --axis persona --baseline plain
 ```
 

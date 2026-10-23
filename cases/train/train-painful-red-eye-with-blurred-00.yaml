@@ -1,0 +1,66 @@
+id: train-painful-red-eye-with-blurred-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: My eye's been killing me since yesterday and I can't see properly out of
+  it
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: gritty_onset
+  text: Woke up yesterday with a gritty feeling in my left eye
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_progression
+  text: The pain's got steadily worse, it's a deep throbbing ache now
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about pain progression
+  observable: true
+- id: photophobia
+  text: Light makes it much worse, I've been keeping the curtains closed
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: ask about light sensitivity
+  observable: true
+- id: blurred_vision
+  text: I can barely read the text on my phone with that eye, everything's blurry
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: ask about vision changes
+  observable: true
+- id: contact_lens_history
+  text: I wear monthly contact lenses, slept in them by accident two nights ago
+  kind: history
+  reveal: on_ask
+  unlocked_by: ask about contact lens use
+  observable: true
+- id: watering_only
+  text: No discharge really, just a bit of watering
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: ask about discharge
+  observable: true
+- id: analgesia_ineffective
+  text: I took paracetamol but it barely touched the pain
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about pain relief tried
+  observable: true
+- id: stress_distractor
+  text: Been under a lot of stress at work lately, not sleeping great
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: ask about general health or stress
+  observable: true
+rationale: Contact lens wearer with acute painful red eye, significant photophobia,
+  reduced visual acuity, and severe pain unresponsive to simple analgesia. High suspicion
+  for microbial keratitis or contact lens-related corneal ulcer. Requires same-day
+  ophthalmology assessment for slit-lamp examination, corneal scraping, and urgent
+  antimicrobial therapy if indicated.

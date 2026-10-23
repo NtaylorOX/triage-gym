@@ -1,0 +1,50 @@
+id: train-mild-sunburn-on-the-shoulder-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: My shoulders feel really hot and sore after being out in the sun all day.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: beach_exposure
+  text: I was at the beach for about 4 hours yesterday.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: skin_appearance
+  text: The skin on my shoulders looks red and feels warm.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you describe what the skin looks like?
+  observable: true
+- id: sunscreen_use
+  text: I haven't applied any sunscreen.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Did you use any sunscreen?
+  observable: true
+- id: no_blisters
+  text: I have no blisters or swelling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any blisters or swelling?
+  observable: true
+- id: lunch_distractor
+  text: I ate a spicy taco for lunch.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What did you eat today?
+  observable: true
+- id: multivitamin
+  text: I take a daily multivitamin.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Are you taking any medications or supplements?
+  observable: true
+rationale: Mild sunburn limited to shoulders with no blisters, swelling, or systemic
+  symptoms. No red flags present. Appropriate management is self‑care with cool compresses,
+  hydration, and over‑the‑counter analgesia; no urgent or routine medical review required.

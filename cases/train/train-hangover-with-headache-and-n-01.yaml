@@ -1,0 +1,52 @@
+id: train-hangover-with-headache-and-n-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I feel awful this morning, my head is pounding and I keep feeling sick.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: alcohol_intake
+  text: I had quite a few drinks last night, maybe 6 or 7 beers.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: headache_description
+  text: My head is pounding, especially behind my eyes, and bright light makes it
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask about headache characteristics
+  observable: true
+- id: nausea_description
+  text: I feel nauseous but haven't actually thrown up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask about nausea and vomiting
+  observable: true
+- id: no_fever
+  text: I don't think I have a fever; I haven't taken my temperature.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Ask specifically about fever or temperature
+  observable: true
+- id: no_neck_stiffness
+  text: My neck feels fine, no stiffness.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Ask specifically about neck stiffness
+  observable: true
+- id: rash_distractor
+  text: I noticed a small red rash on my forearm this morning.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Ask about any skin changes
+  observable: true
+rationale: Typical hangover presentation with headache, nausea, and history of heavy
+  alcohol intake. No red flag features such as fever, neck stiffness, confusion, or
+  focal neurological deficits. Symptoms are self‑limited and appropriate for home
+  care with hydration, rest, and simple analgesia.

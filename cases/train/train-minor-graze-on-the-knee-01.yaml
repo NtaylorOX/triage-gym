@@ -1,0 +1,66 @@
+id: train-minor-graze-on-the-knee-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I scraped my knee on the pavement yesterday and it's still stinging a bit.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: graze_mechanism
+  text: I was jogging and tripped on uneven pavement, landed right on my knee.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: wound_size
+  text: It's about the size of a 50p coin, maybe a bit smaller.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How big is the graze?
+  observable: true
+- id: bleeding_stopped
+  text: It bled a little at first but stopped within a few minutes with a tissue.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it bleed much?
+  observable: true
+- id: tetanus_status
+  text: I had a booster about six years ago when I cut my finger cooking.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: When was your last tetanus booster?
+  observable: true
+- id: current_meds
+  text: Just the pill, Microgynon, nothing else.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any regular medication?
+  observable: true
+- id: distractor_headache
+  text: I've had a bit of a headache today but I think it's from not drinking enough
+    water.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_foreign_body
+  text: I don't think there's any grit or dirt stuck in it, I rinsed it under the
+    tap last night.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Did you clean the wound? Do you feel anything stuck in it?
+  observable: true
+- id: weight_bearing
+  text: I can walk fine, it just stings when I bend my knee fully.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you put weight on that leg?
+  observable: true
+rationale: 'Minor abrasion with no concerning features: small wound, bleeding controlled,
+  up-to-date tetanus, full weight-bearing, no signs of infection or foreign body.
+  Appropriate for self-care with wound cleaning, dressing, and safety-netting for
+  signs of infection.'

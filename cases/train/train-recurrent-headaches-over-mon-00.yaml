@@ -1,0 +1,66 @@
+id: train-recurrent-headaches-over-mon-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: I've been getting these headaches on and off for a few months now. They're
+  not like my usual ones.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: headache_duration
+  text: They've been happening for about four months, maybe a bit longer.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: headache_frequency
+  text: I get them maybe two or three times a week, sometimes more when I'm stressed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often do the headaches occur?
+  observable: true
+- id: headache_location
+  text: Usually on one side, behind my eye or at my temple.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Where exactly is the pain?
+  observable: true
+- id: headache_quality
+  text: Throbbing, like a pulse. Light makes it worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you describe the pain?
+  observable: true
+- id: nausea_associated
+  text: I feel a bit sick with the bad ones, but I don't actually vomit.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any nausea or vomiting with the headaches?
+  observable: true
+- id: screen_time
+  text: I work at a computer all day, probably eight hours straight.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What does a typical workday look like?
+  observable: true
+- id: otc_use
+  text: I take ibuprofen or paracetamol when they're bad, maybe a couple times a week.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken anything for the pain?
+  observable: true
+- id: sleep_pattern
+  text: Sleep's been patchy lately, waking up a few times a night.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How has your sleep been?
+  observable: true
+rationale: Recurrent headaches over months with migrainous features (unilateral, throbbing,
+  photophobia, nausea) but no red flags (no thunderclap onset, no focal neurology,
+  no papilloedema, no progressive worsening, no systemic symptoms). Medication use
+  within limits. Routine GP review appropriate for diagnosis confirmation, trigger
+  management, and prophylactic consideration if indicated.

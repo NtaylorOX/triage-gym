@@ -1,0 +1,60 @@
+id: train-constipation-for-three-days--01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been really backed up since I got home from my holiday three days ago,
+  not sure what to do.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: constipation_duration
+  text: I've been constipated for three days since getting back from my holiday
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: last_bowel_movement
+  text: I haven't had a proper bowel movement since Tuesday
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last go to the toilet?
+  observable: true
+- id: pain_assessment
+  text: I'm not in any pain, just feel a bit bloated and uncomfortable
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are you having any abdominal pain or cramping?
+  observable: true
+- id: dietary_changes
+  text: I've been eating a lot of rich food and barely any vegetables while away
+  kind: history
+  reveal: on_ask
+  unlocked_by: Has your diet been different recently?
+  observable: true
+- id: fluid_intake
+  text: I'm drinking about the same amount of water as usual, maybe a bit less
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How much fluid have you been drinking?
+  observable: true
+- id: sunburn_distractor
+  text: I also got a bit sunburned on my shoulders
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any other symptoms since the holiday?
+  observable: true
+- id: medication_review
+  text: I'm not on any regular medications, just the odd painkiller for headaches
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Are you taking any regular medications or supplements?
+  observable: true
+rationale: Three days of constipation after dietary changes during travel with no
+  red flags (no severe pain, bleeding, weight loss, vomiting, or obstruction signs).
+  Patient is otherwise well, not on constipating medications. Appropriate for self-care
+  with dietary fibre, hydration, activity, and OTC laxatives if needed. Routine GP
+  review acceptable if symptoms persist beyond 1-2 weeks or recur frequently.

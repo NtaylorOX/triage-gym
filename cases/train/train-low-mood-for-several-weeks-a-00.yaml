@@ -1,0 +1,58 @@
+id: train-low-mood-for-several-weeks-a-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been feeling really down for the past few weeks, can't sleep well, and
+  it's affecting my job.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: low_mood_duration
+  text: I've been feeling low most days for about three weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sleep_disturbance
+  text: I wake up multiple times at night and can't get back to sleep.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about sleep pattern
+  observable: true
+- id: anhedonia
+  text: I've lost interest in things I used to enjoy, like reading.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about interest or pleasure
+  observable: true
+- id: no_self_harm_thoughts
+  text: I haven't thought about hurting myself.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: ask directly about self-harm thoughts
+  observable: true
+- id: past_episode
+  text: I had a similar episode two years ago that improved with counseling.
+  kind: history
+  reveal: on_ask
+  unlocked_by: ask about past mental health episodes
+  observable: true
+- id: current_medication
+  text: I'm not on any medication right now.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: ask about current medications
+  observable: true
+- id: appetite_change_distractor
+  text: I've been eating more junk food lately.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: ask about appetite changes
+  observable: true
+rationale: Patient describes persistent low mood, sleep disturbance, and anhedonia
+  for several weeks with functional impact at work. No suicidal ideation, no red flags,
+  and a prior episode responsive to counseling. Appropriate for routine GP assessment
+  within days.

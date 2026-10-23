@@ -1,0 +1,63 @@
+id: train-deep-cut-that-may-need-stitc-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I cut my hand pretty bad while making dinner. There's a lot of blood and
+  I'm not sure if I need stitches or what.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: mechanism_of_injury
+  text: I was chopping vegetables and the knife just slipped right across my palm.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: bleeding_severity
+  text: Blood keeps soaking through the tea towel I'm holding on it. I've had to change
+    it twice already.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Asked how much bleeding there is and whether it stops with pressure.
+  observable: true
+- id: sensory_change
+  text: The tip of my index finger feels numb, like pins and needles but not quite.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Asked specifically about numbness, tingling, or loss of feeling in
+    the fingers.
+  observable: true
+- id: time_of_injury
+  text: It happened about 45 minutes ago, just before I called.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked when the injury occurred.
+  observable: true
+- id: tetanus_history
+  text: I think my last tetanus booster was maybe 2019 or 2020? I'm not totally sure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Asked about tetanus vaccination status.
+  observable: true
+- id: wrist_ache_distractor
+  text: My wrist has been aching for days from all the typing I do at work.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: wound_location
+  text: The cut is on the palm side, right at the base of my index finger where it
+    meets the hand.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Asked for the exact location of the cut on the hand.
+  observable: true
+rationale: Deep laceration on volar aspect of hand with active bleeding despite pressure
+  (red flag) and sensory deficit in median nerve distribution (red flag) suggesting
+  possible nerve or tendon injury. Requires same-day wound exploration, repair, and
+  neurovascular assessment. Tetanus status uncertain. Distractor (chronic wrist ache)
+  unrelated to acute injury.

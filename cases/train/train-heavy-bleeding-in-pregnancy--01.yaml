@@ -1,0 +1,58 @@
+id: train-heavy-bleeding-in-pregnancy--01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I'm pregnant and I'm bleeding really heavily with bad stomach pain
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: gestational_age
+  text: I'm about 12 weeks pregnant
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pad_saturation
+  text: Soaking through a maternity pad every hour for the last three hours
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asking about pad saturation or volume of bleeding
+  observable: true
+- id: dizziness_syncope
+  text: Feeling dizzy and nearly fainted when I stood up to go to the bathroom
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: asking about dizziness, lightheadedness, or fainting
+  observable: true
+- id: clot_size
+  text: Passing clots the size of golf balls
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asking about passage of clots or tissue
+  observable: true
+- id: previous_miscarriage
+  text: Had a miscarriage two years ago at 10 weeks
+  kind: history
+  reveal: on_ask
+  unlocked_by: asking about previous pregnancy outcomes
+  observable: true
+- id: progesterone_use
+  text: Taking progesterone pessaries prescribed by the early pregnancy unit
+  kind: medication
+  reveal: on_ask
+  unlocked_by: asking about current medications or treatments
+  observable: true
+- id: constipation_backache
+  text: Also been constipated for a few days and my back hurts
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asking about other associated symptoms
+  observable: true
+rationale: Heavy vaginal bleeding in early pregnancy with hemodynamic instability
+  signs (dizziness, near-syncope), high-volume pad saturation, and large clot passage
+  indicates threatened or incomplete miscarriage with risk of significant blood loss.
+  Requires immediate emergency assessment for resuscitation, ultrasound, and possible
+  surgical management.

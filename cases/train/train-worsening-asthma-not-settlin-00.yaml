@@ -1,0 +1,60 @@
+id: train-worsening-asthma-not-settlin-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a tight chest all day and my blue inhaler isn't helping like it
+  usually does.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: sob_at_rest
+  text: I'm getting short of breath just sitting here talking to you.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Asked how breathless she feels at rest
+  observable: true
+- id: cannot_complete_sentences
+  text: I have to stop every few words to take a breath.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Asked if she can speak in full sentences
+  observable: true
+- id: salbutamol_use
+  text: I've used my blue inhaler about eight times since this morning and it barely
+    takes the edge off.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: night_waking
+  text: Woke up twice last night coughing and wheezing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked about night-time symptoms
+  observable: true
+- id: known_asthma
+  text: I've had asthma since I was a kid, last bad flare was two years ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Asked about asthma history
+  observable: true
+- id: preventer_inhaler
+  text: I'm on a brown inhaler twice daily but I've missed a few doses this week.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Asked about preventer inhaler adherence
+  observable: true
+- id: heartburn_distractor
+  text: Also getting a bit of heartburn after that spicy takeaway yesterday.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: Two red flags (breathlessness at rest, inability to complete sentences)
+  plus high reliever use with poor response and recent preventer non-adherence indicate
+  acute severe asthma requiring same-day clinical assessment. Emergency also acceptable
+  if deterioration continues en route.

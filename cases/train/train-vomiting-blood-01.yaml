@@ -1,0 +1,55 @@
+id: train-vomiting-blood-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I just threw up a lot of blood and I'm feeling really dizzy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: hematemesis_description
+  text: I threw up bright red blood.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Ask what the vomit looked like.
+  observable: true
+- id: melena_report
+  text: I noticed black tarry stools this morning.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Ask about stool colour or bowel movements.
+  observable: true
+- id: nausea_vomiting
+  text: I've been feeling nauseous and vomiting for the past few hours.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: alcohol_use
+  text: I drank heavily last night.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Ask about recent alcohol consumption.
+  observable: true
+- id: nsaid_use
+  text: I took ibuprofen for a headache yesterday.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Ask about recent medication use, especially NSAIDs.
+  observable: true
+- id: spicy_food
+  text: I ate a very spicy curry yesterday.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_abdominal_pain
+  text: I don't have any abdominal pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask if they have abdominal pain.
+  observable: true
+rationale: Bright red haematemesis with melena indicates active upper GI bleeding,
+  a life‑threatening emergency requiring immediate ambulance transfer to A&E.

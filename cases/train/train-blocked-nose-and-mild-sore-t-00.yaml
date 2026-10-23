@@ -1,0 +1,66 @@
+id: train-blocked-nose-and-mild-sore-t-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a blocked nose and a bit of a sore throat for a couple of days,
+  just wondering if I need to do anything.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: main_complaint
+  text: I've had a stuffy nose and a bit of a sore throat for two days now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_fever
+  text: No fever, no chills.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about fever or chills
+  observable: true
+- id: breathing_ok
+  text: I can breathe okay through my mouth, just nose is blocked.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about breathing difficulty
+  observable: true
+- id: swallowing_ok
+  text: No difficulty swallowing liquids or solids.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: ask specifically about swallowing
+  observable: true
+- id: no_rash_joint_pain
+  text: No rash, no joint pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about other symptoms like rash or joint pain
+  observable: true
+- id: new_multivitamin
+  text: I started a new multivitamin last week.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: ask about new medications or supplements
+  observable: true
+- id: winter_pattern
+  text: I get like this every winter, usually clears in a few days.
+  kind: history
+  reveal: on_ask
+  unlocked_by: ask about past similar episodes
+  observable: true
+- id: paracetamol_use
+  text: Taking paracetamol occasionally for the throat discomfort.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: ask about pain relief or medications taken
+  observable: true
+rationale: Mild upper respiratory symptoms for 48 hours with no red flags (no fever,
+  no breathing difficulty, no swallowing issues, no systemic features). Patient has
+  a typical seasonal pattern and is managing with simple analgesia. Appropriate for
+  self-care with safety-netting advice; routine GP review only if symptoms persist
+  beyond 7–10 days or worsen.

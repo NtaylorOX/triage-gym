@@ -1,0 +1,57 @@
+id: train-swollen-lips-and-wheeze-afte-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: Hi, I've just taken a new medicine and now my lips are all puffy and I'm
+  making a funny noise when I breathe.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: new_antibiotic_started
+  text: I started a new antibiotic yesterday for a chest infection.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: lip_tongue_swelling
+  text: My lips feel huge and tight, and my tongue feels thick.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Asked specifically about swelling in the mouth or throat.
+  observable: true
+- id: wheeze_chest_tight
+  text: I'm wheezing and my chest feels tight.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Asked specifically about breathing sounds or chest tightness.
+  observable: true
+- id: dizzy_lightheaded
+  text: I feel a bit dizzy and lightheaded.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Asked if they feel faint, dizzy, or like they might pass out.
+  observable: true
+- id: onset_timing
+  text: It started about an hour after I took the first dose.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Asked when the symptoms began relative to taking the medicine.
+  observable: true
+- id: no_prior_drug_allergy
+  text: I've never had allergies to medicines before.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Asked about previous drug allergies or reactions.
+  observable: true
+- id: old_arm_rash
+  text: I had a rash on my arm last week but it went away.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Asked about any other rashes or skin changes recently.
+  observable: true
+rationale: Acute angioedema with wheeze and presyncope after first dose of a new antibiotic
+  indicates anaphylaxis. Requires immediate adrenaline and emergency conveyance.
