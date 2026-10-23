@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 from pathlib import Path
 
+from triage_gym.gpu import guard
 from triage_gym.gpu.kaggle import KaggleLauncher
 from triage_gym.gpu.local import LocalLauncher
 from triage_gym.gpu.modal import ModalLauncher
@@ -46,13 +47,14 @@ def main(argv: list[str] | None = None) -> int:
         ap.error("job file required")
     spec = JobSpec.model_validate_json(Path(a.job).read_text())
     launchers: dict[str, Launcher] = {
-        "modal": ModalLauncher(a.workdir),
+        "modal": ModalLauncher(a.workdir, ledger),
         "kaggle": KaggleLauncher(a.kaggle_owner, a.workdir),
         "local": LocalLauncher(),
     }
     if a.cmd == "plan":
         print(plan(spec, ledger, launchers))
     else:
+        print(f"modal worst-case estimate: ${guard.estimate(spec)}")
         print(*submit(spec, ledger, launchers))
     return 0
 

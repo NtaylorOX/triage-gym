@@ -6,6 +6,7 @@ from collections.abc import Mapping
 from datetime import datetime
 from typing import Protocol
 
+from triage_gym.gpu import guard
 from triage_gym.gpu.gpus import GPUS
 from triage_gym.gpu.profiles import PROFILES, Profile
 from triage_gym.gpu.quota import Ledger
@@ -33,7 +34,7 @@ def cost(profile: Profile, spec: JobSpec) -> float:
     hours = min(spec.expected_hours, profile.session_hours)
     if profile.limit.unit != "usd":
         return hours
-    return hours * GPUS[spec.gpu][1]
+    return guard.estimate(spec.model_copy(update={"expected_hours": hours}))
 
 
 def plan(

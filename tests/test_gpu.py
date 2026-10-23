@@ -5,7 +5,8 @@ from pathlib import Path
 
 import pytest
 
-from triage_gym.gpu import checkpoint
+from triage_gym.gpu import checkpoint, guard
+from triage_gym.gpu.guard import SpendGuardError
 from triage_gym.gpu.kaggle import KaggleLauncher
 from triage_gym.gpu.local import LocalLauncher
 from triage_gym.gpu.modal import ModalLauncher
@@ -83,7 +84,7 @@ def test_plan_respects_vram(tmp_path: Path) -> None:
 
 def test_modal_stage_and_launch(tmp_path: Path) -> None:
     cli = FakeCli()
-    launcher = ModalLauncher(tmp_path, cli)
+    launcher = ModalLauncher(tmp_path, Ledger(tmp_path / "q.json"), cli)
     handle = launcher.launch(spec(gpu="L40S", expected_hours=2))
     assert handle == "triage-sft-001"
     assert cli.calls[0][:3] == ["modal", "run", "--detach"]
@@ -100,21 +101,23 @@ def test_modal_state_parsing() -> None:
 
 
 def test_moving_up_is_a_spec_change_and_costs_more(tmp_path: Path) -> None:
-    launchers: dict[str, Launcher] = {"modal": ModalLauncher(tmp_path, FakeCli())}
+    launchers: dict[str, Launcher] = {
+        "modal": ModalLauncher(tmp_path, Ledger(tmp_path / "q.json"), FakeCli())
+    }
     ledger = Ledger(tmp_path / "q.json")
     assert plan(spec(gpu="L4", min_vram_gb=40), ledger, launchers, NOW) == []
     assert plan(spec(gpu="L40S", min_vram_gb=40), ledger, launchers, NOW) == ["modal"]
     submit(spec(gpu="L40S", expected_hours=2), ledger, launchers, NOW)
-    assert ledger.used("modal", PROFILES["modal"].limit, NOW) == pytest.approx(3.9)
+    assert ledger.used("modal", PROFILES["modal"].limit, NOW) == pytest.approx(4.88)
 
 
 def test_rotation_falls_through_to_next_provider(tmp_path: Path) -> None:
     launchers: dict[str, Launcher] = {
-        "modal": ModalLauncher(tmp_path, FakeCli()),
+        "modal": ModalLauncher(tmp_path, Ledger(tmp_path / "q.json"), FakeCli()),
         "kaggle": KaggleLauncher("me", tmp_path, FakeCli()),
     }
     ledger = Ledger(tmp_path / "q.json")
-    ledger.record("modal", 29.9, run_id="x", at=NOW)
+    ledger.record("modal", 24.9, run_id="x", at=NOW)
     assert plan(spec(), ledger, launchers, NOW) == ["kaggle"]
 
 
@@ -127,7 +130,7 @@ def test_local_provider_by_override(tmp_path: Path) -> None:
 
     launchers: dict[str, Launcher] = {
         "local": LocalLauncher(fake_spawn),
-        "modal": ModalLauncher(tmp_path, FakeCli()),
+        "modal": ModalLauncher(tmp_path, Ledger(tmp_path / "q.json"), FakeCli()),
     }
     s = spec(providers=["local"])
     assert submit(s, Ledger(tmp_path / "q.json"), launchers, NOW) == ("local", "local:4242")
@@ -182,3 +185,24 @@ def test_train_config_and_resume_plumbing(tmp_path: Path) -> None:
     hub = FakeHub(["runs/a/checkpoint-25/adapter.safetensors"])
     folder = prepare_resume(hub, "u/ckpt", "a", tmp_path)
     assert folder is not None and step_of(folder) == 25
+
+
+def test_modal_guard_refuses(tmp_path: Path) -> None:
+    ledger = Ledger(tmp_path / "q.json")
+    cli = FakeCli()
+    launcher = ModalLauncher(tmp_path, ledger, cli)
+    for bad in (spec(gpu="H100"), spec(expected_hours=7), spec(gpu="A100-40GB", expected_hours=5)):
+        with pytest.raises(SpendGuardError):
+            launcher.launch(bad)
+    ledger.record("modal", 24.0, run_id="x")
+    with pytest.raises(SpendGuardError):
+        launcher.launch(spec(expected_hours=2))
+    assert cli.calls == []
+
+
+def test_guard_estimate_and_generated_app_limits(tmp_path: Path) -> None:
+    assert guard.estimate(spec(gpu="L4", expected_hours=6)) == 6.0
+    launcher = ModalLauncher(tmp_path, Ledger(tmp_path / "q.json"), FakeCli())
+    launcher.launch(spec(gpu="L4", expected_hours=1))
+    code = (tmp_path / "modal-sft-001" / "modal_app.py").read_text()
+    assert "max_containers=1" in code and "retries" not in code and "timeout=3600" in code

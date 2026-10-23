@@ -52,8 +52,15 @@ uv run python -m triage_gym.gpu plan job.json
 uv run python -m triage_gym.gpu submit job.json --kaggle-owner NtaylorOX
 ```
 
+## Never exceed the free credit (hard rule)
+Layers, details in `gpu/guard.py`:
+1. **Set the Modal workspace budget** at modal.com/settings/usage (owners and managers only). Modal's budgets page describes it as a hard cap that stops workloads once out-of-pocket charges would start, defaulting to the usage limit minus credits. **Set the spend limit to $0** so nothing past the credit can be charged. This is the real protection; I have not tested it.
+2. **Before launch** the helper refuses unless: GPU is in the allowlist (T4, L4, A10, L40S, A100-40GB), `expected_hours` is at most 6, the estimate is at most $12, and month-to-date plus the job stays under $25. The estimate is hours x GPU price x 1.25 margin for CPU and memory (unverified), and it is printed on submit.
+3. **In the generated app:** `timeout` equals the planned hours (Modal kills the function), `max_containers=1`, no retries.
+The month-to-date figure comes from the local ledger, so it misses anything launched outside this helper; layer 1 covers that. Stop a stray app with `modal app stop NAME`.
+
 ## Needs Niall (once)
-0. Modal: `pip install modal`, `modal setup`, add a payment method (Modal's GPU docs say a GPU needs one on file; the free credit is still used first, to confirm), then
+0. Modal: `pip install modal`, `modal setup`, add a payment method (Modal's GPU docs say a GPU needs one on file), set the workspace spend limit to $0 as above, then
    `modal secret create triage-gym HF_TOKEN=$HF_TOKEN GH_TOKEN=$GH_TOKEN` from your shell.
 1. Kaggle (backup): API token in `~/.kaggle/access_token` or `KAGGLE_API_TOKEN` on the machine that launches; phone-verify the account (internet and GPU); in notebook settings add secrets `HF_TOKEN` and `GH_TOKEN` (private repo clone).
 2. A private Hub model repo for checkpoints; set it in the job's `hub_repo`.

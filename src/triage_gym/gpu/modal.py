@@ -3,6 +3,7 @@
 Docs read 2026-10-23: `gpu=` takes names like "L4"/"L40S"/"A100-40GB" or a fallback list; `timeout` is
 1 s to 24 h per attempt; Secrets via `modal secret create NAME KEY=VALUE` and `Secret.from_name`;
 `modal run --detach` keeps the app alive after the client exits; `modal app list --json` exists.
+`max_containers` caps concurrent containers (scale guide). Spend limits: see guard.py.
 **Unverified:** that `spawn()` from a detached local entrypoint returns at once while the function runs
 on, and the field names in the `app list --json` rows.
 
@@ -15,8 +16,11 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from triage_gym.gpu import guard
 from triage_gym.gpu.bootstrap import tail
 from triage_gym.gpu.kaggle import Runner, default_runner
+from triage_gym.gpu.profiles import PROFILES
+from triage_gym.gpu.quota import Ledger
 from triage_gym.gpu.spec import JobSpec
 
 APP = """\
@@ -35,6 +39,7 @@ hf_cache = modal.Volume.from_name("triage-hf-cache", create_if_missing=True)
     image=image,
     gpu={gpu!r},
     timeout={timeout},
+    max_containers=1,
     secrets=[modal.Secret.from_name({secret!r})],
     volumes={{"/root/.cache/huggingface": hf_cache}},
 )
@@ -57,8 +62,8 @@ def app_name(spec: JobSpec) -> str:
 class ModalLauncher:
     name = "modal"
 
-    def __init__(self, workdir: Path, runner: Runner = default_runner) -> None:
-        self.workdir, self.run = workdir, runner
+    def __init__(self, workdir: Path, ledger: Ledger, runner: Runner = default_runner) -> None:
+        self.workdir, self.ledger, self.run = workdir, ledger, runner
 
     def stage(self, spec: JobSpec) -> Path:
         folder = self.workdir / f"modal-{spec.run_id}"
@@ -76,6 +81,8 @@ class ModalLauncher:
         return folder / "modal_app.py"
 
     def launch(self, spec: JobSpec) -> str:
+        limit = PROFILES["modal"].limit
+        guard.check(spec, self.ledger.used("modal", limit))
         path = self.stage(spec)
         self.run(["modal", "run", "--detach", str(path)])
         return app_name(spec)
