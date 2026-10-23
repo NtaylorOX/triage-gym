@@ -14,7 +14,9 @@ robustness benchmark as its evaluation backbone. Design: `docs/environment-desig
   for now (Actions is unavailable on the owner's account), so checks run locally and via the pre-commit hook.
 - Commits are authored with the owner's git identity:
   `git config user.name "Niall Taylor"` and
-  `git config user.email "49034323+NtaylorOX@users.noreply.github.com"`. No AI co-author trailers.
+  `git config user.email "49034323+NtaylorOX@users.noreply.github.com"`.
+- **No AI attribution anywhere**: no `Co-Authored-By` trailers, no "Generated with Claude Code" lines,
+  no session links, in commit messages, PR titles, PR descriptions or code comments.
 
 ## Rules that must hold
 - **No real patient data**, ever. Cases are synthetic or from published vignettes with a checked licence.
