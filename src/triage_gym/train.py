@@ -36,6 +36,7 @@ class TrainConfig(BaseModel):
     max_length: int = 2048
     lora_r: int = 16
     lora_alpha: int = 32
+    logging_steps: int = 5
     seed: int = 0
 
 
@@ -64,6 +65,10 @@ def make_push_callback(hub: checkpoint.HubLike, repo: str, run_id: str) -> Any:
         def on_save(self, args: Any, state: Any, control: Any, **kw: Any) -> None:
             folder = Path(args.output_dir) / f"checkpoint-{state.global_step}"
             checkpoint.push(hub, repo, run_id, state.global_step, folder)
+            checkpoint.push_logs(hub, repo, run_id, Path(args.logging_dir))
+
+        def on_train_end(self, args: Any, state: Any, control: Any, **kw: Any) -> None:
+            checkpoint.push_logs(hub, repo, run_id, Path(args.logging_dir))
 
     return PushToHub()
 
@@ -95,6 +100,9 @@ def main(argv: list[str] | None = None) -> int:
             learning_rate=cfg.learning_rate,
             max_length=cfg.max_length,
             seed=cfg.seed,
+            report_to="tensorboard",
+            logging_dir=str(out / "logs"),
+            logging_steps=cfg.logging_steps,
             bf16=True,
         ),
         peft_config=LoraConfig(r=cfg.lora_r, lora_alpha=cfg.lora_alpha, task_type="CAUSAL_LM"),

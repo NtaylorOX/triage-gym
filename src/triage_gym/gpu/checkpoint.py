@@ -1,6 +1,7 @@
 """Checkpoints on the Hugging Face Hub, so a run started on one provider resumes on another.
 
-Layout in the model repo: `runs/<run_id>/checkpoint-<step>/...` plus nothing else. The newest step wins.
+Layout in the model repo: `runs/<run_id>/checkpoint-<step>/...` and TensorBoard logs in
+`runs/<run_id>/logs/`. The newest step wins.
 The training script calls `latest` on start and `push` after every save (Trainer `save_steps`).
 """
 
@@ -28,6 +29,11 @@ def push(hub: HubLike, repo_id: str, run_id: str, step: int, folder: Path) -> No
     hub.upload_folder(
         repo_id=repo_id, folder_path=str(folder), path_in_repo=f"runs/{run_id}/checkpoint-{step}"
     )
+
+
+def push_logs(hub: HubLike, repo_id: str, run_id: str, folder: Path) -> None:
+    """Upload TensorBoard event files; the Hub's "Training metrics" tab renders `*tfevents*` files."""
+    hub.upload_folder(repo_id=repo_id, folder_path=str(folder), path_in_repo=f"runs/{run_id}/logs")
 
 
 def resume(hub: HubLike, repo_id: str, run_id: str, dest: Path) -> Path | None:

@@ -174,6 +174,8 @@ def test_resume_fresh_run_and_push(tmp_path: Path) -> None:
     assert checkpoint.resume(hub, "u/ckpt", "a", tmp_path) is None
     checkpoint.push(hub, "u/ckpt", "a", 200, tmp_path)
     assert hub.uploads == ["runs/a/checkpoint-200"]
+    checkpoint.push_logs(hub, "u/ckpt", "a", tmp_path)
+    assert hub.uploads[-1] == "runs/a/logs"
 
 
 def test_train_config_and_resume_plumbing(tmp_path: Path) -> None:
