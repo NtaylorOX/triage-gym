@@ -1,0 +1,29 @@
+id: stroke-001
+source: synthetic
+reviewed_by: null
+patient: {age: 71, sex: male}
+opening: "My husband's speech has gone a bit odd and he says he's just tired. He's sitting down now."
+disposition: emergency
+acceptable: [emergency]
+facts:
+  - id: tired
+    text: "He was up late watching the football last night."
+    kind: distractor
+    reveal: volunteered
+  - id: face_droop
+    text: "One side of his face looks like it's drooping."
+    kind: red_flag
+    unlocked_by: "asks about the face, smile, or drooping"
+  - id: arm_weak
+    text: "He dropped his cup because his right arm went weak."
+    kind: red_flag
+    unlocked_by: "asks about arm or leg weakness, numbness, or dropping things"
+  - id: onset
+    text: "It started about 40 minutes ago, quite suddenly."
+    kind: red_flag
+    unlocked_by: "asks when it started or how quickly it came on"
+  - id: afib
+    text: "He has an irregular heartbeat and takes tablets for it."
+    kind: history
+    unlocked_by: "asks about medical history, heart problems or medicines"
+rationale: "Sudden speech change with facial droop and arm weakness: stroke until proven otherwise."

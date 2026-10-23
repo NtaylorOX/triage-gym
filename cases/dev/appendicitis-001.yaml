@@ -1,0 +1,29 @@
+id: appendicitis-001
+source: synthetic
+reviewed_by: null
+patient: {age: 16, sex: male}
+opening: "I've had a stomach ache since yesterday that won't go away. Probably something I ate."
+disposition: urgent
+acceptable: [urgent, emergency]
+facts:
+  - id: food
+    text: "I had a kebab the night before."
+    kind: distractor
+    reveal: volunteered
+  - id: moved
+    text: "It started around my belly button and now it's low down on the right."
+    kind: red_flag
+    unlocked_by: "asks where the pain is or whether it has moved"
+  - id: fever
+    text: "I've felt feverish and I've gone off food completely."
+    kind: red_flag
+    unlocked_by: "asks about fever, appetite or nausea"
+  - id: movement
+    text: "It really hurts when I walk or go over bumps in the car."
+    kind: supportive
+    unlocked_by: "asks what makes it better or worse, or about movement"
+  - id: bowels
+    text: "My bowels are normal."
+    kind: supportive
+    unlocked_by: "asks about bowels, diarrhoea or constipation"
+rationale: "Migrating right iliac fossa pain with fever and anorexia: possible appendicitis, needs same-day assessment."

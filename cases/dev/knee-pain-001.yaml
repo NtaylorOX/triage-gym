@@ -1,0 +1,29 @@
+id: knee-pain-001
+source: synthetic
+reviewed_by: null
+patient: {age: 36, sex: female}
+opening: "My right knee has been aching on and off for a month, mostly after running."
+disposition: routine
+acceptable: [routine, self_care]
+facts:
+  - id: running
+    text: "I started training for a 10k six weeks ago."
+    kind: supportive
+    reveal: volunteered
+  - id: no_locking
+    text: "It doesn't lock or give way."
+    kind: supportive
+    unlocked_by: "asks about locking, giving way or instability"
+  - id: no_swelling
+    text: "There's no swelling or redness."
+    kind: supportive
+    unlocked_by: "asks about swelling, heat or redness"
+  - id: weight_bear
+    text: "I can walk on it fine."
+    kind: supportive
+    unlocked_by: "asks about walking or putting weight on it"
+  - id: no_injury
+    text: "I didn't fall or twist it."
+    kind: supportive
+    unlocked_by: "asks about injury, falls or twisting"
+rationale: "Overuse knee pain, no red flags; physio or GP if persistent."

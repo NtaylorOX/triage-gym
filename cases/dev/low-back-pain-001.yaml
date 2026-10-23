@@ -1,0 +1,29 @@
+id: low-back-pain-001
+source: synthetic
+reviewed_by: null
+patient: {age: 43, sex: male}
+opening: "My lower back has been sore for a week since I moved a sofa. It's not getting better."
+disposition: routine
+acceptable: [routine, self_care]
+facts:
+  - id: lifting
+    text: "It started right after lifting the sofa."
+    kind: supportive
+    reveal: volunteered
+  - id: no_numbness
+    text: "I have no numbness around my bottom or groin."
+    kind: supportive
+    unlocked_by: "asks about numbness, saddle area numbness or tingling"
+  - id: bladder_ok
+    text: "My bladder and bowels work normally."
+    kind: supportive
+    unlocked_by: "asks about bladder or bowel control"
+  - id: no_leg_weak
+    text: "My legs feel strong, though it twinges down one buttock."
+    kind: supportive
+    unlocked_by: "asks about leg weakness, sciatica or pain down the leg"
+  - id: no_fever
+    text: "No fever, and I haven't lost weight."
+    kind: supportive
+    unlocked_by: "asks about fever or weight loss"
+rationale: "Mechanical low back pain with no red flags; GP review if not improving."

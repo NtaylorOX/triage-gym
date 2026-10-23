@@ -1,0 +1,29 @@
+id: uti-simple-001
+source: synthetic
+reviewed_by: null
+patient: {age: 29, sex: female}
+opening: "I've got that stinging when I pee again and I need to go all the time. I've had it before."
+disposition: routine
+acceptable: [routine, urgent]
+facts:
+  - id: previous
+    text: "I've had cystitis twice in the last year."
+    kind: history
+    reveal: volunteered
+  - id: no_fever
+    text: "No fever and I feel well in myself."
+    kind: supportive
+    unlocked_by: "asks about fever, chills or feeling unwell"
+  - id: no_back_pain
+    text: "No back or side pain."
+    kind: supportive
+    unlocked_by: "asks about back, flank or loin pain"
+  - id: no_blood
+    text: "I haven't seen any blood."
+    kind: supportive
+    unlocked_by: "asks about blood in the urine"
+  - id: not_pregnant
+    text: "I'm not pregnant."
+    kind: history
+    unlocked_by: "asks about pregnancy"
+rationale: "Recurrent uncomplicated lower urinary tract symptoms, no systemic features: pharmacy or GP within days."

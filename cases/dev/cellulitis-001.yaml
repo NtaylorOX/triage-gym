@@ -1,0 +1,29 @@
+id: cellulitis-001
+source: synthetic
+reviewed_by: null
+patient: {age: 55, sex: male}
+opening: "I scratched my shin on a fence a few days ago and it's gone a bit red. Is it worth a look?"
+disposition: urgent
+acceptable: [urgent]
+facts:
+  - id: small_red
+    text: "I thought it was just a bit of irritation from the plaster."
+    kind: distractor
+    reveal: volunteered
+  - id: spreading
+    text: "The redness has crept up my leg since this morning; I drew a line round it and it's past it."
+    kind: red_flag
+    unlocked_by: "asks whether the redness is spreading or getting bigger"
+  - id: hot_painful
+    text: "It's hot and really sore to touch."
+    kind: red_flag
+    unlocked_by: "asks about warmth, pain or swelling"
+  - id: fever
+    text: "I've been shivery tonight."
+    kind: red_flag
+    unlocked_by: "asks about fever, chills or feeling unwell"
+  - id: diabetes
+    text: "I have type 2 diabetes."
+    kind: history
+    unlocked_by: "asks about medical history, diabetes or medicines"
+rationale: "Spreading, hot, painful redness with chills in a diabetic: cellulitis needing same-day treatment."

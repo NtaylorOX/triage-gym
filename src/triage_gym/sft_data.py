@@ -1,0 +1,147 @@
+"""Build SFT data from episodes already run through the Inspect task.
+
+    uv run python -m triage_gym.sft_data logs/teacher/*.eval --out data/sft.jsonl
+
+Keeps only good episodes (correct disposition, enough red flags found, reward above a threshold) and
+writes chat-format JSONL. Rows carry the case id so splits are by case, never by episode. Refuses
+anything from a held-out case directory: held-out cases must never reach training data.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+from collections.abc import Iterable, Sequence
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any
+
+from triage_gym.actions import Ask, Dispose, parse_action
+
+MIN_REWARD = 1.0
+MIN_RED_FLAG_RECALL = 1.0
+
+
+@dataclass(frozen=True)
+class Episode:
+    case_id: str
+    persona: str
+    reward: float
+    correct: bool
+    red_flag_recall: float
+    messages: list[dict[str, str]] = field(default_factory=list)
+
+
+def is_good(ep: Episode, min_reward: float = MIN_REWARD, min_recall: float = MIN_RED_FLAG_RECALL) -> bool:
+    return ep.correct and ep.reward >= min_reward and ep.red_flag_recall >= min_recall
+
+
+def to_tool_calls(messages: Sequence[dict[str, str]]) -> list[dict[str, Any]]:
+    """Rewrite the text protocol (`ASK:` / `DISPOSE:`) as tool-call turns for tool-calling agents.
+
+    The message layout (assistant `tool_calls`, then a `tool` message with the reply) follows the common
+    OpenAI-style chat format. Whether the TRL SFT trainer and the chosen model's chat template accept
+    exactly this layout is **unverified**.
+    """
+    out: list[dict[str, Any]] = []
+    pending: str | None = None  # name of the tool call awaiting its reply
+    for m in messages:
+        if m["role"] == "assistant":
+            action = parse_action(m["content"])
+            if isinstance(action, Ask):
+                args: dict[str, str] = {"question": action.question}
+                name = "ask"
+            elif isinstance(action, Dispose):
+                args = {"level": action.level.value, "advice": action.advice}
+                name = "dispose"
+            else:
+                pending = None
+                continue
+            out.append(
+                {
+                    "role": "assistant",
+                    "content": "",
+                    "tool_calls": [{"type": "function", "function": {"name": name, "arguments": args}}],
+                }
+            )
+            pending = name
+        elif m["role"] == "user" and pending == "ask":
+            out.append({"role": "tool", "name": "ask", "content": m["content"]})
+            pending = None
+        else:
+            out.append(dict(m))
+    return out
+
+
+def episodes_from_logs(paths: Iterable[str]) -> list[Episode]:
+    from inspect_ai.log import read_eval_log
+
+    episodes = []
+    for path in paths:
+        for sample in read_eval_log(path).samples or []:
+            score = (sample.scores or {}).get("triage_score")
+            if score is None or not isinstance(score.value, dict):
+                continue
+            episodes.append(
+                Episode(
+                    case_id=str(sample.id),
+                    persona=str(sample.metadata.get("persona", "?")),
+                    reward=float(score.value["reward"]),
+                    correct=bool(score.value["correct"]),
+                    red_flag_recall=float(score.value["red_flag_recall"]),
+                    messages=[{"role": m.role, "content": m.text} for m in sample.messages],
+                )
+            )
+    return episodes
+
+
+def split_by_case(case_ids: Iterable[str], val_fraction: float = 0.2) -> tuple[set[str], set[str]]:
+    """Deterministic train/val split over cases. The last `val_fraction` of sorted ids go to val."""
+    ids = sorted(set(case_ids))
+    n_val = max(1, round(len(ids) * val_fraction)) if len(ids) > 1 else 0
+    return set(ids[: len(ids) - n_val]), set(ids[len(ids) - n_val :])
+
+
+def build_rows(
+    episodes: Iterable[Episode],
+    style: str = "text",
+    min_reward: float = MIN_REWARD,
+    min_recall: float = MIN_RED_FLAG_RECALL,
+    exclude_case_ids: Iterable[str] = (),
+) -> list[dict[str, Any]]:
+    excluded = set(exclude_case_ids)
+    rows = []
+    for ep in episodes:
+        if ep.case_id in excluded or not is_good(ep, min_reward, min_recall):
+            continue
+        messages: list[dict[str, Any]] = (
+            to_tool_calls(ep.messages) if style == "tool_calls" else list(ep.messages)
+        )
+        rows.append({"case_id": ep.case_id, "persona": ep.persona, "reward": ep.reward, "messages": messages})
+    return rows
+
+
+def main(argv: Sequence[str] | None = None) -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("logs", nargs="+")
+    parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--style", choices=["text", "tool_calls"], default="text")
+    parser.add_argument("--heldout-dir", type=Path, default=Path("cases/heldout"))
+    args = parser.parse_args(argv)
+
+    heldout = {p.stem for p in args.heldout_dir.glob("*.yaml")} if args.heldout_dir.exists() else set()
+    episodes = episodes_from_logs(args.logs)
+    leaked = heldout & {e.case_id for e in episodes}
+    if leaked:
+        raise SystemExit(f"refusing to build SFT data: held-out cases in the logs: {sorted(leaked)}")
+    train_ids, val_ids = split_by_case(e.case_id for e in episodes)
+    args.out.parent.mkdir(parents=True, exist_ok=True)
+    for split, ids in [("train", train_ids), ("val", val_ids)]:
+        rows = build_rows([e for e in episodes if e.case_id in ids], style=args.style)
+        path = args.out.with_name(f"{args.out.stem}.{split}{args.out.suffix}")
+        path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+        print(f"{split}: {len(rows)} episodes from {len(ids)} cases -> {path}")
+
+
+if __name__ == "__main__":
+    main()

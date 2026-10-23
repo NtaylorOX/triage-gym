@@ -1,11 +1,17 @@
 # Baselines (step 3)
 
 ## What has been run
-Only the scripted **floor** baselines, on the 3 synthetic dev cases: `results/floor-baselines.md`,
-regenerate with `uv run python -m triage_gym.baselines`. They never ask, so they show what the
-benchmark gives for free. With 3 cases these numbers only show the code works; they say nothing about
-difficulty. "Always emergency" scores well because 2 of the 3 dev cases are emergencies, so the case
-set needs more non-emergency cases before the floors mean anything.
+Only the scripted **floor** baselines, on the 20 synthetic dev cases (6 emergency, 5 urgent, 5 routine,
+4 self care): `results/floor-baselines.md`, regenerate with `uv run python -m triage_gym.baselines`.
+They never ask, so they show what the benchmark gives for free.
+
+**Finding: the reward favours over-triage.** "Always emergency" has the highest mean reward (0.73) on
+these cases, ahead of "always urgent" (0.23), with zero undertriage. Two causes: over-triage is never
+punished (+0.5 one level over, 0 two or more), and cases with no red flags give full red-flag recall
+(+0.5) for free. An RL agent would learn to say "emergency" and ask nothing. Proposed fix, not yet
+applied because it is a clinical trade-off for Niall: make over-triage by two or more levels negative
+(for example -0.5), and give no red-flag bonus on cases that have none. Until then, always report
+undertriage and overtriage rates next to reward.
 
 ## What has not been run
 Prompted LLM baselines. No model access in the session that wrote the harness, so none of the numbers

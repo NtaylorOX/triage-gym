@@ -33,6 +33,13 @@ Rules:
 Reply with JSON only: {{"revealed": ["fact_id", ...]}}"""
 
 
+def matcher_prompt(question: str, locked: Sequence[Fact], persona: Persona) -> str:
+    facts = "\n".join(
+        f"- {f.id}: {f.unlocked_by}{' [SPECIFIC]' if needs_specific_ask(f, persona) else ''}" for f in locked
+    )
+    return MATCHER_PROMPT.format(question=question, facts=facts)
+
+
 class Matcher(Protocol):
     async def __call__(
         self, case: Case, persona: Persona, question: str, locked: Sequence[Fact]
@@ -82,13 +89,10 @@ class LLMMatcher:
     ) -> list[str]:
         if not locked:
             return []
-        facts = "\n".join(
-            f"- {f.id}: {f.unlocked_by}{' [SPECIFIC]' if needs_specific_ask(f, persona) else ''}"
-            for f in locked
-        )
+        prompt = matcher_prompt(question, locked, persona)
         model = get_model(self._model, role="matcher")
         out = await model.generate(
-            MATCHER_PROMPT.format(question=question, facts=facts),
+            prompt,
             config=GenerateConfig(temperature=0.0, max_tokens=200),
             cache=True,
         )

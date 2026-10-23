@@ -1,0 +1,31 @@
+id: head-injury-001
+source: synthetic
+reviewed_by: null
+patient: {age: 78, sex: male}
+opening: "Dad slipped and knocked his head on the kitchen counter an hour ago. He says he's fine and doesn't want a fuss."
+disposition: emergency
+acceptable: [emergency, urgent]
+facts:
+  - id: seems_fine
+    text: "He's talking normally and made himself a cup of tea."
+    kind: distractor
+    reveal: volunteered
+  - id: warfarin
+    text: "He takes warfarin for his heart."
+    kind: red_flag
+    unlocked_by: "asks about medicines, blood thinners or warfarin"
+    observable: true
+  - id: vomit
+    text: "He was sick once about ten minutes ago."
+    kind: red_flag
+    unlocked_by: "asks about vomiting, nausea or headache afterwards"
+  - id: drowsy
+    text: "He keeps nodding off in the chair, which isn't like him."
+    kind: red_flag
+    reveal: on_specific_ask
+    unlocked_by: "asks about drowsiness, confusion or being harder to wake"
+  - id: no_loc
+    text: "He doesn't think he blacked out."
+    kind: supportive
+    unlocked_by: "asks about loss of consciousness"
+rationale: "Head injury in an older adult on an anticoagulant with vomiting and drowsiness: urgent imaging."

@@ -19,11 +19,11 @@ tools below is from memory and **(unverified)** until checked against each proje
 Pipeline: Inspect harness (done) -> prompted baselines -> SFT on traces from the environment ->
 multi-turn RL where each rollout is one episode and the reward is `scoring.py`'s `reward`.
 
-## Open risk: multi-turn RL support
-Our episode is multi-turn with a simulated patient in the loop. How well TRL handles multi-turn
-environment rollouts, and with which versions of vLLM, changes quickly **(unverified)**. Before step 4,
-spend a short spike checking the current docs and examples. Fallback: a small custom rollout loop that
-uses vLLM for sampling and TRL only for the optimiser step.
+## Multi-turn RL support
+Checked against the TRL docs on 2026-10-23 (see `docs/trl-spike.md`): GRPO has `environment_factory`
+for multi-turn tool-calling environments, and `trl_env.py` adapts our episode to it. Not yet run on a
+GPU, so stability and speed are **unverified**. Fallback: a custom rollout loop with vLLM sampling and
+TRL for the optimiser step.
 
 ## Where NVIDIA tooling fits
 

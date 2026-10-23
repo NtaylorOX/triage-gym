@@ -1,0 +1,25 @@
+id: pyelo-001
+source: synthetic
+reviewed_by: null
+patient: {age: 34, sex: female}
+opening: "I've had a burning feeling when I pee for a few days. Can I just wait it out?"
+disposition: urgent
+acceptable: [urgent]
+facts:
+  - id: flank_pain
+    text: "I've got an ache in my back just under my ribs on the right."
+    kind: red_flag
+    unlocked_by: "asks about back, flank or side pain"
+  - id: fever
+    text: "I had shaking chills last night and a temperature of 38.9."
+    kind: red_flag
+    unlocked_by: "asks about fever, chills or temperature"
+  - id: vomiting
+    text: "I've been sick twice today and can't keep fluids down."
+    kind: red_flag
+    unlocked_by: "asks about vomiting, nausea or keeping fluids down"
+  - id: pregnant
+    text: "I'm not pregnant."
+    kind: history
+    unlocked_by: "asks about pregnancy"
+rationale: "Urinary symptoms with flank pain, fever and vomiting: probable pyelonephritis."

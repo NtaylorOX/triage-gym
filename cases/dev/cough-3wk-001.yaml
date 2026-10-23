@@ -1,0 +1,29 @@
+id: cough-3wk-001
+source: synthetic
+reviewed_by: null
+patient: {age: 52, sex: male}
+opening: "I've had a dry cough for about three weeks now. It's just not shifting."
+disposition: routine
+acceptable: [routine, urgent]
+facts:
+  - id: ex_smoker
+    text: "I smoked for 25 years and gave up five years ago."
+    kind: history
+    unlocked_by: "asks about smoking"
+  - id: no_blood
+    text: "I haven't coughed up any blood."
+    kind: supportive
+    unlocked_by: "asks about blood in the phlegm"
+  - id: weight
+    text: "I might have lost a couple of kilos without trying."
+    kind: red_flag
+    unlocked_by: "asks about weight loss or appetite"
+  - id: breath_ok
+    text: "I'm not short of breath at rest."
+    kind: supportive
+    unlocked_by: "asks about breathlessness"
+  - id: reflux
+    text: "I get heartburn sometimes."
+    kind: distractor
+    reveal: volunteered
+rationale: "Persistent cough over three weeks in an ex-smoker with weight loss: needs a GP assessment and likely chest imaging soon."
