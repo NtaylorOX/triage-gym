@@ -8,7 +8,7 @@ Docs read 2026-10-23: `gpu=` takes names like "L4"/"L40S"/"A100-40GB" or a fallb
 on, and the field names in the `app list --json` rows.
 
 One-off setup (keys stay in your shell, never in the repo):
-    modal secret create triage-gym HF_TOKEN=$HF_TOKEN GH_TOKEN=$GH_TOKEN
+    modal secret create triage-gym HF_TOKEN=$HF_TOKEN
 """
 
 from __future__ import annotations
@@ -17,7 +17,7 @@ import json
 from pathlib import Path
 
 from triage_gym.gpu import guard
-from triage_gym.gpu.bootstrap import tail
+from triage_gym.gpu.bootstrap import local_tail
 from triage_gym.gpu.kaggle import Runner, default_runner
 from triage_gym.gpu.profiles import PROFILES
 from triage_gym.gpu.quota import Ledger
@@ -26,11 +26,14 @@ from triage_gym.gpu.spec import JobSpec
 APP = """\
 import modal
 
+IGNORE = [".git", ".venv", "**/__pycache__", ".gpu-jobs", "*.pt", "*.safetensors"]
+
 app = modal.App({app_name!r})
 image = (
     modal.Image.debian_slim(python_version="3.12")
     .apt_install("git")
     .add_local_file({job_path!r}, "/root/job.py")
+    .add_local_dir({repo_dir!r}, "/root/repo", ignore=IGNORE)
 )
 hf_cache = modal.Volume.from_name("triage-hf-cache", create_if_missing=True)
 
@@ -55,6 +58,9 @@ def main() -> None:
 """
 
 
+REPO_ROOT = Path(__file__).resolve().parents[3]  # the local checkout is shipped into the image: no clone, no GH_TOKEN
+
+
 def app_name(spec: JobSpec) -> str:
     return f"triage-{spec.run_id}"
 
@@ -72,11 +78,12 @@ class ModalLauncher:
         app = APP.format(
             app_name=app_name(spec),
             job_path=str(folder / "job.py"),
+            repo_dir=str(REPO_ROOT),
             gpu=spec.gpu,
             timeout=timeout,
             secret=spec.modal_secret,
         )
-        (folder / "job.py").write_text(tail(spec))
+        (folder / "job.py").write_text(local_tail(spec))
         (folder / "modal_app.py").write_text(app)
         return folder / "modal_app.py"
 
