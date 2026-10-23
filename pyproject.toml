@@ -5,10 +5,14 @@ description = "RL environment and robustness benchmark for a question-asking tri
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "huggingface-hub>=2.3.0",
     "inspect-ai>=0.3.283",
     "pydantic>=2.14.1",
     "pyyaml>=6.0.3",
 ]
+
+[project.optional-dependencies]
+train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes"]
 
 [dependency-groups]
 dev = [
@@ -42,3 +46,7 @@ strict = true
 testpaths = ["tests"]
 markers = ["gpu: needs a GPU", "slow: slow test", "api: calls a paid or remote model API"]
 addopts = "-m 'not gpu and not api'"
+
+[[tool.mypy.overrides]]
+module = ["transformers", "datasets", "peft", "trl"]
+ignore_missing_imports = true  # optional `train` extra, not installed for local checks

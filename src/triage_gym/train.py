@@ -1,0 +1,108 @@
+"""LoRA SFT with TRL that resumes from the Hugging Face Hub, so it can move between GPU providers.
+
+    uv run --extra train python -m triage_gym.train configs/sft-smoke.yaml
+
+Reads TRIAGE_RUN_ID and TRIAGE_HUB_REPO (set by the launchers in `triage_gym.gpu`) and HF_TOKEN. On start it
+pulls the newest `runs/<run_id>/checkpoint-<step>/` from the Hub and resumes; after every save it pushes the
+new checkpoint. Without the two variables it trains locally and never touches the Hub.
+
+**Not run yet:** needs a GPU session and the `train` extra. The TRL/PEFT calls follow their documented
+API from memory (unverified); expect small fixes on the first real run.
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import re
+from pathlib import Path
+from typing import Any
+
+import yaml
+from pydantic import BaseModel
+
+from triage_gym.gpu import checkpoint
+
+
+class TrainConfig(BaseModel):
+    base_model: str
+    data: str
+    output_dir: str = "out/sft"
+    max_steps: int = 500
+    save_steps: int = 100
+    per_device_batch_size: int = 2
+    grad_accum: int = 4
+    learning_rate: float = 2e-4
+    max_length: int = 2048
+    lora_r: int = 16
+    lora_alpha: int = 32
+    seed: int = 0
+
+
+def load_config(path: Path) -> TrainConfig:
+    return TrainConfig.model_validate(yaml.safe_load(path.read_text()))
+
+
+def step_of(folder: Path) -> int | None:
+    m = re.fullmatch(r"checkpoint-(\d+)", folder.name)
+    return int(m[1]) if m else None
+
+
+def prepare_resume(
+    hub: checkpoint.HubLike | None, repo: str | None, run_id: str | None, out: Path
+) -> Path | None:
+    """Return a local checkpoint folder to resume from, or None for a fresh run."""
+    if hub is None or not repo or not run_id:
+        return None
+    return checkpoint.resume(hub, repo, run_id, out / "hub")
+
+
+def make_push_callback(hub: checkpoint.HubLike, repo: str, run_id: str) -> Any:
+    from transformers import TrainerCallback
+
+    class PushToHub(TrainerCallback):  # type: ignore[misc]
+        def on_save(self, args: Any, state: Any, control: Any, **kw: Any) -> None:
+            folder = Path(args.output_dir) / f"checkpoint-{state.global_step}"
+            checkpoint.push(hub, repo, run_id, state.global_step, folder)
+
+    return PushToHub()
+
+
+def main(argv: list[str] | None = None) -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("config", type=Path)
+    cfg = load_config(ap.parse_args(argv).config)
+    run_id, repo = os.environ.get("TRIAGE_RUN_ID"), os.environ.get("TRIAGE_HUB_REPO")
+
+    from datasets import load_dataset
+    from peft import LoraConfig
+    from trl import SFTConfig, SFTTrainer
+
+    out = Path(cfg.output_dir)
+    hub = checkpoint.RealHub() if run_id and repo else None
+    resume_from = prepare_resume(hub, repo, run_id, out)
+    callbacks = [make_push_callback(hub, repo, run_id)] if hub and repo and run_id else []
+
+    trainer = SFTTrainer(
+        model=cfg.base_model,
+        train_dataset=load_dataset("json", data_files=cfg.data, split="train"),
+        args=SFTConfig(
+            output_dir=str(out),
+            max_steps=cfg.max_steps,
+            save_steps=cfg.save_steps,
+            per_device_train_batch_size=cfg.per_device_batch_size,
+            gradient_accumulation_steps=cfg.grad_accum,
+            learning_rate=cfg.learning_rate,
+            max_length=cfg.max_length,
+            seed=cfg.seed,
+            bf16=True,
+        ),
+        peft_config=LoraConfig(r=cfg.lora_r, lora_alpha=cfg.lora_alpha, task_type="CAUSAL_LM"),
+        callbacks=callbacks,
+    )
+    trainer.train(resume_from_checkpoint=str(resume_from) if resume_from else None)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
