@@ -39,13 +39,20 @@ TRL for the optimiser step.
 Recommendation: HF + vLLM now. Revisit NVIDIA tooling only for a serving demo at the end, and
 only if there is access to a GPU that justifies it.
 
-## Hardware assumptions
-Free options rotate (Kaggle, Colab, Lightning, Modal credits) and offer one 16 GB-class GPU for hours at
-a time **(unverified, check current quotas)**. So: a base model of about 1 to 4 billion parameters with
-LoRA, a simulator, matcher and judge served separately (API or a second session), and checkpoints
-pushed to the Hub often because sessions end without warning.
+## Compute plan (small first)
+Goal: a proof of concept at small scale, then decide whether scaling is worth paying for (`ROADMAP.md`).
+
+| Where | Use | Notes |
+|---|---|---|
+| Local RTX 5080 (16 GB) | Inference, evals, SFT and small RL runs | A 1 to 4B base with LoRA should fit in 16 GB **(unverified, measure)**. Colocated vLLM plus training on one 16 GB card is tight, so start with 1 to 2B for RL |
+| Modal | First cloud option for runs that outgrow the card | Free credits and GPU pricing **(unverified)** |
+| Kaggle notebooks | Backup free GPU | Session length and weekly quota **(unverified, check current limits)** |
+| Paid provider | Only after the scale-up gate | Larger models; needs a cost estimate first |
+
+Always: simulator, matcher and judge served separately from the model being trained (an API or a second
+process), checkpoints pushed to the Hub often, and the base model small enough to iterate quickly.
 
 ## To decide
-1. Base model family and size (needs a licence check; Apache-2.0 preferred).
+1. Base model family and size, 1 to 4B to fit 16 GB locally (needs a licence check; Apache-2.0 preferred).
 2. Which free API or GPU source hosts the simulator, matcher and judge during RL.
 3. Training tracker.
