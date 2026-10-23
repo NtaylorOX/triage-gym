@@ -18,7 +18,8 @@ from typing import Any
 
 from triage_gym.actions import Ask, Dispose, parse_action
 
-MIN_REWARD = 1.0
+# Rewards top out near 0.9 after question costs (1.0 base minus 0.03 per question), so 1.0 kept nothing.
+MIN_REWARD = 0.8
 MIN_RED_FLAG_RECALL = 1.0
 
 
