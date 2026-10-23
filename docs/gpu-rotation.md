@@ -57,7 +57,7 @@ uv run python -m triage_gym.gpu submit job.json --kaggle-owner NtaylorOX
    `modal secret create triage-gym HF_TOKEN=$HF_TOKEN GH_TOKEN=$GH_TOKEN` from your shell.
 1. Kaggle (backup): API token in `~/.kaggle/access_token` or `KAGGLE_API_TOKEN` on the machine that launches; phone-verify the account (internet and GPU); in notebook settings add secrets `HF_TOKEN` and `GH_TOKEN` (private repo clone).
 2. A private Hub model repo for checkpoints; set it in the job's `hub_repo`.
-3. A training script that honours `TRIAGE_RUN_ID` / `TRIAGE_HUB_REPO` and calls `checkpoint.resume/push` (next step; not written).
+3. First real run: `src/triage_gym/train.py` (LoRA SFT, resumes from and pushes to the Hub) is written but **never run**; try `configs/sft-smoke.yaml` locally on the 5080 first. It needs `data/sft.jsonl` from `triage_gym.sft_data`.
 
 ## Not done
 Lightning and Colab launchers; polling loop that auto-resubmits on quota-exhausted failure; running anything for real.

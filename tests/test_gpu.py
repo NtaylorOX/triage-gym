@@ -171,3 +171,14 @@ def test_resume_fresh_run_and_push(tmp_path: Path) -> None:
     assert checkpoint.resume(hub, "u/ckpt", "a", tmp_path) is None
     checkpoint.push(hub, "u/ckpt", "a", 200, tmp_path)
     assert hub.uploads == ["runs/a/checkpoint-200"]
+
+
+def test_train_config_and_resume_plumbing(tmp_path: Path) -> None:
+    from triage_gym.train import load_config, prepare_resume, step_of
+
+    cfg = load_config(Path("configs/sft-smoke.yaml"))
+    assert cfg.save_steps <= cfg.max_steps and cfg.base_model
+    assert prepare_resume(None, "u/ckpt", "a", tmp_path) is None
+    hub = FakeHub(["runs/a/checkpoint-25/adapter.safetensors"])
+    folder = prepare_resume(hub, "u/ckpt", "a", tmp_path)
+    assert folder is not None and step_of(folder) == 25

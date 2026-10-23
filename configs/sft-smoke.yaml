@@ -1,0 +1,14 @@
+# Smoke-test SFT: tiny base model, few steps. Runs on the local 5080 or any provider.
+# TODO(you): confirm the base model name and its licence before using it for real results.
+base_model: Qwen/Qwen3-0.6B
+data: data/sft.jsonl
+output_dir: out/sft-smoke
+max_steps: 50
+save_steps: 25
+per_device_batch_size: 2
+grad_accum: 4
+learning_rate: 2.0e-4
+max_length: 2048
+lora_r: 16
+lora_alpha: 32
+seed: 0

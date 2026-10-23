@@ -46,3 +46,7 @@ strict = true
 testpaths = ["tests"]
 markers = ["gpu: needs a GPU", "slow: slow test", "api: calls a paid or remote model API"]
 addopts = "-m 'not gpu and not api'"
+
+[[tool.mypy.overrides]]
+module = ["transformers", "datasets", "peft", "trl"]
+ignore_missing_imports = true  # optional `train` extra, not installed for local checks
