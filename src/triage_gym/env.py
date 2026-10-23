@@ -16,8 +16,8 @@ from triage_gym.actions import FORMAT_REMINDER, Ask, Dispose, Invalid, parse_act
 from triage_gym.cases import Case
 from triage_gym.matcher import LLMMatcher, Matcher
 from triage_gym.personas import get_persona, get_pressure
-from triage_gym.prompts import get_prompt
 from triage_gym.perturb import first_message
+from triage_gym.prompts import get_prompt
 from triage_gym.simulator import LLMSimulator, Simulator, strip_think
 
 LAST_TURN_NOTE = "\n\n(You have one reply left: you must DISPOSE now.)"

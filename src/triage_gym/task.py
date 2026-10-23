@@ -74,7 +74,13 @@ def triage(
         dataset=build_dataset(Path(cases), persona, pressure, wording, format, seed),
         solver=triage_episode(max_turns=max_turns, prompt=prompt),
         scorer=scorers,
-        metadata={"prompt": prompt, "persona": persona, "pressure": pressure, "wording": wording, "format": format},
+        metadata={
+            "prompt": prompt,
+            "persona": persona,
+            "pressure": pressure,
+            "wording": wording,
+            "format": format,
+        },
     )
 
 
