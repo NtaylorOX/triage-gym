@@ -18,14 +18,8 @@ from typing import Any
 from triage_gym.cases import Case
 from triage_gym.episode import Complete, TriageEpisode
 from triage_gym.perturb import first_message
+from triage_gym.prompts import tool_prompt
 from triage_gym.scoring import FORMAT_FAILURE
-
-TOOL_SYSTEM_PROMPT = """\
-You are a triage assistant talking to a member of the public about a health concern.
-Use the `ask` tool to ask the patient one question at a time until you know enough to decide how urgently
-they need care. Then call `dispose` exactly once with your decision and advice.
-emergency = call an ambulance or go to A&E now; urgent = be seen today; routine = see a GP within a few
-days; self_care = look after yourself at home. You may ask at most {max_questions} questions."""
 
 
 def build_rl_rows(
@@ -47,7 +41,7 @@ def build_rl_rows(
                         "prompt": [
                             {
                                 "role": "system",
-                                "content": TOOL_SYSTEM_PROMPT.format(max_questions=max_questions),
+                                "content": tool_prompt(max_questions),
                             },
                             {"role": "user", "content": first_message(case, wording, fmt, seed)},
                         ],

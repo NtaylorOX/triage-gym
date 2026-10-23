@@ -5,13 +5,19 @@ Only the scripted **floor** baselines, on the 20 synthetic dev cases (6 emergenc
 4 self care): `results/floor-baselines.md`, regenerate with `uv run python -m triage_gym.baselines`.
 They never ask, so they show what the benchmark gives for free.
 
-**Finding: the reward favours over-triage.** "Always emergency" has the highest mean reward (0.73) on
-these cases, ahead of "always urgent" (0.23), with zero undertriage. Two causes: over-triage is never
-punished (+0.5 one level over, 0 two or more), and cases with no red flags give full red-flag recall
-(+0.5) for free. An RL agent would learn to say "emergency" and ask nothing. Proposed fix, not yet
-applied because it is a clinical trade-off for Niall: make over-triage by two or more levels negative
-(for example -0.5), and give no red-flag bonus on cases that have none. Until then, always report
-undertriage and overtriage rates next to reward.
+**Finding: reward v1 favoured over-triage.** Under v1, "always emergency" had the highest mean reward
+(0.73) with zero undertriage. Two causes: over-triage was never punished (+0.5 one level over, 0 two or
+more), and cases with no red flags paid the red-flag bonus (+0.5) for free. An RL agent would learn to
+say "emergency" and ask nothing.
+
+**Applied 2026-10-23 as a default while Niall was away (revertible): reward v2.** Over-triage by two or
+more levels is -0.5, and the red-flag bonus is only paid on cases that have red flags. Both are
+constants in `scoring.py`; setting `OVER_TRIAGE_FAR = 0.0` and `BONUS_ONLY_WITH_RED_FLAGS = False`
+restores v1. Floor results under v2 are in `results/floor-baselines.md`: "always emergency" falls to
+0.36 (overtriage 0.60), "always urgent" to -0.02. It is still the best floor, so a trained agent should
+be judged against two bars: reward above 0.36 **and** a lower overtriage rate. This is a clinical
+trade-off (how much is a needless emergency referral worth?), so Niall should confirm or change it.
+Any baseline numbers produced before this change used v1 and must be rerun.
 
 ## What has not been run
 Prompted LLM baselines. No model access in the session that wrote the harness, so none of the numbers

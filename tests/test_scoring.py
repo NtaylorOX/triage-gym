@@ -25,7 +25,7 @@ def _case(gold: Disposition, acceptable: list[Disposition]) -> Case:
     [
         (U, U, 1.0),
         (U, E, 0.5),  # over by 1
-        (R, E, 0.0),  # over by 2
+        (R, E, -0.5),  # over by 2 or more (reward v2)
         (U, R, -1.0),  # under by 1
         (U, S, -2.0),  # under by 2
         (E, U, -2.0),  # missed emergency
@@ -53,3 +53,9 @@ def test_reward_combines_components(chest_pain: Case) -> None:
     s = score_episode(chest_pain, E, ["radiation", "sweating", "exertion"], n_questions=4)
     assert s.reward == pytest.approx(1.0 + 0.5 * 1.0 - QUESTION_COST * 4)
     assert s.error == "correct"
+
+
+def test_no_red_flag_bonus_without_red_flags(sore_throat: Case) -> None:
+    s = score_episode(sore_throat, Disposition.SELF_CARE, [], n_questions=2)
+    assert s.red_flag_recall == 1.0  # nothing to miss, recall stays 1.0
+    assert s.reward == pytest.approx(1.0 - QUESTION_COST * 2)  # but no bonus is paid

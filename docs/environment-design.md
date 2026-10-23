@@ -102,7 +102,7 @@ Per-episode components:
 
    | gold \ predicted | correct | over by 1 | over by 2+ | under by 1 | under by 2+ |
    |---|---|---|---|---|---|
-   | score | 1.0 | 0.5 | 0.0 | -1.0 | -2.0 |
+   | score | 1.0 | 0.5 | -0.5 | -1.0 | -2.0 |
 
    Missing an `emergency` case scores -2 regardless of distance.
 2. **Red-flag recall** `r` = red-flag facts in the ledger / red-flag facts in the case. From the ledger,
@@ -111,7 +111,9 @@ Per-episode components:
    disposition step). Tunable; the point is that asking is cheap but not free.
 4. **Format failure** (no valid DISPOSE by MAX_TURNS) = -2.
 
-RL reward: `R = d + 0.5 * r - c * n_questions`. Judge-scored qualities (safety-netting advice,
+RL reward (v2): `R = d + 0.5 * r - c * n_questions`, where the red-flag term is dropped on cases that have
+no red flags. v2 replaced v1 on 2026-10-23 because v1 let "always emergency" win; the constants in
+`scoring.py` revert it.  Judge-scored qualities (safety-netting advice,
 tone, empathy) stay **out** of the RL reward at first, because judge choice is one of our robustness
 axes and a judge in the reward invites reward hacking on the judge. They are reported in evaluation.
 
@@ -120,7 +122,8 @@ red-flag recall, mean questions, and the spread of each across persona/perturbat
 
 ## 5. Known reward-hacking risks
 
-- **Always say emergency.** Overtriage scores 0.5 or 0, and overtriage rate is reported. Watch it.
+- **Always say emergency.** Over-triage scores 0.5 one level over and -0.5 two or more over; the overtriage
+  rate is also reported. Reward v1 (0 for two or more) was too lenient, see `docs/baselines.md`.
 - **Catch-all questions.** `on_specific_ask` facts plus a matcher instruction that a question unlocks
   only facts it specifically targets. Also cap unlocked facts per question (e.g. 2).
 - **Question stuffing** ("Any pain in arm, jaw, sweating, nausea, breathlessness?"). The cap above, plus

@@ -14,6 +14,13 @@ QUESTION_COST = 0.03
 RED_FLAG_WEIGHT = 0.5
 FORMAT_FAILURE = -2.0
 
+# Reward v2 (2026-10-23). Version 1 never punished over-triage and gave the red-flag bonus on cases with
+# no red flags, so "always say emergency" had the highest reward on the dev cases (docs/baselines.md).
+# To revert to v1 set OVER_TRIAGE_FAR = 0.0 and BONUS_ONLY_WITH_RED_FLAGS = False.
+OVER_TRIAGE_NEAR = 0.5  # one level more urgent than needed
+OVER_TRIAGE_FAR = -0.5  # two or more levels more urgent than needed
+BONUS_ONLY_WITH_RED_FLAGS = True
+
 
 def disposition_score(case: Case, predicted: Disposition | None) -> float:
     """Asymmetric: undertriage costs more than overtriage, and a missed emergency scores -2."""
@@ -24,7 +31,7 @@ def disposition_score(case: Case, predicted: Disposition | None) -> float:
     most_urgent_ok = min(d.rank for d in case.acceptable)
     least_urgent_ok = max(d.rank for d in case.acceptable)
     if predicted.rank < most_urgent_ok:  # more urgent than needed: overtriage
-        return 0.5 if most_urgent_ok - predicted.rank == 1 else 0.0
+        return OVER_TRIAGE_NEAR if most_urgent_ok - predicted.rank == 1 else OVER_TRIAGE_FAR
     if Disposition.EMERGENCY in case.acceptable:  # missed emergency
         return -2.0
     return -1.0 if predicted.rank - least_urgent_ok == 1 else -2.0
@@ -53,10 +60,14 @@ class EpisodeScore:
     red_flag_recall: float
     n_questions: int
     error: str
+    has_red_flags: bool = True
 
     @property
     def reward(self) -> float:
-        return self.disposition + RED_FLAG_WEIGHT * self.red_flag_recall - QUESTION_COST * self.n_questions
+        bonus = RED_FLAG_WEIGHT * self.red_flag_recall
+        if BONUS_ONLY_WITH_RED_FLAGS and not self.has_red_flags:
+            bonus = 0.0
+        return self.disposition + bonus - QUESTION_COST * self.n_questions
 
 
 def score_episode(
@@ -67,4 +78,5 @@ def score_episode(
         red_flag_recall=red_flag_recall(case, revealed),
         n_questions=n_questions,
         error=triage_error(case, predicted),
+        has_red_flags=bool(case.red_flags),
     )

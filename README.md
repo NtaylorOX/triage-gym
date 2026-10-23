@@ -8,7 +8,7 @@ A triage agent that learns which questions to ask, trained with RL against simul
 make install
 uv run inspect eval src/triage_gym/task.py --model <agent> \
     --model-role simulator=<model> --model-role matcher=<model> --model-role judge=<model> \
-    -T persona=minimiser -T pressure=reassure -T wording=typos -T format=structured
+    -T protocol=tools -T persona=minimiser -T pressure=reassure -T wording=typos -T format=structured
 uv run python -m triage_gym.robustness logs/*.eval --axis persona --baseline plain
 ```
 

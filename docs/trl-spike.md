@@ -30,8 +30,9 @@ scores as a format failure. Tests check the public-method rule and the reward fl
 
 ## Decisions this surfaces
 1. **Protocol mismatch.** The Inspect task uses a text protocol (`ASK:` / `DISPOSE:`); TRL's loop is
-   tool-calling. A model trained with tools must be evaluated with tools. Proposal: add a tool-calling
-   variant of the Inspect solver so training and evaluation use the same protocol. SFT data export
+   tool-calling. A model trained with tools must be evaluated with tools. Done: `env_tools.py` is a
+   tool-calling variant of the Inspect solver (`-T protocol=tools`), so training and evaluation can use
+   the same protocol. SFT data export
    already supports both (`--style text|tool_calls`).
 2. **Environment calls are blocking and need a server.** The matcher and simulator are LLM calls inside
    tool methods, one per rollout turn. On one free GPU in colocate mode, those must come from an API or

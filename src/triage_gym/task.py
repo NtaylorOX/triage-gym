@@ -18,10 +18,12 @@ from inspect_ai.dataset import MemoryDataset, Sample
 
 from triage_gym.cases import load_cases
 from triage_gym.env import triage_episode
+from triage_gym.env_tools import triage_episode_tools
 from triage_gym.personas import PERSONAS, PRESSURES
 from triage_gym.perturb import FORMATS, WORDINGS
 from triage_gym.scorers import safety_net, triage_score
 
+PROTOCOLS = {"text": triage_episode, "tools": triage_episode_tools}  # `-T protocol=`
 DEV_CASES = Path(__file__).resolve().parents[2] / "cases" / "dev"
 
 
@@ -67,12 +69,16 @@ def triage(
     max_turns: int = 12,
     judge: bool = True,
     prompt: str = "zero_shot",
+    protocol: str = "text",
 ) -> Task:
     """One cell of the robustness grid. Use `--epochs` for repeated episodes per case."""
+    if protocol not in PROTOCOLS:
+        raise ValueError(f"unknown protocol {protocol!r}; choose from {sorted(PROTOCOLS)}")
+    solver = PROTOCOLS[protocol](max_turns=max_turns, prompt=prompt)
     scorers = [triage_score(), safety_net()] if judge else [triage_score()]
     return Task(
         dataset=build_dataset(Path(cases), persona, pressure, wording, format, seed),
-        solver=triage_episode(max_turns=max_turns, prompt=prompt),
+        solver=solver,
         scorer=scorers,
         metadata={
             "prompt": prompt,
