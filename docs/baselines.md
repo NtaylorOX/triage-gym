@@ -33,8 +33,19 @@ below exist yet. Plan, one cell per row, on `cases/dev` first and never tuning o
 ```
 uv run inspect eval src/triage_gym/task.py --model <agent> \
   --model-role simulator=<model> --model-role matcher=<model> --model-role judge=<model> \
-  -T prompt=checklist -T persona=minimiser --epochs 3 --log-dir logs/<agent>
+  -T prompt=checklist -T persona=minimiser --epochs 3 --log-dir logs/<agent> \
+  --max-connections 3 --max-tasks 2 --retry-attempts 2
 uv run python -m triage_gym.robustness logs/<agent>/*.eval --axis persona --baseline plain
+```
+
+### Rate limits (NVIDIA free tier)
+NVIDIA's free tier allows roughly 40 requests a minute, shared by the agent, simulator, matcher and judge.
+Same settings as `multiturn-reliance-evals` (`evals/run.py`): Inspect's own limiter and backoff, no custom code.
+Requests in flight is about `max-tasks x max-connections`, so keep both small. Inspect retries 429s with
+exponential backoff; `--retry-attempts` re-runs a failed task from its last good sample.
+
+```
+--max-connections 3 --max-tasks 2 --retry-attempts 2
 ```
 
 Models to try (TODO(you): confirm which are reachable on your free GPU/API options and their licences):
