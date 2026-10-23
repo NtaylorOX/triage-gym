@@ -58,7 +58,8 @@ def main() -> None:
 """
 
 
-REPO_ROOT = Path(__file__).resolve().parents[3]  # the local checkout is shipped into the image: no clone, no GH_TOKEN
+# The local checkout is shipped into the image: no clone, no GH_TOKEN.
+REPO_ROOT = Path(__file__).resolve().parents[3]
 
 
 def app_name(spec: JobSpec) -> str:
