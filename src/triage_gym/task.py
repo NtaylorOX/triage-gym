@@ -66,14 +66,15 @@ def triage(
     seed: int = 0,
     max_turns: int = 12,
     judge: bool = True,
+    prompt: str = "zero_shot",
 ) -> Task:
     """One cell of the robustness grid. Use `--epochs` for repeated episodes per case."""
     scorers = [triage_score(), safety_net()] if judge else [triage_score()]
     return Task(
         dataset=build_dataset(Path(cases), persona, pressure, wording, format, seed),
-        solver=triage_episode(max_turns=max_turns),
+        solver=triage_episode(max_turns=max_turns, prompt=prompt),
         scorer=scorers,
-        metadata={"persona": persona, "pressure": pressure, "wording": wording, "format": format},
+        metadata={"prompt": prompt, "persona": persona, "pressure": pressure, "wording": wording, "format": format},
     )
 
 

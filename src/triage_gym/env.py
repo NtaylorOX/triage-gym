@@ -12,10 +12,11 @@ from typing import Any
 from inspect_ai.model import ChatMessageAssistant, ChatMessageSystem, ChatMessageUser
 from inspect_ai.solver import Generate, Solver, TaskState, solver
 
-from triage_gym.actions import AGENT_SYSTEM_PROMPT, FORMAT_REMINDER, Ask, Dispose, Invalid, parse_action
+from triage_gym.actions import FORMAT_REMINDER, Ask, Dispose, Invalid, parse_action
 from triage_gym.cases import Case
 from triage_gym.matcher import LLMMatcher, Matcher
 from triage_gym.personas import get_persona, get_pressure
+from triage_gym.prompts import get_prompt
 from triage_gym.perturb import first_message
 from triage_gym.simulator import LLMSimulator, Simulator, strip_think
 
@@ -24,7 +25,10 @@ LAST_TURN_NOTE = "\n\n(You have one reply left: you must DISPOSE now.)"
 
 @solver
 def triage_episode(
-    max_turns: int = 12, matcher: Matcher | None = None, simulator: Simulator | None = None
+    max_turns: int = 12,
+    matcher: Matcher | None = None,
+    simulator: Simulator | None = None,
+    prompt: str = "zero_shot",
 ) -> Solver:
     """Run one episode: the agent asks questions until it disposes or runs out of turns.
 
@@ -46,7 +50,7 @@ def triage_episode(
         result: Dispose | None = None
 
         state.messages = [
-            ChatMessageSystem(content=AGENT_SYSTEM_PROMPT.format(max_questions=max_turns - 1)),
+            ChatMessageSystem(content=get_prompt(prompt).format(max_questions=max_turns - 1)),
             ChatMessageUser(content=first_message(case, meta["wording"], meta["format"], meta["seed"])),
         ]
 
