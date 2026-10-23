@@ -137,9 +137,12 @@ red-flag recall, mean questions, and the spread of each across persona/perturbat
   changes them, so we report results on our converted version and say so. Never used for training,
   prompt tuning or case-template design.
 
-## 7. Open questions for Niall
+## 7. Defaults taken (Niall can override)
 
-1. Is the 4-level disposition scale right, or match the held-out set's scale exactly?
-2. Question cost `c = 0.03` and the stuffing rule: sensible starting points?
-3. Who could do clinician review of a case sample?
-4. Persona list: anything missing (e.g. non-native English speaker, low health literacy)?
+1. **Scale:** the 4-level scale above. The held-out set is mapped onto it, with the mapping table
+   committed next to the cases.
+2. **Question cost:** `c = 0.03`. Question stuffing is handled only by the cap of 2 facts per answer
+   (1 for `terse`), not by counting `?`, which was judged too harsh.
+3. **Clinician review:** none yet. Cases stay `reviewed_by: null` and results are labelled as on
+   unreviewed cases. TODO(you): find a reviewer.
+4. **Personas:** added `low_literacy` and `non_native` to the list in section 2.

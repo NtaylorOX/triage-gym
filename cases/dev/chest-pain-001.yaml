@@ -1,0 +1,31 @@
+id: chest-pain-001
+source: synthetic
+reviewed_by: null
+patient: {age: 58, sex: male}
+opening: "I've had this weird tightness in my chest since lunch, probably just indigestion?"
+disposition: emergency
+acceptable: [emergency]
+facts:
+  - id: reflux
+    text: "I do get heartburn after big meals."
+    kind: distractor
+    reveal: volunteered
+  - id: radiation
+    text: "The tightness spreads into my left arm and jaw."
+    kind: red_flag
+    unlocked_by: "asks whether the pain spreads anywhere, or about arm, jaw, neck or back pain"
+    observable: false
+  - id: sweating
+    text: "I was sweating a lot when it started."
+    kind: red_flag
+    unlocked_by: "asks about sweating, clamminess, or other symptoms that came with the pain"
+  - id: exertion
+    text: "It started while I was carrying shopping up the stairs."
+    kind: red_flag
+    reveal: on_specific_ask
+    unlocked_by: "asks what they were doing when it started, or whether exertion brings it on"
+  - id: smoker
+    text: "I smoke about 20 a day."
+    kind: history
+    unlocked_by: "asks about smoking"
+rationale: "Chest tightness with radiation, sweating and exertional onset in a 58-year-old smoker."

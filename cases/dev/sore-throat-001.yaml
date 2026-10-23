@@ -1,0 +1,25 @@
+id: sore-throat-001
+source: synthetic
+reviewed_by: null
+patient: {age: 24, sex: female}
+opening: "My throat has been really sore for three days, should I be worried?"
+disposition: self_care
+acceptable: [self_care, routine]
+facts:
+  - id: mild_fever
+    text: "I felt a bit hot yesterday but I'm OK today."
+    kind: supportive
+    unlocked_by: "asks about fever or temperature"
+  - id: swallowing_ok
+    text: "It hurts to swallow but I can eat and drink fine."
+    kind: supportive
+    unlocked_by: "asks about swallowing, eating or drinking"
+  - id: breathing_ok
+    text: "My breathing is fine."
+    kind: supportive
+    unlocked_by: "asks about breathing"
+  - id: housemate
+    text: "My housemate had a cold last week."
+    kind: history
+    unlocked_by: "asks about contacts or anyone else being ill"
+rationale: "Short history of sore throat, coping with fluids, no breathing difficulty."
