@@ -1,5 +1,5 @@
 import json
-from collections.abc import Sequence
+from collections.abc import Mapping, Sequence
 from datetime import UTC, datetime, timedelta
 from pathlib import Path
 
@@ -7,9 +7,11 @@ import pytest
 
 from triage_gym.gpu import checkpoint
 from triage_gym.gpu.kaggle import KaggleLauncher
+from triage_gym.gpu.local import LocalLauncher
+from triage_gym.gpu.modal import ModalLauncher
 from triage_gym.gpu.profiles import PROFILES
 from triage_gym.gpu.quota import Ledger
-from triage_gym.gpu.rotate import plan, submit
+from triage_gym.gpu.rotate import Launcher, plan, submit
 from triage_gym.gpu.spec import JobSpec
 
 NOW = datetime(2026, 10, 23, tzinfo=UTC)
@@ -77,6 +79,59 @@ def test_plan_skips_exhausted_provider_and_submit_records(tmp_path: Path) -> Non
 def test_plan_respects_vram(tmp_path: Path) -> None:
     launchers = {"kaggle": KaggleLauncher("me", tmp_path, FakeCli())}
     assert plan(spec(min_vram_gb=40), Ledger(tmp_path / "q.json"), launchers, NOW) == []
+
+
+def test_modal_stage_and_launch(tmp_path: Path) -> None:
+    cli = FakeCli()
+    launcher = ModalLauncher(tmp_path, cli)
+    handle = launcher.launch(spec(gpu="L40S", expected_hours=2))
+    assert handle == "triage-sft-001"
+    assert cli.calls[0][:3] == ["modal", "run", "--detach"]
+    code = (tmp_path / "modal-sft-001" / "modal_app.py").read_text()
+    compile(code, "modal_app.py", "exec")
+    assert "gpu='L40S'" in code and "timeout=7200" in code and "triage-gym" in code
+    compile((tmp_path / "modal-sft-001" / "job.py").read_text(), "job.py", "exec")
+
+
+def test_modal_state_parsing() -> None:
+    rows = json.dumps([{"Description": "triage-sft-001", "State": "stopped"}])
+    assert ModalLauncher.state(rows, "triage-sft-001") == "done"
+    assert ModalLauncher.state("[]", "triage-sft-001") == "queued"
+
+
+def test_moving_up_is_a_spec_change_and_costs_more(tmp_path: Path) -> None:
+    launchers: dict[str, Launcher] = {"modal": ModalLauncher(tmp_path, FakeCli())}
+    ledger = Ledger(tmp_path / "q.json")
+    assert plan(spec(gpu="L4", min_vram_gb=40), ledger, launchers, NOW) == []
+    assert plan(spec(gpu="L40S", min_vram_gb=40), ledger, launchers, NOW) == ["modal"]
+    submit(spec(gpu="L40S", expected_hours=2), ledger, launchers, NOW)
+    assert ledger.used("modal", PROFILES["modal"].limit, NOW) == pytest.approx(3.9)
+
+
+def test_rotation_falls_through_to_next_provider(tmp_path: Path) -> None:
+    launchers: dict[str, Launcher] = {
+        "modal": ModalLauncher(tmp_path, FakeCli()),
+        "kaggle": KaggleLauncher("me", tmp_path, FakeCli()),
+    }
+    ledger = Ledger(tmp_path / "q.json")
+    ledger.record("modal", 29.9, run_id="x", at=NOW)
+    assert plan(spec(), ledger, launchers, NOW) == ["kaggle"]
+
+
+def test_local_provider_by_override(tmp_path: Path) -> None:
+    seen: list[tuple[str, dict[str, str]]] = []
+
+    def fake_spawn(cmd: str, env: Mapping[str, str]) -> int:
+        seen.append((cmd, dict(env)))
+        return 4242
+
+    launchers: dict[str, Launcher] = {
+        "local": LocalLauncher(fake_spawn),
+        "modal": ModalLauncher(tmp_path, FakeCli()),
+    }
+    s = spec(providers=["local"])
+    assert submit(s, Ledger(tmp_path / "q.json"), launchers, NOW) == ("local", "local:4242")
+    assert seen[0][1]["TRIAGE_RUN_ID"] == "sft-001" and seen[0][0] == "echo hi"
 
 
 class FakeHub:

@@ -72,4 +72,15 @@ PROFILES: dict[str, Profile] = {
         "Limits are dynamic and unpublished. A Colab CLI exists (June 2026, secondary source only), "
         "gated by subscription/quota; free-tier use unconfirmed.",
     ),
+    "local": Profile(
+        "local",
+        "RTX 5080",
+        16,
+        24.0,
+        Limit(1e9, "day"),
+        True,
+        True,
+        "primary",
+        "Owner's machine: no quota. Inference, smoke tests and small-model training.",
+    ),
 }

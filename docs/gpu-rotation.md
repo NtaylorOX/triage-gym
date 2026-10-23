@@ -1,6 +1,6 @@
 # Free GPU rotation
 
-Status: Kaggle launcher written and tested offline with a fake CLI. **Nothing here has run against a
+Status: Modal (first choice), Kaggle (backup) and local (RTX 5080) launchers written and tested offline with fake CLIs. **Nothing here has run against a
 real provider yet.** Figures were read on 2026-10-23; `verified` says how firmly.
 
 ## Provider tiers (for LoRA SFT and small RL on ~4B models)
@@ -8,7 +8,7 @@ real provider yet.** Figures were read on 2026-10-23; `verified` says how firmly
 | Provider | Free allowance | GPU | Session | Headless launch | Checkpoints persist? | Verified |
 |---|---|---|---|---|---|---|
 | Kaggle | about 30 GPU h/week (memory) | T4 x2 or P100, 16 GB each (memory) | about 9 h (memory) | Yes: `kaggle kernels push -p DIR [--accelerator ID] [-t SECS]` uploads **and runs**; `status`, `output` | Only `/kaggle/working` outputs of a finished run; push to the Hub during training | CLI: primary (kaggle-api docs). Quotas: **unverified**, Kaggle's docs pages did not render |
-| Modal | $30/month credit, up to 10 concurrent GPUs | T4 $0.000164/s, L4 $0.000222/s, A10 $0.000306/s, L40S, A100, H100 | No limit on the pricing page | Yes: Python SDK / `modal run` (not yet read in detail) | Volumes (to confirm) | Pricing: primary |
+| Modal | $30/month credit, up to 10 concurrent GPUs | T4, L4, A10, L40S, A100 40/80 GB, H100 and more; `gpu=` takes a name or a fallback list | Per-attempt `timeout` 1 s to 24 h | Yes: `modal run --detach app.py`; secrets via `modal secret create` | Volumes need `commit()`; not guaranteed lossless, so also push to the Hub | Pricing, GPU, timeout, volume, secret and CLI pages: primary |
 | Lightning AI | Free plan: 30 credits, 2 concurrent GPUs, 200 GB storage | T4 about $0.55/h up to H100; A100/H100/H200 capped at 4 h | Studio restarts every 4 h | SDK/CLI jobs exist, **not yet checked** | Studio storage persists | Pricing page: primary |
 | Colab | Dynamic, unpublished | Not guaranteed; T4 typical | Up to 12 h, idle timeouts | Colab CLI (June 2026): `colab run --gpu T4 train.py`, gated by quota | No; download or push | FAQ: primary. CLI: one blog only, **unverified** |
 | HF ZeroGPU | Free 5 min/day, PRO 40 min/day | RTX Pro 6000 Blackwell slice | 60 s per call | Spaces only | n/a | Primary. **Not usable for training**; fine for a demo |
@@ -21,6 +21,15 @@ push` launches it from the CLI with no browser, so it behaves like a batch job. 
 attached once in the kernel UI (CLI support unverified), and output files only appear after the run ends,
 hence the Hub checkpoints.
 
+## Strategy: small first, scale by config
+Prove the idea on small models using the local RTX 5080 (16 GB) and Modal's free credit, with Kaggle as
+backup. If it looks worthwhile, scale to larger models on a paid GPU by editing the job spec: `JobSpec.gpu`
+(`gpus.py` lists VRAM and $/hour for L4 to H100), `min_vram_gb`, `providers`. Nothing else changes, because
+every provider runs the same command with the same `TRIAGE_RUN_ID` / `TRIAGE_HUB_REPO` and resumes from the Hub.
+
+Rough Modal cost per $30 (per-second price x 3600): L4 about 37 h, A10 27 h, L40S 15 h, A100-40GB 14 h, H100 about 7.6 h.
+L4 is fine for LoRA SFT of ~4B models; its low memory bandwidth makes vLLM rollouts slow, so RL wants L40S or A100.
+
 ## Design (`src/triage_gym/gpu/`)
 
 - `spec.JobSpec`: provider-neutral job (command, Hub repo, min VRAM, expected hours, secret *names*).
@@ -32,7 +41,10 @@ hence the Hub checkpoints.
   from Kaggle to Modal when Kaggle's weekly quota is gone.
 - `kaggle.KaggleLauncher`: stages `kernel-metadata.json` + a bootstrap script (clone repo with `GH_TOKEN`,
   install `.[train]`, run the command), pushes, polls `status`, collects `output`.
-- `rotate.plan/submit`: first provider in `ORDER` that has a launcher, fits VRAM/internet and has quota left.
+- `modal.ModalLauncher`: stages a one-file Modal app plus the shared bootstrap (`bootstrap.py`), runs `modal run --detach`.
+  Two points are **unverified**: that `spawn()` from a detached entrypoint returns while the function keeps running, and the field names of `modal app list --json`.
+- `local.LocalLauncher`: runs the command on this machine, no quota.
+- `rotate.plan/submit`: first provider in `JobSpec.providers` (default modal, kaggle, local) that has a launcher, fits VRAM/internet and has quota left. Modal cost is hours x the chosen GPU's $/h.
 
 ```
 uv run python -m triage_gym.gpu used
@@ -41,9 +53,11 @@ uv run python -m triage_gym.gpu submit job.json --kaggle-owner NtaylorOX
 ```
 
 ## Needs Niall (once)
-1. Kaggle: API token in `~/.kaggle/access_token` or `KAGGLE_API_TOKEN` on the machine that launches; phone-verify the account (internet and GPU); in notebook settings add secrets `HF_TOKEN` and `GH_TOKEN` (private repo clone).
+0. Modal: `pip install modal`, `modal setup`, add a payment method (Modal's GPU docs say a GPU needs one on file; the free credit is still used first, to confirm), then
+   `modal secret create triage-gym HF_TOKEN=$HF_TOKEN GH_TOKEN=$GH_TOKEN` from your shell.
+1. Kaggle (backup): API token in `~/.kaggle/access_token` or `KAGGLE_API_TOKEN` on the machine that launches; phone-verify the account (internet and GPU); in notebook settings add secrets `HF_TOKEN` and `GH_TOKEN` (private repo clone).
 2. A private Hub model repo for checkpoints; set it in the job's `hub_repo`.
 3. A training script that honours `TRIAGE_RUN_ID` / `TRIAGE_HUB_REPO` and calls `checkpoint.resume/push` (next step; not written).
 
 ## Not done
-Modal, Lightning and Colab launchers; polling loop that auto-resubmits on quota-exhausted failure; running anything for real.
+Lightning and Colab launchers; polling loop that auto-resubmits on quota-exhausted failure; running anything for real.

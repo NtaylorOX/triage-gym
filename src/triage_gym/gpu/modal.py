@@ -1,0 +1,103 @@
+"""Modal launcher: stage a one-file Modal app, start it detached, look it up with `modal app list`.
+
+Docs read 2026-10-23: `gpu=` takes names like "L4"/"L40S"/"A100-40GB" or a fallback list; `timeout` is
+1 s to 24 h per attempt; Secrets via `modal secret create NAME KEY=VALUE` and `Secret.from_name`;
+`modal run --detach` keeps the app alive after the client exits; `modal app list --json` exists.
+**Unverified:** that `spawn()` from a detached local entrypoint returns at once while the function runs
+on, and the field names in the `app list --json` rows.
+
+One-off setup (keys stay in your shell, never in the repo):
+    modal secret create triage-gym HF_TOKEN=$HF_TOKEN GH_TOKEN=$GH_TOKEN
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+from triage_gym.gpu.bootstrap import tail
+from triage_gym.gpu.kaggle import Runner, default_runner
+from triage_gym.gpu.spec import JobSpec
+
+APP = """\
+import modal
+
+app = modal.App({app_name!r})
+image = (
+    modal.Image.debian_slim(python_version="3.12")
+    .apt_install("git")
+    .add_local_file({job_path!r}, "/root/job.py")
+)
+hf_cache = modal.Volume.from_name("triage-hf-cache", create_if_missing=True)
+
+
+@app.function(
+    image=image,
+    gpu={gpu!r},
+    timeout={timeout},
+    secrets=[modal.Secret.from_name({secret!r})],
+    volumes={{"/root/.cache/huggingface": hf_cache}},
+)
+def train() -> int:
+    code = open("/root/job.py").read()
+    exec(compile(code, "job.py", "exec"), {{"__name__": "__job__"}})
+    return 0
+
+
+@app.local_entrypoint()
+def main() -> None:
+    train.spawn()
+"""
+
+
+def app_name(spec: JobSpec) -> str:
+    return f"triage-{spec.run_id}"
+
+
+class ModalLauncher:
+    name = "modal"
+
+    def __init__(self, workdir: Path, runner: Runner = default_runner) -> None:
+        self.workdir, self.run = workdir, runner
+
+    def stage(self, spec: JobSpec) -> Path:
+        folder = self.workdir / f"modal-{spec.run_id}"
+        folder.mkdir(parents=True, exist_ok=True)
+        timeout = min(int(spec.expected_hours * 3600), 24 * 3600)
+        app = APP.format(
+            app_name=app_name(spec),
+            job_path=str(folder / "job.py"),
+            gpu=spec.gpu,
+            timeout=timeout,
+            secret=spec.modal_secret,
+        )
+        (folder / "job.py").write_text(tail(spec))
+        (folder / "modal_app.py").write_text(app)
+        return folder / "modal_app.py"
+
+    def launch(self, spec: JobSpec) -> str:
+        path = self.stage(spec)
+        self.run(["modal", "run", "--detach", str(path)])
+        return app_name(spec)
+
+    def status(self, handle: str) -> str:
+        return self.run(["modal", "app", "list", "--json"])
+
+    @staticmethod
+    def state(list_json: str, handle: str) -> str:
+        """Best-effort: find the row mentioning `handle` and map any state-like string in it."""
+        try:
+            rows = json.loads(list_json)
+        except json.JSONDecodeError:
+            return "queued"
+        for row in rows:
+            values = [str(v).lower() for v in row.values()] if isinstance(row, dict) else []
+            if handle in values or any(handle in v for v in values):
+                if any("stopped" in v for v in values):
+                    return "done"
+                if any("ephemeral" in v or "running" in v or "deployed" in v for v in values):
+                    return "running"
+        return "queued"
+
+    def logs(self, handle: str) -> str:
+        return self.run(["modal", "app", "logs", handle])

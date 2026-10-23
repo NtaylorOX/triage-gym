@@ -6,11 +6,12 @@ from collections.abc import Mapping
 from datetime import datetime
 from typing import Protocol
 
+from triage_gym.gpu.gpus import GPUS
 from triage_gym.gpu.profiles import PROFILES, Profile
 from triage_gym.gpu.quota import Ledger
 from triage_gym.gpu.spec import JobSpec
 
-ORDER = ["kaggle", "modal", "lightning", "colab"]  # TODO(you): preference order
+ORDER = ["modal", "kaggle", "local"]  # default rotation; JobSpec.providers overrides
 
 
 class Launcher(Protocol):
@@ -19,14 +20,20 @@ class Launcher(Protocol):
     def launch(self, spec: JobSpec) -> str: ...
 
 
+def vram(profile: Profile, spec: JobSpec) -> int:
+    return GPUS[spec.gpu][0] if profile.name == "modal" else profile.vram_gb
+
+
 def fits(profile: Profile, spec: JobSpec) -> bool:
-    return profile.vram_gb >= spec.min_vram_gb and (profile.internet or not spec.needs_internet)
+    return vram(profile, spec) >= spec.min_vram_gb and (profile.internet or not spec.needs_internet)
 
 
 def cost(profile: Profile, spec: JobSpec) -> float:
-    """Quota units one session consumes: hours, or dollars at an assumed $0.80/h (L4-class)."""
+    """Quota units one session consumes: hours, or dollars for credit-based providers."""
     hours = min(spec.expected_hours, profile.session_hours)
-    return hours * (0.8 if profile.limit.unit == "usd" else 1.0)
+    if profile.limit.unit != "usd":
+        return hours
+    return hours * GPUS[spec.gpu][1]
 
 
 def plan(
@@ -34,7 +41,7 @@ def plan(
 ) -> list[str]:
     """Providers that can take the next session now, best first."""
     out = []
-    for name in ORDER:
+    for name in spec.providers or ORDER:
         p = PROFILES[name]
         if (
             name in launchers

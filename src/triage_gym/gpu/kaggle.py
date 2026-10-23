@@ -13,25 +13,18 @@ import subprocess
 from collections.abc import Callable, Sequence
 from pathlib import Path
 
+from triage_gym.gpu.bootstrap import tail
 from triage_gym.gpu.spec import JobSpec
 
 Runner = Callable[[Sequence[str]], str]
 
-BOOTSTRAP = """\
-import os, subprocess, sys
+HEAD = """\
+import os
 from kaggle_secrets import UserSecretsClient
 
 secrets = UserSecretsClient()
 for name in {secret_names!r}:
     os.environ[name] = secrets.get_secret(name)
-gh = os.environ["GH_TOKEN"]
-url = {repo_url!r}.replace("https://", f"https://x-access-token:{{gh}}@")
-subprocess.run(["git", "clone", "--branch", {repo_ref!r}, url, "repo"], check=True)
-os.chdir("repo")
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-e", ".[{extras}]"], check=True)
-os.environ["TRIAGE_RUN_ID"] = {run_id!r}
-os.environ["TRIAGE_HUB_REPO"] = {hub_repo!r}
-sys.exit(subprocess.run({command!r}, shell=True).returncode)
 """
 
 
@@ -52,17 +45,7 @@ class KaggleLauncher:
     def stage(self, spec: JobSpec, accelerator: str = "NvidiaTeslaT4") -> Path:
         folder = self.workdir / spec.run_id
         folder.mkdir(parents=True, exist_ok=True)
-        (folder / "run.py").write_text(
-            BOOTSTRAP.format(
-                secret_names=spec.secret_names,
-                repo_url=spec.repo_url,
-                repo_ref=spec.repo_ref,
-                extras=",".join(spec.pip_extras),
-                run_id=spec.run_id,
-                hub_repo=spec.hub_repo,
-                command=spec.command,
-            )
-        )
+        (folder / "run.py").write_text(HEAD.format(secret_names=spec.secret_names) + tail(spec))
         meta = {
             "id": f"{self.owner}/{slug(spec)}",
             "title": slug(spec),
