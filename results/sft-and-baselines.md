@@ -57,7 +57,7 @@ distributions, not tuned on held-out. Held-out gold is skewed towards urgent, wh
 
 **Data v3:** 373 synthetic train cases (was 157), teacher = Qwen3-30B-A3B on Modal with plain (2 epochs), minimiser
 (2) and anxious (1) patients, best 2 correct episodes per case with full red-flag recall: 312 train / 99 val episodes
-(`data/sft-v3.*`). Teacher reward on train under v3: plain 0.62, minimiser 0.78 (see logs), not validated by a clinician.
+(`data/sft-v3.*`). Teacher mean reward on the train cases as logged (v2 scoring): plain 0.62, minimiser 0.78, anxious 0.48; not validated by a clinician.
 
 | agent (held-out, reward v3) | reward | correct | undertriage | overtriage | red-flag recall | questions |
 |---|---|---|---|---|---|---|
