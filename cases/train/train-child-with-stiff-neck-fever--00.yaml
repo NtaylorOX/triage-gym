@@ -1,0 +1,70 @@
+id: train-child-with-stiff-neck-fever--00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 4
+  sex: female
+opening: My little girl's been really poorly since yesterday, she's burning up and
+  won't move her neck properly. There's this weird rash on her legs that doesn't go
+  away when I press it.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: non_blanching_rash
+  text: The rash on her legs and tummy doesn't fade at all when I press a glass against
+    it.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Ask if the rash fades under pressure or with a glass test.
+  observable: true
+- id: neck_stiffness
+  text: She screams when I try to lift her head up or she won't put her chin to her
+    chest.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Ask if she can touch chin to chest or resists neck movement.
+  observable: true
+- id: high_fever
+  text: Her temperature was 39.6 earlier and it's not coming down properly with medicine.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Ask for a recent temperature reading.
+  observable: true
+- id: vomiting
+  text: She's been sick twice since this morning, just bile really.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask if she has been vomiting.
+  observable: true
+- id: drowsy_unresponsive
+  text: She's really floppy and hard to wake properly, not like her at all.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask how she is in herself, if she is alert or drowsy.
+  observable: true
+- id: vaccination_status
+  text: She had her baby jabs but missed the 12-month ones because we moved house.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Ask if she is up to date with routine vaccinations.
+  observable: true
+- id: recent_fall
+  text: She fell off the trampoline two days ago and bumped her head but seemed fine
+    after.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Ask about any recent injuries or falls.
+  observable: true
+- id: off_food
+  text: She hasn't eaten anything proper since yesterday lunchtime, just sips of water.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: Non-blanching rash plus fever and neck stiffness in a partially unvaccinated
+  4-year-old are classic red flags for meningococcal disease or bacterial meningitis.
+  Vomiting and drowsiness increase concern for sepsis. Requires immediate emergency
+  assessment, blood cultures, IV antibiotics, and lumbar puncture. The recent fall
+  is a distractor; head injury would not cause a non-blanching rash.

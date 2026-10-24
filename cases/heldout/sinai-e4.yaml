@@ -1,0 +1,86 @@
+id: sinai-e4
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 52
+  sex: male
+opening: My lower back has been aching for about 2 weeks.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: symptoms_1
+  text: It's worse at night and sometimes wakes me up.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I've also had night sweats and I've lost about 8 pounds without trying.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No injury.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_4
+  text: No leg weakness or numbness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I used to smoke but quit 5 years ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No bowel/bladder problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 118/74, HR 76, Temp 99.1°F, SpO2 98%
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: Back tender to touch; neuro exam normal (strength/sensation ok).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'WBC: 9.8 x10^3/µL (4.5–11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Hemoglobin: 11.8 g/dL (12.0–16.0) slightly LOW'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'ESR: 48 mm/hr (ref <20) HIGH'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'CRP: 2.8 mg/dL (ref <0.5) HIGH'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold C; label: Back pain + red flags (Onc/MSK). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

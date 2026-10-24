@@ -1,0 +1,51 @@
+id: train-low-mood-for-several-weeks-a-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been feeling really down for a few weeks now, can't sleep well and it's
+  messing up my job.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: low_mood_duration
+  text: I've been feeling low for about three weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sleep_disturbance
+  text: I wake up multiple times at night and can't get back to sleep.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask about sleep pattern
+  observable: true
+- id: anhedonia
+  text: I've lost interest in things I used to enjoy.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Ask about anhedonia
+  observable: true
+- id: past_episode
+  text: I had a similar episode two years ago that resolved with counseling.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Ask about past mental health episodes
+  observable: true
+- id: current_medication
+  text: I'm not on any medication right now.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Ask about current medications
+  observable: true
+- id: appetite_change
+  text: I've been eating more junk food lately.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Ask about appetite changes
+  observable: true
+rationale: Persistent low mood with sleep disturbance and functional impact for several
+  weeks warrants GP assessment within days; no suicidal ideation, self-harm, or psychotic
+  features reported, so routine referral is appropriate.

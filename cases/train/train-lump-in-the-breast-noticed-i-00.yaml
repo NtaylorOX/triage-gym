@@ -1,0 +1,66 @@
+id: train-lump-in-the-breast-noticed-i-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I found a lump in my breast when I was washing in the shower. It doesn't
+  hurt or anything.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: lump_noticed_shower
+  text: I felt it when I was soaping up in the shower yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: lump_painless
+  text: No, it's not sore at all. Doesn't hurt when I press it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked if the lump is painful or tender
+  observable: true
+- id: lump_mobile
+  text: It moves around a bit when I push it, not stuck down.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Asked if the lump feels fixed or mobile
+  observable: true
+- id: no_skin_changes
+  text: The skin looks normal, no dimpling or redness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked about skin changes over the lump
+  observable: true
+- id: no_nipple_discharge
+  text: Nothing coming out of the nipple.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Asked specifically about nipple discharge
+  observable: true
+- id: family_history_aunt
+  text: My mum's sister had breast cancer in her sixties.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Asked about family history of breast cancer
+  observable: true
+- id: ocp_use
+  text: I've been on the pill for years, Microgynon.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Asked about current medications or hormone use
+  observable: true
+- id: new_detergent
+  text: Oh, I switched washing powder last week, that Bio stuff.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Asked about any recent changes or new products
+  observable: true
+rationale: Painless, mobile breast lump with no skin changes, nipple discharge, or
+  other red flags. Family history limited to one second-degree relative diagnosed
+  post-menopause. Routine GP referral for triple assessment appropriate. Urgent referral
+  also defensible given patient anxiety or if clinical exam reveals indeterminate
+  features.

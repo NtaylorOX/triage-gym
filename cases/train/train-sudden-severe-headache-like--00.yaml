@@ -1,0 +1,60 @@
+id: train-sudden-severe-headache-like--00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: I've got this splitting headache that came out of nowhere about 20 minutes
+  ago. It's absolutely agonising, like nothing I've ever had before.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: worst_headache
+  text: worst headache of my life
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sudden_onset
+  text: hit me like a thunderclap, instantly at its worst
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asked how quickly the headache reached maximum intensity
+  observable: true
+- id: neck_stiffness
+  text: my neck feels really stiff and sore now
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: asked specifically about neck stiffness or pain on bending neck forward
+  observable: true
+- id: photophobia
+  text: the light from my phone screen is making it much worse
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: asked about sensitivity to light or noise
+  observable: true
+- id: migraine_history
+  text: I get migraines sometimes, but this is completely different
+  kind: history
+  reveal: on_ask
+  unlocked_by: asked about previous headache history
+  observable: true
+- id: ibuprofen_use
+  text: I took two ibuprofen about 10 minutes ago but it hasn't touched it
+  kind: medication
+  reveal: on_ask
+  unlocked_by: asked if they have taken anything for the pain
+  observable: true
+- id: chinese_food
+  text: had a Chinese takeaway for dinner, quite salty
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: Sudden thunderclap headache reaching maximal intensity within minutes is
+  a classic red flag for subarachnoid haemorrhage. Associated neck stiffness and photophobia
+  further increase suspicion. Requires immediate emergency assessment with CT head
+  and possible lumbar puncture. Migraine history and recent analgesia do not mitigate
+  the acute red flags. Dietary history is a distractor.

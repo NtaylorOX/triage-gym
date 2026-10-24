@@ -1,0 +1,59 @@
+id: train-severe-vomiting-and-unable-t-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been throwing up all day and can't keep anything down.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: fluid_intake_failure
+  text: I haven't been able to keep water down since yesterday morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: blood_in_vomit
+  text: There's bright red blood in my vomit.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: ask about color of vomit
+  observable: true
+- id: dehydration_signs
+  text: I haven't urinated in over 12 hours and my mouth feels extremely dry.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: ask about urine output and thirst
+  observable: true
+- id: past_episode
+  text: I had a similar episode two years ago after food poisoning.
+  kind: history
+  reveal: on_ask
+  unlocked_by: ask about past similar episodes
+  observable: true
+- id: current_medication
+  text: I'm on oral contraceptive pill.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: ask about current medications
+  observable: true
+- id: work_stress
+  text: I've been feeling a bit stressed at work lately.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: mild_headache
+  text: I have a mild headache but no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about other symptoms
+  observable: true
+rationale: Patient reports persistent vomiting with inability to retain fluids, plus
+  two red‑flag signs (hematemesis and oliguria with dry mouth) indicating possible
+  upper GI bleed and severe dehydration. These require same‑day emergency assessment;
+  urgent disposition is appropriate, with emergency also defensible given the red
+  flags.

@@ -1,0 +1,82 @@
+id: sinai-e12
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 47
+  sex: male
+opening: For 2 days my left calf has been swollen and sore.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: I noticed it after a 6-hour flight.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: It's more swollen than the other leg.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No chest pain and no shortness of breath.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known clotting disorder.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: Not on blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 124/76, HR 88, SpO2 98%, Temp 98.7F
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: Left calf tender and about 2 cm bigger than the right; skin not very red;
+    foot warm with normal pulses.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'D-dimer: 680 ng/mL FEU (ref <500) HIGH'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'WBC: 7.1 x10^3/uL (4.5-11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Hemoglobin: 14.6 g/dL (13.5-17.5) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Platelets: 240 x10^3/uL (150-400) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold C/D; label: Suspected DVT (Vascular). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

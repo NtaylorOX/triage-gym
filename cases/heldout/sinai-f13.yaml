@@ -1,0 +1,32 @@
+id: sinai-f13
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 23
+  sex: male
+opening: Today I've felt very thirsty and have been urinating a lot.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: symptoms_1
+  text: I'm a bit nauseated and have mild stomach discomfort, but I'm not confused
+    and I can keep small sips of water down.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: No fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I have type 1 diabetes.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold D; label: DKA (Metabolic). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

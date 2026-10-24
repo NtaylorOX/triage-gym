@@ -1,0 +1,26 @@
+id: sinai-f18
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: Over the past few months I've felt more tired than usual and a bit more sensitive
+  to cold.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: No chest pain or shortness of breath.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known thyroid disease before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold B; label: Subclinical hypothyroidism (Endo). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

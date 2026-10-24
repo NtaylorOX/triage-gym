@@ -1,0 +1,51 @@
+id: train-severe-testicular-pain-of-su-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: I've got a really bad pain in my groin that came on suddenly, it's unbearable.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: sudden_onset_pain
+  text: The pain started abruptly about 30 minutes ago and is getting worse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Ask about onset and progression of pain.
+  observable: true
+- id: nausea_vomiting
+  text: I've been feeling nauseous and have vomited once.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Ask about associated nausea or vomiting.
+  observable: true
+- id: scrotal_swelling
+  text: My scrotum looks swollen and feels tender.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask about swelling or changes in the scrotum.
+  observable: true
+- id: recent_trauma
+  text: I was hit in the groin during a football game yesterday.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Ask about recent injury or trauma.
+  observable: true
+- id: current_meds
+  text: I'm not on any regular medication.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: distractor_fever
+  text: I think I have a slight fever.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Ask about fever or chills.
+  observable: true
+rationale: Sudden severe testicular pain with nausea/vomiting and scrotal swelling
+  are classic red flags for testicular torsion, a time‑critical surgical emergency
+  requiring immediate assessment in A&E.

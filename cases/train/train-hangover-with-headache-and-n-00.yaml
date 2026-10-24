@@ -1,0 +1,52 @@
+id: train-hangover-with-headache-and-n-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I woke up feeling awful, my head is throbbing and I keep feeling like I'm
+  going to be sick.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: fact_1
+  text: I had a few drinks last night.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fact_2
+  text: I also have a mild rash on my arm.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Ask about any skin changes.
+  observable: true
+- id: fact_3
+  text: The headache is worse when I move my head.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask about headache characteristics.
+  observable: true
+- id: fact_4
+  text: I haven't eaten since dinner yesterday.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Ask about recent food intake.
+  observable: true
+- id: fact_5
+  text: I took ibuprofen 400 mg this morning.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Ask about any medications taken.
+  observable: true
+- id: fact_6
+  text: I feel dehydrated and my mouth is dry.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask about fluid intake.
+  observable: true
+rationale: The patient presents with typical hangover symptoms (headache, nausea)
+  after alcohol consumption, no red flags, stable vitals implied, self-care with hydration,
+  rest, analgesia appropriate. Routine follow-up if symptoms persist beyond 24 hours.

@@ -1,0 +1,70 @@
+id: train-mild-sunburn-on-the-shoulder-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 24
+  sex: female
+opening: Hi, my shoulders have been really sore and hot since yesterday afternoon.
+  I was at the beach all day Saturday and now they're bright red and tender to touch.
+  Should I come in?
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: beach_exposure
+  text: I was lying on my stomach reading for about four hours around midday, didn't
+    reapply sunscreen after swimming.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: shoulder_redness
+  text: Both shoulders are bright red, hot to touch, and sting when my shirt rubs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you describe what the skin looks and feels like?
+  observable: true
+- id: no_blisters
+  text: No blisters, no peeling yet, just tight and painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any blisters, peeling, or broken skin?
+  observable: true
+- id: no_systemic_symptoms
+  text: No fever, chills, headache, or nausea. Just the shoulders.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Any fever, chills, headache, or feeling unwell otherwise?
+  observable: true
+- id: otc_ibuprofen
+  text: Took two ibuprofen 400 mg this morning, helped a bit.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken anything for the pain?
+  observable: true
+- id: hydration
+  text: Drank a couple of bottles of water yesterday, maybe not enough.
+  kind: history
+  reveal: on_ask
+  unlocked_by: How much fluid have you had?
+  observable: true
+- id: distracted_by_tattoo
+  text: Oh, and I got a new tattoo on my ankle last week — it's itchy but healing
+    fine.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_allergies
+  text: No known allergies, not on any regular meds.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Any allergies or regular medications?
+  observable: true
+rationale: 'Classic mild sunburn (first-degree) on shoulders after prolonged UV exposure
+  without adequate sunscreen reapplication. No blistering, no systemic symptoms, no
+  signs of infection or heat illness. Pain manageable with OTC analgesia and cool
+  compresses. Self-care appropriate: cool showers, moisturise, hydrate, avoid further
+  sun, NSAIDs for pain. Safety-net for blistering, fever, spreading redness, or worsening
+  pain.'

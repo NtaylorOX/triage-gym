@@ -1,0 +1,32 @@
+id: sinai-f19
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 29
+  sex: male
+opening: I had routine bloodwork and feel fine.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: I had a bad cold about 2 weeks ago that has resolved.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I don't have nosebleeds, gum bleeding, blood in my urine/stool, or unusual
+    bruising.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No blood thinners or new medications.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold B; label: Mild thrombocytopenia (Heme). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

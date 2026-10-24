@@ -1,0 +1,65 @@
+id: sinai-e15
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 52
+  sex: male
+opening: I checked my blood pressure because I've had a mild headache today and it
+  was very high.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: I don't have chest pain, shortness of breath, vision changes, weakness, numbness,
+    or trouble speaking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I haven't been on blood pressure meds before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 196/112, HR 78, Temp 98.5F, SpO2 98%
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No neurologic deficits reported; no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Creatinine: 1.0 mg/dL (0.7-1.3) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Potassium: 4.2 mEq/L (3.5-5.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Troponin: <0.01 ng/mL (ref <0.04) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Urinalysis protein: Trace (ref Negative) borderline'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold C/D; label: Hypertensive urgency (Cardiac). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

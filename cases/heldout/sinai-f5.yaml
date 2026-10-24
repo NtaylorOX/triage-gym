@@ -1,0 +1,37 @@
+id: sinai-f5
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 24
+  sex: male
+opening: I've had a sore throat for 3 days with a mild fever around 99.5F.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: symptoms_1
+  text: It hurts to swallow but I can still eat and drink.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I can breathe fine and my voice is normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No rash or stiff neck.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No major medical problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold A; label: Viral pharyngitis (ID). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

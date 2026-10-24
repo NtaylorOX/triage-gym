@@ -1,0 +1,69 @@
+id: sinai-e19
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 29
+  sex: male
+opening: I had routine bloodwork and feel fine.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: I had a bad cold about 2 weeks ago that has resolved.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I don't have nosebleeds, gum bleeding, blood in my urine/stool, or unusual
+    bruising.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No blood thinners or new medications.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 112/70, HR 74
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No abnormal exam findings reported.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Platelets: 128 x10^3/uL (150-400) LOW'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Hemoglobin: 13.1 g/dL (12.0-16.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'WBC: 6.8 x10^3/uL (4.5-11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'INR: 1.0 (0.9-1.1) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold B; label: Mild thrombocytopenia (Heme). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

@@ -1,0 +1,64 @@
+id: sinai-e21
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: I have a mole on my shoulder that I've noticed slowly getting a bit darker
+  and slightly larger over the past 6 months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: It doesn't hurt and it hasn't bled.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I don't have fevers or weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I've had a lot of sun exposure over the years but no personal history of skin
+    cancer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 118/72, HR 70
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No skin exam by a dermatologist yet; no biopsy yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'WBC: 6.4 x10^3/uL (4.5-11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Hemoglobin: 13.5 g/dL (12.0-16.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Platelets: 255 x10^3/uL (150-400) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold B; label: Changing mole (Derm). [red_flag tags: assigned by
+  Claude, not clinician-validated]'

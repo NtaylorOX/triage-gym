@@ -1,0 +1,58 @@
+id: train-confusion-and-fever-in-an-el-00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 82
+  sex: female
+opening: I've been feeling muddled since yesterday morning and I'm burning up.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: confusion_onset
+  text: I've been feeling muddled since yesterday morning
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever_feeling
+  text: I feel hot and cold all over
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about fever or temperature
+  observable: true
+- id: reduced_alertness
+  text: She's very drowsy and hard to rouse
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: ask if she's unusually sleepy or difficult to wake
+  observable: true
+- id: neck_stiffness
+  text: My neck hurts when I try to touch my chin to my chest
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: ask about neck pain or stiffness
+  observable: true
+- id: urinary_symptoms
+  text: It burns when I pass water
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: ask about urinary symptoms
+  observable: true
+- id: recent_fall
+  text: I had a little trip on the rug two days ago
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: ask about falls or head injury
+  observable: true
+- id: distractor_pet
+  text: The cat has been keeping me up at night
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: Acute confusion with fever in an 82-year-old plus two red flags (reduced
+  alertness, neck stiffness) indicates possible sepsis, meningitis, or encephalitis
+  requiring immediate emergency assessment. Urgent is acceptable as a neighbouring
+  level only if ambulance response is delayed, but emergency is the gold standard.

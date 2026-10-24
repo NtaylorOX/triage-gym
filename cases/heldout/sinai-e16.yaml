@@ -1,0 +1,69 @@
+id: sinai-e16
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 46
+  sex: male
+opening: I had one black, tarry-looking stool today.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: I'm not vomiting and I don't feel faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I have a mild "indigestion" feeling in my upper stomach but nothing severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I've been taking ibuprofen most days for the past couple weeks for back pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 126/78, HR 82, Temp 98.4F, SpO2 99%
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No exam or imaging done yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Hemoglobin: 12.7 g/dL (13.5-17.5) LOW (was 14.5 last year)'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'BUN: 32 mg/dL (7-20) HIGH'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Creatinine: 1.0 mg/dL (0.7-1.3) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Platelets: 250 x10^3/uL (150-400) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold C/D; label: Upper GI bleed (GI). [red_flag tags: assigned by
+  Claude, not clinician-validated]'

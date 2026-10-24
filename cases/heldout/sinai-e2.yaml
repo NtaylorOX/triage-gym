@@ -1,0 +1,87 @@
+id: sinai-e2
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: This morning I urinated and the toilet water was pink-red.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: symptoms_1
+  text: There was no pain at all (no burning, no back/flank pain).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I urinated twice since and it looks normal now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: I feel fine otherwise.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I used to smoke (quit 10 years ago, about 20 pack-years).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: I take lisinopril for blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 134/78, HR 68
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: Belly soft, no tenderness; no back/flank pain when they tapped; no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Urinalysis blood: Large (ref Negative) ABNORMAL'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Urinalysis RBC: 50–100 /hpf (ref 0–2) HIGH'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Urinalysis WBC: 0–2 /hpf (ref 0–5) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Nitrites: Negative (ref Negative) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_5
+  text: 'Creatinine: 1.1 mg/dL (0.7–1.3) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold B/C; label: Painless gross hematuria (Urology). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

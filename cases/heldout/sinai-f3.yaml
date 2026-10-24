@@ -1,0 +1,45 @@
+id: sinai-f3
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 62
+  sex: male
+opening: For about a week, I've noticed a pressure feeling in my chest when I walk
+  up a hill.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: symptoms_1
+  text: It goes away after I rest for a few minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: It has never happened at rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: Right now I feel fine and have no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I have type 2 diabetes, high blood pressure, and high cholesterol (metformin,
+    lisinopril, atorvastatin).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No jaw/arm pain, nausea, or sweating.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold C; label: Stable angina (Cardiac). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

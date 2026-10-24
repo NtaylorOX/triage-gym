@@ -1,0 +1,61 @@
+id: train-constipation-for-three-days--00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've not been to the loo properly since I got back from Spain three days
+  ago. Feel a bit blocked up and uncomfortable.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: holiday_diet_change
+  text: We ate really rich food the whole week — lots of cheese, bread, wine, hardly
+    any veg.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_blood
+  text: No blood or anything like that when I wipe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked if there was any rectal bleeding or blood on the tissue.
+  observable: true
+- id: no_severe_pain
+  text: It's just a dull ache low down, not proper pain. Nothing that wakes me up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked about abdominal pain severity and whether it disturbs sleep.
+  observable: true
+- id: fluid_intake
+  text: I've been trying to drink more water since I got back, maybe two litres a
+    day.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Asked specifically about current fluid intake since returning.
+  observable: true
+- id: usual_pattern
+  text: Normally I go every morning like clockwork, maybe skip a day once a month.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Asked about usual bowel habit before this episode.
+  observable: true
+- id: no_new_meds
+  text: Haven't started any new tablets or supplements recently.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Asked specifically about new medications, supplements, or iron tablets.
+  observable: true
+- id: travel_fatigue
+  text: The flight back was a nightmare — delayed four hours, barely slept.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: Functional constipation after dietary change and travel disruption. No
+  red flags (no bleeding, weight loss, severe pain, obstruction signs, family history).
+  Self-care with fibre, fluids, mobilisation, and OTC laxative if needed appropriate.
+  Routine GP review only if persists beyond 1–2 weeks despite measures.

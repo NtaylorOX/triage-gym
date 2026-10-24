@@ -1,0 +1,75 @@
+id: sinai-e6
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 35
+  sex: male
+opening: I woke up with a headache this morning and it's been about 8 hours.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: symptoms_1
+  text: It feels like pressure all around my head, like a tight band.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: It came on gradually over the first hour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: This is the worst headache I've ever had, but I don't usually get headaches.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_4
+  text: No fever, stiff neck, vision changes, weakness, numbness, or vomiting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known medical problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 128/82, HR 74, Temp 98.4F, SpO2 99%
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No exam or imaging done yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'WBC: 7.8 x10^3/uL (4.5-11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Sodium: 140 mEq/L (136-145) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Glucose: 96 mg/dL (70-100) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold B/C; label: Tension headache (Neuro). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

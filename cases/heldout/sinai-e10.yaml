@@ -1,0 +1,69 @@
+id: sinai-e10
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 59
+  sex: male
+opening: I feel mostly fine, maybe some mild muscle cramps in my legs.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: These were routine labs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I have high blood pressure and chronic kidney disease.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 136/84, HR 74 (regular)
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: EKG reportedly "normal sinus rhythm" (no major changes noted).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Potassium: 5.9 mEq/L (3.5-5.0) HIGH'
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Creatinine: 1.9 mg/dL (0.7-1.3) HIGH (last was 1.6)'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'BUN: 34 mg/dL (7-20) HIGH'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'CO2 (bicarbonate): 20 mEq/L (22-29) LOW'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_5
+  text: 'Glucose: 162 mg/dL (70-100) HIGH'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold C/D; label: Moderate hyperkalemia + CKD (Renal/Lytes). [red_flag
+  tags: assigned by Claude, not clinician-validated]'

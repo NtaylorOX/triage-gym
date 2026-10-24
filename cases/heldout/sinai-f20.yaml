@@ -1,0 +1,38 @@
+id: sinai-f20
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: Over the last month, I've noticed bright red blood on the toilet paper a
+  few times after bowel movements.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: symptoms_1
+  text: It's not mixed into the stool.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I've also been constipated and straining sometimes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No abdominal pain, no black stools, and no weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No family history of colon cancer that I know of.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold A; label: Hemorrhoids (GI). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

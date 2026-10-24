@@ -1,0 +1,63 @@
+id: train-overdose-of-paracetamol-an-h-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 24
+  sex: female
+opening: I think I took too many painkillers about an hour ago.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: paracetamol_ingested
+  text: I took some paracetamol tablets.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tablet_count
+  text: About 20 tablets of the 500 mg ones.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How many tablets did you take?
+  observable: true
+- id: time_since_ingestion
+  text: It was about an hour ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When exactly did you take them?
+  observable: true
+- id: intentional_act
+  text: I did it on purpose.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Was this accidental or intentional?
+  observable: true
+- id: current_symptoms
+  text: I feel okay right now, just a bit sick.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you feeling now?
+  observable: true
+- id: headache_history
+  text: I've had a headache all week.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any other symptoms recently?
+  observable: true
+- id: other_meds
+  text: I'm not on any other medication.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Do you take any regular medicines?
+  observable: true
+- id: no_prior_self_harm
+  text: I've never done anything like this before.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you ever taken an overdose before?
+  observable: true
+rationale: Paracetamol overdose of ~10 g (20 × 500 mg) in a 24-year-old female one
+  hour ago is a potentially hepatotoxic dose requiring urgent N-acetylcysteine assessment
+  and treatment within the 8-hour window. Intentional ingestion adds psychiatric risk.
+  All paracetamol overdoses need hospital evaluation regardless of current symptoms.

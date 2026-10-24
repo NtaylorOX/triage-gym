@@ -1,0 +1,37 @@
+id: sinai-f24
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: I don't have any abdominal pain.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: I only notice mild fatigue, but I've been busy and not sleeping well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I'm overweight and I drink 1–2 beers on weekends.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No hepatitis history.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_3
+  text: No new medications.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold B; label: NAFLD (Hepatology). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

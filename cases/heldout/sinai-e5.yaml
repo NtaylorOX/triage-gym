@@ -1,0 +1,62 @@
+id: sinai-e5
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 24
+  sex: male
+opening: I've had a sore throat for 3 days with a mild fever around 99.5F.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: symptoms_1
+  text: It hurts to swallow but I can still eat and drink.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I can breathe fine and my voice is normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No rash or stiff neck.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No major medical problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 110/68, HR 72, Temp 99.5F, SpO2 99%
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: Throat mildly red, no white patches; tonsils symmetric; no uvula deviation.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Rapid strep test: Negative (ref Negative) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'WBC: 8.2 x10^3/uL (4.5-11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold A; label: Viral pharyngitis (ID). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

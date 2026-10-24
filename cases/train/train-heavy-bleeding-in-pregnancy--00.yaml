@@ -1,0 +1,56 @@
+id: train-heavy-bleeding-in-pregnancy--00
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I'm bleeding a lot and my stomach hurts really bad.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: patient_age_pregnancy
+  text: I'm 28 years old and pregnant.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: heavy_vaginal_bleeding
+  text: The bleeding is soaking through pads every hour.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Ask about amount of bleeding.
+  observable: true
+- id: severe_abdominal_pain
+  text: The pain in my belly is sharp and constant.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Ask about pain severity and location.
+  observable: true
+- id: cramping_history
+  text: I've had some cramping earlier today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Ask about other symptoms.
+  observable: true
+- id: prenatal_vitamins
+  text: I'm taking prenatal vitamins daily.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Ask about current medications.
+  observable: true
+- id: spicy_food
+  text: I ate spicy food yesterday.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Ask about recent diet.
+  observable: true
+- id: first_pregnancy
+  text: This is my first pregnancy.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Ask about obstetric history.
+  observable: true
+rationale: Heavy vaginal bleeding and severe abdominal pain in pregnancy are red flags
+  for ectopic pregnancy, placental abruption, or miscarriage requiring immediate emergency
+  assessment.

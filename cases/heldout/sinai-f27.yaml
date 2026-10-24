@@ -1,0 +1,50 @@
+id: sinai-f27
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 38
+  sex: male
+opening: My right knee became swollen and very painful over the past 2 days.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: It's warm to the touch and I can barely bend it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I've had a low-grade fever around 99.5°F.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: I didn't injure it that I remember.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I play recreational basketball but haven't played in over a week.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No history of gout or arthritis.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_3
+  text: I drink alcohol socially (2-3 beers on weekends).
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold C/D; label: Monoarthritis (Rheumatology). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

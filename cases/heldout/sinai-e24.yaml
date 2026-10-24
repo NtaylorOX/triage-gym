@@ -1,0 +1,80 @@
+id: sinai-e24
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: I don't have any abdominal pain.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: I only notice mild fatigue, but I've been busy and not sleeping well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I'm overweight and I drink 1–2 beers on weekends.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No hepatitis history.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_3
+  text: No new medications.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 130/82, HR 72
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No abdominal tenderness on exam.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'ALT: 72 U/L (7-56) high'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'AST: 44 U/L (10-40) borderline'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'HbA1c: 5.7% (4.0-5.6) borderline'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Triglycerides: 210 mg/dL (<150) high'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_5
+  text: 'Total bilirubin: 0.8 mg/dL (0.2-1.2) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold B; label: NAFLD (Hepatology). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

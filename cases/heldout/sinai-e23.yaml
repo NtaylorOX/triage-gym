@@ -1,0 +1,64 @@
+id: sinai-e23
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 31
+  sex: male
+opening: I had a cold last week (sore throat and congestion) but I still feel more
+  tired than usual - my energy hasn't fully bounced back.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: symptoms_1
+  text: No current fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No autoimmune disease and not on any regular medications.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 112/68, HR 70, Temp 36.7°C
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: Normal exam at my visit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'WBC: 3.3 K/uL (4.0-11.0) low'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Absolute neutrophil count (ANC): 1.5 K/uL (1.5-7.0) borderline'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Hemoglobin: 13.1 g/dL (12.0-16.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Platelets: 220 K/uL (150-400) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold A/B; label: Post-viral leukopenia (Heme). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

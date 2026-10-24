@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes"]
+train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard"]
 
 [dependency-groups]
 dev = [

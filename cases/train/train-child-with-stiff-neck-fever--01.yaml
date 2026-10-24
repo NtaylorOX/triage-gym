@@ -1,0 +1,71 @@
+id: train-child-with-stiff-neck-fever--01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 3
+  sex: female
+opening: My little girl's been really poorly since last night, she's burning up and
+  won't stop crying. She's got this funny rash on her legs that doesn't go away when
+  I press a glass on it.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: non_blanching_rash
+  text: The rash on her legs and tummy doesn't fade when I press a glass tumbler against
+    it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Asked to describe the rash and whether it fades under pressure
+  observable: true
+- id: stiff_neck
+  text: She keeps holding her head back and screams when I try to touch her chin to
+    her chest.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Specifically asked about neck stiffness or pain on moving the head
+  observable: true
+- id: high_fever
+  text: Her temperature was 39.8 earlier, I gave Calpol but it's barely come down.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Asked about fever height and response to antipyretics
+  observable: true
+- id: lethargy
+  text: She's really floppy and hard to wake, just wants to sleep all the time.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Asked about alertness and responsiveness
+  observable: true
+- id: photophobia
+  text: She hides her face in the pillow and cries when the lights are on.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Specifically asked about light sensitivity
+  observable: true
+- id: reduced_feeding
+  text: She's hardly drank anything since yesterday lunchtime, maybe a few sips of
+    water.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vomiting
+  text: She's been sick twice, just bile really.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Asked about vomiting or nausea
+  observable: true
+- id: knee_graze
+  text: She grazed her knee at nursery on Tuesday, it's scabbed over now.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Asked about any recent injuries or skin breaks
+  observable: true
+rationale: Three-year-old with fever ≥39°C, non-blanching rash, neck stiffness, photophobia,
+  and altered consciousness (lethargy/floppiness) — classic meningococcal sepsis/meningitis
+  presentation requiring immediate emergency assessment and IV antibiotics. Five red
+  flags present; non-blanching rash and neck stiffness are pathognomonic. Distractor
+  (knee graze) unrelated. Urgent is acceptable only if immediate ambulance unavailable
+  but emergency is gold standard.

@@ -1,0 +1,44 @@
+id: sinai-f12
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 47
+  sex: male
+opening: For 2 days my left calf has been swollen and sore.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: I noticed it after a 6-hour flight.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: It's more swollen than the other leg.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No chest pain and no shortness of breath.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known clotting disorder.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: Not on blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold C/D; label: Suspected DVT (Vascular). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

@@ -1,0 +1,64 @@
+id: train-painful-red-eye-with-blurred-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 45
+  sex: female
+opening: My left eye has been really sore and red since yesterday, and now my vision's
+  gone a bit blurry on that side.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: pain_severe
+  text: The pain is deep and throbbing, not just on the surface — it feels like it's
+    inside the eye.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Ask about the nature and severity of the pain.
+  observable: true
+- id: vision_blurred
+  text: Everything's hazy out of that eye, like looking through frosted glass.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Ask specifically about vision changes.
+  observable: true
+- id: photophobia
+  text: Bright lights make it much worse — I've been keeping the curtains drawn.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Ask about light sensitivity.
+  observable: true
+- id: contact_lens_use
+  text: I've been wearing my monthly contact lenses every day, sometimes sleeping
+    in them by accident.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_trauma
+  text: I haven't knocked it or got anything in it, not that I remember.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Ask about recent injury or foreign body.
+  observable: true
+- id: headache_temporal
+  text: I've had a dull ache over my left temple too, but that's probably just tension
+    from work.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Ask about associated headache.
+  observable: true
+- id: nausea_mild
+  text: I felt a bit sick earlier, but I put it down to skipping lunch.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Ask about nausea or vomiting.
+  observable: true
+rationale: Painful red eye with blurred vision, deep ocular pain, photophobia, and
+  contact lens overwear raises concern for microbial keratitis, acute angle-closure
+  glaucoma, or anterior uveitis — all requiring same-day ophthalmic assessment. Two
+  red flags (severe deep pain, blurred vision) plus photophobia on specific ask meet
+  urgent criteria. Nausea may suggest angle closure. Temporal headache is a distractor.
+  Contact lens history volunteered supports infectious keratitis risk.
