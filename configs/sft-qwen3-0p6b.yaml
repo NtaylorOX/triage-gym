@@ -1,0 +1,14 @@
+# First real SFT: Qwen3-0.6B LoRA on the 136 teacher episodes (tool-calling protocol), loss on assistant turns only.
+base_model: Qwen/Qwen3-0.6B
+data: data/sft-modal.train.jsonl
+output_dir: out/sft-qwen3-0p6b
+epochs: 3
+save_steps: 50
+per_device_batch_size: 4
+grad_accum: 4
+learning_rate: 1.0e-4
+max_length: 4096
+lora_r: 16
+lora_alpha: 32
+seed: 0
+logging_steps: 5

@@ -60,3 +60,52 @@ def test_episodes_from_inspect_logs(tmp_path: Path) -> None:
     assert len(episodes) == 1 and is_good(episodes[0])
     assert episodes[0].messages[0]["role"] == "system"
     assert episodes[0].messages[-1]["content"].startswith("DISPOSE")
+
+
+def test_log_message_keeps_tool_calls() -> None:
+    from inspect_ai.model import ChatMessageAssistant, ChatMessageTool
+    from inspect_ai.tool import ToolCall
+
+    from triage_gym.sft_data import log_message
+
+    call = ToolCall(id="1", function="ask", arguments={"question": "Any sweating?"})
+    assert log_message(ChatMessageAssistant(content="", tool_calls=[call])) == {
+        "role": "assistant",
+        "content": "",
+        "tool_calls": [
+            {"type": "function", "function": {"name": "ask", "arguments": {"question": "Any sweating?"}}}
+        ],
+    }
+    assert log_message(ChatMessageTool(content="No.", function="ask", tool_call_id="1")) == {
+        "role": "tool",
+        "name": "ask",
+        "content": "No.",
+    }
+    rows = build_rows(
+        [
+            Episode(
+                "a",
+                "plain",
+                1.0,
+                True,
+                1.0,
+                [log_message(ChatMessageAssistant(content="", tool_calls=[call]))],
+            )
+        ],
+        style="tool_calls",
+    )
+    assert rows[0]["messages"][0]["tool_calls"] and rows[0]["tools"][0]["function"]["name"] == "ask"
+
+
+def test_per_turn_examples_split_on_assistant_turns() -> None:
+    from triage_gym.train import per_turn_examples
+
+    class FakeTok:
+        def apply_chat_template(self, msgs, add_generation_prompt, tools=None, tokenize=False, **kw):  # type: ignore[no-untyped-def]
+            text = "".join(f"<{m['role']}>{m['content']}" for m in msgs)
+            return text + ("<assistant>" if add_generation_prompt else "")
+
+    rows = [{"case_id": "a", "messages": MSGS}]
+    ex = per_turn_examples(rows, FakeTok())
+    assert len(ex) == 2
+    assert ex[0]["prompt"].endswith("<assistant>") and ex[0]["completion"].startswith("ASK")

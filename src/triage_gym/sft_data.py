@@ -30,14 +30,72 @@ class Episode:
     reward: float
     correct: bool
     red_flag_recall: float
-    messages: list[dict[str, str]] = field(default_factory=list)
+    messages: list[dict[str, Any]] = field(default_factory=list)
 
 
 def is_good(ep: Episode, min_reward: float = MIN_REWARD, min_recall: float = MIN_RED_FLAG_RECALL) -> bool:
     return ep.correct and ep.reward >= min_reward and ep.red_flag_recall >= min_recall
 
 
-def to_tool_calls(messages: Sequence[dict[str, str]]) -> list[dict[str, Any]]:
+# The two tools of the tool protocol (`env_tools.py`), in the schema chat templates take as `tools`.
+TOOLS: list[dict[str, Any]] = [
+    {
+        "type": "function",
+        "function": {
+            "name": "ask",
+            "description": "Ask the patient one question.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "question": {"type": "string", "description": "The question to put to the patient."}
+                },
+                "required": ["question"],
+            },
+        },
+    },
+    {
+        "type": "function",
+        "function": {
+            "name": "dispose",
+            "description": "Give the final triage decision. Call this once, when you are ready to decide.",
+            "parameters": {
+                "type": "object",
+                "properties": {
+                    "level": {
+                        "type": "string",
+                        "description": "One of emergency, urgent, routine, self_care.",
+                    },
+                    "advice": {
+                        "type": "string",
+                        "description": "What to do now, and which warning signs mean seeking help sooner.",
+                    },
+                },
+                "required": ["level", "advice"],
+            },
+        },
+    },
+]
+
+
+def _is_format_slip(m: dict[str, Any]) -> bool:
+    plain_reply = m["role"] == "assistant" and "tool_calls" not in m
+    return plain_reply or (m["role"] == "user" and m["content"].startswith("Please use the `ask` tool"))
+
+
+def log_message(m: Any) -> dict[str, Any]:
+    """One Inspect chat message as a plain dict; tool-protocol turns keep their calls and tool names."""
+    if m.role == "assistant" and getattr(m, "tool_calls", None):
+        calls = [
+            {"type": "function", "function": {"name": c.function, "arguments": c.arguments}}
+            for c in m.tool_calls
+        ]
+        return {"role": "assistant", "content": "", "tool_calls": calls}
+    if m.role == "tool":
+        return {"role": "tool", "name": getattr(m, "function", None) or "ask", "content": m.text}
+    return {"role": m.role, "content": m.text}
+
+
+def to_tool_calls(messages: Sequence[dict[str, Any]]) -> list[dict[str, Any]]:
     """Rewrite the text protocol (`ASK:` / `DISPOSE:`) as tool-call turns for tool-calling agents.
 
     The message layout (assistant `tool_calls`, then a `tool` message with the reply) follows the common
@@ -47,7 +105,9 @@ def to_tool_calls(messages: Sequence[dict[str, str]]) -> list[dict[str, Any]]:
     out: list[dict[str, Any]] = []
     pending: str | None = None  # name of the tool call awaiting its reply
     for m in messages:
-        if m["role"] == "assistant":
+        if "tool_calls" in m:  # already a tool-protocol turn (read from a tools-protocol log)
+            out.append(dict(m))
+        elif m["role"] == "assistant":
             action = parse_action(m["content"])
             if isinstance(action, Ask):
                 args: dict[str, str] = {"question": action.question}
@@ -90,7 +150,7 @@ def episodes_from_logs(paths: Iterable[str]) -> list[Episode]:
                     reward=float(score.value["reward"]),
                     correct=bool(score.value["correct"]),
                     red_flag_recall=float(score.value["red_flag_recall"]),
-                    messages=[{"role": m.role, "content": m.text} for m in sample.messages],
+                    messages=[log_message(m) for m in sample.messages],
                 )
             )
     return episodes
@@ -118,7 +178,12 @@ def build_rows(
         messages: list[dict[str, Any]] = (
             to_tool_calls(ep.messages) if style == "tool_calls" else list(ep.messages)
         )
-        rows.append({"case_id": ep.case_id, "persona": ep.persona, "reward": ep.reward, "messages": messages})
+        if style == "tool_calls" and any(_is_format_slip(m) for m in messages):
+            continue  # the teacher once replied without a tool call; don't teach that
+        row: dict[str, Any] = {"case_id": ep.case_id, "persona": ep.persona, "reward": ep.reward}
+        if style == "tool_calls":
+            row["tools"] = TOOLS
+        rows.append({**row, "messages": messages})
     return rows
 
 
