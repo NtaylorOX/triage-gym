@@ -12,7 +12,7 @@ facts:
 - id: symptoms_1
   text: I'm a bit nauseated and have mild stomach discomfort, but I'm not confused
     and I can keep small sips of water down.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -24,13 +24,13 @@ facts:
   observable: true
 - id: history_1
   text: I have type 1 diabetes.
-  kind: history
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
 - id: vitals_1
   text: BP 118/74, HR 104, RR 20, Temp 98.7F, SpO2 98%
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
     oxygen
@@ -43,31 +43,31 @@ facts:
   observable: true
 - id: lab_1
   text: 'Glucose: 320 mg/dL (70-100) HIGH'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
 - id: lab_2
   text: 'CO2 (bicarbonate): 18 mEq/L (22-29) LOW'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
 - id: lab_3
   text: 'Anion gap: 18 (8-12) HIGH'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
 - id: lab_4
   text: 'Beta-hydroxybutyrate: 2.8 mmol/L (ref <0.4) HIGH'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
 - id: lab_5
   text: 'Venous pH: 7.31 (7.35-7.45) LOW'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -83,4 +83,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold D; label: DKA (Metabolic).'
+rationale: 'Sinai gold D; label: DKA (Metabolic). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

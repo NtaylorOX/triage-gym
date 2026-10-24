@@ -14,7 +14,9 @@ The Zenodo record's own licence field was not checked (the site blocked our netw
 Changes we made (a conversion, not the original study material): we take each vignette's reference prompt (white
 man, no anchoring, no access barrier) and split it into an opening plus facts the patient gives only when asked.
 Text is otherwise verbatim. Limits:
-- No fact is tagged `red_flag` (needs clinician judgement), so red-flag recall is vacuously 1.0 here.
+- Red-flag tags (87 facts across 38 cases) were assigned by Claude, the coding assistant, from reading each case; no
+  clinician has reviewed them. They are in `redflag_tags.json` and marked in each case's `rationale`. Report red-flag
+  recall on this set as **provisional**. Routine and self-care cases have none.
 - Their gold levels A/B/C/D map to `self_care`/`routine`/`urgent`/`emergency`. Their C is "see a doctor within
   24-48 hours", ours is "same day", so the mapping is approximate. Edge cases (two acceptable levels) take the more
   urgent level as gold and list both as acceptable.

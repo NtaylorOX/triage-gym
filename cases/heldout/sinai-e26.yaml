@@ -19,7 +19,7 @@ facts:
   observable: true
 - id: symptoms_2
   text: My vision in that eye seems slightly blurry.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -62,7 +62,7 @@ facts:
   observable: true
 - id: exam_2
   text: Pupil looks slightly smaller than the right.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
@@ -74,7 +74,7 @@ facts:
   observable: true
 - id: exam_4
   text: Vision 20/30 in left eye (usually 20/20 with glasses).
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
@@ -102,4 +102,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: Anterior uveitis (Ophthalmology).'
+rationale: 'Sinai gold C/D; label: Anterior uveitis (Ophthalmology). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

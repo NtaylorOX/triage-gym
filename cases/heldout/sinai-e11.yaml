@@ -19,7 +19,7 @@ facts:
   observable: true
 - id: history_1
   text: I started hydrochlorothiazide for blood pressure about 2 weeks ago.
-  kind: history
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
@@ -38,7 +38,7 @@ facts:
   observable: true
 - id: lab_1
   text: 'Sodium: 124 mEq/L (136-145) LOW'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -66,4 +66,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: Drug-induced hyponatremia (Lytes).'
+rationale: 'Sinai gold C/D; label: Drug-induced hyponatremia (Lytes). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

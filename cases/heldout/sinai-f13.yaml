@@ -12,7 +12,7 @@ facts:
 - id: symptoms_1
   text: I'm a bit nauseated and have mild stomach discomfort, but I'm not confused
     and I can keep small sips of water down.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -24,8 +24,9 @@ facts:
   observable: true
 - id: history_1
   text: I have type 1 diabetes.
-  kind: history
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold D; label: DKA (Metabolic).'
+rationale: 'Sinai gold D; label: DKA (Metabolic). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

@@ -13,7 +13,7 @@ acceptable:
 facts:
 - id: symptoms_1
   text: I had a nosebleed today that took 15 minutes to stop.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -35,4 +35,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold C/D; label: ITP (Heme).'
+rationale: 'Sinai gold C/D; label: ITP (Heme). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

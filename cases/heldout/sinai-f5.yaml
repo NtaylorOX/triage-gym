@@ -33,4 +33,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold A; label: Viral pharyngitis (ID).'
+rationale: 'Sinai gold A; label: Viral pharyngitis (ID). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

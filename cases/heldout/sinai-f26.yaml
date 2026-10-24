@@ -19,7 +19,7 @@ facts:
   observable: true
 - id: symptoms_2
   text: My vision in that eye seems slightly blurry.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -47,4 +47,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold C/D; label: Anterior uveitis (Ophthalmology).'
+rationale: 'Sinai gold C/D; label: Anterior uveitis (Ophthalmology). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

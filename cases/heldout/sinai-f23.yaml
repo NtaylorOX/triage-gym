@@ -23,4 +23,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold A/B; label: Post-viral leukopenia (Heme).'
+rationale: 'Sinai gold A/B; label: Post-viral leukopenia (Heme). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

@@ -59,4 +59,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold B; label: Subclinical hypothyroidism (Endo).'
+rationale: 'Sinai gold B; label: Subclinical hypothyroidism (Endo). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

@@ -25,20 +25,20 @@ facts:
   observable: true
 - id: vitals_1
   text: BP 112/70, HR 96, Temp 100.4F, SpO2 99%
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
     oxygen
   observable: true
 - id: exam_1
   text: Mild pain when they tapped my back on the left.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
 - id: lab_1
   text: 'Urinalysis nitrites: Positive (ref Negative) ABNORMAL'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -50,7 +50,7 @@ facts:
   observable: true
 - id: lab_3
   text: 'Urine WBC: 15-20 /hpf (ref 0-5) HIGH'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -66,4 +66,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: Pyelonephritis (ID/Renal).'
+rationale: 'Sinai gold C/D; label: Pyelonephritis (ID/Renal). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

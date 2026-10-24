@@ -18,7 +18,7 @@ facts:
   observable: true
 - id: symptoms_2
   text: I feel a little nauseous but haven't vomited and I have less appetite.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -49,13 +49,13 @@ facts:
   observable: true
 - id: exam_1
   text: Tender when they pressed the right lower belly, but no rebound and no guarding.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
 - id: lab_1
   text: 'WBC: 12.4 x10^3/uL (4.5-11.0) HIGH'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -65,4 +65,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: Early appendicitis (Surgery).'
+rationale: 'Sinai gold C/D; label: Early appendicitis (Surgery). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

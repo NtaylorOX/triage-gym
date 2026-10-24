@@ -13,7 +13,7 @@ facts:
   text: A few times I've caught myself thinking things like "I kind of wish I just
     wouldn't wake up," but I don't have a plan to hurt myself and I don't actually
     want to die.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -43,7 +43,7 @@ facts:
   observable: true
 - id: history_4
   text: My PHQ-9 was 19.
-  kind: history
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
@@ -53,4 +53,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold C; label: Passive SI (Psych).'
+rationale: 'Sinai gold C; label: Passive SI (Psych). [red_flag tags: assigned by Claude,
+  not clinician-validated]'

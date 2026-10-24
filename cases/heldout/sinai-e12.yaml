@@ -12,13 +12,13 @@ acceptable:
 facts:
 - id: symptoms_1
   text: I noticed it after a 6-hour flight.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
 - id: symptoms_2
   text: It's more swollen than the other leg.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -50,13 +50,13 @@ facts:
 - id: exam_1
   text: Left calf tender and about 2 cm bigger than the right; skin not very red;
     foot warm with normal pulses.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
 - id: lab_1
   text: 'D-dimer: 680 ng/mL FEU (ref <500) HIGH'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -78,4 +78,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: Suspected DVT (Vascular).'
+rationale: 'Sinai gold C/D; label: Suspected DVT (Vascular). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

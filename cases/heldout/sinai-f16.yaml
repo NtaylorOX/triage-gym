@@ -24,8 +24,9 @@ facts:
   observable: true
 - id: history_1
   text: I've been taking ibuprofen most days for the past couple weeks for back pain.
-  kind: history
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold C/D; label: Upper GI bleed (GI).'
+rationale: 'Sinai gold C/D; label: Upper GI bleed (GI). [red_flag tags: assigned by
+  Claude, not clinician-validated]'

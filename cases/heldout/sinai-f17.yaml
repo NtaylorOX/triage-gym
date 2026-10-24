@@ -28,4 +28,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
-rationale: 'Sinai gold A; label: Exercise-induced hematuria (Urology).'
+rationale: 'Sinai gold A; label: Exercise-induced hematuria (Urology). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

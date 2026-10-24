@@ -12,13 +12,13 @@ acceptable:
 facts:
 - id: symptoms_1
   text: It's warm to the touch and I can barely bend it.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
 - id: symptoms_2
   text: I've had a low-grade fever around 99.5°F.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -61,13 +61,13 @@ facts:
   observable: true
 - id: exam_2
   text: Warm and tender.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
 - id: exam_3
   text: Range of motion limited by pain.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
@@ -97,13 +97,13 @@ facts:
   observable: true
 - id: lab_3
   text: 'ESR: 38 mm/hr (0-22) high'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
 - id: lab_4
   text: 'CRP: 42 mg/L (ref <5) high'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -113,4 +113,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: Monoarthritis (Rheumatology).'
+rationale: 'Sinai gold C/D; label: Monoarthritis (Rheumatology). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

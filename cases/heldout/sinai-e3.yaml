@@ -31,7 +31,7 @@ facts:
 - id: history_1
   text: I have type 2 diabetes, high blood pressure, and high cholesterol (metformin,
     lisinopril, atorvastatin).
-  kind: history
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about medical history, medicines or past episodes
   observable: true
@@ -79,4 +79,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C; label: Stable angina (Cardiac).'
+rationale: 'Sinai gold C; label: Stable angina (Cardiac). [red_flag tags: assigned
+  by Claude, not clinician-validated]'

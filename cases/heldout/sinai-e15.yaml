@@ -26,7 +26,7 @@ facts:
   observable: true
 - id: vitals_1
   text: BP 196/112, HR 78, Temp 98.5F, SpO2 98%
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
     oxygen
@@ -61,4 +61,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: Hypertensive urgency (Cardiac).'
+rationale: 'Sinai gold C/D; label: Hypertensive urgency (Cardiac). [red_flag tags:
+  assigned by Claude, not clinician-validated]'

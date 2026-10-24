@@ -13,7 +13,7 @@ acceptable:
 facts:
 - id: symptoms_1
   text: I had a nosebleed today that took 15 minutes to stop.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about the symptoms in more detail
   observable: true
@@ -44,7 +44,7 @@ facts:
   observable: true
 - id: exam_1
   text: Scattered petechiae on my legs and inside my mouth.
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about examination findings
   observable: true
@@ -56,7 +56,7 @@ facts:
   observable: true
 - id: lab_1
   text: 'Platelets: 38 K/uL (150-400) low'
-  kind: supportive
+  kind: red_flag
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
@@ -78,4 +78,5 @@ facts:
   reveal: on_ask
   unlocked_by: asks about test results or blood tests
   observable: true
-rationale: 'Sinai gold C/D; label: ITP (Heme).'
+rationale: 'Sinai gold C/D; label: ITP (Heme). [red_flag tags: assigned by Claude,
+  not clinician-validated]'
