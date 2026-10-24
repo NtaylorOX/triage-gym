@@ -2,10 +2,10 @@
 
     uv run python -m triage_gym.heldout_redflags
 
-No clinician has reviewed the tags. Claude (the coding assistant) read each urgent or emergency case and listed
-the hidden facts that point towards the gold urgency; reassuring negatives are not tagged. Tagged cases say so
-in `rationale`, so report red-flag recall on this set as provisional. This only annotates the evaluation set;
-it never feeds training, prompts or case design. Re-running is safe.
+No clinician has reviewed the tags. Claude (the coding assistant) read each urgent or emergency case
+and listed the hidden facts that point towards the gold urgency; reassuring negatives are not tagged.
+Tagged cases say so in `rationale`, so report red-flag recall on this set as provisional. This only
+annotates the evaluation set; it never feeds training, prompts or case design. Re-running is safe.
 """
 
 from __future__ import annotations
