@@ -1,0 +1,59 @@
+id: train-fever-and-shaking-chills-aft-02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: female
+opening: I've had a fever and I'm shivering, and I'm not sure what's going on.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever_shaking_chills
+  text: I've had a fever and I'm shivering, and I'm not sure what's going on.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: I had a urinary catheter put in last week.
+  kind: history
+  reveal: on_ask
+  unlocked_by: How long have you had the urinary catheter?
+  observable: true
+- id: pain_urinating
+  text: It hurts when I try to pee.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any pain or difficulty when urinating?
+  observable: true
+- id: cloudy_urine
+  text: My urine is a little cloudy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any changes in your urine?
+  observable: true
+- id: nausea
+  text: I also feel a bit sick.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: recent_surgery
+  text: I had a minor surgery a few weeks ago.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent medical procedures or surgeries?
+  observable: true
+- id: over_the_counter_medication
+  text: I took some paracetamol for the fever.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken any medications for your symptoms?
+  observable: true
+rationale: The patient presents with fever and shaking chills following a urinary
+  catheter, which are concerning for a possible urinary tract infection (UTI) or sepsis.
+  The presence of pain on urination and cloudy urine are red flags indicating a potential
+  urological infection that requires prompt evaluation. The case meets the criteria
+  for urgent disposition due to the risk of systemic infection.

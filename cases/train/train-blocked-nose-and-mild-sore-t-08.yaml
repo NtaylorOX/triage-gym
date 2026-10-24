@@ -1,0 +1,59 @@
+id: train-blocked-nose-and-mild-sore-t-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a runny nose and my throat feels a bit sore, but I don't think it's
+  anything serious.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: nasal_congestion
+  text: I've had a blocked nose for about two days now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sore_throat
+  text: My throat has been a little sore, but it's not bad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_exposure
+  text: I think I might have been around someone who had a cold.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been around anyone who was sick recently?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or any real pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a fever or significant pain?
+  observable: true
+- id: allergy_history
+  text: I do have allergies, but this doesn't feel like that.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any history of allergies or other conditions?
+  observable: true
+- id: over_the_counter_medication
+  text: I took some decongestant yesterday, but it didn't help much.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken any medications for this?
+  observable: true
+- id: travel_history
+  text: I haven't traveled anywhere recently.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled recently?
+  observable: true
+rationale: The patient presents with a blocked nose and mild sore throat for two days.
+  There are no red flags such as high fever, difficulty breathing, or severe pain.
+  The symptoms are consistent with a common cold, and the patient is able to manage
+  at home. The case is classified as self-care.

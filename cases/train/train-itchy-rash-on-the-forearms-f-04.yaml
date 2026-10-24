@@ -1,0 +1,60 @@
+id: train-itchy-rash-on-the-forearms-f-04
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had this rash on my arms for a couple of weeks now, and it's been getting
+  a bit worse.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_duration
+  text: It's been two weeks now.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How long has the rash been there?
+  observable: true
+- id: rash_location
+  text: It's on my forearms, both of them.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where exactly on your arms is the rash?
+  observable: true
+- id: rash_description
+  text: It's itchy and has some red bumps.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the rash?
+  observable: true
+- id: recent_travel
+  text: I went camping last month, but I don't think that's related.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: new_soap
+  text: I started using a new soap a few weeks ago.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you used any new products or soaps recently?
+  observable: true
+- id: previous_rash
+  text: I had a similar rash a few years ago, but it went away on its own.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had a rash like this before?
+  observable: true
+- id: allergy_history
+  text: I'm allergic to nuts, but that's not connected, is it?
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any known allergies?
+  observable: true
+rationale: The patient presents with a non-urgent, itchy rash on the forearms lasting
+  two weeks. No red flags are present, and the case is consistent with a routine referral
+  to a GP. The distractors include recent travel and a nut allergy, which are not
+  directly related to the rash. The case includes both volunteered and on-specific-ask
+  facts to simulate realistic patient interaction.

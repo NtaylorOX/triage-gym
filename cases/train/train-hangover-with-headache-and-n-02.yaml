@@ -1,0 +1,59 @@
+id: train-hangover-with-headache-and-n-02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've got a really bad headache and I feel sick, but I think it's just from
+  last night.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: headache
+  text: I've got a really bad headache
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nausea
+  text: I feel sick
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: alcohol_consumption
+  text: I had a few drinks last night
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_vomiting
+  text: I haven't thrown up
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick?
+  observable: true
+- id: no_chest_pain
+  text: My chest feels fine
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain?
+  observable: true
+- id: no_fever
+  text: I don't have a fever
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a fever?
+  observable: true
+- id: no_seizures
+  text: I haven't had any seizures
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any seizures or convulsions?
+  observable: true
+rationale: The patient presents with a headache and nausea, which are common symptoms
+  of a hangover. There are no red flags such as chest pain, vomiting, fever, or seizures.
+  The symptoms are consistent with self-care, and the patient is able to manage at
+  home.

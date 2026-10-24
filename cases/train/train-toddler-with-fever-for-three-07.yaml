@@ -1,0 +1,46 @@
+id: train-toddler-with-fever-for-three-07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 2
+  sex: male
+opening: He's been hot all day and not drinking much.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever_duration
+  text: He's had a fever for three days.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How long has the fever been going on?
+  observable: true
+- id: poor_intake
+  text: He's only had a few sips of juice.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: lethargy
+  text: He's not as lively as usual.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Has he been more tired than usual?
+  observable: true
+- id: no_urine_output
+  text: I haven't seen him pee in a while.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Has he had any urine recently?
+  observable: true
+- id: vomiting
+  text: He threw up once this morning.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Has he been sick?
+  observable: true
+rationale: The child has a three-day fever, poor oral intake, and decreased urine
+  output, which are concerning signs in a young toddler. Lethargy and lack of urine
+  output are red flags indicating possible dehydration or sepsis. These findings necessitate
+  urgent evaluation in an emergency department.

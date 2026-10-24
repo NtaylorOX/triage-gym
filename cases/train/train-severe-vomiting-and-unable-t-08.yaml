@@ -1,0 +1,53 @@
+id: train-severe-vomiting-and-unable-t-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been throwing up all day and can't keep anything down, not even water.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: vomiting_duration
+  text: It's been a whole day since I started vomiting.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fluid_intake
+  text: I tried drinking water but it just came back up.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you been able to keep any fluids down?
+  observable: true
+- id: abdominal_pain
+  text: My stomach feels really sore, like it's cramping.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any pain or discomfort in your abdomen?
+  observable: true
+- id: recent_food
+  text: I ate some shellfish last night before it started.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: I don't think I have a fever, but I feel really weak.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+- id: medical_history
+  text: I have a history of migraines, but this is different.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any pre-existing medical conditions?
+  observable: true
+rationale: The patient is experiencing severe vomiting that has persisted for 24 hours,
+  with an inability to retain fluids and associated abdominal pain. These symptoms
+  suggest a risk of dehydration and possible underlying pathology such as gastroenteritis,
+  food poisoning, or other acute gastrointestinal conditions. The presence of abdominal
+  pain and inability to keep fluids down warrants urgent evaluation.

@@ -1,0 +1,54 @@
+id: train-swollen-lips-and-wheeze-afte-02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: My lips are really swollen and I can't breathe properly, it's like a wheezing
+  sound.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_of_lips
+  text: My lips are really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: wheezing
+  text: I can't breathe properly, it's like a wheezing sound
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What does it feel like when you breathe?
+  observable: true
+- id: new_medication
+  text: I started taking a new medicine yesterday
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: rash
+  text: There's a red rash on my arms too
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any rashes or skin reactions?
+  observable: true
+- id: no_other_symptoms
+  text: I don't have any other symptoms
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are there any other symptoms you're experiencing?
+  observable: true
+- id: allergy_history
+  text: I've never had an allergic reaction before
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  which are red flags for anaphylaxis. These symptoms require immediate emergency
+  attention. The presence of a rash and the patient's history of no prior allergies
+  add context but do not override the urgency. The case meets the criteria for an
+  emergency disposition.

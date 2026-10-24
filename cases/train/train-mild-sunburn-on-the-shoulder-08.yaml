@@ -1,0 +1,63 @@
+id: train-mild-sunburn-on-the-shoulder-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I got a bit of a sunburn on my shoulders, but it doesn't hurt too much.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: sunburn_on_shoulders
+  text: I got a bit of a sunburn on my shoulders, but it doesn't hurt too much.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_fever_or_chills
+  text: I don't have a fever or feel chills.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+- id: no_blisters_or_swelling
+  text: There are no blisters or swelling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any changes to the burned area?
+  observable: true
+- id: no_history_of_allergy
+  text: I don't have any known allergies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any medical allergies?
+  observable: true
+- id: uses_over_the_counter_remedy
+  text: I used aloe vera gel to help with the burn.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What have you done to treat it?
+  observable: true
+- id: no_signs_of_infection
+  text: The skin isn't oozing or very red.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the burn getting worse?
+  observable: true
+- id: has_been_in_sun_all_afternoon
+  text: I was out in the sun all afternoon without a shirt.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How did the burn happen?
+  observable: true
+- id: no_history_of_skin_cancer
+  text: I haven't had any skin cancer before.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a history of skin conditions?
+  observable: true
+rationale: The patient presents with mild sunburn on the shoulders, no red flags,
+  and is able to manage the condition at home. The facts support a self-care disposition
+  with no indication for urgent or emergency intervention.

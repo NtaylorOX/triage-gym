@@ -1,0 +1,61 @@
+id: train-itchy-rash-on-the-forearms-f-09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've had this annoying rash on my arms that won't go away, and it's been
+  getting worse over the past couple of weeks.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had this annoying rash on my arms that won't go away, and it's been getting
+    worse over the past couple of weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration_two_weeks
+  text: It's been going on for about two weeks now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the rash been present?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or any other symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: no_swelling
+  text: My arms don't feel swollen or anything like that.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any swelling or redness?
+  observable: true
+- id: over_the_counter_cream
+  text: I tried using some over-the-counter cream, but it didn't really help.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you tried any treatments?
+  observable: true
+- id: work_environment
+  text: I work in a factory, and I've been handling some chemicals lately.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: What kind of work do you do?
+  observable: true
+- id: no_allergies
+  text: I don't think I'm allergic to anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any known allergies?
+  observable: true
+rationale: The patient presents with a persistent itchy rash on the forearms lasting
+  two weeks. No red flags are present, and the patient is not experiencing systemic
+  symptoms. The rash has not improved with over-the-counter treatment, but there is
+  no indication of an emergency or urgent condition. The case is classified as routine,
+  and the patient should be advised to see their GP for further evaluation.

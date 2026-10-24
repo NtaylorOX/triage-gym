@@ -1,0 +1,59 @@
+id: train-minor-graze-on-the-knee-07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I scraped my knee when I fell off my bike, and it's a bit sore.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: knee_scrape
+  text: I scraped my knee when I fell off my bike.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_level
+  text: It's a bit sore, but not too bad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: bleeding
+  text: It's not bleeding much, just a small graze.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is it bleeding?
+  observable: true
+- id: recent_vaccination
+  text: I got a tetanus shot a few months ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had a tetanus shot recently?
+  observable: true
+- id: allergy
+  text: I'm not allergic to anything.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+- id: exercise
+  text: I was riding my bike around the park.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were you doing when you fell?
+  observable: true
+- id: previous_injury
+  text: I've never had a serious injury like this before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any previous injuries?
+  observable: true
+rationale: The patient presented with a minor graze on the knee that is not bleeding
+  significantly and is only slightly sore. There is no indication of a red flag, and
+  the patient has a tetanus shot history, which supports the self-care disposition.
+  The case is straightforward, and the patient is likely to manage the injury at home
+  with basic care.

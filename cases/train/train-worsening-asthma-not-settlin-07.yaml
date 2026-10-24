@@ -1,0 +1,60 @@
+id: train-worsening-asthma-not-settlin-07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've been having trouble breathing, and my inhaler isn't helping like it
+  used to.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: breathing_difficulty
+  text: I've been having trouble breathing, and my inhaler isn't helping like it used
+    to.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: asthma_history
+  text: I've had asthma since I was a kid, but it's been worse lately.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a history of asthma?
+  observable: true
+- id: inhaler_use
+  text: I've been using my blue inhaler more often, but it doesn't seem to work anymore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often have you been using your inhaler?
+  observable: true
+- id: recent_exposure
+  text: I think I inhaled something dusty at work last week.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been exposed to anything that might have triggered this?
+  observable: true
+- id: chest_tightness
+  text: My chest feels really tight and I can't catch my breath.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the feeling in your chest?
+  observable: true
+- id: wheezing
+  text: I'm wheezing a lot, even when I'm not moving around.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you hear any wheezing or whistling when you breathe?
+  observable: true
+- id: fatigue
+  text: I'm so tired, I can't even get out of bed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you feeling overall?
+  observable: true
+rationale: The patient is experiencing worsening asthma symptoms that are not responding
+  to usual medication. The presence of chest tightness and wheezing, along with fatigue,
+  indicates an urgent need for medical evaluation. The case meets the criteria for
+  an urgent disposition due to the severity and persistence of symptoms.

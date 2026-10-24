@@ -1,0 +1,59 @@
+id: train-swollen-lips-and-wheeze-afte-07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: My lips are really swollen and I can't breathe properly, it's kind of wheezing.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: lip_swelling
+  text: My lips are really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: wheezing
+  text: I can't breathe properly, it's kind of wheezing
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's the nature of your breathing?
+  observable: true
+- id: new_medication
+  text: I started a new medicine yesterday
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: reaction_start
+  text: It started about an hour after taking it
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: When did the symptoms start?
+  observable: true
+- id: no_previous_reaction
+  text: I've never had a reaction like this before
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any reactions to medications before?
+  observable: true
+- id: local_itching
+  text: My lips also feel itchy
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are there any other symptoms?
+  observable: true
+- id: distractor_fever
+  text: I also have a slight fever
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Are you feeling unwell in any other way?
+  observable: true
+rationale: The patient presents with swollen lips and wheezing following a new medication,
+  which are concerning signs of anaphylaxis. The symptoms began shortly after starting
+  the medication, and the patient has no prior history of reactions. The presence
+  of two red flags (swelling and wheezing) warrants an emergency disposition. The
+  fever is a distractor and not directly related to the acute reaction.

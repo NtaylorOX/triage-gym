@@ -1,0 +1,60 @@
+id: train-fever-and-shaking-chills-aft-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've had a high temperature and I'm shaking, and I think it's something to
+  do with the catheter they put in last week.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: fever
+  text: I've had a high temperature
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: chills
+  text: I'm shaking, like I can't stop shivering
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had chills or shivering?
+  observable: true
+- id: urinary_catheter
+  text: They put a catheter in last week
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain
+  text: It feels like there's a burning sensation when I urinate
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any pain or discomfort when urinating?
+  observable: true
+- id: fatigue
+  text: I'm really tired and just don't feel right
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you felt unusually tired or weak?
+  observable: true
+- id: headache
+  text: I have a bad headache too
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any headaches?
+  observable: true
+- id: coffee
+  text: I've been drinking a lot of coffee lately
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you made any changes to your diet or habits?
+  observable: true
+rationale: The patient presents with fever and shaking chills following a urinary
+  catheter, which are concerning signs of a possible urinary tract infection or sepsis.
+  These symptoms, combined with the recent catheter insertion, necessitate urgent
+  evaluation in an emergency department. The presence of two red flags (fever and
+  chills) supports the urgent disposition.

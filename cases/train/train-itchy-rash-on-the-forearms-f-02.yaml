@@ -1,0 +1,53 @@
+id: train-itchy-rash-on-the-forearms-f-02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had this rash on my arms that keeps itching, and it's been going on
+  for a while now.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_duration
+  text: It's been two weeks now.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How long has the rash been present?
+  observable: true
+- id: itchy_rash
+  text: It's really itchy, especially at night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_fever
+  text: I don't have a fever or any other symptoms.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any fever or chills?
+  observable: true
+- id: soap_use
+  text: I started using a new soap a few weeks ago.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: What have you been using on your skin?
+  observable: true
+- id: previous_allergies
+  text: I used to have allergies to some plants.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+- id: no_swelling
+  text: The rash isn't swollen or blistering.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is the rash swollen or blistering?
+  observable: true
+rationale: The patient presents with a persistent itchy rash on the forearms without
+  any red flags such as fever, swelling, or systemic symptoms. The case is consistent
+  with a non-urgent, self-care or routine GP assessment. The rash duration and history
+  of allergies are relevant, but no immediate intervention is required.

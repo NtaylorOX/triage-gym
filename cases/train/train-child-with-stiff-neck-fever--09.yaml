@@ -1,0 +1,59 @@
+id: train-child-with-stiff-neck-fever--09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 6
+  sex: male
+opening: My son has a really bad fever and his neck feels stiff, and there's a red
+  rash on his arms.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: age
+  text: He's six years old.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: He has a high fever.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How long has he had a fever?
+  observable: true
+- id: stiff_neck
+  text: His neck is stiff and hard to move.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What else is he experiencing?
+  observable: true
+- id: rash
+  text: There's a red rash that doesn't go away when you press on it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What about his skin?
+  observable: true
+- id: vomiting
+  text: He threw up once this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he had any other symptoms?
+  observable: true
+- id: headache
+  text: He says his head hurts a lot.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does he have a headache?
+  observable: true
+- id: distractor
+  text: He had a soccer game yesterday but didn't get hurt.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What was he doing before this started?
+  observable: true
+rationale: The child presents with fever, stiff neck, and a non-blanching rash, which
+  are key red flags for meningitis. These findings require immediate emergency assessment
+  and intervention. The presence of two red flag symptoms (stiff neck and non-blanching
+  rash) along with fever strongly indicates a life-threatening condition.

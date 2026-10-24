@@ -1,0 +1,60 @@
+id: train-swollen-lips-and-wheeze-afte-03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've got swelling around my mouth and I'm having trouble breathing, it's
+  really weird.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_lips
+  text: My lips are really swollen.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: difficulty_breathing
+  text: I'm wheezing and can't catch my breath.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having trouble breathing?
+  observable: true
+- id: new_medication
+  text: I started taking a new pill yesterday.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: rash_or_itching
+  text: I also had a rash on my arms, but it went away.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Did you have any other symptoms?
+  observable: true
+- id: previous_allergies
+  text: I've never had an allergic reaction before.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+- id: time_of_onset
+  text: It started about two hours after I took the pill.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: When did the symptoms start?
+  observable: true
+- id: location_of_symptoms
+  text: It's just around my mouth and throat.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where exactly are you feeling the swelling?
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  which are concerning signs of an allergic reaction. The presence of respiratory
+  distress and facial swelling necessitates immediate medical attention. The facts
+  include two red flags (swelling and difficulty breathing) and support the emergency
+  disposition.

@@ -1,0 +1,62 @@
+id: train-swollen-lips-and-wheeze-afte-01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: My lips are really swollen and I can't breathe properly, and I think it's
+  because of the new pill I took.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: lip_swelling
+  text: My lips are really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you tell me more about the swelling?
+  observable: true
+- id: breathing_difficulty
+  text: I can't breathe properly
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having trouble breathing?
+  observable: true
+- id: new_medication
+  text: I think it's because of the new pill I took
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: onset_time
+  text: It started about 30 minutes ago
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: When did the symptoms start?
+  observable: true
+- id: previous_reaction
+  text: I've never had a reaction like this before
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any reactions to medications before?
+  observable: true
+- id: allergic_history
+  text: I have a history of allergies
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have any known allergies?
+  observable: true
+- id: distractor_smoking
+  text: I also smoke a bit, but I don't think that's related
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  which are key signs of anaphylaxis. The symptoms are acute and potentially life-threatening,
+  requiring immediate emergency care. The presence of two red flags (swollen lips
+  and breathing difficulty) supports the emergency disposition. The patient’s statement
+  about the new medication is volunteered, while the allergy history is revealed on
+  specific ask. The smoking history is a distractor and not relevant to the current
+  acute presentation.

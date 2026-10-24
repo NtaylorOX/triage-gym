@@ -1,0 +1,54 @@
+id: train-child-with-stiff-neck-fever--06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 2
+  sex: male
+opening: My baby has a really high temperature and looks very unwell, and there's
+  a red rash on their neck that doesn't go away when I press it.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: fever
+  text: He's been very hot all day, I checked his temperature and it's really high.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's the temperature like?
+  observable: true
+- id: rash
+  text: There's a red rash on his neck that doesn't fade when I press it.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's on his neck?
+  observable: true
+- id: stiff_neck
+  text: He's not moving his neck much and seems uncomfortable when I try to touch
+    it.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How is he moving his neck?
+  observable: true
+- id: irritability
+  text: He's been very fussy and hard to comfort, even when I hold him.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vomiting
+  text: He threw up once this morning, but it wasn't much.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Has he been sick?
+  observable: true
+- id: recent_illness
+  text: He had a cold a few days ago but it seemed to get better.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Has he been unwell recently?
+  observable: true
+rationale: The child presents with a high fever, a non-blanching rash, and a stiff
+  neck, which are classic signs of meningitis. These red flags require immediate medical
+  attention. The irritability and recent cold provide additional context but are not
+  urgent. The vomiting is a distractor and not clinically significant in this scenario.

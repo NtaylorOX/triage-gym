@@ -1,0 +1,59 @@
+id: train-child-with-stiff-neck-fever--08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 18
+  sex: male
+opening: My son has a really bad fever and his skin is all red, and he doesn't want
+  to move his head.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: fever
+  text: He has a really bad fever
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How long has he had the fever?
+  observable: true
+- id: rash
+  text: His skin is all red
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the rash?
+  observable: true
+- id: stiff_neck
+  text: He doesn't want to move his head
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Has he had any trouble with his neck?
+  observable: true
+- id: age_18
+  text: He's 18 years old
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: male
+  text: He's a boy
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_rash_fade
+  text: The redness doesn't go away when I press on it
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Does the rash fade when you press on it?
+  observable: true
+- id: no_medication
+  text: He hasn't taken any medicine yet
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Has he taken any medication?
+  observable: true
+rationale: The patient presents with fever, stiff neck, and a non-blanching rash,
+  all of which are red flags for meningitis. These symptoms require immediate medical
+  attention. The presence of two red flags (stiff neck and non-blanching rash) confirms
+  the emergency disposition.

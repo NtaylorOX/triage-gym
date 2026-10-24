@@ -1,0 +1,60 @@
+id: train-hay-fever-not-controlled-by--01
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I've been sneezing a lot lately and my eyes are really itchy, but the tablets
+  aren't helping anymore
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: has_rhinitis
+  text: I think I have hay fever
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+- id: not_alleviated_by_medication
+  text: The tablets I take for my allergies don't seem to be working anymore
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are the medications helping?
+  observable: true
+- id: sneezing
+  text: I've been sneezing a lot lately
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: itchy_eyes
+  text: My eyes are really itchy
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nasal_congestion
+  text: I also feel a bit blocked up in my nose
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any other symptom you're experiencing?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or a sore throat
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+- id: no_chest_symptoms
+  text: I'm not having any trouble breathing or chest pain
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any chest or breathing issues?
+  observable: true
+rationale: The patient presents with persistent hay fever symptoms not controlled
+  by current medication. There are no red flags such as fever, difficulty breathing,
+  or severe nasal obstruction. The symptoms are consistent with allergic rhinitis,
+  and the case is appropriately classified as routine, with the patient advised to
+  follow up with their GP for possible adjustment of treatment.

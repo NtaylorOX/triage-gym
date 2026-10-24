@@ -1,0 +1,68 @@
+id: train-crushing-chest-pain-spreadin-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I've been having this really bad pain in my chest that feels like something's
+  crushing it, and it's going down to my jaw.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: chest_pain
+  text: I've been having this really bad pain in my chest that feels like something's
+    crushing it, and it's going down to my jaw.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: jaw_radiation
+  text: It's going down to my jaw.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Does the pain radiate anywhere else?
+  observable: true
+- id: diaphoresis
+  text: I've been sweating a lot too.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: nausea
+  text: I also feel sick to my stomach.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: hypertension
+  text: I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions?
+  observable: true
+- id: smoking_history
+  text: I used to smoke, but I quit a few years ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any risk factors?
+  observable: true
+- id: aspirin_use
+  text: I take aspirin every day.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: What medications are you taking?
+  observable: true
+- id: grocery_shopping
+  text: I was just doing some grocery shopping when it started.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with crushing chest pain radiating to the jaw, along
+  with diaphoresis and nausea, all of which are red flags for acute coronary syndrome.
+  The patient's age and male sex further increase the likelihood of a cardiac etiology.
+  While the patient is on aspirin and has a history of hypertension, these are not
+  red flags. The mention of grocery shopping is a distractor and not clinically relevant.
+  The case warrants immediate emergency triage.

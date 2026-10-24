@@ -1,0 +1,57 @@
+id: train-ankle-sprain-can-bear-weight-03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I twisted my ankle earlier, but it's not too bad, I can still walk on it.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: ankle_pain
+  text: I twisted my ankle earlier, but it's not too bad, I can still walk on it.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_level
+  text: It's a bit sore, but I can manage it with some ice.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How bad is the pain?
+  observable: true
+- id: swelling
+  text: There's a bit of swelling, but it's not too bad.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any swelling or bruising?
+  observable: true
+- id: previous_injury
+  text: I had a similar sprain a few years ago, but it wasn't too bad then either.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any previous injuries to this area?
+  observable: true
+- id: activity_level
+  text: I was playing soccer when it happened, but I stopped immediately.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were you doing when it happened?
+  observable: true
+- id: alcohol_consumption
+  text: I had a couple of drinks earlier, but not too much.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been drinking or taking any medications?
+  observable: true
+- id: pain_location
+  text: It's on the outside of my ankle, near the joint.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where exactly is the pain located?
+  observable: true
+rationale: The patient reports a recent ankle sprain with the ability to bear weight,
+  no red flags, and no significant history of trauma or complications. The presentation
+  is consistent with a routine case that can be managed by a GP within days.
