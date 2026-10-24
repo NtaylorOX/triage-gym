@@ -58,17 +58,17 @@ def prepare_resume(
     return checkpoint.resume(hub, repo, run_id, out / "hub")
 
 
-def make_push_callback(hub: checkpoint.HubLike, repo: str, run_id: str) -> Any:
+def make_push_callback(hub: checkpoint.HubLike, repo: str, run_id: str, log_dir: Path) -> Any:
     from transformers import TrainerCallback
 
     class PushToHub(TrainerCallback):  # type: ignore[misc]
         def on_save(self, args: Any, state: Any, control: Any, **kw: Any) -> None:
             folder = Path(args.output_dir) / f"checkpoint-{state.global_step}"
             checkpoint.push(hub, repo, run_id, state.global_step, folder)
-            checkpoint.push_logs(hub, repo, run_id, Path(args.logging_dir))
+            checkpoint.push_logs(hub, repo, run_id, log_dir)
 
         def on_train_end(self, args: Any, state: Any, control: Any, **kw: Any) -> None:
-            checkpoint.push_logs(hub, repo, run_id, Path(args.logging_dir))
+            checkpoint.push_logs(hub, repo, run_id, log_dir)
 
     return PushToHub()
 
@@ -84,9 +84,11 @@ def main(argv: list[str] | None = None) -> int:
     from trl import SFTConfig, SFTTrainer
 
     out = Path(cfg.output_dir)
+    # Newer transformers dropped the `logging_dir` argument; TensorBoard reads this variable instead.
+    os.environ.setdefault("TENSORBOARD_LOGGING_DIR", str(out / "logs"))
     hub = checkpoint.RealHub() if run_id and repo else None
     resume_from = prepare_resume(hub, repo, run_id, out)
-    callbacks = [make_push_callback(hub, repo, run_id)] if hub and repo and run_id else []
+    callbacks = [make_push_callback(hub, repo, run_id, out / "logs")] if hub and repo and run_id else []
 
     trainer = SFTTrainer(
         model=cfg.base_model,
@@ -101,7 +103,6 @@ def main(argv: list[str] | None = None) -> int:
             max_length=cfg.max_length,
             seed=cfg.seed,
             report_to="tensorboard",
-            logging_dir=str(out / "logs"),
             logging_steps=cfg.logging_steps,
             bf16=True,
         ),

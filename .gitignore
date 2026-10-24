@@ -10,3 +10,4 @@ outputs/
 checkpoints/
 wandb/
 .env
+.gpu-jobs/
