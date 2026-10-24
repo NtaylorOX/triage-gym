@@ -1,0 +1,65 @@
+id: train-blocked-nose-and-mild-sore-t-17
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I've had a stuffy nose and a bit of a sore throat for a couple of days now,
+  but it's not too bad.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: runny_nose
+  text: I also have a runny nose, but it's not too bad.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or any other symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any fever or chills?
+  observable: true
+- id: no_chest_pain
+  text: I don't feel any pain in my chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest discomfort or pain?
+  observable: true
+- id: no_shortness_of_breath
+  text: I'm not having trouble breathing or feeling short of breath.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you having any trouble breathing?
+  observable: true
+- id: no_history_of_chronic_illness
+  text: I don't have any long-term health conditions.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any chronic medical conditions?
+  observable: true
+- id: no_allergies
+  text: I don't have any known allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+- id: mild_sore_throat
+  text: It's just a mild sore throat, not too bad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: blocked_nose
+  text: My nose has been blocked for the last two days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with a blocked nose and mild sore throat for two days,
+  with no red flags such as fever, difficulty breathing, or chest pain. The symptoms
+  are consistent with a common cold, which is typically managed with self-care. The
+  facts support a non-urgent, self-care disposition.

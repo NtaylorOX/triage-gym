@@ -1,0 +1,59 @@
+id: train-heavy-bleeding-in-pregnancy--07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I'm bleeding really heavily and my belly hurts a lot, I don't know what's
+  wrong.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: first_bleeding
+  text: I started bleeding heavily this morning.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: When did the bleeding start?
+  observable: true
+- id: abdominal_pain
+  text: It's been hurting since I woke up.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Where is the pain located?
+  observable: true
+- id: recent_pregnancy
+  text: I'm about 12 weeks pregnant.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How far along are you in your pregnancy?
+  observable: true
+- id: cramping
+  text: It feels like bad period cramps but worse.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the pain?
+  observable: true
+- id: previous_pregnancy
+  text: I had a miscarriage last year.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any previous pregnancies?
+  observable: true
+- id: dizziness
+  text: I feel a bit lightheaded.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you feeling any other symptoms?
+  observable: true
+- id: coffee_consumption
+  text: I had two cups of coffee this morning.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient is experiencing heavy bleeding and abdominal pain during pregnancy,
+  which are red flags for potential ectopic pregnancy or miscarriage. The presence
+  of dizziness further increases concern. Given the severity and risk, emergency care
+  is warranted.

@@ -1,0 +1,54 @@
+id: train-mild-sunburn-on-the-shoulder-06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I got a bit of a burn on my shoulders from being out in the sun all day,
+  but it's not too bad.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: sun_exposure
+  text: I was at the beach all afternoon without any protection.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_level
+  text: It's a little sore, but I can manage it with some aloe vera.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How bad is the pain?
+  observable: true
+- id: previous_burns
+  text: I've had sunburn before, but nothing like this.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had sunburns before?
+  observable: true
+- id: medication_use
+  text: I don't take any medication that I know of.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Are you on any medications?
+  observable: true
+- id: skin_condition
+  text: I have fair skin and I always burn easily.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any skin conditions?
+  observable: true
+- id: distraction
+  text: I also had a headache earlier, but I think it's from the heat.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with mild sunburn on the shoulders, which is consistent
+  with a self-care disposition. There are no red flags, and the patient is able to
+  manage the condition at home. The case includes a distractor (headache from the
+  heat) and a volunteered fact (sun exposure). The facts are appropriately categorized
+  and the disposition is justified.

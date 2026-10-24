@@ -1,0 +1,60 @@
+id: train-fever-and-shaking-chills-aft-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've had a fever and shivering all night, and I'm really not feeling well.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: fever
+  text: I've had a fever and shivering all night
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: I had a urinary catheter put in a few days ago
+  kind: history
+  reveal: on_ask
+  unlocked_by: When did you have the urinary catheter?
+  observable: true
+- id: lower_abdominal_pain
+  text: I've also had some pain in my lower abdomen
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any other symptoms you're experiencing?
+  observable: true
+- id: cloudy_urine
+  text: My urine has looked a bit cloudy lately
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any changes in your urine?
+  observable: true
+- id: hypertension
+  text: I have high blood pressure
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions?
+  observable: true
+- id: antibiotic_use
+  text: I was given some antibiotics last week for a UTI
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you taken any medications recently?
+  observable: true
+- id: recent_travel
+  text: I haven't traveled anywhere recently
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you traveled anywhere recently?
+  observable: true
+rationale: The patient presents with fever and chills following a urinary catheter,
+  which are concerning for a potential urinary tract infection or sepsis. The presence
+  of lower abdominal pain and cloudy urine are red flags that suggest a serious infection
+  requiring urgent evaluation. The patient's age and recent catheterization further
+  increase the risk of complications. While the antibiotic use is a distractor, the
+  combination of symptoms warrants an urgent assessment.

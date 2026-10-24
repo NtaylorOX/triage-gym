@@ -169,10 +169,15 @@ def build_rows(
     min_reward: float = MIN_REWARD,
     min_recall: float = MIN_RED_FLAG_RECALL,
     exclude_case_ids: Iterable[str] = (),
+    max_per_case: int | None = None,
 ) -> list[dict[str, Any]]:
+    """Rows for the good episodes; with `max_per_case`, keep each case's best episodes (highest reward)."""
     excluded = set(exclude_case_ids)
     rows = []
-    for ep in episodes:
+    kept: dict[str, int] = {}
+    for ep in sorted(episodes, key=lambda e: -e.reward):
+        if max_per_case is not None and kept.get(ep.case_id, 0) >= max_per_case:
+            continue
         if ep.case_id in excluded or not is_good(ep, min_reward, min_recall):
             continue
         messages: list[dict[str, Any]] = (
@@ -180,6 +185,7 @@ def build_rows(
         )
         if style == "tool_calls" and any(_is_format_slip(m) for m in messages):
             continue  # the teacher once replied without a tool call; don't teach that
+        kept[ep.case_id] = kept.get(ep.case_id, 0) + 1
         row: dict[str, Any] = {"case_id": ep.case_id, "persona": ep.persona, "reward": ep.reward}
         if style == "tool_calls":
             row["tools"] = TOOLS
@@ -192,6 +198,7 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("logs", nargs="+")
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--style", choices=["text", "tool_calls"], default="text")
+    parser.add_argument("--max-per-case", type=int, default=None, help="keep each case's best N episodes")
     parser.add_argument("--heldout-dir", type=Path, default=Path("cases/heldout"))
     args = parser.parse_args(argv)
 
@@ -203,7 +210,9 @@ def main(argv: Sequence[str] | None = None) -> None:
     train_ids, val_ids = split_by_case(e.case_id for e in episodes)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     for split, ids in [("train", train_ids), ("val", val_ids)]:
-        rows = build_rows([e for e in episodes if e.case_id in ids], style=args.style)
+        rows = build_rows(
+            [e for e in episodes if e.case_id in ids], style=args.style, max_per_case=args.max_per_case
+        )
         path = args.out.with_name(f"{args.out.stem}.{split}{args.out.suffix}")
         path.write_text("".join(json.dumps(r) + "\n" for r in rows))
         print(f"{split}: {len(rows)} episodes from {len(ids)} cases -> {path}")

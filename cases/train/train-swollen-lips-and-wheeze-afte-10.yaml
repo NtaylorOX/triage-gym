@@ -1,0 +1,56 @@
+id: train-swollen-lips-and-wheeze-afte-10
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I woke up with my lips really swollen and I can't breathe right, it feels
+  like something is stuck in my throat
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_of_lips
+  text: my lips are really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's been happening with your face?
+  observable: true
+- id: difficulty_breathing
+  text: I can't breathe right, it feels like something is stuck in my throat
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having trouble breathing?
+  observable: true
+- id: recent_medication
+  text: I started a new medicine last night for my allergies
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: rash_or_itching
+  text: I also have a rash on my arms and it's itchy
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any rashes or itching?
+  observable: true
+- id: previous_allergies
+  text: I've had allergies before but never like this
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had allergic reactions before?
+  observable: true
+- id: food_intake
+  text: I had pizza for dinner last night
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: What did you eat recently?
+  observable: true
+rationale: The patient presents with acute swelling of the lips and wheeze following
+  a new medication, which are concerning signs of anaphylaxis. The presence of difficulty
+  breathing and facial swelling are red flags requiring immediate emergency intervention.
+  The recent use of a new medication is a key factor in the differential diagnosis.
+  The rash and itching are supportive findings, while the food intake is a distractor.
+  The patient's history of allergies adds context but does not override the acute
+  presentation.

@@ -1,0 +1,58 @@
+id: train-hangover-with-headache-and-n-21
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: I've got a really bad head and I feel sick, but I don't know what's wrong.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: headache_duration
+  text: It's been going on since last night.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How long have you had the headache?
+  observable: true
+- id: nausea_onset
+  text: I started feeling sick about an hour ago.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: When did the nausea start?
+  observable: true
+- id: alcohol_use
+  text: I had a lot to drink last night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: medication_use
+  text: I took some ibuprofen earlier.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Have you taken any medication for this?
+  observable: true
+- id: previous_headache
+  text: I get headaches sometimes, but not like this.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had headaches before?
+  observable: true
+- id: distractor_symptom
+  text: My eyes are a bit itchy too.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Are there any other symptoms you're experiencing?
+  observable: true
+- id: hydration_status
+  text: I haven't drunk much water today.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What have you been drinking?
+  observable: true
+rationale: The patient presents with a headache and nausea following alcohol consumption.
+  There are no red flags, and the symptoms are consistent with a hangover. The patient
+  is oriented, has no neurological deficits, and is able to manage at home with rest
+  and hydration. The case is appropriate for self-care.

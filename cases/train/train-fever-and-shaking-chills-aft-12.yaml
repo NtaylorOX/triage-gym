@@ -1,0 +1,59 @@
+id: train-fever-and-shaking-chills-aft-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've had a fever and I'm shaking, and I feel really unwell.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: fever
+  text: I've had a fever and I'm shaking, and I feel really unwell.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: I had a urinary catheter placed a few days ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: When did the fever start in relation to the urinary catheter?
+  observable: true
+- id: dysuria
+  text: I've been having some pain when I urinate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any pain or discomfort when urinating?
+  observable: true
+- id: flank_pain
+  text: I also have aching on one side of my back.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you have any pain in your back or side?
+  observable: true
+- id: confusion
+  text: I've been feeling a bit confused and not myself.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any changes in your mental state?
+  observable: true
+- id: nausea
+  text: I've been feeling sick to my stomach.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any nausea or vomiting?
+  observable: true
+- id: antibiotic_use
+  text: I was given some antibiotics a few days ago.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been taking any medications recently?
+  observable: true
+rationale: The patient presents with fever, shaking chills, and a history of a urinary
+  catheter, which increases the risk of a urinary tract infection or sepsis. The presence
+  of flank pain and confusion are red flags indicating possible pyelonephritis or
+  septicemia, which necessitate urgent evaluation. The patient should be seen immediately
+  in the emergency department.

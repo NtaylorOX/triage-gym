@@ -1,0 +1,53 @@
+id: train-hangover-with-headache-and-n-19
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I've got a really bad headache and feel sick, but I think it's just from
+  last night.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: alcohol_consumption
+  text: I had a few drinks last night, maybe more than usual.
+  kind: history
+  reveal: on_ask
+  unlocked_by: How much alcohol did you have last night?
+  observable: true
+- id: headache_duration
+  text: The headache started this morning and hasn't gone away.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had the headache?
+  observable: true
+- id: nausea
+  text: I feel sick to my stomach, like I might throw up.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_medication
+  text: I took some ibuprofen earlier, but it didn't help much.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken any medication for the headache?
+  observable: true
+- id: dizziness
+  text: I feel a bit dizzy when I stand up.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you felt dizzy or lightheaded at all?
+  observable: true
+- id: recent_travel
+  text: I haven't traveled anywhere recently.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled anywhere recently?
+  observable: true
+rationale: The patient presents with symptoms consistent with a hangover, including
+  headache and nausea. There are no red flags present, and the symptoms are expected
+  to resolve with rest and hydration. The patient is able to manage at home, so self-care
+  is appropriate.

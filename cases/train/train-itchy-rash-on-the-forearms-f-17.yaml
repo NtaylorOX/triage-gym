@@ -1,0 +1,67 @@
+id: train-itchy-rash-on-the-forearms-f-17
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've had some kind of rash on my arms that itches a lot, and it doesn't seem
+  to be going away.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had some kind of rash on my arms that itches a lot, and it doesn't seem
+    to be going away.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration
+  text: It's been about two weeks now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the rash been there?
+  observable: true
+- id: itching
+  text: It really itches, especially at night.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any other symptom you're experiencing?
+  observable: true
+- id: no_fever
+  text: I haven't had a fever or any other symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms like fever or swelling?
+  observable: true
+- id: recent_travel
+  text: I went on a trip to the beach last month.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled anywhere recently?
+  observable: true
+- id: new_soap
+  text: I started using a new soap a few weeks ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you used any new products or soaps?
+  observable: true
+- id: allergy_history
+  text: I have a history of eczema, but this feels different.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any known allergies or skin conditions?
+  observable: true
+- id: no_swelling
+  text: There's no swelling or pain, just the itching and redness.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is there any swelling or pain associated with the rash?
+  observable: true
+rationale: The patient presents with a persistent itchy rash on the forearms for two
+  weeks. There are no red flags such as fever, rapid onset, or signs of infection.
+  The rash is not associated with systemic symptoms, and the patient has a history
+  of eczema, which could be a contributing factor. The case is best managed as routine
+  with a GP referral for further evaluation.

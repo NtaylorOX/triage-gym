@@ -1,0 +1,53 @@
+id: train-suddenly-breathless-with-cal-05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 62
+  sex: female
+opening: I just can't catch my breath and my leg feels really swollen, like it's not
+  normal.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: has_breathlessness
+  text: I just can't catch my breath
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe your breathing?
+  observable: true
+- id: has_calf_swelling
+  text: my leg feels really swollen, like it's not normal
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling in your legs?
+  observable: true
+- id: recent_travel
+  text: I just got back from a long flight
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: history_of_cancer
+  text: I had breast cancer a few years ago
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have any history of medical conditions?
+  observable: true
+- id: taking_birth_control
+  text: I'm on the pill for my periods
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: family_history
+  text: My dad had blood clots before
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have a family history of any conditions?
+  observable: true
+rationale: The patient presents with sudden breathlessness and calf swelling following
+  a long flight, which are red flags for pulmonary embolism. The presence of a recent
+  flight, swelling, and a family history of blood clots increases the risk. The patient
+  requires immediate evaluation in A&E.

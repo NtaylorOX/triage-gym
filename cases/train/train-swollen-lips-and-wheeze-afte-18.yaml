@@ -1,0 +1,55 @@
+id: train-swollen-lips-and-wheeze-afte-18
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've got swelling around my mouth and I'm having trouble breathing, but I
+  don't know what's wrong.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_lips
+  text: My lips are really swollen.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: wheezing
+  text: I'm wheezing and it's hard to breathe.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What kind of breathing difficulties are you having?
+  observable: true
+- id: new_medicine
+  text: I started a new medicine yesterday.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_allergies
+  text: I don't think I'm allergic to anything.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any allergic reactions before?
+  observable: true
+- id: recent_travel
+  text: I went to the beach last week.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you been somewhere different recently?
+  observable: true
+- id: nasal_congestion
+  text: My nose is stuffy too.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are there any other symptoms?
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  which are concerning signs of anaphylaxis. These symptoms require immediate medical
+  attention. The presence of two red flags (swelling and wheezing) supports the emergency
+  disposition. The new medicine is a key factor, and the patient's lack of known allergies
+  does not exclude the possibility of anaphylaxis. The other facts are either supportive,
+  distractors, or volunteered.

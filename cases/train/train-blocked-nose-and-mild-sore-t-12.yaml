@@ -1,0 +1,58 @@
+id: train-blocked-nose-and-mild-sore-t-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a stuffy nose and a bit of a sore throat for a couple of days now,
+  but I don't think it's too bad
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: runny_nose
+  text: I also have a runny nose, but it's not too bad
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+- id: mild_sore_throat
+  text: It's just a mild sore throat, nothing too bad
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_fever
+  text: I don't have a fever, thank goodness
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+- id: no_chest_pain
+  text: I don't feel any pain in my chest
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any chest pain or difficulty breathing?
+  observable: true
+- id: no_blood_in_sputum
+  text: I haven't coughed up any blood
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any blood in your phlegm?
+  observable: true
+- id: no_weight_loss
+  text: I haven't lost any weight recently
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any weight loss?
+  observable: true
+- id: no_chronic_illness
+  text: I don't have any chronic illnesses
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any long-term health conditions?
+  observable: true
+rationale: The patient presents with a blocked nose and mild sore throat for two days,
+  with no red flags identified. Symptoms are consistent with a common cold, and the
+  patient is able to manage at home. No urgent or emergency features are present.

@@ -1,0 +1,60 @@
+id: train-fever-and-shaking-chills-aft-15
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've been feeling really cold and shaking, and my temperature is up. I had
+  a catheter put in last week.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever
+  text: I've been feeling really cold and shaking, and my temperature is up.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: I had a catheter put in last week.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: chills
+  text: I've been feeling really cold and shaking...
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What else have you been feeling?
+  observable: true
+- id: flank_pain
+  text: I also have a pain in my side, near my back.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any pain or discomfort?
+  observable: true
+- id: urinary_symptoms
+  text: I've also been having trouble urinating and it's painful.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any issues with urination?
+  observable: true
+- id: recent_surgery
+  text: I had a minor procedure last month.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent medical procedures?
+  observable: true
+- id: hypertension
+  text: I take medication for high blood pressure.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: What medications are you currently taking?
+  observable: true
+rationale: The patient presents with fever, chills, and flank pain following a urinary
+  catheter, raising concern for a urinary tract infection or pyelonephritis. The presence
+  of red flags (fever, chills, flank pain) warrants urgent evaluation in an emergency
+  department. The patient's age and recent catheter use further increase the risk
+  of complications.

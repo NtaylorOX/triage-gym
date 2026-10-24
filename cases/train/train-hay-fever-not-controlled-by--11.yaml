@@ -1,0 +1,66 @@
+id: train-hay-fever-not-controlled-by--11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been sneezing a lot lately and my nose is really stuffy, but the tablets
+  aren't helping anymore
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: has_sneezing
+  text: I've been sneezing a lot lately
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nasal_congestion
+  text: my nose is really stuffy
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: medication_non_response
+  text: the tablets aren't helping anymore
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: seasonal_pattern
+  text: it seems to get worse in the spring
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you notice any patterns in your symptoms?
+  observable: true
+- id: allergy_history
+  text: I've had allergies before, but this is the worst I've ever felt
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had similar symptoms before?
+  observable: true
+- id: sleep_disturbance
+  text: I haven't been sleeping well because of the congestion
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has this been affecting your daily life?
+  observable: true
+- id: over_the_counter_use
+  text: I've been using decongestants from the pharmacy
+  kind: medication
+  reveal: on_ask
+  unlocked_by: What have you been taking for your symptoms?
+  observable: true
+- id: exercise_limitation
+  text: I can't go for walks anymore because I feel so blocked
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you noticed any changes in your activities?
+  observable: true
+rationale: The patient presents with uncontrolled hay fever symptoms despite medication.
+  The symptoms are consistent with a worsening of seasonal allergies. There are no
+  red flags present, and the patient is not in immediate danger. The case is best
+  managed as a routine referral to a GP for further evaluation and possible alternative
+  treatments.

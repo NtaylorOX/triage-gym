@@ -1,0 +1,58 @@
+id: train-toddler-with-fever-for-three-06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 18
+  sex: female
+opening: My baby's been running a fever for a few days and isn't drinking much.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever_duration
+  text: My baby's been running a fever for a few days
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: decreased_intake
+  text: and isn't drinking much
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: age
+  text: My baby is 18 months old
+  kind: history
+  reveal: on_ask
+  unlocked_by: How old is the baby?
+  observable: true
+- id: last_urine_output
+  text: I haven't seen her pee in a while
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Has the baby had any urine output?
+  observable: true
+- id: lethargy
+  text: She's been very sleepy and hard to wake up
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Is the baby acting different?
+  observable: true
+- id: rash
+  text: She doesn't have a rash
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there a rash?
+  observable: true
+- id: recent_travel
+  text: We haven't been anywhere lately
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Has the family been traveling?
+  observable: true
+rationale: The patient is a 18-month-old female with a three-day fever and decreased
+  oral intake. The presence of lethargy and lack of urine output are red flags indicating
+  possible dehydration or sepsis. These findings necessitate urgent evaluation in
+  an emergency setting.

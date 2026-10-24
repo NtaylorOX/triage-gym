@@ -1,0 +1,52 @@
+id: train-hangover-with-headache-and-n-05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I feel really awful, like I have a bad head and I'm feeling sick, but I don't
+  know why
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: alcohol_consumption
+  text: I drank a lot last night
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How much did you drink last night?
+  observable: true
+- id: headache_duration
+  text: The headache has been going on for a few hours now
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had the headache?
+  observable: true
+- id: nausea
+  text: I feel sick to my stomach
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fatigue
+  text: I'm really tired and just want to lie down
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What else are you feeling?
+  observable: true
+- id: recent_activity
+  text: I was at a party last night with friends
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: What did you do last night?
+  observable: true
+- id: medication_use
+  text: I took some painkillers earlier
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Have you taken any medication?
+  observable: true
+rationale: The patient presents with symptoms consistent with a hangover, including
+  headache, nausea, and fatigue. There are no red flags, and the symptoms are expected
+  to resolve with rest and hydration. The patient is able to manage at home, so self-care
+  is appropriate.

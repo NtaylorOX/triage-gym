@@ -19,6 +19,11 @@ be judged against two bars: reward above 0.36 **and** a lower overtriage rate. T
 trade-off (how much is a needless emergency referral worth?), so Niall should confirm or change it.
 Any baseline numbers produced before this change used v1 and must be rerun.
 
+**Reward v3 (2026-10-24, Niall: "fix it").** v2 still paid +0.5 for one level of over-triage, and "always urgent"
+scored 0.52 on held-out, above every trained agent. v3 makes over-triage cost half the matching under-triage
+penalty: one level over -0.5, two or more -1.0 (`OVER_TRIAGE_NEAR`, `OVER_TRIAGE_FAR` in `scoring.py`). Floors under
+v3 are in `results/floor-baselines*.md`. Parameters were chosen on the train and dev gold distributions, not on held-out.
+
 ## What has not been run
 Prompted LLM baselines. No model access in the session that wrote the harness, so none of the numbers
 below exist yet. Plan, one cell per row, on `cases/dev` first and never tuning on `cases/heldout`:

@@ -1,0 +1,54 @@
+id: train-deep-cut-that-may-need-stitc-23
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I had a bad fall and I think I might need stitches for the cut on my arm.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: cut_location
+  text: It's on my forearm, near the elbow.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where is the cut located?
+  observable: true
+- id: cut_depth
+  text: It's pretty deep, and I can see the tissue underneath.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How deep is the cut?
+  observable: true
+- id: bleeding
+  text: It's still bleeding a bit, but not a lot.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Is the wound still bleeding?
+  observable: true
+- id: pain_level
+  text: It hurts a lot, especially when I move my arm.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How much does it hurt?
+  observable: true
+- id: tetanus_status
+  text: I had a tetanus shot a few years ago.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: When was your last tetanus shot?
+  observable: true
+- id: distraction
+  text: I also have a bruise on my knee from the fall.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with a deep cut on the forearm that is still bleeding
+  and causing significant pain. The wound shows signs of being deep and may require
+  stitches. The presence of active bleeding and the depth of the cut are red flags
+  indicating the need for urgent medical attention. The patient's age and sex are
+  within a range that is commonly seen in such injuries. The bruise on the knee is
+  a distractor and does not impact the triage decision.

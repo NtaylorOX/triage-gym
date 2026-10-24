@@ -1,0 +1,64 @@
+id: train-sudden-hearing-loss-in-one-e-19
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I woke up this morning and I can't hear out of my left ear at all.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: hearing_loss_sudden
+  text: I woke up this morning and I can't hear out of my left ear at all.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration
+  text: It's been about 12 hours since it started.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the hearing loss been going on?
+  observable: true
+- id: dizziness
+  text: I feel a bit lightheaded, like I might fall over.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: tinnitus
+  text: There's a loud ringing in my ear that won't go away.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any other sensations in your ear?
+  observable: true
+- id: ear_pain
+  text: It doesn't really hurt, but it feels full.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any pain or pressure in the ear?
+  observable: true
+- id: history_of_tinnitus
+  text: I've had some ringing in my ears before, but not like this.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any issues with your ears before?
+  observable: true
+- id: medication_use
+  text: I take a blood pressure pill every day.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: coffee_consumption
+  text: I drink a lot of coffee, maybe four or five cups a day.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What's your usual daily routine?
+  observable: true
+rationale: The patient presents with sudden unilateral hearing loss, which is a red
+  flag. The presence of dizziness and tinnitus further supports the need for urgent
+  evaluation. The case meets the criteria for an urgent disposition due to the potential
+  for sensorineural hearing loss, which may require immediate intervention.

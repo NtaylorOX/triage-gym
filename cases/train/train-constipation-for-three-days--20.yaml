@@ -1,0 +1,61 @@
+id: train-constipation-for-three-days--20
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: female
+opening: I haven't had a bowel movement in three days, and I'm feeling pretty uncomfortable.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: constipation_duration
+  text: I haven't had a bowel movement in three days
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_holiday
+  text: I was on a holiday and didn't eat much
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What have you been doing differently lately?
+  observable: true
+- id: pain_or_bloating
+  text: I do feel a bit bloated and have some cramps
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any other symptoms you're experiencing?
+  observable: true
+- id: recent_medication
+  text: I started taking a new painkiller last week
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you taken any new medications recently?
+  observable: true
+- id: family_history
+  text: My sister had similar issues, but she had surgery
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a family history of bowel problems?
+  observable: true
+- id: previous_episodes
+  text: I've had constipation before, but not this bad
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had this problem before?
+  observable: true
+- id: dietary_changes
+  text: I didn't eat much while I was away
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What about your diet during the holiday?
+  observable: true
+rationale: The patient has had constipation for three days, which is not severe enough
+  to require immediate medical attention. She is experiencing mild bloating and cramps,
+  but no red flags such as severe pain, bleeding, or inability to pass gas. Her symptoms
+  are consistent with self-care, and she has a history of occasional constipation.
+  The family history of surgery is a distractor and not directly relevant. The patient
+  is advised to increase fluid intake, consider over-the-counter remedies, and consult
+  a GP if symptoms persist.

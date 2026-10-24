@@ -1,0 +1,66 @@
+id: train-hay-fever-not-controlled-by--14
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've been really sneezing a lot and my eyes are all itchy, but the tablets
+  aren't helping anymore.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: has_hay_fever
+  text: I've had hay fever for years, but this is the worst it's ever been.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+- id: symptoms_not_responding
+  text: The antihistamines I take every day aren't working anymore.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_weather
+  text: It's been really windy and there's a lot of pollen in the air lately.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any changes in your environment?
+  observable: true
+- id: nasal_congestion
+  text: I also have a blocked nose that won't go away.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are you experiencing any other symptoms?
+  observable: true
+- id: over_the_counter_use
+  text: I've been using the same tablets I always do, but they don't help anymore.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What treatments have you tried?
+  observable: true
+- id: sleep_disruption
+  text: I've been so itchy and sneezing that I can't sleep at night.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is your condition affecting your daily life?
+  observable: true
+- id: seasonal_pattern
+  text: This happens every spring, but it's never been this bad before.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Does this happen at a particular time of year?
+  observable: true
+- id: pet_allergies
+  text: I don't have any pets, so I don't think that's the issue.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any pets that might be contributing?
+  observable: true
+rationale: The patient is experiencing uncontrolled hay fever symptoms despite using
+  antihistamines. There are no red flags present, and the symptoms are consistent
+  with a routine case that can be managed by a GP. The patient is not experiencing
+  severe symptoms that require immediate attention, and the case does not meet the
+  criteria for urgent or emergency care.

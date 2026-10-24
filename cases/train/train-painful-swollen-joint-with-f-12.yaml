@@ -1,0 +1,62 @@
+id: train-painful-swollen-joint-with-f-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've got this really sore knee and I feel a bit feverish, not sure what's
+  going on
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: joint_pain
+  text: I've got this really sore knee and I feel a bit feverish, not sure what's
+    going on
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: I've had a temperature of 38.5°C for the last two days
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How long have you had a fever?
+  observable: true
+- id: swelling
+  text: The knee is really swollen and it's hard to walk on
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: recent_injury
+  text: I fell on my knee a couple of weeks ago
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent injuries?
+  observable: true
+- id: history_of_arthritis
+  text: I have a family history of rheumatoid arthritis
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have any history of joint problems?
+  observable: true
+- id: over_the_counter_medication
+  text: I've been taking ibuprofen for the pain
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Have you been taking any medication?
+  observable: true
+- id: recent_travel
+  text: I went on a trip to the tropics last month
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you traveled recently?
+  observable: true
+rationale: The patient presents with a painful, swollen joint and fever. The presence
+  of fever and swelling, along with the inability to walk, indicates a possible septic
+  arthritis or acute inflammatory condition. These findings meet the criteria for
+  an urgent case requiring prompt evaluation in A&E. The history of a recent fall
+  and family history of arthritis provide supportive context, while the recent travel
+  is a distractor.

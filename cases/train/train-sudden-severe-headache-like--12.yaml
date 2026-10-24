@@ -1,0 +1,53 @@
+id: train-sudden-severe-headache-like--12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just got this really bad headache, like something hit me from the inside,
+  and it's not going away.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: headache_onset
+  text: It came on so suddenly, like a thunderclap.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: When did the headache start?
+  observable: true
+- id: blurred_vision
+  text: My vision has been blurry since it started.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any changes in your vision?
+  observable: true
+- id: nausea
+  text: I feel sick to my stomach.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: history_of_hypertension
+  text: I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any chronic medical conditions?
+  observable: true
+- id: migraines
+  text: I used to get migraines, but this is different.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_travel
+  text: I went on a trip last week.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled recently?
+  observable: true
+rationale: The patient presents with a sudden, severe headache described as a "thunderclap,"
+  which is a classic red flag for subarachnoid hemorrhage. The addition of blurred
+  vision further raises concern for a neurological emergency. The case requires immediate
+  evaluation in an emergency setting.

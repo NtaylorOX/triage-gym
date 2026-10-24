@@ -1,0 +1,52 @@
+id: train-child-with-stiff-neck-fever--02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 8
+  sex: male
+opening: My son has a really bad headache and his neck feels stiff. He also has a
+  rash that won't go away.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: fever
+  text: He has a high temperature.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Does the child have a fever?
+  observable: true
+- id: rash
+  text: There's a red rash on his skin that doesn't fade when I press on it.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What does the rash look like?
+  observable: true
+- id: stiff_neck
+  text: His neck is really stiff, and he can't move it much.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Has the child had any neck pain or stiffness?
+  observable: true
+- id: headache
+  text: He says his head hurts a lot.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What symptoms is the child experiencing?
+  observable: true
+- id: vomiting
+  text: He threw up once this morning.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Has the child had any vomiting or diarrhea?
+  observable: true
+- id: distractor
+  text: He was playing outside all day and got a bit sunburned.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The child presents with fever, stiff neck, and a non-blanching rash, which
+  are classic red flags for meningitis. These findings necessitate immediate medical
+  attention. The presence of multiple red flags supports an emergency disposition.

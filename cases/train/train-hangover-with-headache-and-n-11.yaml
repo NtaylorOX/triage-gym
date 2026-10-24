@@ -1,0 +1,58 @@
+id: train-hangover-with-headache-and-n-11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I feel really awful, like I have a terrible headache and I'm nauseous, but
+  I don't know what's wrong.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: headache
+  text: I have a really bad headache.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nausea
+  text: I'm feeling sick to my stomach.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: alcohol_consumption
+  text: I had a lot to drink last night.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Did you drink alcohol recently?
+  observable: true
+- id: last_meal
+  text: I didn't eat much before going to bed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did you eat before going to bed?
+  observable: true
+- id: medication_use
+  text: I took some ibuprofen earlier.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Have you taken any medication for the headache?
+  observable: true
+- id: dizzy
+  text: I feel a bit lightheaded too.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you feeling dizzy or weak?
+  observable: true
+- id: alcohol_abstinence
+  text: I haven't had any alcohol in weeks.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been drinking recently?
+  observable: true
+rationale: The patient presents with symptoms consistent with a hangover, including
+  headache and nausea. There are no red flags present, and the symptoms are likely
+  attributable to recent alcohol consumption. The patient is advised to rest, stay
+  hydrated, and monitor symptoms. No immediate medical intervention is required.

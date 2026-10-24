@@ -1,0 +1,59 @@
+id: train-severe-testicular-pain-of-su-05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: I've got this really bad pain in my testicle, it came on all of a sudden
+  and it's getting worse
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: sudden_onset_pain
+  text: It came on all of a sudden and it's getting worse
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: testicular_pain_location
+  text: It's in my testicle, on the left side
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me more about where the pain is?
+  observable: true
+- id: history_of_testicular_pain
+  text: I've had some pain before, but not like this
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any pain in this area before?
+  observable: true
+- id: recent_injury
+  text: I fell off my bike a couple of days ago
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent injuries?
+  observable: true
+- id: nausea
+  text: I feel sick, like I might throw up
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: swelling
+  text: It feels swollen and tender
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling or changes in the area?
+  observable: true
+- id: fever
+  text: I think I might have a fever
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+rationale: The patient presents with sudden, severe testicular pain, which is a classic
+  red flag for testicular torsion. Additional red flags include swelling, tenderness,
+  nausea, and possible fever. These findings strongly suggest an urgent surgical condition
+  requiring immediate evaluation in A&E.

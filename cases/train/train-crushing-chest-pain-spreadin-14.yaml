@@ -1,0 +1,63 @@
+id: train-crushing-chest-pain-spreadin-14
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I've had this really bad pressure in my chest that's going down my neck and
+  into my jaw, and it doesn't feel right.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: chest_pain
+  text: I've had this really bad pressure in my chest that's going down my neck and
+    into my jaw, and it doesn't feel right.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: jaw_pain
+  text: It's also hurting in my jaw, like a tightness there.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any pain in your jaw or neck?
+  observable: true
+- id: chest_pressure
+  text: It feels like a heavy weight on my chest, like something's pressing down.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you describe the pain in your chest?
+  observable: true
+- id: duration
+  text: It's been going on for about 30 minutes now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the pain been going on?
+  observable: true
+- id: radiation
+  text: It started in my chest and then spread to my jaw and neck.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Where else does the pain go?
+  observable: true
+- id: risk_factors
+  text: I smoke a pack a day and I've had high cholesterol for years.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any risk factors for heart disease?
+  observable: true
+- id: medications
+  text: I take a blood pressure pill every morning.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: family_history
+  text: My father had a heart attack when he was 60.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a family history of heart disease?
+  observable: true
+rationale: ''

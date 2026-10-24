@@ -1,0 +1,53 @@
+id: train-itchy-rash-on-the-forearms-f-16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a rash on my arms that won't go away, and it itches a lot.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had a rash on my arms that won't go away, and it itches a lot.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration_two_weeks
+  text: It's been going on for about two weeks now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the rash been there?
+  observable: true
+- id: no_fever
+  text: I haven't had a fever or any other symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: uses_skincare_products
+  text: I've been using a new moisturizer lately.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you used any new products or changed your routine?
+  observable: true
+- id: no_swelling
+  text: My arms don't feel swollen or painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do your arms feel swollen or painful?
+  observable: true
+- id: no_history_allergies
+  text: I don't think I've had any allergies like this before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any similar issues before?
+  observable: true
+rationale: The patient presents with a persistent itchy rash on the forearms lasting
+  two weeks. There are no red flags such as fever, swelling, or systemic symptoms.
+  The rash is not described as painful or rapidly worsening. The patient is not in
+  distress and has no history of severe allergies. A self-care approach or a GP appointment
+  within days is appropriate.

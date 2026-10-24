@@ -1,0 +1,66 @@
+id: train-hay-fever-not-controlled-by--13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a really bad runny nose and itchy eyes for weeks, and the tablets
+  aren't helping anymore
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: runny_nose
+  text: I've had a really bad runny nose and itchy eyes for weeks
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nasal_congestion
+  text: My nose is always blocked, even when I'm lying down
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any nasal symptoms besides the runny nose?
+  observable: true
+- id: eye_symptoms
+  text: My eyes are really itchy and they water a lot
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are your eyes affected?
+  observable: true
+- id: tablet_use
+  text: I've been taking antihistamines every day for the past month
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: What have you been taking for this?
+  observable: true
+- id: previous_treatment
+  text: I saw my GP a couple of weeks ago and they gave me some tablets
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had this before?
+  observable: true
+- id: work_impact
+  text: It's making it hard to concentrate at work
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is this affecting your daily life?
+  observable: true
+- id: pollen_allergy
+  text: I think it's pollen, but I'm not sure
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: What do you think is causing it?
+  observable: true
+- id: asthma_history
+  text: I've had asthma since I was a kid
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have any other medical conditions?
+  observable: true
+rationale: The patient presents with persistent hay fever symptoms not controlled
+  by antihistamines. There are no red flags such as difficulty breathing, severe swelling,
+  or systemic symptoms. The symptoms are consistent with allergic rhinitis, and the
+  patient is able to manage at home with follow-up care. The case is appropriate for
+  routine triage.

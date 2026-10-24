@@ -1,0 +1,60 @@
+id: train-hay-fever-not-controlled-by--21
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a runny nose and itchy eyes for weeks, but the tablets aren't helping
+  anymore
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: nasal_congestion
+  text: I have a runny nose and it's been really bad for weeks
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: itchy_eyes
+  text: My eyes are really itchy and they keep watering
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: medication_use
+  text: I've been taking antihistamines every day, but they don't work as well anymore
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medication for your symptoms?
+  observable: true
+- id: sleep_disturbance
+  text: I've been waking up a lot at night because of my nose
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do your symptoms affect your sleep?
+  observable: true
+- id: seasonal_variability
+  text: It gets worse when the pollen count is high
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do your symptoms change with the seasons?
+  observable: true
+- id: recent_travel
+  text: I've been on a trip to the countryside last month
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled recently?
+  observable: true
+- id: family_history
+  text: My sister also has allergies, but she's never had this bad
+  kind: history
+  reveal: on_ask
+  unlocked_by: Is there a family history of allergies?
+  observable: true
+rationale: The patient has been experiencing persistent hay fever symptoms for weeks,
+  with current medication providing inadequate relief. There are no red flags indicating
+  an emergency or urgent condition. The symptoms are consistent with chronic allergic
+  rhinitis, which is best managed with a routine GP review for possible adjustment
+  of treatment or referral to a specialist.

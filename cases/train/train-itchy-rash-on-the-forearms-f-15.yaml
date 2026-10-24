@@ -1,0 +1,61 @@
+id: train-itchy-rash-on-the-forearms-f-15
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've had this annoying rash on my arms for a while now, and it's not getting
+  better.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had this annoying rash on my arms for a while now, and it's not getting
+    better.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration_two_weeks
+  text: It's been about two weeks now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the rash been there?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or anything like that.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any fever or chills?
+  observable: true
+- id: no_swelling
+  text: My arms don't feel swollen or anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any swelling or redness around the rash?
+  observable: true
+- id: uses_soap
+  text: I've been using a new soap lately.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you used any new products or soaps?
+  observable: true
+- id: no_allergies
+  text: I don't think I'm allergic to anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any known allergies?
+  observable: true
+- id: applies_cream
+  text: I've been putting some cream on it, but it doesn't help much.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you tried any treatments for the rash?
+  observable: true
+rationale: The patient presents with a persistent rash on the forearms without any
+  red flags such as fever, swelling, or systemic symptoms. The rash has been present
+  for two weeks, and the patient has attempted home treatment without relief. The
+  absence of concerning signs and the availability of self-care options support a
+  routine disposition.

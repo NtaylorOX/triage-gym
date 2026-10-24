@@ -109,3 +109,9 @@ def test_per_turn_examples_split_on_assistant_turns() -> None:
     ex = per_turn_examples(rows, FakeTok())
     assert len(ex) == 2
     assert ex[0]["prompt"].endswith("<assistant>") and ex[0]["completion"].startswith("ASK")
+
+
+def test_max_per_case_keeps_best() -> None:
+    eps = [_ep("a", reward=0.9), _ep("a", reward=1.3), _ep("a", reward=1.1), _ep("b", reward=0.85)]
+    rows = build_rows(eps, max_per_case=2)
+    assert sorted((r["case_id"], r["reward"]) for r in rows) == [("a", 1.1), ("a", 1.3), ("b", 0.85)]

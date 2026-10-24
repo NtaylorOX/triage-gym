@@ -1,0 +1,65 @@
+id: train-confusion-and-fever-in-an-el-02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 78
+  sex: female
+opening: I just feel really confused and my head is hot, but I don't know what's wrong.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: confusion
+  text: I just feel really confused
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe how you're feeling?
+  observable: true
+- id: fever
+  text: my head is hot
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: recent_infection
+  text: I had a cold last week
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses?
+  observable: true
+- id: medications
+  text: I take blood pressure pills and a little pill for my heart
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: fall_history
+  text: I fell down the stairs last month
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any falls or injuries recently?
+  observable: true
+- id: dizziness
+  text: I also feel a bit dizzy
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you feeling dizzy or unsteady?
+  observable: true
+- id: headache
+  text: I have a really bad headache
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you have a headache?
+  observable: true
+- id: coffee_consumption
+  text: I drink a lot of coffee
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with confusion and fever, which are red flags for
+  possible sepsis, stroke, or other urgent conditions. The additional symptoms of
+  dizziness, headache, and a recent fall further support the need for immediate medical
+  evaluation. The presence of two red flags (confusion, fever) and others (dizziness,
+  headache) makes emergency disposition appropriate.

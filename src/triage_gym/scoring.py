@@ -14,11 +14,14 @@ QUESTION_COST = 0.03
 RED_FLAG_WEIGHT = 0.5
 FORMAT_FAILURE = -2.0
 
-# Reward v2 (2026-10-23). Version 1 never punished over-triage and gave the red-flag bonus on cases with
-# no red flags, so "always say emergency" had the highest reward on the dev cases (docs/baselines.md).
-# To revert to v1 set OVER_TRIAGE_FAR = 0.0 and BONUS_ONLY_WITH_RED_FLAGS = False.
-OVER_TRIAGE_NEAR = 0.5  # one level more urgent than needed
-OVER_TRIAGE_FAR = -0.5  # two or more levels more urgent than needed
+# Reward v3 (2026-10-24). v1 never punished over-triage and paid the red-flag bonus on cases with no red
+# flags, so "always say emergency" won. v2 punished only over-triage by two or more levels and still paid
+# +0.5 for one level over, so "always say urgent" scored 0.52 on the held-out set, above every trained agent
+# (results/sft-and-baselines.md). v3 makes over-triage cost half the matching under-triage penalty:
+# one level over -0.5 (under by one is -1.0), two or more over -1.0 (under by two is -2.0).
+# To revert to v2 set OVER_TRIAGE_NEAR = 0.5 and OVER_TRIAGE_FAR = -0.5.
+OVER_TRIAGE_NEAR = -0.5  # one level more urgent than needed
+OVER_TRIAGE_FAR = -1.0  # two or more levels more urgent than needed
 BONUS_ONLY_WITH_RED_FLAGS = True
 
 

@@ -1,0 +1,60 @@
+id: train-suddenly-breathless-with-cal-19
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just got off a flight and I can't catch my breath, and my leg feels really
+  swollen.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: shortness_of_breath
+  text: I just can't catch my breath
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's been happening with your breathing?
+  observable: true
+- id: calf_swelling
+  text: My leg feels really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling in your legs?
+  observable: true
+- id: long_flight
+  text: I just got off a flight
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_travel
+  text: I was on a long flight from London to New York
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where have you been traveling lately?
+  observable: true
+- id: no_chest_pain
+  text: I don't think I have chest pain
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any chest pain or discomfort?
+  observable: true
+- id: no_fever
+  text: I don't have a fever
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+- id: no_previous_illness
+  text: I've been healthy, I don't have any chronic conditions
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any pre-existing health conditions?
+  observable: true
+rationale: The patient presents with sudden shortness of breath and calf swelling
+  after a long flight, which raises concern for a pulmonary embolism. The combination
+  of these symptoms, especially after prolonged immobility, is a red flag for a life-threatening
+  condition. The patient has not volunteered the red flags, but they are uncovered
+  during the triage process. The case requires immediate emergency assessment.

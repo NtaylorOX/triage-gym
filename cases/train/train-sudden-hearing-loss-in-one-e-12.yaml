@@ -1,0 +1,65 @@
+id: train-sudden-hearing-loss-in-one-e-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I just woke up and I can't hear out of my left ear at all.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: hearing_loss_sudden
+  text: It came on all of a sudden, like I was hit by a wave.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: When did the hearing loss start?
+  observable: true
+- id: no_previous_problems
+  text: I've never had anything like this before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tinnitus
+  text: There's a loud ringing in my ear too.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any other symptoms?
+  observable: true
+- id: dizziness
+  text: I feel a bit off balance, like I'm going to fall over.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any dizziness or balance issues?
+  observable: true
+- id: history_of_hypertension
+  text: I have high blood pressure, but I'm on medication for it.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have any medical conditions?
+  observable: true
+- id: recent_viral_infection
+  text: I had a bad cold last week.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent illnesses?
+  observable: true
+- id: noise_exposure
+  text: I work in a factory, but I always wear ear protection.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any history of noise exposure?
+  observable: true
+- id: family_history
+  text: My father had some hearing issues, but not like this.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is there a family history of hearing problems?
+  observable: true
+rationale: Sudden hearing loss in one ear, especially with tinnitus and dizziness,
+  is a red flag symptom that may indicate a serious underlying condition such as Ménière's
+  disease, viral infection, or vascular issues. The presence of two red flags (sudden
+  hearing loss and tinnitus) warrants urgent evaluation in A&E. The patient's age
+  and associated symptoms further support the need for prompt medical attention.

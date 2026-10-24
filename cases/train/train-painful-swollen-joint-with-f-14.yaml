@@ -1,0 +1,59 @@
+id: train-painful-swollen-joint-with-f-14
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've got a really sore and swollen knee, and I feel a bit feverish.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: joint_pain
+  text: I've got a really sore and swollen knee
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: and I feel a bit feverish
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_injury
+  text: I tripped on the stairs last week
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any recent injuries?
+  observable: true
+- id: red_flag_joint_infection
+  text: the joint is really hot and red
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Is the joint red or warm to the touch?
+  observable: true
+- id: red_flag_systemic_symptoms
+  text: I've been feeling really unwell and achy all over
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you experiencing any other symptoms besides the joint pain?
+  observable: true
+- id: medication_usage
+  text: I've been taking ibuprofen for the pain
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medication for this?
+  observable: true
+- id: distractor_chronic_condition
+  text: I've had some back pain for a while
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any other ongoing health issues?
+  observable: true
+rationale: The patient presents with a painful, swollen knee and fever, which are
+  concerning for a septic joint. The presence of redness, warmth, and systemic symptoms
+  like malaise further supports the need for urgent evaluation. The patient's age
+  and sex are within a range that can be affected by joint infections, and the lack
+  of a clear alternative diagnosis necessitates prompt medical attention.

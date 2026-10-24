@@ -1,0 +1,61 @@
+id: train-fever-and-shaking-chills-aft-19
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've been feeling really shaky and my head is pounding, and I'm running a
+  high temperature.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: fever
+  text: I've been running a high temperature.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's your temperature like?
+  observable: true
+- id: shaking_chills
+  text: I've been shaking and feeling really cold.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any chills or shivering?
+  observable: true
+- id: urinary_catheter_history
+  text: I had a urinary catheter put in last week.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any recent medical procedures?
+  observable: true
+- id: flank_pain
+  text: I've also been feeling pain in my side, near my kidney.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you have any pain or discomfort in your back or side?
+  observable: true
+- id: recent_illness
+  text: I've had a cold for the past few days.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: medication_use
+  text: I'm taking some painkillers for my back pain.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: urinary_symptoms
+  text: I've also been urinating more than usual and it's painful.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any changes in your urinary habits?
+  observable: true
+rationale: The patient presents with fever, shaking chills, and flank pain following
+  a urinary catheter, which are red flags for possible urosepsis or pyelonephritis.
+  The presence of two red flag symptoms (fever and chills) along with flank pain and
+  urinary symptoms necessitates urgent evaluation. The patient's age (68) and recent
+  catheter placement increase the risk of complications. The case is not suitable
+  for self-care or routine management.

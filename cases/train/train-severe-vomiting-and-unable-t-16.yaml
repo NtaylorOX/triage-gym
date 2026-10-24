@@ -1,0 +1,54 @@
+id: train-severe-vomiting-and-unable-t-16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been throwing up all day and can't keep anything down, not even water.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: has_vomiting
+  text: I've been throwing up all day and can't keep anything down, not even water.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_appetite
+  text: I haven't eaten anything since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you eaten anything recently?
+  observable: true
+- id: abdominal_pain
+  text: My stomach hurts a lot, especially after I vomit.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any pain or discomfort?
+  observable: true
+- id: dehydration
+  text: I feel really weak and my mouth is really dry.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you feel dehydrated or lightheaded?
+  observable: true
+- id: recent_travel
+  text: I went to the beach last week with my family.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled anywhere recently?
+  observable: true
+- id: no_fever
+  text: I don't think I have a fever, but I'm not sure.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a fever or chills?
+  observable: true
+rationale: The patient is experiencing severe vomiting for 24 hours, unable to retain
+  fluids, and shows signs of dehydration and abdominal pain. These symptoms, especially
+  when combined, indicate a need for urgent medical evaluation to rule out serious
+  conditions such as gastrointestinal obstruction, severe gastroenteritis, or other
+  complications. The presence of two red flags (abdominal pain and dehydration) supports
+  the urgent disposition.

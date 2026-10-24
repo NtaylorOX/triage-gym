@@ -1,0 +1,61 @@
+id: train-fever-and-shaking-chills-aft-22
+source: synthetic
+reviewed_by: null
+patient:
+  age: 72
+  sex: male
+opening: I've had a high temperature and I feel really cold, like I'm shaking. It
+  started after I had a urinary catheter put in.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: fever
+  text: I've had a high temperature and I feel really cold, like I'm shaking.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: It started after I had a urinary catheter put in.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: flank_pain
+  text: I also have a sharp pain in my side, near my back.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did you have any pain in your back or side?
+  observable: true
+- id: dysuria
+  text: I've been having trouble urinating, it's painful.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any issues with urination?
+  observable: true
+- id: recent_surgery
+  text: I had a minor surgery last week for my prostate.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent surgeries or medical procedures?
+  observable: true
+- id: antibiotics
+  text: I was given some antibiotics after the catheter was inserted.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Were you given any medications after the procedure?
+  observable: true
+- id: smoking
+  text: I used to smoke, but I quit a few years ago.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any history of smoking or other habits?
+  observable: true
+rationale: The patient presents with fever and chills following a urinary catheter,
+  which are concerning for a possible urinary tract infection or sepsis. The presence
+  of flank pain and dysuria raises the possibility of a complicated infection, such
+  as pyelonephritis, which requires urgent evaluation. The recent prostate surgery
+  and antibiotic use provide context but do not explain the current symptoms. The
+  red flags of fever, flank pain, and dysuria necessitate urgent care.

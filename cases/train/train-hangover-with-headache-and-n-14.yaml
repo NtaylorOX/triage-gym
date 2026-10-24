@@ -1,0 +1,60 @@
+id: train-hangover-with-headache-and-n-14
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: male
+opening: I've got a really bad headache and feel sick, but I think it's just from
+  last night.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: headache
+  text: I've got a really bad headache
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nausea
+  text: and feel sick
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: alcohol_use
+  text: I had a few drinks last night
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you drink anything recently?
+  observable: true
+- id: sleep
+  text: I didn't sleep much
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How have you been feeling lately?
+  observable: true
+- id: migraine_history
+  text: I used to get migraines before
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had headaches like this before?
+  observable: true
+- id: medication_use
+  text: I took some ibuprofen already
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken anything for the headache?
+  observable: true
+- id: fever
+  text: I don't have a fever
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have a fever or chills?
+  observable: true
+rationale: The patient presents with a headache and nausea, which are common symptoms
+  of a hangover. There are no red flags present, and the symptoms are consistent with
+  self-care. The patient has a history of migraines, but this is not currently active.
+  The patient has taken over-the-counter medication and reports no fever, which supports
+  the self-care disposition.

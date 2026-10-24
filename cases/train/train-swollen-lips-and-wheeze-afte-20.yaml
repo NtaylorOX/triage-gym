@@ -1,0 +1,61 @@
+id: train-swollen-lips-and-wheeze-afte-20
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've got a really swollen mouth and I can't breathe right, it's like my throat
+  is closing up.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_of_lips
+  text: My lips are really swollen and puffy.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: difficulty_breathing
+  text: I'm wheezing and it's hard to breathe, like I'm choking.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any trouble breathing?
+  observable: true
+- id: new_medication
+  text: I started a new medicine this morning, I think it's the antibiotic they gave
+    me.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: previous_allergies
+  text: I've never had an allergic reaction before, but I'm really scared.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any allergies or reactions before?
+  observable: true
+- id: duration
+  text: It started about 30 minutes ago, right after I took the pill.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How long has this been going on?
+  observable: true
+- id: other_symptoms
+  text: I also feel dizzy and my hands are tingling.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are there any other symptoms you're experiencing?
+  observable: true
+- id: distractor
+  text: I had a headache earlier, but that's gone now.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+rationale: The patient presents with acute swelling of the lips and wheeze following
+  a new medication, which are concerning signs of anaphylaxis. The presence of airway
+  compromise (wheezing, difficulty breathing) and systemic symptoms (dizziness, tingling)
+  necessitates immediate emergency care. The red flags are not volunteered but are
+  revealed upon specific questioning, indicating the need for a thorough assessment.

@@ -1,0 +1,53 @@
+id: train-severe-testicular-pain-of-su-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 24
+  sex: male
+opening: I've been having really bad pain in my testicle, and it started all of a
+  sudden.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: pain_onset
+  text: It started all of a sudden, like a few minutes ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_location
+  text: It's on the right side, and it's really throbbing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Where exactly is the pain?
+  observable: true
+- id: red_flag_testicular_torsion
+  text: I've had some swelling and nausea too.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling or other symptoms?
+  observable: true
+- id: red_flag_infection
+  text: I think I had a UTI a week ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent infections?
+  observable: true
+- id: distractor_medication
+  text: I take a daily vitamin for energy.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: history_sexual_activity
+  text: I had unprotected sex last night.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sexually active recently?
+  observable: true
+rationale: The patient presents with sudden severe testicular pain, which is a red
+  flag for testicular torsion. The presence of swelling, nausea, and a recent UTI
+  further raise concern for serious underlying conditions. The patient requires immediate
+  assessment in A&E.

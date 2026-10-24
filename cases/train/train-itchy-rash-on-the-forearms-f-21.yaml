@@ -1,0 +1,61 @@
+id: train-itchy-rash-on-the-forearms-f-21
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had this rash on my arms that's been itchy for a couple of weeks now,
+  and it doesn't seem to be getting any better.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had this rash on my arms that's been itchy for a couple of weeks now,
+    and it doesn't seem to be getting any better.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_fever
+  text: I don't have a fever or anything like that.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a fever or chills?
+  observable: true
+- id: no_swelling
+  text: The rash doesn't seem to be swelling or blistering.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the rash swollen or blistering?
+  observable: true
+- id: no_recent_travel
+  text: I haven't traveled anywhere recently.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you recently traveled or been exposed to anything new?
+  observable: true
+- id: no_allergies
+  text: I don't think I've had any allergic reactions recently.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent allergic reactions or new medications?
+  observable: true
+- id: works_outside
+  text: I work outside and have been gardening a lot lately.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What have you been doing lately that might be relevant?
+  observable: true
+- id: uses_soap
+  text: I've been using a new soap lately.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you tried any new products or soaps?
+  observable: true
+rationale: The patient presents with an itchy rash on the forearms lasting two weeks.
+  There are no red flags such as fever, swelling, or systemic symptoms. The rash is
+  non-blistering, and the patient has no recent travel or known allergens. The rash
+  may be related to environmental exposure or a new product, making it a routine case
+  suitable for GP review.

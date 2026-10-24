@@ -1,0 +1,61 @@
+id: train-sudden-severe-headache-like--05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I woke up with the worst headache I've ever had, it felt like a lightning
+  bolt in my head.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: headache_onset
+  text: It came on suddenly, like a thunderclap.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: When did the headache start?
+  observable: true
+- id: neck_stiffness
+  text: My neck feels really stiff, like it's hard to move.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any neck pain or stiffness?
+  observable: true
+- id: visual_changes
+  text: I saw some spots in front of my eyes just before the headache.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you experience any changes in your vision?
+  observable: true
+- id: hypertension
+  text: I have high blood pressure, but I'm on medication for it.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any chronic medical conditions?
+  observable: true
+- id: coffee_consumption
+  text: I had two cups of coffee this morning.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: family_history
+  text: My mother had a brain aneurysm, but I don't think I have one.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Is there a family history of neurological conditions?
+  observable: true
+- id: nausea
+  text: I feel a bit sick to my stomach.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any nausea or vomiting?
+  observable: true
+rationale: The patient presents with a sudden, severe headache described as a "thunderclap,"
+  which is a classic red flag for subarachnoid hemorrhage. The additional symptoms
+  of neck stiffness and visual changes further support the need for immediate emergency
+  evaluation. The presence of a family history of brain aneurysm and the patient's
+  hypertension add to the clinical concern. The coffee consumption is a distractor
+  and not relevant to the acute presentation.

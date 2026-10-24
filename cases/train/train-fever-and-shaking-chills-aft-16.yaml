@@ -1,0 +1,60 @@
+id: train-fever-and-shaking-chills-aft-16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've had a high temperature and I'm feeling really cold, like I'm shaking.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: fever
+  text: I've had a high temperature and I'm feeling really cold, like I'm shaking.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: I had a urinary catheter put in last week.
+  kind: history
+  reveal: on_ask
+  unlocked_by: When was the last time you had a urinary catheter?
+  observable: true
+- id: pain
+  text: I also have some pain in my lower abdomen.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having any pain or discomfort in your lower body?
+  observable: true
+- id: chills
+  text: I've been shivering and feeling very cold.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any chills or shivering?
+  observable: true
+- id: recent_surgery
+  text: I had a minor surgery last month.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent surgeries or procedures?
+  observable: true
+- id: medication
+  text: I'm on some antibiotics for a UTI.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: urine_output
+  text: I haven't passed much urine lately.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any changes in your urine output?
+  observable: true
+rationale: The patient presents with fever and chills following a urinary catheter,
+  which are concerning for a possible urinary tract infection or sepsis. The presence
+  of lower abdominal pain and decreased urine output are red flags that necessitate
+  urgent evaluation. The patient's age and recent catheter use further increase the
+  risk of complications. The case meets the criteria for an urgent disposition, requiring
+  same-day medical attention.

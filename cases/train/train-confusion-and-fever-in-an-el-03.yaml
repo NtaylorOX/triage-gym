@@ -1,0 +1,61 @@
+id: train-confusion-and-fever-in-an-el-03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 78
+  sex: female
+opening: I'm feeling really confused and have a high temperature, I don't know what's
+  wrong with me
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: confusion
+  text: I'm feeling really confused and can't think straight
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What has been the main issue you're experiencing?
+  observable: true
+- id: fever
+  text: I have a high temperature, I checked it and it's 39 degrees
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+- id: recent_infection
+  text: I had a cold last week, but I thought I was better
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses or infections?
+  observable: true
+- id: medication
+  text: I take a blood pressure pill every day, but I haven't been able to get it
+    lately
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you currently taking any medications?
+  observable: true
+- id: dizziness
+  text: I also feel dizzy and almost fell today
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any dizziness or balance issues?
+  observable: true
+- id: recent_travel
+  text: I went to visit my granddaughter last weekend
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: dehydration
+  text: I haven't been drinking much because I've been feeling so sick
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been drinking enough fluids?
+  observable: true
+rationale: The patient presents with confusion and fever, both of which are red flags
+  in an elderly individual. Confusion in the elderly can indicate a serious underlying
+  condition such as infection, stroke, or metabolic disturbance. The presence of fever
+  and dizziness further supports the need for immediate medical attention. The patient's
+  age and the combination of symptoms justify an emergency disposition.

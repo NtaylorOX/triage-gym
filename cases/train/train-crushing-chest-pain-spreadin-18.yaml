@@ -1,0 +1,65 @@
+id: train-crushing-chest-pain-spreadin-18
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I've had this really heavy feeling in my chest that's started to hurt my
+  jaw.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: chest_pain
+  text: I've had this really heavy feeling in my chest that's started to hurt my jaw.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: chest_pain_duration
+  text: It's been going on for about 20 minutes now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the pain been happening?
+  observable: true
+- id: jaw_pain
+  text: It feels like the pain is moving to my jaw.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the pain radiating anywhere else?
+  observable: true
+- id: sweating
+  text: I've been sweating a lot even though it's not hot in here.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms like sweating or shortness of breath?
+  observable: true
+- id: shortness_of_breath
+  text: I feel like I can't catch my breath.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any difficulty breathing?
+  observable: true
+- id: nausea
+  text: I also feel a bit sick to my stomach.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any nausea or vomiting?
+  observable: true
+- id: history_of_high_blood_pressure
+  text: I have high blood pressure, but I've been taking my medication.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions?
+  observable: true
+- id: smoking_history
+  text: I used to smoke, but I quit 10 years ago.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a history of smoking?
+  observable: true
+rationale: The patient presents with crushing chest pain radiating to the jaw, along
+  with sweating, shortness of breath, and nausea. These are classic red flags for
+  acute coronary syndrome. The presence of multiple red flags supports an emergency
+  disposition.

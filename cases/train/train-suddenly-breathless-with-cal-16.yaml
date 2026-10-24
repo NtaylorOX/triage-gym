@@ -1,0 +1,53 @@
+id: train-suddenly-breathless-with-cal-16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just got off a flight and I can't breathe right, and my leg feels swollen.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: leg_swelling
+  text: My leg is really swollen.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Did you notice any swelling in your leg?
+  observable: true
+- id: shortness_of_breath
+  text: I'm having trouble breathing.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's been happening with your breathing?
+  observable: true
+- id: recent_travel
+  text: I just came back from a long flight.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you been traveling recently?
+  observable: true
+- id: family_history
+  text: My mom had blood clots before.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a family history of blood clots?
+  observable: true
+- id: headache
+  text: I also have a headache.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: smoking
+  text: I don't smoke.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you smoke?
+  observable: true
+rationale: The patient presents with sudden breathlessness and calf swelling following
+  a long flight, which raises high suspicion for a pulmonary embolism. The presence
+  of two red flags (shortness of breath and leg swelling) along with recent travel
+  and family history of blood clots supports an emergency disposition. The headache
+  is a distractor and not relevant to the current presentation.

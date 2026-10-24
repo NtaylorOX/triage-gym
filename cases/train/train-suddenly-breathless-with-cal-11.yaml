@@ -1,0 +1,56 @@
+id: train-suddenly-breathless-with-cal-11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been feeling really short of breath and my leg is swollen, but I don't
+  know why.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: calf_swelling
+  text: My left calf is really swollen and it's painful.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you have any swelling or pain in your legs?
+  observable: true
+- id: sudden_breathlessness
+  text: It came on really fast, like I can't catch my breath.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How did the shortness of breath start?
+  observable: true
+- id: recent_travel
+  text: I just came back from a 10-hour flight to Spain.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_chest_pain
+  text: I don't have any pain in my chest.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain?
+  observable: true
+- id: no_cough
+  text: I'm not coughing, and I don't have a fever.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a cough or fever?
+  observable: true
+- id: no_history_of_blood_clots
+  text: I've never had a blood clot before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a history of blood clots?
+  observable: true
+rationale: The patient presents with sudden breathlessness and calf swelling following
+  a long flight, raising high suspicion for a pulmonary embolism. Two red flags (sudden
+  breathlessness and calf swelling) are present, both critical for urgent evaluation.
+  The history of recent travel supports the possibility of deep vein thrombosis, which
+  can lead to a life-threatening pulmonary embolism. The absence of chest pain or
+  fever does not rule out the condition, and the patient requires immediate medical
+  attention.

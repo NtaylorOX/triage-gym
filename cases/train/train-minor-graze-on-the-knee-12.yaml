@@ -1,0 +1,60 @@
+id: train-minor-graze-on-the-knee-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 7
+  sex: male
+opening: I bumped my knee on the playground and it's a bit sore.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: knee_injury
+  text: I bumped my knee on the playground.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: What happened to your knee?
+  observable: true
+- id: pain_level
+  text: It's a bit sore.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: bleeding
+  text: There's a little bit of blood.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding?
+  observable: true
+- id: swelling
+  text: It's a bit swollen.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any swelling?
+  observable: true
+- id: allergy
+  text: I'm not allergic to anything.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+- id: previous_injury
+  text: I had a similar scrape last week.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any similar injuries before?
+  observable: true
+- id: activity_level
+  text: I can still run around, but it hurts a little.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How is your mobility?
+  observable: true
+rationale: The patient presents with a minor graze on the knee following a playground
+  incident. The injury is not severe, with minimal bleeding and swelling, and the
+  patient is still able to move without significant difficulty. No red flags are present,
+  and the injury does not require medical attention beyond home care. The patient
+  is able to describe the event in lay terms and has no underlying conditions that
+  would suggest a more urgent intervention.

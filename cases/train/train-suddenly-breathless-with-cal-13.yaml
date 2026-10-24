@@ -1,0 +1,54 @@
+id: train-suddenly-breathless-with-cal-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just feel really out of breath and my leg is swollen, but I don't know
+  why.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: calf_swelling
+  text: My calf is really swollen and it's uncomfortable.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Is there any swelling in your legs?
+  observable: true
+- id: sudden_breathlessness
+  text: I just started feeling breathless, it came on so fast.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How did the breathlessness start?
+  observable: true
+- id: long_flight
+  text: I just got back from a long flight, like 10 hours.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_surgery
+  text: I had a knee replacement last month.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent surgeries?
+  observable: true
+- id: birth_control_pills
+  text: I'm on the pill for birth control.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: family_history
+  text: My mom had a blood clot before.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have a family history of blood clots?
+  observable: true
+rationale: The patient presents with sudden breathlessness and calf swelling following
+  a long flight. These symptoms raise concern for a pulmonary embolism, a life-threatening
+  condition. The presence of a recent knee replacement and a family history of blood
+  clots further support the urgency. The patient requires immediate evaluation in
+  A&E.

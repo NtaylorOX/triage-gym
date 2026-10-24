@@ -1,0 +1,61 @@
+id: train-child-with-stiff-neck-fever--21
+source: synthetic
+reviewed_by: null
+patient:
+  age: 8
+  sex: male
+opening: My son has a fever and his neck is really stiff, and there's a rash that
+  won't go away.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: fever
+  text: He's had a fever for two days now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: stiff_neck
+  text: He can't bend his neck like he normally does.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you describe how his neck is acting?
+  observable: true
+- id: rash
+  text: There's a red rash on his arms and legs, and it doesn't fade when you press
+    it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any skin changes?
+  observable: true
+- id: recent_travel
+  text: We went to the park last week, but I don't think that's related.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you been anywhere unusual recently?
+  observable: true
+- id: headache
+  text: He said his head hurts a lot.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he having any other symptoms?
+  observable: true
+- id: vomiting
+  text: He threw up once this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he had any vomiting or diarrhea?
+  observable: true
+- id: history_of_illness
+  text: He was fine yesterday, but woke up feeling really sick.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Can you tell me when the symptoms started?
+  observable: true
+rationale: The child presents with fever, stiff neck, and a non-blanching rash, which
+  are classic signs of meningitis. These red flags necessitate immediate emergency
+  assessment. The presence of headache and vomiting further supports the severity
+  of the condition. The distractor about recent travel is included to test the assistant's
+  ability to focus on critical symptoms.

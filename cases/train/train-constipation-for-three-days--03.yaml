@@ -1,0 +1,66 @@
+id: train-constipation-for-three-days--03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been really constipated for a couple of days, and I'm not sure what
+  to do about it.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: constipation_duration
+  text: I've been constipated for three days.
+  kind: history
+  reveal: on_ask
+  unlocked_by: How long have you been constipated?
+  observable: true
+- id: recent_holiday
+  text: I was on holiday last week and ate a lot of rich food.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What have you been up to recently?
+  observable: true
+- id: no_bowel_movement
+  text: I haven't had a bowel movement in three days.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had a bowel movement recently?
+  observable: true
+- id: dietary_changes
+  text: I've been eating more snacks and less vegetables since I got back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What have you been eating lately?
+  observable: true
+- id: no_abdominal_pain
+  text: I don't have any pain or bloating, just not going.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any pain or discomfort?
+  observable: true
+- id: no_blood
+  text: There's no blood or mucus in my stools.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood or mucus?
+  observable: true
+- id: exercise_level
+  text: I haven't been moving around much since I got back from holiday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much have you been moving around?
+  observable: true
+- id: distracted_conversation
+  text: Oh, and I've been watching a lot of TV and not sleeping well.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with constipation lasting three days after a holiday,
+  with no red flags such as abdominal pain, blood in stool, or severe discomfort.
+  She has not had a bowel movement in three days, but her symptoms are consistent
+  with lifestyle changes and are not urgent. The case is appropriate for self-care
+  with advice on diet, hydration, and exercise.

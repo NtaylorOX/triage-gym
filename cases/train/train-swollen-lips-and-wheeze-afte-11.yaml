@@ -1,0 +1,54 @@
+id: train-swollen-lips-and-wheeze-afte-11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've got a really sore mouth and I can't breathe properly, and my lips feel
+  swollen.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_lips
+  text: my lips feel swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: wheezing
+  text: I can't breathe properly
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having trouble breathing?
+  observable: true
+- id: new_medication
+  text: I started a new medicine today
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: throat_pain
+  text: I've got a really sore mouth
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What else is bothering you?
+  observable: true
+- id: no_allergies
+  text: I don't have any known allergies
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+- id: recent_food
+  text: I had some sushi for lunch
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you eaten anything unusual lately?
+  observable: true
+rationale: The patient presents with swollen lips and wheezing following a new medication,
+  which are concerning signs of anaphylaxis. These red flags necessitate an emergency
+  disposition. The patient's volunteered mention of a new medication supports the
+  potential cause, while other details like sore throat and recent food are less relevant
+  and serve as distractors.
