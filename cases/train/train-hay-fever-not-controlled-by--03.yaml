@@ -1,0 +1,59 @@
+id: train-hay-fever-not-controlled-by--03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I've been sneezing a lot and my nose is really stuffy, but the tablets aren't
+  helping anymore
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: has_allergic_rhinitis
+  text: I think I have hay fever, but I'm not sure
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: What do you think is causing your symptoms?
+  observable: true
+- id: not_responding_to_medication
+  text: I've been taking antihistamines, but they don't seem to work anymore
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: What treatments have you tried so far?
+  observable: true
+- id: persistent_sneezing
+  text: I've been sneezing all the time, even when I'm inside
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nasal_congestion
+  text: My nose is really blocked, and it's hard to breathe
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How does your nose feel?
+  observable: true
+- id: eye_symptoms
+  text: My eyes are itchy and watery, too
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are your eyes affected at all?
+  observable: true
+- id: environmental_triggers
+  text: I think it's the pollen, but I'm not sure what's causing it
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you think something in your environment is making it worse?
+  observable: true
+- id: no_red_flags
+  text: I don't have any chest pain or difficulty breathing
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any other symptoms that worry you?
+  observable: true
+rationale: The patient presents with symptoms of allergic rhinitis that are not responding
+  to standard antihistamines. There are no red flags, and the symptoms are consistent
+  with a routine case that can be managed by a GP. The patient is not in distress
+  and is able to describe their symptoms clearly.

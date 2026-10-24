@@ -1,0 +1,64 @@
+id: train-ankle-sprain-can-bear-weight-07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I twisted my ankle earlier and it's a bit sore, but I can still walk on it.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: ankle_pain
+  text: I twisted my ankle earlier and it's a bit sore
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: weight_bearing
+  text: I can still walk on it
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: previous_injury
+  text: I sprained my ankle before, but it wasn't this bad
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any previous injuries to this ankle?
+  observable: true
+- id: swelling
+  text: It's a bit swollen, but not too bad
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any swelling or bruising?
+  observable: true
+- id: ice_application
+  text: I put some ice on it for a while
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What have you done to manage the pain?
+  observable: true
+- id: pain_level
+  text: It's not too painful, maybe a 3 out of 10
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: On a scale of 1 to 10, how bad is the pain?
+  observable: true
+- id: medication_use
+  text: I took some paracetamol earlier
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken any medication for the pain?
+  observable: true
+- id: distractor_activity
+  text: I was playing tennis when it happened
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What were you doing when the injury occurred?
+  observable: true
+rationale: The patient presents with an ankle sprain that is not severe, as evidenced
+  by the ability to bear weight and low pain levels. There are no red flags present,
+  and the injury appears to be manageable with self-care or routine GP follow-up.
+  The case is consistent with a routine disposition.

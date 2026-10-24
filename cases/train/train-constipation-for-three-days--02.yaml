@@ -1,0 +1,62 @@
+id: train-constipation-for-three-days--02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: female
+opening: I've been having trouble going to the bathroom for a few days now, and it's
+  been really frustrating.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: has_constipation
+  text: I haven't had a bowel movement in three days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_holiday
+  text: It started after I came back from a holiday where I ate a lot of rich food
+    and didn't exercise much.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_bloating
+  text: I don't feel bloated or have any pain, just really stuck.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms besides constipation?
+  observable: true
+- id: no_blood
+  text: There's no blood in my stool, and I don't have any pain when I try to go.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood or pain?
+  observable: true
+- id: no_medication
+  text: I don't take any medication for this, but I did try some over-the-counter
+    stuff last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you taking any medications or remedies?
+  observable: true
+- id: recent_diet
+  text: I had a lot of pizza and snacks while I was away, and I didn't drink much
+    water.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Can you tell me about your diet recently?
+  observable: true
+- id: no_red_flags
+  text: I don't have any other symptoms like fever or weight loss.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+rationale: The patient reports constipation for three days following a holiday, with
+  no red flags such as severe pain, blood, fever, or weight loss. The symptoms are
+  consistent with temporary constipation due to dietary changes and lack of exercise.
+  No immediate medical intervention is required, making self-care appropriate.

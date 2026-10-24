@@ -1,0 +1,60 @@
+id: train-painful-swollen-joint-with-f-03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've had a really bad pain in my knee for a couple of days, and I've got
+  a fever too.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: joint_pain
+  text: I've had a really bad pain in my knee for a couple of days
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: and I've got a fever too
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: red_flag_fever
+  text: I've had a fever for the past three days
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How long have you had the fever?
+  observable: true
+- id: red_flag_swelling
+  text: My knee is swollen and really warm to the touch
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What's been happening with the joint?
+  observable: true
+- id: previous_injury
+  text: I twisted my ankle a week ago
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent injuries?
+  observable: true
+- id: medication_use
+  text: I take a pill for my blood pressure every day
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you on any regular medications?
+  observable: true
+- id: no_chronic_illness
+  text: I don't have any long-term health conditions
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any existing medical conditions?
+  observable: true
+rationale: The patient presents with a painful, swollen knee and fever, which are
+  red flags for possible septic arthritis. The fever and swelling are not volunteered
+  but are revealed on specific questioning, indicating a need for urgent evaluation.
+  The case meets the criteria for an urgent disposition due to the potential severity
+  of the underlying condition.

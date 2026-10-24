@@ -1,0 +1,59 @@
+id: train-blocked-nose-and-mild-sore-t-03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I've had a stuffy nose and a bit of a sore throat for a couple of days, but
+  it's not too bad.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: nasal_congestion
+  text: I've had a stuffy nose for two days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sore_throat
+  text: My throat feels a bit sore.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration
+  text: It's been going on for two days now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: I don't think I've had a fever.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: fatigue
+  text: I haven't felt very tired, though.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you felt unusually tired?
+  observable: true
+- id: cough
+  text: No, I haven't been coughing much.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had a cough?
+  observable: true
+- id: recent_travel
+  text: I haven't been anywhere recently.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you traveled recently?
+  observable: true
+rationale: The patient presents with a blocked nose and mild sore throat for two days,
+  with no red flags. Symptoms are consistent with a common cold, and no urgent or
+  emergency features are present. The patient is able to manage symptoms at home,
+  making self-care the appropriate disposition.

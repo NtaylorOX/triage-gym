@@ -1,0 +1,52 @@
+id: train-severe-vomiting-and-unable-t-05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've been throwing up all day and can't keep anything down, not even water
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: abdominal_pain
+  text: I also have really bad cramps in my stomach
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you have any pain or discomfort?
+  observable: true
+- id: dehydration
+  text: I feel really dizzy and my mouth is so dry
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any signs of dehydration?
+  observable: true
+- id: vomiting_duration
+  text: It's been going on for a whole day now
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fluid_intake
+  text: I tried drinking some water but it just came back up
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: I don't think I have a fever, but I'm not sure
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: recent_food
+  text: I ate some sushi last night, but I'm not sure if that's it
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What did you eat recently?
+  observable: true
+rationale: The patient is presenting with severe vomiting that has lasted over 24
+  hours, inability to retain fluids, and signs of possible dehydration. These are
+  red flags that warrant urgent evaluation. The presence of abdominal cramps further
+  supports the need for prompt medical attention.

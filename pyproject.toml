@@ -7,11 +7,13 @@ requires-python = ">=3.11"
 dependencies = [
     "huggingface-hub>=2.3.0",
     "inspect-ai>=0.3.283",
+    "openai>=1.0",
     "pydantic>=2.14.1",
     "pyyaml>=6.0.3",
 ]
 
 [project.optional-dependencies]
+gpu = ["modal[api-proxy-support]"]
 train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard"]
 
 [dependency-groups]

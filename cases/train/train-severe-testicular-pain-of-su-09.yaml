@@ -1,0 +1,54 @@
+id: train-severe-testicular-pain-of-su-09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: male
+opening: I've been having really bad pain in my testicle, it came on all of a sudden
+  and it's really hurting.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: pain_onset
+  text: It started about an hour ago and it's gotten worse since then.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: When did the pain start?
+  observable: true
+- id: location
+  text: It's on the right side, and it's really throbbing.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where exactly is the pain located?
+  observable: true
+- id: red_flag_testicular_torsion
+  text: I've had some swelling there too, and I can't seem to move it without pain.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling or changes in the area?
+  observable: true
+- id: red_flag_urgent_care
+  text: I've had this before, but it's never been this bad.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had similar pain before?
+  observable: true
+- id: distractor
+  text: I was playing soccer earlier, but I don't think that's related.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_radiation
+  text: The pain is going up to my lower abdomen too.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Does the pain spread anywhere else?
+  observable: true
+rationale: The patient presents with sudden severe testicular pain, swelling, and
+  radiation to the lower abdomen, which are red flags for testicular torsion. These
+  findings necessitate immediate evaluation in A&E. The patient's past history of
+  similar pain adds urgency. A soccer injury is a distractor and not relevant to the
+  current presentation.

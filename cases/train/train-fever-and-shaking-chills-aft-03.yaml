@@ -1,0 +1,53 @@
+id: train-fever-and-shaking-chills-aft-03
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've been feeling really hot and cold all day, and I just can't stop shivering.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever_and_shivering
+  text: I've been feeling really hot and cold all day, and I just can't stop shivering.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_catheterization
+  text: I had a tube put in my bladder a few days ago for a urinary infection.
+  kind: history
+  reveal: on_ask
+  unlocked_by: When did you have the urinary catheter placed?
+  observable: true
+- id: chills_and_fever
+  text: I feel like I'm freezing even though my temperature is high.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe your fever and chills in more detail?
+  observable: true
+- id: urinary_discomfort
+  text: I've been having trouble urinating and it hurts when I do.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any pain or difficulty urinating?
+  observable: true
+- id: previous_illness
+  text: I had a cold last week but I'm not sure if that's related.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been sick recently?
+  observable: true
+- id: medication_use
+  text: I take blood pressure pills and a painkiller for my back.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+rationale: The patient presents with fever, chills, and urinary symptoms following
+  a urinary catheter, which raises concern for a urinary tract infection or sepsis.
+  Red flags include severe chills and urinary discomfort, which are not volunteered
+  but are revealed upon questioning. The case warrants urgent evaluation in A&E due
+  to the potential for rapid clinical deterioration.

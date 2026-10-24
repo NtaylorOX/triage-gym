@@ -1,0 +1,55 @@
+id: train-sudden-severe-headache-like--04
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just got this really bad headache, like something hit me from behind, and
+  it's not going away.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: headache_onset
+  text: It started suddenly, like a thunderclap, and it's the worst I've ever had.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: When did the headache start and how would you describe it?
+  observable: true
+- id: vomiting
+  text: I threw up once after the headache started.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any nausea or vomiting?
+  observable: true
+- id: blurred_vision
+  text: My vision got a little blurry for a few minutes.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Did you notice any changes in your vision?
+  observable: true
+- id: recent_stress
+  text: I've been really stressed at work lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: family_history
+  text: My mom had a brain aneurysm a few years ago.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a family history of any neurological conditions?
+  observable: true
+- id: caffeine_intake
+  text: I had two cups of coffee this morning.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: What did you eat or drink before the headache started?
+  observable: true
+rationale: The patient presents with a sudden, severe headache described as "like
+  a thunderclap," which is a classic red flag for subarachnoid hemorrhage. Additional
+  red flags include vomiting and transient blurred vision, which may indicate increased
+  intracranial pressure or neurological involvement. The family history of a brain
+  aneurysm further raises concern. These findings necessitate immediate evaluation
+  in an emergency setting.

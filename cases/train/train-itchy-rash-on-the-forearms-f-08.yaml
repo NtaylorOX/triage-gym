@@ -1,0 +1,59 @@
+id: train-itchy-rash-on-the-forearms-f-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had this itchy rash on my arms for a couple of weeks now, and it doesn't
+  seem to be getting any better.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_duration
+  text: It's been two weeks now.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How long has the rash been there?
+  observable: true
+- id: itchy_rash
+  text: It's really itchy, especially at night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: rash_location
+  text: It's only on my forearms, not anywhere else.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where exactly is the rash?
+  observable: true
+- id: no_fever
+  text: I haven't had a fever or any other symptoms.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: soap_use
+  text: I've been using a new brand of soap lately.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you used any new products recently?
+  observable: true
+- id: no_chills
+  text: I don't feel cold or shivery.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any chills or fever?
+  observable: true
+- id: no_swelling
+  text: The rash isn't swollen or painful.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is the rash painful or swollen?
+  observable: true
+rationale: The patient presents with a non-urgent, itchy rash on the forearms that
+  has persisted for two weeks. There are no red flags such as fever, swelling, or
+  systemic symptoms. The rash is localized and not associated with any concerning
+  features. The case is suitable for routine care with a GP.

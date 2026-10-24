@@ -1,0 +1,54 @@
+id: train-swollen-lips-and-wheeze-afte-06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've got a really swollen lip and I can't breathe right, it's like my chest
+  is tight
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_of_lips
+  text: My lips are swollen and really puffy
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: difficulty_breathing
+  text: I'm wheezing and it's hard to take a deep breath
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having trouble breathing?
+  observable: true
+- id: new_medication
+  text: I started taking this new pill yesterday
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: rash_on_face
+  text: I have a red rash on my face too
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any rashes or hives?
+  observable: true
+- id: previous_allergy
+  text: I've had a mild allergy before, but not this bad
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+- id: coffee_consumption
+  text: I drank a lot of coffee today
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What have you been drinking today?
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  which are red flags for anaphylaxis. These symptoms require immediate attention
+  in an emergency setting. The presence of multiple red flags (swelling and difficulty
+  breathing) confirms the emergency disposition. The distractor about coffee is irrelevant
+  to the current condition.

@@ -1,0 +1,60 @@
+id: train-sudden-hearing-loss-in-one-e-06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I just woke up and I can't hear out of my left ear at all.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: hearing_loss_sudden
+  text: I just woke up and I can't hear out of my left ear at all.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_viral_infection
+  text: I had a bad cold last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses or infections?
+  observable: true
+- id: tinnitus
+  text: My left ear is also buzzing like a bee.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any ringing or buzzing in your ears?
+  observable: true
+- id: dizziness
+  text: I feel a bit dizzy when I stand up.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you experienced any dizziness or balance issues?
+  observable: true
+- id: hypertension
+  text: I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any pre-existing medical conditions?
+  observable: true
+- id: coffee_consumption
+  text: I drink a lot of coffee.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: How many cups of coffee do you drink a day?
+  observable: true
+- id: ear_pain
+  text: My ear doesn't hurt, though.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any pain or discharge from the ear?
+  observable: true
+rationale: The patient presents with sudden unilateral hearing loss, a red flag for
+  potential sudden sensorineural hearing loss (SSNHL). The presence of tinnitus and
+  dizziness further supports the urgency, as these can indicate inner ear pathology.
+  The patient's age and history of hypertension are supportive factors. The coffee
+  consumption is a distractor, and the absence of ear pain is reassuring but not diagnostic.
+  Immediate evaluation in A&E is warranted.

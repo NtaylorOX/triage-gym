@@ -1,0 +1,58 @@
+id: train-hangover-with-headache-and-n-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I've got a really bad headache and I feel sick, but I don't know what's wrong.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: headache
+  text: I've got a really bad headache
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nausea
+  text: I feel sick and nauseous
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: alcohol_consumption
+  text: I drank a lot last night
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you drink anything last night?
+  observable: true
+- id: duration
+  text: It's been about 12 hours since I last drank
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How long ago did you drink?
+  observable: true
+- id: dizziness
+  text: I also feel a bit dizzy
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you feeling any other symptoms?
+  observable: true
+- id: recent_travel
+  text: I went to a party last night
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Where were you last night?
+  observable: true
+- id: pain_level
+  text: The headache is really throbbing and painful
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How severe is the pain?
+  observable: true
+rationale: The patient presents with a headache and nausea, likely due to a hangover.
+  There are no red flags, and the symptoms are consistent with self-care. The patient
+  is alert, oriented, and has no concerning history or risk factors. The case is best
+  managed at home with rest and hydration.

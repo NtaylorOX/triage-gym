@@ -1,0 +1,53 @@
+id: train-swollen-lips-and-wheeze-afte-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: My lips are really swollen and I can't breathe properly, it's like something
+  is stuck in my throat
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_of_lips
+  text: My lips are really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: difficulty_breathing
+  text: I can't breathe properly, it's like something is stuck in my throat
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having trouble breathing?
+  observable: true
+- id: new_medication
+  text: I started taking a new medicine yesterday
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_other_symptoms
+  text: I don't have any other symptoms
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Are there any other symptoms?
+  observable: true
+- id: no_allergies
+  text: I don't have any known allergies
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any known allergies?
+  observable: true
+- id: no_fever
+  text: I don't have a fever
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have a fever?
+  observable: true
+rationale: The patient presents with acute swelling of the lips and wheezing following
+  the initiation of a new medication, which are key signs of anaphylaxis. These symptoms
+  require immediate medical attention. The presence of two red flags (swelling and
+  difficulty breathing) supports an emergency disposition.

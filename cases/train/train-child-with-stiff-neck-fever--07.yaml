@@ -1,0 +1,60 @@
+id: train-child-with-stiff-neck-fever--07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 3
+  sex: male
+opening: He's been very hot and his neck feels stiff, and there's a rash that won't
+  go away when I press it.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: fever
+  text: He's been very hot
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does the child have a fever?
+  observable: true
+- id: stiff_neck
+  text: His neck feels stiff
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has the child had any neck stiffness?
+  observable: true
+- id: rash
+  text: There's a rash that won't go away when I press it
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any rash?
+  observable: true
+- id: recent_virus
+  text: He had a cold last week
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has the child had any recent illnesses?
+  observable: true
+- id: vomiting
+  text: He threw up once this morning
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Has the child had any vomiting?
+  observable: true
+- id: age
+  text: He's three years old
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: male
+  text: He's a boy
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The child presents with fever, stiff neck, and a non-blanching rash, which
+  are classic red flags for meningitis. These findings necessitate immediate emergency
+  evaluation. The presence of two red flag symptoms (stiff neck and non-blanching
+  rash) justifies an emergency disposition. The vomiting is a distractor and not a
+  red flag. The age and sex are volunteered facts.

@@ -1,0 +1,60 @@
+id: train-crushing-chest-pain-spreadin-09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I've been having this really bad pressure in my chest that's going down my
+  neck and into my jaw.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: chest_pain
+  text: I've been having this really bad pressure in my chest that's going down my
+    neck and into my jaw.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: jaw_pain
+  text: It's also going into my jaw, like a sharp pain there.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any pain in your jaw or neck?
+  observable: true
+- id: shortness_of_breath
+  text: I feel like I can't catch my breath sometimes.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any trouble breathing?
+  observable: true
+- id: previous_heart_attack
+  text: I had a heart attack a few years ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you ever had a heart attack or other heart problems?
+  observable: true
+- id: high_blood_pressure
+  text: I've had high blood pressure for a while.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any chronic health conditions?
+  observable: true
+- id: smoking
+  text: I used to smoke a lot, but I quit a few years ago.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you ever smoked?
+  observable: true
+- id: chest_pain_duration
+  text: It started about an hour ago and hasn't gone away.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the pain been going on?
+  observable: true
+rationale: The patient presents with crushing chest pain radiating to the jaw, which
+  is a classic sign of acute coronary syndrome. Additional red flags include shortness
+  of breath and a history of heart attack. These findings strongly indicate an emergency,
+  requiring immediate medical attention.

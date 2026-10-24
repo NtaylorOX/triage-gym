@@ -1,0 +1,59 @@
+id: train-low-mood-for-several-weeks-a-02
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I just feel really down and can't sleep well, and I'm not getting things
+  done at work.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: sleep_disturbance
+  text: I haven't been sleeping well for a few weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: work_impact
+  text: I'm struggling to keep up at work because I'm not focused.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: low_mood_duration
+  text: It's been going on for a few weeks now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you been feeling this way?
+  observable: true
+- id: family_history
+  text: My mom had depression when she was younger.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any mental health issues in the past?
+  observable: true
+- id: caffeine_use
+  text: I drink a lot of coffee to stay awake during the day.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What do you do to cope with the tiredness?
+  observable: true
+- id: no_self_harm
+  text: I don't think about hurting myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts about harming yourself?
+  observable: true
+- id: no_suicidal_ideation
+  text: I haven't thought about ending my life.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts about ending your life?
+  observable: true
+rationale: The patient presents with low mood, sleep disturbance, and work impact.
+  There is no indication of immediate danger or red flags. The symptoms are consistent
+  with a possible depressive episode, but without suicidal ideation or acute distress,
+  a routine referral to a GP is appropriate.

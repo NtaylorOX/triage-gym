@@ -1,0 +1,61 @@
+id: train-itchy-rash-on-the-forearms-f-07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a rash on my arms that's been itching for a while now, and it doesn't
+  seem to be getting better.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had a rash on my arms that's been itching for a while now, and it doesn't
+    seem to be getting better.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration_two_weeks
+  text: It's been about two weeks now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the rash been there?
+  observable: true
+- id: no_fever
+  text: I haven't had a fever or any other symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: no_swelling
+  text: My arms don't feel swollen or anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any swelling or redness?
+  observable: true
+- id: self_care_treatment
+  text: I tried some over-the-counter cream, but it didn't help much.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you tried any treatments at home?
+  observable: true
+- id: no_hives
+  text: It doesn't look like hives, more like a red, itchy patch.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What does the rash look like?
+  observable: true
+- id: no_allergies
+  text: I don't think it's an allergy because I haven't changed anything in my routine.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you think it's an allergy?
+  observable: true
+rationale: The patient presents with a persistent itchy rash on the forearms for two
+  weeks. There are no red flags such as fever, swelling, or systemic symptoms. The
+  patient has tried over-the-counter treatment without improvement, but the condition
+  is not severe or alarming. The case is best managed as routine with a GP referral
+  for further evaluation.

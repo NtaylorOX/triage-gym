@@ -1,0 +1,59 @@
+id: train-hay-fever-not-controlled-by--06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I've been sneezing a lot and my nose is really stuffy, but the tablets I'm
+  taking don't seem to be helping anymore.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: nasal_congestion
+  text: My nose is really stuffy.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sneezing
+  text: I've been sneezing a lot.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: medication_use
+  text: I'm taking tablets for it, but they don't seem to be helping anymore.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: symptom_duration
+  text: It's been going on for a couple of weeks now.
+  kind: history
+  reveal: on_ask
+  unlocked_by: How long have you had these symptoms?
+  observable: true
+- id: allergies
+  text: I know I have allergies, but I didn't think it would be this bad.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any known allergies?
+  observable: true
+- id: environmental_triggers
+  text: I've been working outside a lot lately, and it seems worse when I'm out there.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What have you been doing that might be related?
+  observable: true
+- id: sleep_disturbance
+  text: I've been having trouble sleeping because of my nose.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any trouble sleeping?
+  observable: true
+rationale: The patient presents with persistent hay fever symptoms not controlled
+  by current medication. There are no red flags, and the symptoms are consistent with
+  a routine case that can be managed by a GP. The patient is experiencing discomfort
+  but no life-threatening issues.

@@ -1,0 +1,61 @@
+id: train-swollen-lips-and-wheeze-afte-09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've got swelling around my mouth and it's hard to breathe, and I think it's
+  because of the new pill I started yesterday.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swollen_lips
+  text: My lips are really swollen and they feel tight.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: wheezing
+  text: I'm wheezing when I breathe, like I can't get enough air.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What do you mean by wheezing?
+  observable: true
+- id: new_medication
+  text: I started taking this new medicine yesterday for my allergies.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_previous_allergies
+  text: I've never had an allergic reaction before, so I didn't think it would be
+    a problem.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: throat_pain
+  text: My throat feels a bit sore too, like something is stuck.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Is there any other discomfort?
+  observable: true
+- id: no_ancestry_allergies
+  text: I don't have a family history of severe allergies.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of allergies in your family?
+  observable: true
+- id: recent_food
+  text: I had a sandwich for lunch, but I don't think that's it.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you eaten anything different lately?
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  both of which are red flags for anaphylaxis. The presence of multiple red flags
+  (swelling, wheezing, throat discomfort) and the recent initiation of a new drug
+  strongly suggest a life-threatening allergic reaction. Immediate emergency care
+  is required.

@@ -1,0 +1,60 @@
+id: train-worsening-asthma-not-settlin-09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been having trouble breathing, and my inhaler isn't helping like it
+  used to
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: breathing_difficulty
+  text: I've been having trouble breathing, and my inhaler isn't helping like it used
+    to
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: asthma_history
+  text: I've had asthma since I was a kid
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a history of asthma?
+  observable: true
+- id: inhaler_use
+  text: I've been using my inhaler every couple of hours
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often have you been using your inhaler?
+  observable: true
+- id: chest_tightness
+  text: My chest feels really tight and I can't take a deep breath
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the feeling in your chest?
+  observable: true
+- id: wheezing
+  text: I can hear a wheeze when I breathe out
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you hear any unusual sounds when you breathe?
+  observable: true
+- id: recent_triggers
+  text: I was around a lot of dust at work this week
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever_chills
+  text: I don't have a fever or chills
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any fever or chills?
+  observable: true
+rationale: The patient presents with worsening asthma symptoms not controlled by their
+  inhaler, including chest tightness and wheezing, which are red flags. They are using
+  the inhaler frequently and have a history of asthma. While there is no fever or
+  chills, the symptoms indicate the need for urgent medical attention.

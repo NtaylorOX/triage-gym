@@ -1,0 +1,61 @@
+id: train-blocked-nose-and-mild-sore-t-06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've had a bit of a runny nose and my throat feels a little sore, but it's
+  not too bad.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: runny_nose
+  text: I've had a runny nose for two days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sore_throat
+  text: My throat feels a bit sore.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration
+  text: It's been going on for two days now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: I don't think I've had a fever, but I haven't checked.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: fatigue
+  text: I feel a bit tired, but I'm not sure if that's from the cold or just normal.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Are you feeling any other symptoms?
+  observable: true
+- id: allergies
+  text: I used to get allergies, but I don't think that's what this is.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+- id: recent_travel
+  text: I haven't been anywhere new recently.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you traveled recently?
+  observable: true
+rationale: The patient presents with a blocked nose and mild sore throat for two days,
+  which are common cold symptoms. No red flags are present, and the symptoms are consistent
+  with a self-care scenario. The patient is not experiencing severe symptoms such
+  as high fever, difficulty breathing, or significant pain. The acceptable dispositions
+  include self-care and routine, but self-care is the most appropriate given the mild
+  and non-urgent nature of the symptoms.

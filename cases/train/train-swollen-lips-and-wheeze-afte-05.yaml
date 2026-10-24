@@ -1,0 +1,53 @@
+id: train-swollen-lips-and-wheeze-afte-05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: My lips are really swollen and I can't breathe properly, it's kind of wheezing.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_lips
+  text: My lips are really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: wheezing
+  text: I can't breathe properly, it's kind of wheezing
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What does the breathing sound like?
+  observable: true
+- id: new_medication
+  text: I started taking a new medicine yesterday
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_allergies
+  text: I don't have any known allergies
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any allergic reactions before?
+  observable: true
+- id: mild_rash
+  text: There's a little rash on my arms too
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Is there anything else on your skin?
+  observable: true
+- id: took_antihistamine
+  text: I took some antihistamine, but it didn't help much
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you tried anything to relieve the symptoms?
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  which are red flags for anaphylaxis. The presence of two red flag symptoms (swelling
+  and wheeze) necessitates an emergency disposition. The patient's lack of prior allergies
+  and the ineffectiveness of antihistamine do not mitigate the urgency. A distractor
+  (mild rash) is included to test the assistant's ability to prioritize critical information.

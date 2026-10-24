@@ -1,0 +1,58 @@
+id: train-minor-graze-on-the-knee-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I bumped my knee on the table and it's a bit sore, but it's not too bad.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: knee_injury
+  text: I bumped my knee on the table and it's a bit sore, but it's not too bad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_level
+  text: It's not too bad, just a little pain when I move it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much pain are you experiencing?
+  observable: true
+- id: bleeding
+  text: There's a small amount of blood, but it's not flowing a lot.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding?
+  observable: true
+- id: last_tetanus_shot
+  text: I had a tetanus shot a few years ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: When was your last tetanus shot?
+  observable: true
+- id: allergy
+  text: I'm not allergic to anything.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+- id: medication_use
+  text: I'm not on any medications right now.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: previous_injury
+  text: I've had a similar injury before, but it was minor.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any previous injuries to this area?
+  observable: true
+rationale: The patient presents with a minor graze on the knee that is not bleeding
+  heavily and is not causing significant pain. There is no indication of a red flag,
+  and the injury appears to be suitable for home care. The patient has a history of
+  a similar injury and is not on any medications or allergic to anything.

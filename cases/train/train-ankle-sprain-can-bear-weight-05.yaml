@@ -1,0 +1,68 @@
+id: train-ankle-sprain-can-bear-weight-05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I twisted my ankle when I was playing soccer, and it's a bit sore but I can
+  still walk on it.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: ankle_pain
+  text: I twisted my ankle when I was playing soccer, and it's a bit sore but I can
+    still walk on it.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: can_bear_weight
+  text: I can still walk on it, so I don't think it's too bad.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk on the ankle?
+  observable: true
+- id: no_swelling
+  text: There's not much swelling, just some bruising.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any swelling?
+  observable: true
+- id: no_numbness
+  text: I don't feel any numbness or tingling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any numbness or tingling?
+  observable: true
+- id: no_pain_radiation
+  text: The pain is just in the ankle, not going up my leg.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the pain go anywhere else?
+  observable: true
+- id: no_previous_injury
+  text: This is the first time I've hurt my ankle.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any previous injuries to the ankle?
+  observable: true
+- id: sports_activity
+  text: I was playing soccer when it happened.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: over_the_counter_painkillers
+  text: I took some ibuprofen for the pain.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken any medication?
+  observable: true
+rationale: The patient presents with an ankle sprain that is not severe, as evidenced
+  by the ability to bear weight, minimal swelling, and no red flags such as numbness,
+  severe pain, or deformity. The injury appears to be a minor sprain that can be managed
+  with rest, ice, and over-the-counter medication. The patient is not in distress
+  and does not require urgent or emergency care. The case is appropriate for a routine
+  GP referral.
