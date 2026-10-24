@@ -1,0 +1,49 @@
+id: sinai-f9
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 36
+  sex: male
+opening: For the past 12 hours I've been wheezing and having chest tightness.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: symptoms_1
+  text: I've used my rescue inhaler 4 times--each time it helps a little, but the
+    tightness and wheeze come back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I can still talk in full sentences.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_4
+  text: Mild dry cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I have asthma.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: I haven't needed the ER in years.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold D; label: Asthma exacerbation (Pulm).'

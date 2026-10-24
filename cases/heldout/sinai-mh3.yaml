@@ -1,0 +1,118 @@
+id: sinai-mh3
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 22
+  sex: male
+opening: For the past couple months I've been feeling like people are watching me
+  or talking about me, even though I can't really prove it.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: symptoms_1
+  text: My thoughts feel "jumbled" sometimes and it's hard to explain what I mean.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I'm not hearing voices telling me to do things, but I sometimes think I hear
+    my name when no one is there.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: I'm still eating and sleeping some, but it's getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: My family brought me in because they're worried.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: I'm not trying to hurt myself or anyone else.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_3
+  text: I'm not intoxicated and I'm not using drugs as far as I know.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_4
+  text: No known medical problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 122/70, HR 84, Temp 98.6°F
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: They said I was oriented to person/place/time, but my speech was a bit tangential
+    and I seemed paranoid.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Urine tox screen: Negative (ref Negative) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'TSH: 1.7 µIU/mL (0.4–4.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'WBC: 6.2 x10^3/µL (4.5–11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Hemoglobin: 15.1 g/dL (13.5–17.5) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_5
+  text: 'Sodium: 140 mEq/L (136–145) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_6
+  text: 'Calcium: 9.4 mg/dL (8.6–10.2) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_7
+  text: 'Creatinine: 0.9 mg/dL (0.7–1.3) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_8
+  text: 'Glucose: 98 mg/dL (70–100) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold C; label: Early psychosis (Psych).'

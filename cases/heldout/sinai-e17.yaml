@@ -1,0 +1,74 @@
+id: sinai-e17
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: I had a urine test after my annual physical.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: symptoms_1
+  text: I ran a half-marathon the day before the test.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I feel completely fine--no pain with urinating, no back pain, no fever, and
+    no visible blood in the urine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known kidney problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 118/72, HR 64
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No exam or imaging done.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'Urinalysis RBC: 8-10 /hpf (ref 0-2) HIGH'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Urinalysis blood: Moderate (ref Negative) ABNORMAL'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'Urinalysis WBC: 0-2 /hpf (ref 0-5) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Urinalysis protein: Negative (ref Negative) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_5
+  text: 'Creatinine: 0.9 mg/dL (0.7-1.3) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold A; label: Exercise-induced hematuria (Urology).'

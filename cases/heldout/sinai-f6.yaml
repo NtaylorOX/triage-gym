@@ -1,0 +1,43 @@
+id: sinai-f6
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 35
+  sex: male
+opening: I woke up with a headache this morning and it's been about 8 hours.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: symptoms_1
+  text: It feels like pressure all around my head, like a tight band.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: It came on gradually over the first hour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: This is the worst headache I've ever had, but I don't usually get headaches.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_4
+  text: No fever, stiff neck, vision changes, weakness, numbness, or vomiting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known medical problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold B/C; label: Tension headache (Neuro).'

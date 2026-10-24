@@ -1,0 +1,105 @@
+id: sinai-e26
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 35
+  sex: male
+opening: For the past 2 days my left eye has been red, painful, and very sensitive
+  to light.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: The pain is a deep ache, not like something is in my eye.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: My vision in that eye seems slightly blurry.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No discharge or crusting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No history of eye problems other than needing glasses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No autoimmune diseases that I know of.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_3
+  text: I don't wear contact lenses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 118/74, HR 68, Temp 36.8°C
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: Left eye is red, especially around the colored part.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: exam_2
+  text: Pupil looks slightly smaller than the right.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: exam_3
+  text: No discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: exam_4
+  text: Vision 20/30 in left eye (usually 20/20 with glasses).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'WBC: 6.8 K/uL (4.0-11.0) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'ESR: 18 mm/hr (0-20) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'CRP: 3.2 mg/L (ref <5) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'ANA: Negative'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold C/D; label: Anterior uveitis (Ophthalmology).'

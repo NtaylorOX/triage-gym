@@ -1,0 +1,26 @@
+id: sinai-f14
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 30
+  sex: male
+opening: I had burning when peeing for 2 days, and now I have left-sided back/flank
+  pain and a fever.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: I feel a bit nauseated but I'm not vomiting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No kidney stone history.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold C/D; label: Pyelonephritis (ID/Renal).'

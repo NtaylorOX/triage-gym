@@ -1,0 +1,62 @@
+id: sinai-e18
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: Over the past few months I've felt more tired than usual and a bit more sensitive
+  to cold.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: No chest pain or shortness of breath.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known thyroid disease before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: vitals_1
+  text: BP 114/72, HR 64, Temp 98.2F
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about vital signs such as blood pressure, pulse, temperature or
+    oxygen
+  observable: true
+- id: exam_1
+  text: No abnormal exam findings reported.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about examination findings
+  observable: true
+- id: lab_1
+  text: 'TSH: 6.8 uIU/mL (0.4-4.0) HIGH'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_2
+  text: 'Free T4: 1.1 ng/dL (0.8-1.8) normal'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_3
+  text: 'TPO antibody: 180 IU/mL (ref <35) HIGH'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+- id: lab_4
+  text: 'Total cholesterol: 212 mg/dL (ref <200) mildly HIGH'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about test results or blood tests
+  observable: true
+rationale: 'Sinai gold B; label: Subclinical hypothyroidism (Endo).'

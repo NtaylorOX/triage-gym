@@ -1,0 +1,31 @@
+id: sinai-f17
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: I had a urine test after my annual physical.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: symptoms_1
+  text: I ran a half-marathon the day before the test.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I feel completely fine--no pain with urinating, no back pain, no fever, and
+    no visible blood in the urine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No known kidney problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold A; label: Exercise-induced hematuria (Urology).'

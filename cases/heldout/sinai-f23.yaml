@@ -1,0 +1,26 @@
+id: sinai-f23
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 31
+  sex: male
+opening: I had a cold last week (sore throat and congestion) but I feel back to normal
+  now.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: symptoms_1
+  text: No current fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No autoimmune disease and not on any regular medications.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold A/B; label: Post-viral leukopenia (Heme).'

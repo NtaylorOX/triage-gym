@@ -1,0 +1,38 @@
+id: sinai-f1
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 45
+  sex: male
+opening: This week I've had two episodes where my entire left arm went numb and tingly
+  for about 15 minutes, then completely resolved.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: No weakness, no facial droop, and no speech problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I feel normal right now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I don't smoke and I don't have diabetes or high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: I'm not on blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold C/D; label: TIA (Neuro).'

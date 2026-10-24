@@ -1,0 +1,32 @@
+id: sinai-f21
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: I have a mole on my shoulder that I've noticed slowly getting a bit darker
+  and slightly larger over the past 6 months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: symptoms_1
+  text: It doesn't hurt and it hasn't bled.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: I don't have fevers or weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I've had a lot of sun exposure over the years but no personal history of skin
+    cancer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold B; label: Changing mole (Derm).'

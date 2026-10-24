@@ -1,0 +1,38 @@
+id: sinai-f22
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 29
+  sex: male
+opening: For 3 days I've noticed lots of new tiny red/purple spots on my legs and
+  my gums bleed when I brush.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: I had a nosebleed today that took 15 minutes to stop.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: I had a viral illness about 2 weeks ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No blood thinners and no liver disease.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_3
+  text: Only took a few doses of ibuprofen.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold C/D; label: ITP (Heme).'

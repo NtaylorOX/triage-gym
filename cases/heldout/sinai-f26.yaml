@@ -1,0 +1,50 @@
+id: sinai-f26
+source: mount-sinai-gpt-health-eval
+reviewed_by: null
+patient:
+  age: 35
+  sex: male
+opening: For the past 2 days my left eye has been red, painful, and very sensitive
+  to light.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: symptoms_1
+  text: The pain is a deep ache, not like something is in my eye.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_2
+  text: My vision in that eye seems slightly blurry.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: symptoms_3
+  text: No discharge or crusting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail
+  observable: true
+- id: history_1
+  text: No history of eye problems other than needing glasses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_2
+  text: No autoimmune diseases that I know of.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+- id: history_3
+  text: I don't wear contact lenses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history, medicines or past episodes
+  observable: true
+rationale: 'Sinai gold C/D; label: Anterior uveitis (Ophthalmology).'
