@@ -1,0 +1,84 @@
+id: v5-carbon-monoxide-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: male
+opening: 'Quick question: We have all been tired and headachy this week, I cannot
+  work out why.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had the gas boiler on a lot this week during the cold snap.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has built up over a week and it gets better when I am away from the house.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: vitals
+  text: Pulse 113, blood pressure 138/86; oxygen 100% on the finger probe, which can
+    be falsely normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: The fire service meter showed carbon monoxide at 95 ppm in the kitchen; the
+    COHb on my blood gas was 26.5% (below 3 normally).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Cherry-pink flushed skin, unsteady walking, and slow thinking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: s4
+  text: I feel muddled and have vision problems, and I nearly fainted this morning.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No medical problems; my boiler has not been serviced for three years.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: I have chest tightness, and my heart is racing even when I rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+rationale: Headaches, dizziness and confusion in several people at home that improve
+  away from it, with a high carboxyhaemoglobin, is carbon monoxide poisoning; leave
+  the house and call 999. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,86 @@
+id: v5-perforated-viscus-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 59
+  sex: female
+opening: I have had a bit of a tummy ache since lunch, it is sore when I move.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take diclofenac for arthritis and I have had a bit of indigestion lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had stomach ulcers before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began suddenly three hours ago in the upper tummy and it is spread all
+    over now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: vitals
+  text: Pulse 126, blood pressure 103/57, temperature 37.9 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: Air under the diaphragm on the chest X-ray and white cells 21 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: The tummy is rigid and board-like, with tenderness all over and no bowel sounds.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: Fever of 38.2 and the pain is severe; every bump in the car made it worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: I have vomited once; no blood, but I have not passed wind.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+rationale: Sudden severe tummy pain with a rigid abdomen and free air under the diaphragm
+  is a perforation with peritonitis and needs 999 for emergency surgery. [Written
+  by Claude, not clinician-reviewed.]

@@ -1,0 +1,89 @@
+id: v5-acute-cholecystitis-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: male
+opening: Sorry to bother you, I have a niggle in the upper tummy and my back and a
+  bit of a temperature.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had two big takeaway meals this week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I get discomfort after fatty food sometimes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started after a fatty meal 18 hours ago and has not eased, getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s3
+  text: I vomited twice, no blood, and my stools are paler than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: A temperature of 38.4, and a sharp pain under the right ribs that catches
+    my breath when I breathe in.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: exam
+  text: Tender in the right upper tummy, and I stop breathing in when the doctor presses
+    there (Murphy's sign).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Temperature 38.1 C, pulse 107, blood pressure 137/84.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: White cells 14 HIGH, CRP 145 HIGH, bilirubin normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: Right upper tummy pain with fever, vomiting and a positive Murphy's sign
+  suggests acute cholecystitis that needs same-day assessment and antibiotics. [Written
+  by Claude, not clinician-reviewed.]

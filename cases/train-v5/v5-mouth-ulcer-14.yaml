@@ -1,0 +1,82 @@
+id: v5-mouth-ulcer-14
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: female
+opening: Hello, there's a sore white spot on the inside of my lip.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I bit my cheek last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Five days ago, and it's now less painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, can eat and drink, and no other sores or rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: One small round ulcer with a red rim on the inner lip, no other lesions, no
+    neck lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 75, blood pressure 130/72, oxygen 99%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: A single small mouth ulcer usually heals in one to two weeks. Use a salt-water
+  rinse or an antiseptic gel. Book a GP appointment if it lasts over three weeks,
+  grows or bleeds. [Written by Claude, not clinician-reviewed.]

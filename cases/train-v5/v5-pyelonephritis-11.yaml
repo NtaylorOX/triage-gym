@@ -1,0 +1,92 @@
+id: v5-pyelonephritis-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 43
+  sex: female
+opening: 'Quick question: I have had a burning feeling when I pass water and now I
+  have a sore back.'
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a urine infection last month and finished the antibiotics.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am drinking lots but still feel rough.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of burning and, since yesterday, a pain in my right loin and a
+    fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: Temperature 38.7 last night with shaking chills, and a sharp pain in my right
+    loin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: I have been sick once and my urine is cloudy and smells strong; no blood that
+    I can see.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: vitals
+  text: Temperature 38.4 C, pulse 103, blood pressure 112/66, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: Urine dipstick showed leucocytes 3+ and nitrites positive; white cells 15
+    HIGH, CRP 151 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Tender over the right loin, no tenderness in the lower tummy, and the rest
+    of the examination was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: A urine infection with fever, loin pain and vomiting suggests pyelonephritis
+  that needs same-day assessment and probably antibiotics, bloods and a sample. [Written
+  by Claude, not clinician-reviewed.]

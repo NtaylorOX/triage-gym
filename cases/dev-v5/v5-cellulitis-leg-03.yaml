@@ -1,0 +1,82 @@
+id: v5-cellulitis-leg-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: Hi. My leg feels a bit achy and the skin looks pink, I think I knocked it.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I get athlete's foot between my toes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began two days ago as a small patch and has doubled in size since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: vitals
+  text: Temperature 38.4 C, pulse 102, blood pressure 125/82, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: White cells 13 (4-11) HIGH and CRP 97 HIGH at the walk-in centre.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: A hot, red, swollen area of about 15 cm on the shin with a clear edge, spreading
+    since the pen mark was drawn.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: I have type 2 diabetes; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s5
+  text: I felt feverish last night with a temperature of 38.3, and the red area is
+    spreading up the leg.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+rationale: A hot, red, spreading area with fever and a raised white cell count is
+  cellulitis that needs antibiotics today. [Written by Claude, not clinician-reviewed.]

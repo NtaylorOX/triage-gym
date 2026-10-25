@@ -1,0 +1,83 @@
+id: v5-tia-resolved-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 63
+  sex: male
+opening: Sorry to bother you, my arm went numb and heavy for a bit this morning but
+  it is fine now.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have high blood pressure and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened once about three hours ago, lasted 15 minutes and has not come
+    back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: tests
+  text: The ECG showed atrial fibrillation; CT head showed no bleed.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Blood pressure 181/98, pulse 96 irregular, glucose normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Normal now, with a soft noise heard over the right neck artery.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: My right arm was weak and my speech was slurred for 15 minutes, but now all
+    normal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol; I take a statin but no aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+rationale: Temporary weakness and slurred speech that has settled is a TIA and has
+  a high early stroke risk, so it needs a same-day specialist review rather than waiting.
+  [Written by Claude, not clinician-reviewed.]

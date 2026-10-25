@@ -1,0 +1,81 @@
+id: v5-common-cold-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: male
+opening: Hi. I feel bunged up and sneezy, I think I have a cold.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I am drinking plenty and resting.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days, getting a little better today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: No chest pain or breathlessness; just a blocked nose and a tickly cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 80, blood pressure 115/75, oxygen 99%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Temperature 36.9, a runny nose, red throat but no white patches, chest clear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: A cold usually clears in about a week. Rest, drink fluids and take paracetamol
+  if you need it. Seek help if you get breathless, have a high fever for several days
+  or feel much worse. [Written by Claude, not clinician-reviewed.]

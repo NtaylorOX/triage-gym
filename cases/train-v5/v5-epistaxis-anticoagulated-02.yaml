@@ -1,0 +1,85 @@
+id: v5-epistaxis-anticoagulated-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 73
+  sex: male
+opening: I have been bleeding from my nose for over an hour and it will not stop.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I blew my nose hard this morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started this morning, stopped for a bit, and restarted three times; now
+    continuous for 40 minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: Blood from the right nostril and running down the back of my throat, I have
+    swallowed a lot and felt sick.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: Warfarin for a mechanical heart valve, and I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: exam
+  text: Active bleeding from the right nostril that does not stop after 15 minutes
+    of firm pressure.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: The INR was 5.3 (target 2.5-3.5) at the anticoagulation clinic this week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 97, blood pressure 118/71, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: A nosebleed that will not stop with a high INR on warfarin needs same-day
+  packing and reversal of the blood thinner, and 999 if you faint or bleeding is heavy.
+  [Written by Claude, not clinician-reviewed.]

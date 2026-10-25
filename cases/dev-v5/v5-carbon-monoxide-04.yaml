@@ -1,0 +1,83 @@
+id: v5-carbon-monoxide-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: female
+opening: I keep feeling dizzy and muddled when I am at home but better when I go out.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had the gas boiler on a lot this week during the cold snap.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has built up over a week and it gets better when I am away from the house.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: I have chest tightness, and my heart is racing even when I rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s4
+  text: I feel muddled and have vision problems, and I nearly fainted this morning.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: No medical problems; my boiler has not been serviced for three years.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 110, blood pressure 141/90; oxygen 100% on the finger probe, which can
+    be falsely normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Cherry-pink flushed skin, unsteady walking, and slow thinking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: The fire service meter showed carbon monoxide at 139 ppm in the kitchen; the
+    COHb on my blood gas was 27.0% (below 3 normally).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: Headaches, dizziness and confusion in several people at home that improve
+  away from it, with a high carboxyhaemoglobin, is carbon monoxide poisoning; leave
+  the house and call 999. [Written by Claude, not clinician-reviewed.]

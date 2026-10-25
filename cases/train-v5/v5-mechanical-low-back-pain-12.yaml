@@ -1,0 +1,88 @@
+id: v5-mechanical-low-back-pain-12
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: female
+opening: My back goes into spasm when I get out of the car.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I lifted a heavy pot a week ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I sit all day at a desk.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A sudden twinge during lifting ten days ago, slowly improving but still sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: No numbness, no leg weakness, and no tingling in the saddle area.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: No cancer, no steroids, no previous back surgery.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No trouble passing water or opening my bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: vitals
+  text: Pulse 77, blood pressure 131/79, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: No scans; none needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Tender muscles on both sides of the lower back, normal leg strength and reflexes,
+    and a straight leg raise is negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: Back pain after lifting with normal strength, normal bladder and bowel
+  function and no numbness is a mechanical strain; keep moving, use painkillers and
+  book a GP review if it is not better in a few days. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,83 @@
+id: v5-knee-osteoarthritis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 60
+  sex: female
+opening: 'Quick question: My knee has been sore for months and it is stiff in the
+  morning.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: The pain is worse when it rains.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Gradual over a year, and worse in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever, the knee is not hot or red, and I have not had a fall.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: I take paracetamol and occasional ibuprofen; no blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Crepitus and bony swelling at the knee, mild stiffness, no heat, redness or
+    effusion.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: An X-ray showed narrowing of the joint space consistent with osteoarthritis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Pulse 75, blood pressure 126/86, temperature 36.7 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Gradual knee pain and stiffness with crepitus and joint-space narrowing
+  is osteoarthritis and needs a routine GP review of pain relief, exercise and physio.
+  [Written by Claude, not clinician-reviewed.]

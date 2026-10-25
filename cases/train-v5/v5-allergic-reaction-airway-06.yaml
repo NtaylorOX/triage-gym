@@ -1,0 +1,80 @@
+id: v5-allergic-reaction-airway-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: 'Quick question: My face feels a bit puffy and I have a cough since the meal.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am allergic to nuts but I thought the sauce was safe.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started 20 minutes after eating and is getting worse every few minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: My throat feels tight, my voice is hoarse, I am wheezing and I feel faint.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: Hay fever and asthma; I carry an adrenaline pen that I have not used yet.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 132, blood pressure 85/51, oxygen 91%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: No tests; the paramedic noted oxygen 90%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Swollen lips and tongue, widespread hives, and a wheeze on breathing out.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Hives with lip and tongue swelling, a tight throat, wheeze and low blood
+  pressure after food is anaphylaxis and needs adrenaline and 999 now. [Written by
+  Claude, not clinician-reviewed.]

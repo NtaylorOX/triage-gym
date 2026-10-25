@@ -1,0 +1,88 @@
+id: v5-carpal-tunnel-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 51
+  sex: male
+opening: Sorry to bother you, my hand goes numb at night and I have to shake it to
+  wake it up.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I use a keyboard and mouse all day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am 30 weeks pregnant.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over about three months, and it is not getting worse quickly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: vitals
+  text: Pulse 75, blood pressure 120/70.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Reduced feeling in the thumb, index and middle fingers, a positive Phalen
+    test, and a slightly weak thumb.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: No nerve conduction tests yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: No diabetes or thyroid disease known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: Tingling in the thumb, index and middle fingers, no weakness of the face or
+    leg, and no speech problems.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+rationale: Night-time numbness in the thumb and first two fingers with a positive
+  Phalen test is carpal tunnel syndrome; a GP can discuss splints and referral in
+  the next few days. [Written by Claude, not clinician-reviewed.]

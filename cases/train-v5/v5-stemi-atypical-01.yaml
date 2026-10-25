@@ -1,0 +1,79 @@
+id: v5-stemi-atypical-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: male
+opening: 'Quick question: There is an odd ache in my jaw and my left arm feels a bit
+  tired, nothing dramatic.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have diabetes and high cholesterol.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began an hour and a half ago and has not eased with antacids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s2
+  text: A heavy pressure in the middle of my chest spreading to my jaw, with a cold
+    sweat and some breathlessness.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: Type 2 diabetes, high blood pressure, ex-smoker, taking metformin and a statin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: tests
+  text: The ECG shows ST elevation in the inferior leads and the troponin is 847 ng/L
+    (below 14) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 56, blood pressure 102/63, oxygen 95%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Pale and sweaty, clammy skin, and a normal chest sound.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: Jaw and arm discomfort with a cold sweat, ST elevation on the ECG and a
+  raised troponin is a heart attack and needs 999 now. [Written by Claude, not clinician-reviewed.]

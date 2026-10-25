@@ -1,0 +1,79 @@
+id: v5-simple-cystitis-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 43
+  sex: female
+opening: I have a sore lower tummy and my urine smells strong.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have had cystitis a couple of times before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Since yesterday morning, a bit worse today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever, no back pain, no shaking chills.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No kidney problems, I am not pregnant, no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: No blood that I can see; no vomiting; no discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: tests
+  text: The urine dipstick was positive for leucocytes and nitrites; no bloods done.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Temperature 36.8 C, pulse 77, blood pressure 121/71.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Mild tenderness above the pubic bone, no loin tenderness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: Burning and frequency without fever or back pain is a simple bladder infection;
+  see a GP or pharmacist in the next day or two for treatment, and sooner if you get
+  a fever or loin pain. [Written by Claude, not clinician-reviewed.]

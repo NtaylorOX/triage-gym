@@ -1,0 +1,79 @@
+id: v5-otitis-externa-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I have a blocked sore ear and it hurts when I touch the outside.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I swim three times a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days, with the pain increasing and some discharge since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever, no swelling behind the ear, and no dizziness; hearing is a bit muffled.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: hist
+  text: No diabetes; no previous ear surgery or grommets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: vitals
+  text: Temperature 36.8 C, pulse 80, blood pressure normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Red, swollen ear canal with some debris, painful when the ear is pulled, and
+    the eardrum cannot be seen.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: No tests done.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: An itchy painful ear after swimming with a tender swollen canal is otitis
+  externa that usually needs ear drops, so book a GP appointment in the next few days.
+  [Written by Claude, not clinician-reviewed.]

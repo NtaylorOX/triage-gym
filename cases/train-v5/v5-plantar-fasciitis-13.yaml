@@ -1,0 +1,80 @@
+id: v5-plantar-fasciitis-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: female
+opening: 'Quick question: My foot hurts when I stand after sitting for a long time.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I started running again two months ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: For six weeks, steadily the same, worse after sitting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever, no swelling, no redness, and no injury.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: No medicines; I wear worn trainers.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 71, blood pressure 129/82.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: No scans or blood tests.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: Tenderness at the inner heel on the sole of the foot and tight calf muscles,
+    no swelling or redness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Heel pain that is worst on the first steps in the morning with tenderness
+  at the heel is plantar fasciitis and a GP or physio can help in the next few days.
+  [Written by Claude, not clinician-reviewed.]

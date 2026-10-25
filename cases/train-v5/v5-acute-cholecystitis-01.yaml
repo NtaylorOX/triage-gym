@@ -1,0 +1,80 @@
+id: v5-acute-cholecystitis-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 71
+  sex: female
+opening: Hi. I have a niggle in the upper tummy and my back and a bit of a temperature.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had two big takeaway meals this week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started after a fatty meal 18 hours ago and has not eased, getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: A temperature of 38.4, and a sharp pain under the right ribs that catches
+    my breath when I breathe in.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: I vomited twice, no blood, and my stools are paler than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: vitals
+  text: Temperature 38.1 C, pulse 99, blood pressure 134/83.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: White cells 15 HIGH, CRP 106 HIGH, bilirubin normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Tender in the right upper tummy, and I stop breathing in when the doctor presses
+    there (Murphy's sign).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: Right upper tummy pain with fever, vomiting and a positive Murphy's sign
+  suggests acute cholecystitis that needs same-day assessment and antibiotics. [Written
+  by Claude, not clinician-reviewed.]

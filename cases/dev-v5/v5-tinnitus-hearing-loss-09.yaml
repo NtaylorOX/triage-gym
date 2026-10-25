@@ -1,0 +1,79 @@
+id: v5-tinnitus-hearing-loss-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: Hi. There is a constant whistling in my left ear and it is worse at night.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I worked in a noisy factory for years.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has been there for about three months, no change lately.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: No facial droop, no weakness, no dizziness, no sudden hearing loss.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: No ear surgery; no medicines other than occasional aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: tests
+  text: A hearing test showed mild bilateral high-frequency loss; no scans so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Blood pressure 129/85, pulse 78.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Wax in the right ear, normal eardrums, and a mild symmetrical high-frequency
+    hearing loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Long-standing tinnitus on both sides with mild high-frequency hearing loss
+  and no sudden change is common and a GP can review it in the next few days. [Written
+  by Claude, not clinician-reviewed.]

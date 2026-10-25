@@ -1,0 +1,84 @@
+id: v5-tia-resolved-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 67
+  sex: female
+opening: I had a funny turn and could not find my words for a few minutes, but I am
+  back to normal.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have high blood pressure and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened once about three hours ago, lasted 15 minutes and has not come
+    back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: My right arm was weak and my speech was slurred for 15 minutes, but now all
+    normal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol; I take a statin but no aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: tests
+  text: The ECG showed atrial fibrillation; CT head showed no bleed.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Blood pressure 163/103, pulse 93 irregular, glucose normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Normal now, with a soft noise heard over the right neck artery.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Temporary weakness and slurred speech that has settled is a TIA and has
+  a high early stroke risk, so it needs a same-day specialist review rather than waiting.
+  [Written by Claude, not clinician-reviewed.]

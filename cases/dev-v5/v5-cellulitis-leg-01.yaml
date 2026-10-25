@@ -1,0 +1,82 @@
+id: v5-cellulitis-leg-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: female
+opening: Hello, my leg feels a bit achy and the skin looks pink, I think I knocked
+  it.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a scratch from the garden last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began two days ago as a small patch and has doubled in size since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: I felt feverish last night with a temperature of 38.3, and the red area is
+    spreading up the leg.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: I have type 2 diabetes; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: A hot, red, swollen area of about 15 cm on the shin with a clear edge, spreading
+    since the pen mark was drawn.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: White cells 17 (4-11) HIGH and CRP 112 HIGH at the walk-in centre.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 38.4 C, pulse 102, blood pressure 130/77, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: A hot, red, spreading area with fever and a raised white cell count is
+  cellulitis that needs antibiotics today. [Written by Claude, not clinician-reviewed.]

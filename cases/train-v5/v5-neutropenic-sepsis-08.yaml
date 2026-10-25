@@ -1,0 +1,82 @@
+id: v5-neutropenic-sepsis-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: male
+opening: 'Quick question: I feel a bit warm and shivery, but I had my chemo last week
+  so I thought it was normal.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am on chemotherapy for breast cancer.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began this morning and I have been getting shivers every hour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: hist
+  text: Chemotherapy eight days ago for cancer; I have a chest port.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s5
+  text: I have a temperature of 38.6, no rash, but I have a sore mouth and a red tender
+    port site.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: exam
+  text: The skin around the port is red and tender, the mouth has sores, and nothing
+    was heard in the chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: Neutrophils 0.3 (1.5-7.5) LOW, white cells 1.0 LOW, CRP 121 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Temperature 38.7 C, pulse 117, blood pressure 93/64, oxygen 96%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: A fever during chemotherapy with a very low neutrophil count is neutropenic
+  sepsis and needs 999 and antibiotics within the hour. [Written by Claude, not clinician-reviewed.]

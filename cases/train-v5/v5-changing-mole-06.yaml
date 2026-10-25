@@ -1,0 +1,81 @@
+id: v5-changing-mole-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: female
+opening: Hi. There is a mole on my back that my partner says has changed.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: The mole is about 4 mm across.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I only noticed it recently; it might have grown a little over several months.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: It does not bleed, is not painful, and I have no other new skin lesions or
+    lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: Fair skin; no history of skin cancer in the family.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: tests
+  text: Not been photographed or tested yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Pulse 75, blood pressure 120/73.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: A symmetrical, evenly brown, 4 mm mole with a regular border and no ulceration.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: A small, evenly coloured mole with a regular border and no bleeding is
+  unlikely to be serious, but a GP should look at it in the next few days. [Written
+  by Claude, not clinician-reviewed.]

@@ -1,0 +1,88 @@
+id: v5-costochondritis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: female
+opening: Sorry to bother you, I am worried it is my heart, the chest pain won't go
+  away.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I started a new weights routine last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had a nasty cough for a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days ago after the gym, a bit better today, and unchanged since an hour
+    ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: The pain is sharp and local, worse on moving my arm or breathing in, not spreading,
+    and I am not short of breath or sweaty.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: Fit and well; I do not smoke and I take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: exam
+  text: Tender over the left costochondral joint, and pressing on it reproduces the
+    pain exactly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: The ECG and troponin were normal at the walk-in centre, and the chest X-ray
+    was clear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 79, blood pressure 120/73, oxygen 99%, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Sharp, local chest pain reproduced by pressing the ribs, with a normal
+  ECG and troponin, is costochondritis. Rest and painkillers help; seek help if it
+  spreads, you get sweaty or breathless. [Written by Claude, not clinician-reviewed.]

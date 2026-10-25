@@ -1,0 +1,84 @@
+id: v5-meningococcal-septicaemia-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: female
+opening: Sorry to bother you, I am feeling rough since this morning and I have some
+  spots on my legs.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I started uni last month and have not had my meningitis vaccine.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started about eight hours ago and I have got much worse over the evening.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: A rash of small purple spots on my legs that does not fade when I press a
+    glass on it, a stiff neck and cold hands and feet.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: I am normally fit and take nothing regular; I have not had the meningitis
+    jab.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: Light hurts my eyes and I feel muddled and very sleepy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: tests
+  text: Not yet done; the paramedic noted lactate 5.0 mmol/L HIGH on the machine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 127, blood pressure 95/52, temperature 39.4 C, breathing 26 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Non-blanching purple rash spreading over the legs and trunk, neck stiffness,
+    and cold mottled limbs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: A non-blanching rash, fever, neck stiffness, sensitivity to light and a
+  fast pulse with low blood pressure mean meningococcal sepsis or meningitis and need
+  999 immediately. [Written by Claude, not clinician-reviewed.]

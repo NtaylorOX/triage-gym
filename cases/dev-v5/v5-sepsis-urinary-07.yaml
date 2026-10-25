@@ -1,0 +1,82 @@
+id: v5-sepsis-urinary-07
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 85
+  sex: male
+opening: Hi. I feel a bit shivery and washed out since yesterday, I think I have caught
+  something.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am on tablets for my blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started two days ago and has been getting worse each day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: hist
+  text: I have type 2 diabetes and I take metformin; no pregnancy possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: vitals
+  text: Blood pressure 78/49, pulse 116, temperature 39.3 C, breathing 26 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Tender over the bladder and the right loin, confused about the date, and skin
+    cold and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Blood tests show white cells 23 (4-11) HIGH and CRP 316 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: Low blood pressure, a fast pulse, fever and a high lactate with a urinary
+  infection mean urosepsis, which needs 999 and hospital treatment within the hour.
+  [Written by Claude, not clinician-reviewed.]

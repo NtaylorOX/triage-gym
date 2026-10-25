@@ -1,0 +1,84 @@
+id: v5-diverticulitis-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 76
+  sex: female
+opening: Sorry to bother you, there is a tender spot on the left of my tummy and I
+  do not feel hungry.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I eat little fibre and I have been constipated lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of increasing pain, which has become constant and worse when I
+    move.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: A temperature of 38.2 and a tender lump on the left lower tummy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: A little bit of nausea, no vomiting, and my stools are looser with some mucus;
+    no blood.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Temperature 37.9 C, pulse 98, blood pressure 122/77.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: White cells 15 HIGH, CRP 150 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: Left lower tummy tenderness with guarding but no rigidity.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: Left-sided tummy pain with fever and a high CRP suggests acute diverticulitis,
+  which needs a same-day review for antibiotics and possibly a scan. [Written by Claude,
+  not clinician-reviewed.]

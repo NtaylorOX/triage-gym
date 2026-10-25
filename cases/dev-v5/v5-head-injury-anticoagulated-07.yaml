@@ -1,0 +1,89 @@
+id: v5-head-injury-anticoagulated-07
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 82
+  sex: female
+opening: Sorry to bother you, I slipped in the garden and knocked my head, no big
+  deal.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did not lose consciousness.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have a small lump on the right side of my forehead.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened four hours ago and I have a mild headache that is getting a little
+    worse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: exam
+  text: A 4 cm swelling on the forehead, alert and orientated, no neurological problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Blood pressure 139/80, pulse 77, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: No tests yet; my last INR a week ago was 4.1.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: I felt sick once, but no vomiting and no bleeding from the ears or nose.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: I take warfarin for an irregular heartbeat, and my last INR was high at 4.3.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+rationale: A head injury while on a blood thinner with a growing headache can cause
+  a delayed bleed inside the head, so you need a same-day scan even if you feel well.
+  [Written by Claude, not clinician-reviewed.]

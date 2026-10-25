@@ -1,0 +1,86 @@
+id: v5-svt-hypotension-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: Hi. I feel a bit odd, my pulse feels fast and my vision keeps going grey
+  at the edges.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have an overactive thyroid.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had short episodes of fast heartbeat before that settled by themselves.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started suddenly three hours ago and has not stopped, unlike my usual episodes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: Chest pressure with the racing heart, breathless and I nearly fainted twice.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: No regular medicines apart from carbimazole; I have been ill recently.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: exam
+  text: Pale, cold hands, and a very fast regular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: The ECG shows a regular narrow-complex tachycardia at 193 per minute.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Pulse 196, blood pressure 85/49, oxygen 94%, clammy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: A very fast heart rate with chest pressure, near-fainting and low blood
+  pressure means the rhythm is not tolerated and needs 999 and urgent treatment. [Written
+  by Claude, not clinician-reviewed.]

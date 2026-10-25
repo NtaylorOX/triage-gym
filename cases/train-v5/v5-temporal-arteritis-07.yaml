@@ -1,0 +1,81 @@
+id: v5-temporal-arteritis-07
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 76
+  sex: male
+opening: Hello, my jaw aches when I chew, it must be my teeth.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have had polymyalgia symptoms in the shoulders for a year.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three weeks of headache that is worse than anything before, getting more severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: hist
+  text: Polymyalgia rheumatica; I take no steroids at the moment.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: Jaw pain after a few minutes of chewing and a tender lump over the right temple;
+    temperature 37.8.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: A brief blur in my right eye yesterday and I saw double for a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: exam
+  text: A tender, thickened, non-pulsatile right temporal artery, and normal vision
+    at the moment.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: ESR 110 mm/h (below 30) HIGH and CRP 109 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Blood pressure 149/82, pulse 84, temperature 38.0 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Temple tenderness, jaw pain on chewing, brief visual symptoms and a very
+  high ESR suggest giant cell arteritis, which needs same-day steroids to prevent
+  permanent blindness. [Written by Claude, not clinician-reviewed.]

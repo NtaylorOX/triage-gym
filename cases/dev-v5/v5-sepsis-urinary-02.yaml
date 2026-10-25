@@ -1,0 +1,81 @@
+id: v5-sepsis-urinary-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 62
+  sex: male
+opening: Sorry to bother you, I feel a bit shivery and washed out since yesterday,
+  I think I have caught something.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am on tablets for my blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Slowly worse over three days, but much worse since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: I have type 2 diabetes and I take metformin; no pregnancy possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: tests
+  text: Blood tests show white cells 27 (4-11) HIGH and CRP 235 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Tender over the bladder and the right loin, confused about the date, and skin
+    cold and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 132, blood pressure 85/55, temperature 38.9 C, oxygen 95%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Low blood pressure, a fast pulse, fever and a high lactate with a urinary
+  infection mean urosepsis, which needs 999 and hospital treatment within the hour.
+  [Written by Claude, not clinician-reviewed.]

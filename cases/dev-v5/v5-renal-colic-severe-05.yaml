@@ -1,0 +1,83 @@
+id: v5-renal-colic-severe-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: male
+opening: I have a bad ache in my side and back that comes and goes, I cannot get comfortable.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I do not drink much water at work.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began suddenly 8 hours ago, comes in waves, and the pain moves down toward
+    my groin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: exam
+  text: Tender in the right loin and groin, with no signs of infection or peritonitis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Temperature 37.1 C, pulse 93, blood pressure 150/89, pain 9/10.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: Urine blood 3+, no nitrites; creatinine slightly up at 127, CT shows a 6 mm
+    stone at the right ureter.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever, but waves of severe pain that make me writhe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: Pink urine, I vomited once, and no problems passing water but it is painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+rationale: Severe colicky loin pain with blood in the urine and a ureteric stone needs
+  same-day assessment for pain relief and checks of kidney function. [Written by Claude,
+  not clinician-reviewed.]

@@ -1,0 +1,79 @@
+id: v5-neutropenic-sepsis-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 43
+  sex: female
+opening: 'Quick question: I have a sore mouth and I feel a bit off, no big problems.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: My last cycle was eight days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began this morning and I have been getting shivers every hour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: I have a temperature of 38.6, no rash, but I have a sore mouth and a red tender
+    port site.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: Chemotherapy eight days ago for cancer; I have a chest port.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: tests
+  text: Neutrophils 0.2 (1.5-7.5) LOW, white cells 0.5 LOW, CRP 125 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: The skin around the port is red and tender, the mouth has sores, and nothing
+    was heard in the chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Temperature 38.5 C, pulse 113, blood pressure 104/63, oxygen 96%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: A fever during chemotherapy with a very low neutrophil count is neutropenic
+  sepsis and needs 999 and antibiotics within the hour. [Written by Claude, not clinician-reviewed.]

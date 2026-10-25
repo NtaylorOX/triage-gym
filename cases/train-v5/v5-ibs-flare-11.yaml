@@ -1,0 +1,80 @@
+id: v5-ibs-flare-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: female
+opening: My stomach has been crampy and bloated for months and I'm running to the
+  toilet.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: Dairy seems to make it worse.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: On and off for over a year; worse for the past three weeks, but no change
+    this week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: vitals
+  text: Pulse 79, blood pressure 112/73, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Blood tests, coeliac screen and a stool test for calprotectin were all normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Soft tummy with mild tenderness across the lower part, no lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: hist
+  text: No medicines; no family history of bowel cancer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No blood in my stools and no vomiting; I have not lost any weight.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: No fever, no night-time symptoms, and the pain is mild to moderate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+rationale: Long-standing crampy pain and changing bowel habit with normal bloods and
+  a normal calprotectin is irritable bowel syndrome; book a GP appointment in a few
+  days to review diet and treatment. [Written by Claude, not clinician-reviewed.]

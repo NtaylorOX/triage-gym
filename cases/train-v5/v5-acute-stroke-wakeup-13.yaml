@@ -1,0 +1,83 @@
+id: v5-acute-stroke-wakeup-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 63
+  sex: male
+opening: I have been a bit slurry when I talk since I woke, probably just tired.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I woke up at 7 and was fine at 11 the night before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I found it when I woke up three hours ago; it has not changed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever and no rash, no headache, but I dropped my cup.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: The right side of my face droops, my right arm drifts down and my speech is
+    slurred.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: Atrial fibrillation and high blood pressure; I take apixaban but I missed
+    a few doses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Right facial droop, right arm drift, slurred speech, and reduced power in
+    the right hand.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Blood pressure 189/108, pulse 104 irregular, glucose 6.1 mmol/L.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Facial droop, arm weakness and slurred speech are the signs of a stroke,
+  and 999 is needed now because clot-busting treatment works only in the first hours.
+  [Written by Claude, not clinician-reviewed.]

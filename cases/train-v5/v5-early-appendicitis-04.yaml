@@ -1,0 +1,89 @@
+id: v5-early-appendicitis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 12
+  sex: male
+opening: Sorry to bother you, I have a stomach ache that gets worse when I walk or
+  cough.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: The pain moved lower and to the right during the night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a normal lunch yesterday, nothing odd.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started at my belly button yesterday evening and moved to the lower right
+    side overnight, now sharper.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: I vomited once and have had no appetite; no blood, normal stools.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: A slight temperature of 37.9 and it hurts when I cough or hop.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: exam
+  text: Tender in the right lower tummy with guarding and pain on the left side when
+    pressing, and rebound.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: White cells 14 HIGH with neutrophils high, CRP 59 HIGH, urine normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 38.1 C, pulse 102, blood pressure 128/75.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Pain that moves to the right lower tummy with tenderness, guarding and
+  a raised white cell count suggests appendicitis and needs a same-day surgical review.
+  [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,88 @@
+id: v5-hypoglycaemia-insulin-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: Hello, my husband says I am being odd and snappy, but I feel fine, just a
+  bit hungry.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take insulin for diabetes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I skipped lunch after the injection.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started about an hour ago and the confusion is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: Yes, I am confused, my speech is slurred and I cannot do simple things.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: Type 1 diabetes on insulin, and I took my usual dose and then did not eat.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: tests
+  text: Finger-prick glucose 1.4 mmol/L and the glucose gel did not help.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Pulse 109, blood pressure 137/84, sweaty, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: A glucose below 2 with confusion and slurred speech on insulin is severe
+  hypoglycaemia and needs 999 because they cannot safely swallow sugar. [Written by
+  Claude, not clinician-reviewed.]

@@ -1,0 +1,84 @@
+id: v5-paracetamol-overdose-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: female
+opening: I did something silly last night but I feel fine now, just a bit queasy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had a bad argument yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started last night and I have been sick a few times since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: I took about 30 paracetamol tablets last night after an argument, and I did
+    not tell anyone.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 107, blood pressure 115/77, temperature 37.2 C, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: Paracetamol level 255 mg/L at 14 hours, well above the treatment line; ALT
+    177 (rising) and INR 1.6.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Tender in the upper right tummy but otherwise well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Taking a large amount of paracetamol can cause fatal liver failure even
+  when you feel well at first; this needs 999 and treatment with acetylcysteine today,
+  and a mental health assessment. [Written by Claude, not clinician-reviewed.]

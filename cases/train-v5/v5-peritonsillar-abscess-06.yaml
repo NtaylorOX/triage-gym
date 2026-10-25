@@ -1,0 +1,81 @@
+id: v5-peritonsillar-abscess-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: Hello, I have a sore throat on one side and it hurts to open my mouth.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have been drooling a bit because swallowing hurts.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Four days of sore throat, much worse on the left side in the last day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: No chest pain or breathlessness, but swallowing is very painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: No regular medicines; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s5
+  text: Temperature 38.8, muffled voice, and I can only open my mouth a finger-width.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: exam
+  text: The left tonsil is swollen and pushed to the middle, the uvula is deviated,
+    and the jaw opens poorly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: Strep swab positive; white cells 18 HIGH, CRP 150 HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Temperature 39.0 C, pulse 114, oxygen 98%, no stridor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: A one-sided sore throat with a muffled voice, trouble opening the mouth
+  and a pushed-over tonsil suggests a quinsy that needs same-day drainage and antibiotics.
+  [Written by Claude, not clinician-reviewed.]

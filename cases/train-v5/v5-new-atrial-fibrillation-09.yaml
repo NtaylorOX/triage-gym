@@ -1,0 +1,84 @@
+id: v5-new-atrial-fibrillation-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 77
+  sex: female
+opening: My heart has been fluttering since this morning and I feel a bit breathless.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Started this morning when I woke up and it has been constant for about nine
+    hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: High blood pressure; no blood thinners and no previous irregular rhythm.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: A fluttery chest, breathless on walking, a little light-headed; no chest pain
+    and I have not fainted.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: vitals
+  text: Pulse 129 irregular, blood pressure 122/76, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Irregularly irregular pulse, a clear chest and no swelling of the ankles.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: The ECG shows atrial fibrillation with a rate of 138; thyroid tests are still
+    pending.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: A new irregular fast heartbeat with breathlessness is probably atrial fibrillation
+  and needs a same-day ECG and rate control, and 999 if you get chest pain or faint.
+  [Written by Claude, not clinician-reviewed.]

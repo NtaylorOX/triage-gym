@@ -1,0 +1,82 @@
+id: v5-ibs-flare-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 55
+  sex: female
+opening: I get stomach pains that ease after I go to the toilet, and it keeps coming
+  back.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It is worse when I am stressed.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: On and off for over a year; worse for the past three weeks, but no change
+    this week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No medicines; no family history of bowel cancer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: No blood in my stools and no vomiting; I have not lost any weight.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: No fever, no night-time symptoms, and the pain is mild to moderate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: tests
+  text: Blood tests, coeliac screen and a stool test for calprotectin were all normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 80, blood pressure 122/76, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Soft tummy with mild tenderness across the lower part, no lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: Long-standing crampy pain and changing bowel habit with normal bloods and
+  a normal calprotectin is irritable bowel syndrome; book a GP appointment in a few
+  days to review diet and treatment. [Written by Claude, not clinician-reviewed.]

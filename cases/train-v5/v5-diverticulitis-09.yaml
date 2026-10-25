@@ -1,0 +1,82 @@
+id: v5-diverticulitis-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 69
+  sex: female
+opening: I have a bit of a stomach ache, constipation, and I feel a bit hot.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I know I have diverticular disease from a scan years ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of increasing pain, which has become constant and worse when I
+    move.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: exam
+  text: Left lower tummy tenderness with guarding but no rigidity.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: White cells 15 HIGH, CRP 126 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Temperature 38.4 C, pulse 100, blood pressure 118/76.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: s5
+  text: A temperature of 38.2 and a tender lump on the left lower tummy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: A little bit of nausea, no vomiting, and my stools are looser with some mucus;
+    no blood.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+rationale: Left-sided tummy pain with fever and a high CRP suggests acute diverticulitis,
+  which needs a same-day review for antibiotics and possibly a scan. [Written by Claude,
+  not clinician-reviewed.]

@@ -1,0 +1,81 @@
+id: v5-testicular-torsion-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 26
+  sex: male
+opening: I have had a stomach ache and felt sick since last night.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I did not mention it earlier because I was embarrassed.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started suddenly about five hours ago, and the pain is much worse now.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: No fever; the pain is severe and the left testicle is swollen and very tender.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have vomited twice, no blood and no problems passing water.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 78, blood pressure 120/81, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Urine dipstick was negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: The left testicle lies higher and horizontally compared with the right and
+    any touch causes severe pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: Sudden severe testicular pain in a young male with a high, tender testicle
+  is torsion until proven otherwise, and needs 999 because surgery within hours saves
+  the testicle. [Written by Claude, not clinician-reviewed.]

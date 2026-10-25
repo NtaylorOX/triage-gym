@@ -1,0 +1,82 @@
+id: v5-elderly-dehydration-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 86
+  sex: female
+opening: Sorry to bother you, I have had the runs for three days and I feel weak and
+  wobbly.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I take a water tablet and one for my blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of diarrhoea and vomiting and I have drunk very little.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: Watery diarrhoea six or seven times a day, no blood, and I have passed very
+    little urine, which is dark.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: High blood pressure on ramipril and furosemide; no diabetes.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Lying blood pressure 113/62, standing 92/50, pulse 100, temperature 37.2 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: Creatinine 166 (baseline 85) HIGH, sodium 128 LOW, urea 15 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Dry mouth, sunken eyes, reduced skin turgor, but no abdominal tenderness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: Dehydration with a rising creatinine and a blood pressure drop on standing
+  in someone on a water tablet and an ACE inhibitor needs same-day assessment and
+  fluids. [Written by Claude, not clinician-reviewed.]

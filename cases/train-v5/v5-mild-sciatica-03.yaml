@@ -1,0 +1,82 @@
+id: v5-mild-sciatica-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 43
+  sex: male
+opening: I have had a shooting pain down the back of my leg for a week.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It started after I lifted a heavy box.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: About a week ago, a bit better in the past two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s4
+  text: Tingling down the outside of the calf, no weakness in the foot, and no numbness
+    around my bottom.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: No cancer or steroids; no fevers.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No trouble with my waterworks or bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: exam
+  text: Positive straight leg raise at 50 degrees, normal strength and reflexes, normal
+    sensation in the saddle area.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 70, blood pressure 122/78.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: No scans or blood tests needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Pain down one leg after lifting with normal strength, bladder and bowel
+  function is mild sciatica; keep active, take painkillers and see a GP in the next
+  few days if it is not improving. [Written by Claude, not clinician-reviewed.]

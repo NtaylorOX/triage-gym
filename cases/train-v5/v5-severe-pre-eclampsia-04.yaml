@@ -1,0 +1,88 @@
+id: v5-severe-pre-eclampsia-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: My feet and hands are very swollen and I am seeing little flashing lights.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: The midwife mentioned my blood pressure was a little high last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: This is my first pregnancy and it has been uneventful so far.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The headache began yesterday and is worse today; the flashing lights started
+    this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: No chest pain, but I am a bit short of breath lying flat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: I keep seeing flashing lights, the vision is blurred, and I feel a bit muddled.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: exam
+  text: Swollen face and hands, brisk reflexes with clonus, and tenderness under the
+    right ribs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Urine protein 3+ on the dipstick; platelets 87 (150-400) LOW and ALT 197 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Blood pressure 170/113, pulse 97, oxygen 97%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: A severe headache with flashing lights, a blood pressure of 170/110 and
+  protein in the urine at 35 weeks is severe pre-eclampsia and needs 999 to prevent
+  a seizure. [Written by Claude, not clinician-reviewed.]

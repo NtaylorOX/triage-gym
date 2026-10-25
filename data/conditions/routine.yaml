@@ -1,0 +1,604 @@
+- id: iron-deficiency-periods
+  gold: routine
+  age: [25, 50]
+  sex: female
+  open:
+  - I have been so tired for months and I get breathless on the stairs.
+  - I look pale and my hair is falling out, I feel exhausted.
+  - I feel dizzy when I stand up quickly, and my nails have gone brittle.
+  vol:
+  - My periods have been very heavy for a year.
+  - I eat very little red meat.
+  s1:
+  - It has crept up over four months and has not changed in the last month.
+  tests:
+  - Haemoglobin {98-112} g/L (120-150) LOW, ferritin {4-9} LOW from my GP bloods; no other results.
+  vitals:
+  - Pulse {78-92}, blood pressure {108-120}/{66-76}, oxygen 98%, temperature normal.
+  exam:
+  - Pale inside the lower eyelids, otherwise normal, with a soft tummy.
+  hist:
+  - Heavy periods, no medicines, I am not pregnant.
+  dis: [s2]
+  s2:
+  - A bit breathless with effort and my heart thumps on stairs, but no chest pain or fainting.
+  why: A mildly low haemoglobin with low iron stores is common with heavy periods and is not an emergency.
+- id: fatty-liver-alt
+  gold: routine
+  age: [35, 65]
+  open:
+  - My blood test said my liver is a bit off, should I be worried?
+  - A letter said my liver tests were high and I should see someone.
+  - I was told my liver enzymes are raised, I feel fine.
+  vol:
+  - I drink about 10 units a week and I am overweight.
+  - I take no regular medicines.
+  tests:
+  - ALT {62-95} (below 40) mildly raised, bilirubin and albumin normal, ultrasound shows a bright fatty liver.
+  vitals:
+  - Pulse {70-84}, blood pressure {128-142}/{80-90}, weight 98 kg, BMI 32.
+  exam:
+  - Slightly overweight with a soft tummy, no jaundice, no tenderness.
+  s5:
+  - No fever and no pain; my urine and stools are normal colour.
+  hist:
+  - Gained weight over the past years; no hepatitis in the family.
+  why: A mildly raised ALT with a fatty liver on ultrasound is common and needs routine follow-up of alcohol, weight and repeat tests.
+- id: underactive-thyroid
+  gold: routine
+  age: [30, 70]
+  open:
+  - I am tired all the time and I feel the cold, and my weight keeps creeping up.
+  - My skin is dry, my hair is thin and I feel low.
+  - I have been constipated and sluggish for months.
+  vol:
+  - My mother had thyroid problems.
+  - I have gained 6 kilos without changing my diet.
+  s1:
+  - Over six months, slowly worse.
+  tests:
+  - TSH {12-24} mU/L (0.4-4.0) HIGH and free T4 slightly low on a GP blood test.
+  vitals:
+  - Pulse {54-64}, blood pressure {118-132}/{74-86}, temperature 36.2 C.
+  exam:
+  - Dry skin, a slow pulse, and a small smooth thyroid swelling in the neck.
+  hist:
+  - No regular medicines; not pregnant.
+  why: A high TSH with a low thyroxine and typical symptoms is an underactive thyroid, which a GP can treat with levothyroxine over the next few days.
+- id: new-type2-diabetes
+  gold: routine
+  age: [40, 70]
+  open:
+  - I have been thirsty and passing water a lot for a few weeks.
+  - My vision has been a bit blurry and I get cuts that heal slowly.
+  - I have been getting thrush and I feel tired.
+  vol:
+  - My father has type 2 diabetes and I am overweight.
+  - I eat a lot of sugary snacks.
+  s1:
+  - About a month, slowly worse, and no change in the last few days.
+  s3:
+  - No vomiting; no blood; I pass a lot of pale urine.
+  tests:
+  - Random glucose {13-17:1} mmol/L and HbA1c {68-85} mmol/mol, ketones negative on the dipstick.
+  vitals:
+  - Pulse {76-88}, blood pressure {134-148}/{82-92}, oxygen 98%, BMI 33.
+  exam:
+  - Overweight, otherwise well, breathing normally and not dehydrated.
+  hist:
+  - High cholesterol only; no steroid tablets.
+  why: A high glucose with a high HbA1c and no ketones in someone who is otherwise well is probably type 2 diabetes and needs a GP appointment this week.
+- id: recurrent-migraine
+  gold: routine
+  age: [20, 50]
+  open:
+  - I get terrible headaches a few times a month and I need to lie in the dark.
+  - My head throbs on one side and I feel sick, it happens again and again.
+  - I keep getting migraines and the tablets are not working as well as before.
+  vol:
+  - I see flashing zigzag lights for about 20 minutes beforehand.
+  - Stress and lack of sleep seem to bring them on.
+  s1:
+  - Years of these, but they are now twice a week and last up to a day.
+  s4:
+  - The zigzags last about 20 minutes then clear fully; no numbness or weakness or slurred speech, same pattern as always.
+  dis: [s4]
+  s5:
+  - No fever, no stiff neck, no rash; light and noise bother me during an attack.
+  exam:
+  - Normal neurology and eye exam; blood pressure normal.
+  vitals:
+  - Blood pressure {112-126}/{68-78}, pulse {66-78}.
+  hist:
+  - I take sumatriptan and ibuprofen; I am on the combined pill.
+  why: Recurring headaches with the same aura pattern, sickness and light sensitivity are migraines; a GP can review preventive treatment in the next few days.
+- id: knee-osteoarthritis
+  gold: routine
+  age: [55, 85]
+  open:
+  - My knee has been sore for months and it is stiff in the morning.
+  - My knees ache on the stairs and I have difficulty getting up from a chair.
+  - I have a creaky, painful knee that is worse after walking.
+  vol:
+  - The pain is worse when it rains.
+  - I am overweight and walking has become harder.
+  s1:
+  - Gradual over a year, and worse in the last month.
+  s5:
+  - No fever, the knee is not hot or red, and I have not had a fall.
+  exam:
+  - Crepitus and bony swelling at the knee, mild stiffness, no heat, redness or effusion.
+  tests:
+  - An X-ray showed narrowing of the joint space consistent with osteoarthritis.
+  vitals:
+  - Pulse {68-80}, blood pressure {126-142}/{76-86}, temperature 36.7 C.
+  hist:
+  - I take paracetamol and occasional ibuprofen; no blood thinners.
+  why: Gradual knee pain and stiffness with crepitus and joint-space narrowing is osteoarthritis and needs a routine GP review of pain relief, exercise and physio.
+- id: benign-ectopic-beats
+  gold: routine
+  age: [20, 55]
+  open:
+  - My heart keeps skipping and thumping, it is scaring me.
+  - I feel flutters in my chest several times a day and sometimes a big thud.
+  - I think something is wrong with my heart, I can feel it missing beats.
+  vol:
+  - I drink four coffees a day and I have been stressed at work.
+  - My dad died of a heart attack at 61.
+  s1:
+  - For about three weeks, mostly when I lie down, and no change recently.
+  s2:
+  - The odd thud when I am sitting still, but no chest pain, no breathlessness, and I have never fainted.
+  dis: [s2, hist]
+  tests:
+  - The 24-hour ECG showed occasional ectopic beats with a normal rhythm otherwise; thyroid tests and bloods were normal.
+  vitals:
+  - Pulse {62-78} and regular on checking, blood pressure {112-126}/{68-78}, oxygen 99%.
+  exam:
+  - Normal heart sounds and a regular pulse, with no murmur.
+  hist:
+  - Fit and well; my father died of a heart attack at 61; I drink lots of coffee.
+  why: Occasional extra beats with a normal ECG, normal bloods and no chest pain, breathlessness or fainting are benign ectopics and can be reviewed by a GP in the next few days.
+- id: costochondritis
+  gold: routine
+  age: [18, 50]
+  open:
+  - I have a sharp pain in the left side of my chest that has been there since yesterday.
+  - I have chest pain when I take a deep breath and it hurts when I press on it.
+  - I am worried it is my heart, the chest pain won't go away.
+  vol:
+  - I started a new weights routine last week.
+  - I have had a nasty cough for a week.
+  s1:
+  - Two days ago after the gym, a bit better today, and unchanged since an hour ago.
+  s2:
+  - The pain is sharp and local, worse on moving my arm or breathing in, not spreading, and I am not short of breath or sweaty.
+  dis: [s2]
+  tests:
+  - The ECG and troponin were normal at the walk-in centre, and the chest X-ray was clear.
+  vitals:
+  - Pulse {68-82}, blood pressure {118-132}/{70-82}, oxygen 99%, temperature 36.8 C.
+  exam:
+  - Tender over the left costochondral joint, and pressing on it reproduces the pain exactly.
+  hist:
+  - Fit and well; I do not smoke and I take no medicines.
+  why: Sharp, local chest pain reproduced by pressing the ribs, with a normal ECG and troponin, is costochondritis. Rest and painkillers help; seek help if it spreads, you get sweaty or breathless.
+- id: reflux-heartburn
+  gold: routine
+  age: [30, 65]
+  open:
+  - I get a burning pain in my chest after meals and it keeps waking me at night.
+  - I have had a burning feeling behind my breastbone for weeks.
+  - My throat feels sour and I have a nagging chest pain when I bend over.
+  vol:
+  - It is worse after spicy food and when I lie down.
+  - I take antacids a few times a week.
+  s1:
+  - Over two months, worse in the last two weeks.
+  s2:
+  - A burning in the middle of my chest after meals, not with exertion, no sweating, and no breathlessness.
+  dis: [s2]
+  s3:
+  - A sour taste in my mouth; no vomiting, no black stools, no difficulty swallowing.
+  tests:
+  - The ECG was normal two weeks ago, and my bloods, including haemoglobin, were normal.
+  vitals:
+  - Pulse {66-80}, blood pressure {122-136}/{74-84}, oxygen 99%.
+  exam:
+  - Mild tenderness in the upper tummy, otherwise a normal examination.
+  hist:
+  - Overweight; I drink two glasses of wine most nights; no medicines.
+  why: Burning after meals that is not linked to exertion, with a normal ECG and bloods, is reflux. A GP can review it in a few days; seek urgent help if it comes with exertion, sweating or spreads to your arm.
+- id: ibs-flare
+  gold: routine
+  age: [20, 55]
+  open:
+  - My stomach has been crampy and bloated for months and I'm running to the toilet.
+  - I get stomach pains that ease after I go to the toilet, and it keeps coming back.
+  - My bowels are all over the place, constipation then diarrhoea.
+  vol:
+  - It is worse when I am stressed.
+  - Dairy seems to make it worse.
+  s1:
+  - On and off for over a year; worse for the past three weeks, but no change this week.
+  s3:
+  - No blood in my stools and no vomiting; I have not lost any weight.
+  s5:
+  - No fever, no night-time symptoms, and the pain is mild to moderate.
+  tests:
+  - Blood tests, coeliac screen and a stool test for calprotectin were all normal.
+  vitals:
+  - Pulse {68-80}, blood pressure {112-126}/{66-78}, temperature normal.
+  exam:
+  - Soft tummy with mild tenderness across the lower part, no lumps.
+  hist:
+  - No medicines; no family history of bowel cancer.
+  why: Long-standing crampy pain and changing bowel habit with normal bloods and a normal calprotectin is irritable bowel syndrome; book a GP appointment in a few days to review diet and treatment.
+- id: mechanical-low-back-pain
+  gold: routine
+  age: [25, 60]
+  open:
+  - My lower back is stiff and painful since I did some gardening.
+  - I have had back pain for ten days and it is not getting better quickly.
+  - My back goes into spasm when I get out of the car.
+  vol:
+  - I sit all day at a desk.
+  - I lifted a heavy pot a week ago.
+  s1:
+  - A sudden twinge during lifting ten days ago, slowly improving but still sore.
+  s4:
+  - No numbness, no leg weakness, and no tingling in the saddle area.
+  s3:
+  - No trouble passing water or opening my bowels.
+  dis: [s4]
+  exam:
+  - Tender muscles on both sides of the lower back, normal leg strength and reflexes, and a straight leg raise is negative.
+  vitals:
+  - Pulse {68-80}, blood pressure {118-132}/{70-82}, temperature normal.
+  tests:
+  - No scans; none needed.
+  hist:
+  - No cancer, no steroids, no previous back surgery.
+  why: Back pain after lifting with normal strength, normal bladder and bowel function and no numbness is a mechanical strain; keep moving, use painkillers and book a GP review if it is not better in a few days.
+- id: plantar-fasciitis
+  gold: routine
+  age: [30, 65]
+  open:
+  - My heel is agony first thing in the morning for the first few steps.
+  - I have a stabbing pain under my heel when I get out of bed.
+  - My foot hurts when I stand after sitting for a long time.
+  vol:
+  - I started running again two months ago.
+  - I walk a lot at work on hard floors.
+  s1:
+  - For six weeks, steadily the same, worse after sitting.
+  exam:
+  - Tenderness at the inner heel on the sole of the foot and tight calf muscles, no swelling or redness.
+  s5:
+  - No fever, no swelling, no redness, and no injury.
+  tests:
+  - No scans or blood tests.
+  vitals:
+  - Pulse {66-78}, blood pressure {118-132}/{70-82}.
+  hist:
+  - No medicines; I wear worn trainers.
+  why: Heel pain that is worst on the first steps in the morning with tenderness at the heel is plantar fasciitis and a GP or physio can help in the next few days.
+- id: persistent-rhinitis
+  gold: routine
+  age: [18, 60]
+  open:
+  - My nose has been blocked and streaming for months and sprays are not helping.
+  - I sneeze constantly and my eyes itch every day.
+  - I think I have a permanent cold that has not gone away in three months.
+  vol:
+  - It is worse in spring but never fully goes away.
+  - I have a cat at home.
+  s1:
+  - Over three months, a little worse in the last few weeks.
+  s2:
+  - A bit of a wheeze at night, but no breathlessness and no chest pain.
+  s5:
+  - No fever, no facial pain, and no discoloured discharge.
+  exam:
+  - Pale swollen nasal lining and clear discharge, and clear lungs.
+  tests:
+  - No tests done so far.
+  vitals:
+  - Pulse {66-78}, blood pressure {112-126}/{66-78}, oxygen 99%.
+  hist:
+  - Mild eczema as a child; no regular medicines.
+  why: Months of blocked, streaming nose and itchy eyes without fever is allergic rhinitis; a GP can review the treatment in the next few days.
+- id: simple-cystitis
+  gold: routine
+  age: [18, 50]
+  sex: female
+  open:
+  - It burns when I pee and I need to go all the time.
+  - I think I have cystitis, I am going to the toilet every half hour.
+  - I have a sore lower tummy and my urine smells strong.
+  vol:
+  - I have had cystitis a couple of times before.
+  - I have a new partner.
+  s1:
+  - Since yesterday morning, a bit worse today.
+  s3:
+  - No blood that I can see; no vomiting; no discharge.
+  s5:
+  - No fever, no back pain, no shaking chills.
+  tests:
+  - The urine dipstick was positive for leucocytes and nitrites; no bloods done.
+  vitals:
+  - Temperature {36.6-37.1:1} C, pulse {70-82}, blood pressure {112-124}/{66-76}.
+  exam:
+  - Mild tenderness above the pubic bone, no loin tenderness.
+  hist:
+  - No kidney problems, I am not pregnant, no allergies.
+  why: Burning and frequency without fever or back pain is a simple bladder infection; see a GP or pharmacist in the next day or two for treatment, and sooner if you get a fever or loin pain.
+- id: otitis-externa
+  gold: routine
+  age: [15, 60]
+  open:
+  - My ear has been itchy and painful since I went swimming.
+  - I have a blocked sore ear and it hurts when I touch the outside.
+  - My ear is aching and some fluid is coming out of it.
+  vol:
+  - I use cotton buds in my ears.
+  - I swim three times a week.
+  s1:
+  - Three days, with the pain increasing and some discharge since yesterday.
+  s5:
+  - No fever, no swelling behind the ear, and no dizziness; hearing is a bit muffled.
+  exam:
+  - Red, swollen ear canal with some debris, painful when the ear is pulled, and the eardrum cannot be seen.
+  tests:
+  - No tests done.
+  vitals:
+  - Temperature {36.6-37.2:1} C, pulse {68-80}, blood pressure normal.
+  hist:
+  - No diabetes; no previous ear surgery or grommets.
+  why: An itchy painful ear after swimming with a tender swollen canal is otitis externa that usually needs ear drops, so book a GP appointment in the next few days.
+- id: carpal-tunnel
+  gold: routine
+  age: [30, 65]
+  open:
+  - My hand goes numb at night and I have to shake it to wake it up.
+  - My fingers tingle and I drop things.
+  - I get pins and needles in my right hand that wake me at 3 am.
+  vol:
+  - I use a keyboard and mouse all day.
+  - I am 30 weeks pregnant.
+  s1:
+  - Over about three months, and it is not getting worse quickly.
+  s4:
+  - Tingling in the thumb, index and middle fingers, no weakness of the face or leg, and no speech problems.
+  exam:
+  - Reduced feeling in the thumb, index and middle fingers, a positive Phalen test, and a slightly weak thumb.
+  dis: [s4]
+  tests:
+  - No nerve conduction tests yet.
+  vitals:
+  - Pulse {68-80}, blood pressure {112-128}/{66-78}.
+  hist:
+  - No diabetes or thyroid disease known.
+  why: Night-time numbness in the thumb and first two fingers with a positive Phalen test is carpal tunnel syndrome; a GP can discuss splints and referral in the next few days.
+- id: low-mood-no-risk
+  gold: routine
+  age: [18, 65]
+  open:
+  - I have not been feeling myself lately and I cannot be bothered with anything.
+  - I feel flat and tired and I am not enjoying things like I used to.
+  - I wake at 4am every day and I feel low.
+  vol:
+  - I lost my job two months ago.
+  - I am not eating much.
+  s1:
+  - It crept in over two months, and it has been about the same for the past three weeks.
+  s4:
+  - I feel low and tired, but no hallucinations, no hopelessness about staying alive and no thoughts of harming myself.
+  s5:
+  - No physical symptoms, no fever, no pain; just poor sleep and low energy.
+  tests:
+  - My GP checked bloods including thyroid and vitamin B12, which were normal.
+  vitals:
+  - Pulse {68-78}, blood pressure {110-124}/{66-76}, weight stable.
+  exam:
+  - Looked tired and low but spoke clearly, with no thoughts of self-harm and no psychosis.
+  hist:
+  - No past depression, no regular medicines; I drink a little at weekends.
+  why: Two months of low mood without thoughts of self-harm is likely depression and a GP can talk through talking therapy and treatment in the next few days; seek urgent help if you ever feel unsafe.
+- id: changing-mole
+  gold: routine
+  age: [30, 70]
+  open:
+  - There is a mole on my back that my partner says has changed.
+  - I noticed a dark spot on my arm that seems bigger than last year.
+  - I have a freckle that is itchy sometimes, I just want it looked at.
+  vol:
+  - I had a lot of sunburn as a child.
+  - The mole is about 4 mm across.
+  s1:
+  - I only noticed it recently; it might have grown a little over several months.
+  s5:
+  - It does not bleed, is not painful, and I have no other new skin lesions or lumps.
+  exam:
+  - A symmetrical, evenly brown, 4 mm mole with a regular border and no ulceration.
+  tests:
+  - Not been photographed or tested yet.
+  vitals:
+  - Pulse {68-78}, blood pressure {112-126}/{66-78}.
+  hist:
+  - Fair skin; no history of skin cancer in the family.
+  why: A small, evenly coloured mole with a regular border and no bleeding is unlikely to be serious, but a GP should look at it in the next few days.
+- id: asymptomatic-hypertension
+  gold: routine
+  age: [40, 70]
+  open:
+  - My blood pressure reading at the pharmacy was high, they said I should see someone.
+  - A health check found my blood pressure is 165 over 100.
+  - I took my blood pressure at home and the numbers are high, but I feel fine.
+  vol:
+  - I eat a lot of salty food and do little exercise.
+  - My father had high blood pressure.
+  s1:
+  - I only noticed it this week; I have had no symptoms.
+  s2:
+  - No chest pain, no breathlessness, no sweating and no faintness.
+  s4:
+  - No headache, no vision changes, no weakness and no confusion.
+  dis: [s4]
+  tests:
+  - The kidney tests and urine dipstick were normal and the ECG was normal.
+  vitals:
+  - Blood pressure {158-170}/{96-102} on three readings, pulse {70-82}, oxygen 99%.
+  exam:
+  - Normal heart sounds, a clear chest, and no swelling of the ankles; the eyes were healthy.
+  hist:
+  - No regular medicines; I smoke occasionally.
+  why: A blood pressure of about 165/100 without symptoms, with a normal ECG and kidney tests, needs a GP review in the next few days and not an emergency.
+- id: microscopic-haematuria
+  gold: routine
+  age: [35, 70]
+  open:
+  - My urine test at work showed a trace of blood.
+  - The nurse said there is blood in my urine on the dipstick, but my urine looks normal.
+  - I had a routine health check and they found blood in my urine.
+  vol:
+  - I have no pain and no burning.
+  - I smoked for 20 years before stopping.
+  s1:
+  - I had no symptoms at all, only the dipstick result this week.
+  s3:
+  - I cannot see any blood, my urine is the usual colour, and I have passed no clots.
+  s5:
+  - No fever, no loin pain and no weight loss.
+  tests:
+  - The urine dipstick showed blood 1+ with no protein or nitrites; kidney function and the blood count are normal.
+  vitals:
+  - Pulse {66-78}, blood pressure {118-132}/{70-82}, temperature normal.
+  exam:
+  - A soft, non-tender tummy and no lumps in the loins.
+  hist:
+  - Ex-smoker; no medicines; no kidney stones.
+  why: Blood found only on a dipstick with normal kidney tests needs a GP review and repeat urine in the next few days to decide on further checks.
+- id: mild-sciatica
+  gold: routine
+  age: [30, 65]
+  open:
+  - I have had a shooting pain down the back of my leg for a week.
+  - My leg tingles and aches from the buttock down to the calf.
+  - I think I have a trapped nerve, the pain goes down one leg.
+  vol:
+  - It started after I lifted a heavy box.
+  - It is worse when I sit for a long time.
+  s1:
+  - About a week ago, a bit better in the past two days.
+  s3:
+  - No trouble with my waterworks or bowels.
+  s4:
+  - Tingling down the outside of the calf, no weakness in the foot, and no numbness around my bottom.
+  dis: [s4]
+  exam:
+  - Positive straight leg raise at 50 degrees, normal strength and reflexes, normal sensation in the saddle area.
+  tests:
+  - No scans or blood tests needed.
+  vitals:
+  - Pulse {68-80}, blood pressure {118-132}/{70-82}.
+  hist:
+  - No cancer or steroids; no fevers.
+  why: Pain down one leg after lifting with normal strength, bladder and bowel function is mild sciatica; keep active, take painkillers and see a GP in the next few days if it is not improving.
+- id: gout-first-toe
+  gold: routine
+  age: [35, 70]
+  sex: male
+  open:
+  - My big toe is red, swollen and agony, even the sheet hurts.
+  - I woke in the night with a hot painful toe, I can't put a sock on.
+  - My foot is very sore around the base of the big toe, I think I stubbed it.
+  vol:
+  - I had a big night out with beer and a steak two days ago.
+  - I take a water tablet for my blood pressure.
+  s1:
+  - It started in the night two days ago and peaked yesterday, a little better this morning.
+  s5:
+  - No fever and no chills; the joint is hot and red but I feel well.
+  exam:
+  - A red, hot, swollen first toe joint, very tender, with no wound or skin break and no other joint involved.
+  tests:
+  - Uric acid {0.50-0.62:2} mmol/L HIGH, white cells and CRP normal or mildly raised.
+  vitals:
+  - Temperature {36.6-37.2:1} C, pulse {70-82}, blood pressure {128-142}/{80-90}.
+  hist:
+  - High blood pressure on bendroflumethiazide; I drink beer.
+  why: A hot, red, very painful big toe joint without fever or a wound after alcohol and rich food is typical of gout; see a GP in the next few days for treatment.
+- id: haemorrhoids-bleeding
+  gold: routine
+  age: [25, 50]
+  open:
+  - There is blood on the toilet paper when I wipe, which has worried me.
+  - I noticed bright red blood in the toilet after I went this morning.
+  - I have some itching and pain around my bottom and I saw blood.
+  vol:
+  - I have been constipated and straining.
+  - I sit for long periods at work.
+  s1:
+  - A few weeks, on and off, and always after hard stools.
+  s3:
+  - Bright red blood on the paper only; stools are not black; no weight loss and no change in bowel habit.
+  s5:
+  - No fever, no severe pain, no lumps that cannot be pushed back.
+  tests:
+  - Blood tests, including a blood count, were normal last month.
+  vitals:
+  - Pulse {68-78}, blood pressure {116-130}/{70-80}, temperature normal.
+  exam:
+  - Small external piles, a soft tummy and no masses.
+  hist:
+  - No family history of bowel cancer; no medicines.
+  why: Bright red blood on the paper after straining with normal bloods is usually haemorrhoids; a GP review in the next few days can confirm it and discuss treatment.
+- id: tinnitus-hearing-loss
+  gold: routine
+  age: [40, 75]
+  open:
+  - I have a ringing in my ears all the time and it is driving me mad.
+  - There is a constant whistling in my left ear and it is worse at night.
+  - My hearing has dropped a bit and there is a buzzing noise.
+  vol:
+  - I worked in a noisy factory for years.
+  - I have been stressed and sleeping poorly.
+  s1:
+  - It has been there for about three months, no change lately.
+  s4:
+  - No facial droop, no weakness, no dizziness, no sudden hearing loss.
+  dis: [s4]
+  exam:
+  - Wax in the right ear, normal eardrums, and a mild symmetrical high-frequency hearing loss.
+  tests:
+  - A hearing test showed mild bilateral high-frequency loss; no scans so far.
+  vitals:
+  - Blood pressure {128-142}/{78-88}, pulse {68-80}.
+  hist:
+  - No ear surgery; no medicines other than occasional aspirin.
+  why: Long-standing tinnitus on both sides with mild high-frequency hearing loss and no sudden change is common and a GP can review it in the next few days.
+- id: fatigue-vitamin-d
+  gold: routine
+  age: [20, 60]
+  open:
+  - I am exhausted all the time and I ache everywhere.
+  - I feel run down and I get no pleasure out of anything lately.
+  - I am so tired I fall asleep at my desk, and my bones are sore.
+  vol:
+  - I work indoors and rarely go outside.
+  - I follow a vegan diet.
+  s1:
+  - Over several months, with no sudden change.
+  s5:
+  - No fever, no night sweats, no weight loss, and no rash.
+  tests:
+  - Vitamin D {18-26} nmol/L (below 30) LOW, haemoglobin and thyroid tests normal, glucose normal.
+  vitals:
+  - Pulse {66-80}, blood pressure {110-124}/{66-76}, temperature normal.
+  exam:
+  - Generally well, a normal examination, with mild tenderness in the shins.
+  hist:
+  - Vegan diet; no medicines; not pregnant.
+  why: Months of tiredness and aching with a low vitamin D and otherwise normal tests is common and a GP can recommend supplements in the next few days.
