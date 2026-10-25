@@ -15,6 +15,7 @@ dependencies = [
 [project.optional-dependencies]
 gpu = ["modal[api-proxy-support]"]
 train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard"]
+sanity = ["vllm", "datasets"]
 tracking = [
     "mlflow>=3.1",
 ]
@@ -53,5 +54,5 @@ markers = ["gpu: needs a GPU", "slow: slow test", "api: calls a paid or remote m
 addopts = "-m 'not gpu and not api'"
 
 [[tool.mypy.overrides]]
-module = ["transformers", "datasets", "peft", "trl", "mlflow"]
+module = ["transformers", "datasets", "peft", "trl", "mlflow", "torch"]
 ignore_missing_imports = true  # optional `train` extra, not installed for local checks
