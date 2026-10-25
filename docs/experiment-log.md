@@ -4,7 +4,7 @@ One short entry per experiment, newest last. Each says what we tried, what happe
 Numbers come from `results/` files; the Inspect logs themselves are git-ignored, so some details can no longer be re-read.
 Add new entries at the bottom with the next number. Keep them short and say plainly what was run and what was only written.
 
-**Models used so far** (all original April-2025 Qwen3 releases, not the 2507 refresh): students `Qwen/Qwen3-0.6B`, `Qwen/Qwen3-1.7B`,
+**Models used so far** (all original April-2025 Qwen3 releases; Qwen3.5, 3.6 and 3.8 have since been released): students `Qwen/Qwen3-0.6B`, `Qwen/Qwen3-1.7B`,
 `Qwen/Qwen3-4B` (the post-trained hybrid-thinking models, not `-Base`); teacher, simulated patient and matcher
 `Qwen/Qwen3-30B-A3B-FP8`. Thinking is switched off through the chat template (`enable_thinking=false`).
 
