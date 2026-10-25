@@ -1,0 +1,76 @@
+id: v2-fluttery-heart
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: female
+opening: My heart feels fluttery and I am a bit lightheaded.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I had a glass of wine tonight.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started two hours ago and has not settled.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: I feel faint when I stand up and my chest is tight.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s6
+  text: No other conditions, no regular medicines, and no allergies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s7
+  text: ECG at the pharmacy showed an irregular fast rhythm, rate 168.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s8
+  text: BP 82/50, pulse 170 and irregular, oxygen 95%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: s9
+  text: My hands are cold and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

@@ -193,3 +193,9 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Result:** held-out reward -0.35 (v2 -0.15), under-triage 0.48, no emergency answers at all. Controls 0.85 correct.
 - **Tells us:** hiding the red flag in the opening was not the main issue. The cases are decided by explicit alarm statements; the held-out ones by lab values and findings. The checklist-style screening also locked the agent into six fixed symptom questions.
 - **Not verified:** whether more diverse screening or lab-driven cases fix it.
+
+## 21. Cases decided by labs, vitals and exam, written and gated; not trained yet (2026-10-25)
+- **Tried:** 46 cases (18 emergency, 12 urgent, 8 routine, 8 self-care; `data/pilot/bundles/b06.yaml`, `cases/train-v4/`) whose label depends on a lab value, vital signs or an exam finding, with a vague or mild opening.
+  Every case is screened with nine standard questions: the six symptom questions of entry 20 plus recent tests, vital signs and examination. Conditions and numbers are my own, chosen to differ from the sealed held-out set (which I read only for the audit in entry 18, so overlap in topic is possible; unchecked).
+- **Result:** 46 of 46 pass the gate (mean 9 questions, mean reward 1.06). The gate's reward floor for authored episodes dropped from 0.8 to 0.7, because nine questions cost 0.27 on their own. `data/sft-claude-v4.jsonl` (333 episodes) and `configs/sft-claude-v4-qwen35-2b.yaml` are ready.
+- **Not verified:** that training on this fixes under-triage. The retrain (about $2) is held until the Modal budget is split with the other thread.
