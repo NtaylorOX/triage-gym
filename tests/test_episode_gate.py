@@ -32,6 +32,7 @@ def test_good_episode_passes_and_builds_tool_rows() -> None:
     ("bad", "expected"),
     [
         (replace(GOOD, level="routine"), "not acceptable"),
+        (replace(GOOD, level="urgent"), "less urgent than gold"),
         (replace(GOOD, level="maybe"), "no valid decision"),
         (replace(GOOD, turns=GOOD.turns[:1]), "red flags never asked"),
         (replace(GOOD, turns=[*GOOD.turns, Turn("Any chest pain?", ["not_a_fact"])]), "not a hidden fact"),

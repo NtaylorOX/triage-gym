@@ -67,14 +67,25 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** a constant can no longer look good on the combined set. We still need to see where the models land.
 - **Next:** run the existing models on the controls (needs a small Modal spend, awaiting Niall's go-ahead). Report the original 60, the controls, and the combined set separately.
 
-## 9. Why does the teacher end without a decision? (2026-10-25, not resolved)
-- **Tried:** read the code paths without GPU. The old Inspect logs are gone (git-ignored), so the failed transcripts cannot be read.
-- **Result:** the code cannot say which cause it is. An episode has no decision if it runs out of 12 turns, or if replies are not valid
-  actions. In the tool protocol a reply with no tool call, or a `dispose` the tool rejects, still burns a turn. The `checklist` prompt pushes the
-  agent to keep asking, and held-out vignettes carry long lab lists inside an 8192-token context. Not yet checked: malformed tool-call
-  JSON from the hermes parser, whether the original (non-2507) Qwen3-30B-A3B in non-thinking mode handles tools worse, and whether any episodes hit the context limit.
-- **Tells us:** the cause is unknown, so "get a stronger teacher" is a guess. Added `end_reason` and `n_invalid` to every episode record so the next run shows it directly.
-- **Next:** one cheap teacher run on the 60 held-out (evaluation only) with transcripts saved. Needs Niall's go-ahead for roughly 1 GPU-hour. Then decide between prompt/parser fixes, `Qwen3-30B-A3B-Instruct-2507`, or keeping only episodes that end in a correct decision.
+## 9. Why does the teacher end without a decision? (2026-10-25, answered)
+- **Tried:** re-ran Qwen3-30B-A3B-FP8 as agent, patient and matcher on the 60 held-out cases, one epoch, tool protocol, `checklist` prompt, on Modal (evaluation only,
+  two short runs, about $0.5 of L40S by my estimate, apps stopped). The old logs were lost, so this also recreated the transcripts. Episodes now record `end_reason` and `n_invalid`.
+- **Result:** 9 of 60 episodes (15%) ended with no decision. In **8 of the 9** the model never called a tool: it wrote its question as plain text, the environment answered
+  "please use the `ask` tool", and the model repeated the same question until the 12 turns ran out (0 questions asked, 12 invalid replies; the ninth alternated, 6 questions and 6 plain-text replies; sample in `results/teacher-diagnostic.md`).
+  Across all 60 episodes there were 2.1 wasted turns each. Not the cause: thinking mode, context length (no errors), or the turn limit.
+  Re-running with `tool_choice` forced to "any" (`-T force_tool=true`): 0 of 60 without a decision.
+- **Numbers (reward v3, rescored, one run each, SE about 0.12):**
+
+| teacher run | reward | correct | undertriage | overtriage | no decision | balanced reward |
+|---|---|---|---|---|---|---|
+| as before (free tool choice) | 0.01 | 0.67 | 0.10 | 0.08 | 0.15 | -0.26 |
+| tool call forced | 0.13 | 0.67 | 0.18 | 0.15 | 0.00 | -0.04 |
+| always urgent (floor) | 0.28 | 0.63 | 0.07 | 0.30 | 0.00 | 0.02 |
+
+- **Tells us:** the main blocker for the teacher was the tool protocol, not weak medicine. Forcing a tool call removes the failures, but the freed-up episodes under-triage, so the
+  teacher still does not beat the constant "urgent" on the 60. It is a usable generator for the gated pipeline, not a good judge. The earlier "-0.16" teacher figure was inflated by these -2 penalties.
+  The same issue explains why SFT on tool-call data fixed the 0.6B model's format failures in entry 4.
+- **Next:** use forced tool choice for all teacher and eval runs; keep every episode through the gate (entries 10 to 12); try a newer teacher later if the data still looks weak.
 
 ## 10. Hand-authored pilot episodes with a quality gate (2026-10-25)
 - **Tried:** 20 episodes on 20 train cases (5 per level, never held-out), written by Claude as both agent and patient, in `data/pilot/episodes.yaml`.
@@ -90,11 +101,34 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** a gate is cheap and works, and authored data can meet it. It does not yet show the data teaches a student better triage.
 - **Next:** audit and fix the train cases' labels and red flags; train a small student on pilot plus gated teacher data and test on held-out and controls (needs a GPU go-ahead).
 
-## 11. Keep and browse every generated text (2026-10-25)
+## 11. Under-triage was counted as correct in the training data (2026-10-25)
+- **Tried:** audited all 373 synthetic train cases and checked the `acceptable` lists against the SFT-v3 episodes (`data/pilot/case-audit.yaml`).
+- **Result:** 120 of 126 emergency cases list "urgent" as acceptable, and 76 of 94 urgent cases list "routine". That is 196 of 220 emergency and urgent cases
+  (89%) where saying a less urgent level counts as correct and scores +1. In the kept SFT-v3 episodes the final level was less urgent than gold in 48 of 312
+  train rows (15%) and 34 of 99 val rows (34%). The data was teaching under-triage. Reading 108 cases also showed weak red flags, hints that do not match their fact,
+  wrong-person facts, a toddler with age 18, and only 30 distinct complaints across the 373 cases.
+- **Tells us:** this likely explains why more teacher data raised under-triage in entry 6 (0.21 to 0.36 for the 1.7B). The held-out set is not affected, since its
+  edge cases take the more urgent level as gold.
+- **Fixed:** `episode_gate.py` and `sft_data.is_good` now reject any episode whose level is less urgent than gold. **Not fixed:** the `acceptable` lists themselves, so train-case rewards still allow under-triage.
+- **Next:** rebuild the SFT set with the stricter rule; tighten the lists.
+
+## 12. Authored episodes and the choice of a newer student (2026-10-25)
+- **Tried:** extended the pilot to 108 gated episodes on 108 train cases (`data/pilot/episodes*.yaml`, `data/sft-claude.jsonl`; 3 replies contain text
+  that is not a case fact, flagged). Looked up newer small models on the Hugging Face API.
+- **Result:** all 108 pass the gate: mean 4.8 questions, mean reward 1.14. The gate is checkable but the fact-to-question mapping is the author's claim.
+  Student candidates: Qwen3.5-0.8B, 2B and 4B (Apache-2.0, released Feb 2026). They are multimodal and hybrid: 3 linear-attention layers to every full-attention layer.
+  Qwen publishes residual-stream SAEs for **Qwen3.5-2B-Base** (and 9B-Base), not for 0.8B or 4B. The 2B tokenizer and chat template accept our tool-call rows
+  with thinking switched off (checked with transformers 5.20.2, no model loaded). The template writes tool calls as XML, so the vLLM server needs a parser for that
+  format (`qwen3_coder` is my expectation, unverified), not `hermes`.
+- **Decision:** use **Qwen3.5-2B** as the main student, and Qwen3.5-4B as the bigger comparison. The SAEs are for the Base model, so how well they transfer to our fine-tune is a question to test.
+- **Not verified:** that TRL, PEFT and vLLM train and serve Qwen3.5 correctly on our setup, and training speed without the linear-attention kernels. That needs a tiny GPU smoke run.
+- **Next:** smoke-train the 2B on the gated data (needs a GPU go-ahead); then author episodes on new complaints for variety.
+
+## 13. Keep and browse every generated text (2026-10-25)
 - **Tried:** added `tracing.py` and `docs/tracing.md`: Inspect logs pushed to a private HF dataset, an end-reason diagnosis (`out_of_turns`,
   `invalid_format`, `invalid_then_asking`, `error`), and an importer that turns each Inspect log into an MLflow run with one trace per
   episode (a span per agent, patient and matcher call). TensorBoard stays for training curves; MLflow is optional in `train.py`.
 - **Result:** offline only. Tests pass, and three scripted episodes (decided, out of turns, invalid replies) showed up correctly in a local MLflow 3.17 UI
   and in `diagnose`. Hub push/pull and the `train.py` switch are written but not run; no real model episodes were traced.
-- **Tells us:** from now on no run should happen without its logs being pushed, so entry 9's question can be answered from transcripts.
-- **Next:** push logs from the teacher diagnostic run (entry 9), then use `diagnose` on them.
+- **Tells us:** from now on no run should happen without its logs being pushed, so questions like entry 9's can be answered from transcripts.
+- **Next:** push logs of future runs and use `diagnose` on them. The entry 9 logs were analysed locally and not pushed.

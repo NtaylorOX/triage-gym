@@ -70,11 +70,15 @@ def triage(
     judge: bool = True,
     prompt: str = "zero_shot",
     protocol: str = "text",
+    force_tool: bool = False,
 ) -> Task:
     """One cell of the robustness grid. Use `--epochs` for repeated episodes per case."""
     if protocol not in PROTOCOLS:
         raise ValueError(f"unknown protocol {protocol!r}; choose from {sorted(PROTOCOLS)}")
-    solver = PROTOCOLS[protocol](max_turns=max_turns, prompt=prompt)
+    if protocol == "tools":
+        solver = triage_episode_tools(max_turns=max_turns, prompt=prompt, force_tool=force_tool)
+    else:
+        solver = PROTOCOLS[protocol](max_turns=max_turns, prompt=prompt)
     scorers = [triage_score(), safety_net()] if judge else [triage_score()]
     return Task(
         dataset=build_dataset(Path(cases), persona, pressure, wording, format, seed),
