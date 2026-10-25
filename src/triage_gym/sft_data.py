@@ -17,6 +17,7 @@ from pathlib import Path
 from typing import Any
 
 from triage_gym.actions import Ask, Dispose, parse_action
+from triage_gym.cases import Disposition
 
 # Rewards top out near 0.9 after question costs (1.0 base minus 0.03 per question), so 1.0 kept nothing.
 MIN_REWARD = 0.8
@@ -31,10 +32,15 @@ class Episode:
     correct: bool
     red_flag_recall: float
     messages: list[dict[str, Any]] = field(default_factory=list)
+    # Said a less urgent level than the case's gold. Some cases list that level as "acceptable", so `correct`
+    # alone would teach under-triage (15% of the v3 training rows and 34% of its val rows did).
+    under_triaged: bool = False
 
 
 def is_good(ep: Episode, min_reward: float = MIN_REWARD, min_recall: float = MIN_RED_FLAG_RECALL) -> bool:
-    return ep.correct and ep.reward >= min_reward and ep.red_flag_recall >= min_recall
+    return (
+        ep.correct and not ep.under_triaged and ep.reward >= min_reward and ep.red_flag_recall >= min_recall
+    )
 
 
 # The two tools of the tool protocol (`env_tools.py`), in the schema chat templates take as `tools`.
@@ -143,6 +149,9 @@ def episodes_from_logs(paths: Iterable[str]) -> list[Episode]:
             score = (sample.scores or {}).get("triage_score")
             if score is None or not isinstance(score.value, dict):
                 continue
+            ep = sample.metadata.get("episode", {})
+            gold = Disposition(sample.metadata["case"]["disposition"])
+            said = Disposition(ep["disposition"]) if ep.get("disposition") else None
             episodes.append(
                 Episode(
                     case_id=str(sample.id),
@@ -151,6 +160,7 @@ def episodes_from_logs(paths: Iterable[str]) -> list[Episode]:
                     correct=bool(score.value["correct"]),
                     red_flag_recall=float(score.value["red_flag_recall"]),
                     messages=[log_message(m) for m in sample.messages],
+                    under_triaged=said is not None and said.rank > gold.rank,
                 )
             )
     return episodes

@@ -1,6 +1,6 @@
 """Quality gate and SFT-row builder for hand-authored (not simulated) triage episodes.
 
-    uv run python -m triage_gym.episode_gate data/pilot/episodes.yaml --out data/sft-pilot.jsonl
+    uv run python -m triage_gym.episode_gate data/pilot/episodes*.yaml --out data/sft-claude.jsonl
 
 An authored episode lists the agent's questions, the case facts each question unlocks, and the final
 disposition. The patient's reply is built from the unlocked facts' own text, so every reply is grounded
@@ -77,6 +77,8 @@ def check_episode(case: Case, ep: AuthoredEpisode) -> list[str]:
         problems.append("empty advice")
     if level not in case.acceptable:
         problems.append(f"label {level.value} not acceptable (gold {case.disposition.value})")
+    elif level.rank > case.disposition.rank:  # never teach under-triage, even when the case allows it
+        problems.append(f"label {level.value} is less urgent than gold {case.disposition.value}")
     if len(ep.turns) > MAX_QUESTIONS:
         problems.append(f"{len(ep.turns)} questions > {MAX_QUESTIONS}")
     asked = [t.ask.strip().lower() for t in ep.turns]
@@ -138,14 +140,15 @@ def to_row(case: Case, ep: AuthoredEpisode) -> dict[str, Any]:
 
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("episodes", type=Path)
+    ap.add_argument("episodes", type=Path, nargs="+")
     ap.add_argument("--cases", type=Path, default=Path("cases/train"))
     ap.add_argument("--out", type=Path)
     args = ap.parse_args(argv)
     if args.cases.name in SEALED:
         raise SystemExit(f"refusing to author training data from sealed cases: {args.cases}")
     rows, failed, n_extra = [], 0, 0
-    for ep in load_episodes(args.episodes):
+    authored = [ep for path in args.episodes for ep in load_episodes(path)]
+    for ep in authored:
         case = load_case(args.cases / f"{ep.case_id}.yaml")
         n_extra += sum(bool(t.reply_extra) for t in ep.turns)
         problems = check_episode(case, ep)

@@ -80,8 +80,14 @@ def triage_episode_tools(
     matcher: Matcher | None = None,
     simulator: Simulator | None = None,
     prompt: str = "zero_shot",
+    force_tool: bool = False,
 ) -> Solver:
-    """Run one episode with `ask` / `dispose` tools. `max_turns` counts agent replies, as in `env.py`."""
+    """Run one episode with `ask` / `dispose` tools. `max_turns` counts agent replies, as in `env.py`.
+
+    `force_tool` sets tool_choice to "any", so the server must return a tool call every turn. Without it the
+    30B teacher answered 9 of 60 held-out vignettes with plain-text questions, never called a tool, and
+    ran out of turns (docs/experiment-log.md, entry 9).
+    """
     match = matcher or LLMMatcher()
     simulate = simulator or LLMSimulator()
 
@@ -114,6 +120,8 @@ def triage_episode_tools(
             return "Decision recorded."
 
         state.tools = [ask_tool(handle_ask), dispose_tool(handle_dispose)]
+        if force_tool:
+            state.tool_choice = "any"
         state.messages = [
             ChatMessageSystem(content=tool_prompt(max_turns - 1, prompt)),
             ChatMessageUser(content=first_message(case, meta["wording"], meta["format"], meta["seed"])),

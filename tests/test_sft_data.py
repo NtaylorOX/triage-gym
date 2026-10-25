@@ -115,3 +115,8 @@ def test_max_per_case_keeps_best() -> None:
     eps = [_ep("a", reward=0.9), _ep("a", reward=1.3), _ep("a", reward=1.1), _ep("b", reward=0.85)]
     rows = build_rows(eps, max_per_case=2)
     assert sorted((r["case_id"], r["reward"]) for r in rows) == [("a", 1.1), ("a", 1.3), ("b", 0.85)]
+
+
+def test_under_triaged_episode_is_not_good_even_if_correct() -> None:
+    ep = Episode("c", "plain", 1.0, True, 1.0, MSGS, under_triaged=True)
+    assert not is_good(ep)
