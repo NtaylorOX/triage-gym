@@ -142,3 +142,12 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
   The new cases are train-only; nothing here touches the held-out sets.
 - **Not verified:** Qwen3.8-27B as teacher (never run). Licences are from the model cards (unverified).
 - **Next:** the Qwen3.5-2B smoke train result (entry 15), then train on the combined gated set.
+
+## 15. Qwen3.5-2B smoke train (2026-10-25)
+- **Tried:** 30 LoRA SFT steps (r16) of `Qwen/Qwen3.5-2B` on the 108 gated episodes (622 assistant-turn examples) on a Modal L4, about 13 minutes. The first attempt failed because TRL tried to
+  load a processor that needs torchvision; passing `processing_class=tokenizer` fixed it.
+- **Result:** it trains. Loss fell from 1.00 (step 2) to about 0.4 to 0.5 by step 10 and stayed there, token accuracy 0.78 to about 0.88. The checkpoint is on the Hub at `runs/sft-claude-qwen35-2b-smoke/checkpoint-30`.
+  Cost was roughly $0.25 by my estimate (L4 hourly rate not checked; recorded in the local ledger).
+- **Tells us:** TRL, PEFT and the Qwen3.5 chat template work together on our rows. It says nothing about triage quality; that needs held-out and control runs.
+- **Not verified:** vLLM serving of this model (the tool-call parser), and any held-out score.
+- **Next:** serve the checkpoint and score it on the held-out set and controls, then train on the larger gated set (108 + 73 episodes).
