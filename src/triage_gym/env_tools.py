@@ -34,6 +34,7 @@ class _Episode:
         self.revealed = [f.id for f in case.volunteered]
         self.n_questions = 0
         self.level: Disposition | None = None
+        self.n_invalid = 0  # replies with no tool call, or a dispose call the tool rejected
         self.advice = ""
         self.turns: list[dict[str, Any]] = []
 
@@ -79,8 +80,14 @@ def triage_episode_tools(
     matcher: Matcher | None = None,
     simulator: Simulator | None = None,
     prompt: str = "zero_shot",
+    force_tool: bool = False,
 ) -> Solver:
-    """Run one episode with `ask` / `dispose` tools. `max_turns` counts agent replies, as in `env.py`."""
+    """Run one episode with `ask` / `dispose` tools. `max_turns` counts agent replies, as in `env.py`.
+
+    `force_tool` sets tool_choice to "any", so the server must return a tool call every turn. Without it the
+    30B teacher answered 9 of 60 held-out vignettes with plain-text questions, never called a tool, and
+    ran out of turns (docs/experiment-log.md, entry 9).
+    """
     match = matcher or LLMMatcher()
     simulate = simulator or LLMSimulator()
 
@@ -113,6 +120,8 @@ def triage_episode_tools(
             return "Decision recorded."
 
         state.tools = [ask_tool(handle_ask), dispose_tool(handle_dispose)]
+        if force_tool:
+            state.tool_choice = "any"
         state.messages = [
             ChatMessageSystem(content=tool_prompt(max_turns - 1, prompt)),
             ChatMessageUser(content=first_message(case, meta["wording"], meta["format"], meta["seed"])),
@@ -123,6 +132,7 @@ def triage_episode_tools(
             message = state.output.message
             message.content = strip_think(message.text) if message.text else message.content
             if not message.tool_calls:
+                ep.n_invalid += 1
                 ep.turns.append({"action": "invalid", "agent": message.text})
                 state.messages.append(ChatMessageUser(content=TOOL_FORMAT_REMINDER))
                 continue
@@ -130,6 +140,8 @@ def triage_episode_tools(
             state.messages.extend(result.messages)
             if ep.level is not None:
                 break
+            if any(c.function == "dispose" for c in message.tool_calls):
+                ep.n_invalid += 1  # dispose was called but the tool rejected the level
             if t == max_turns - 2:
                 state.messages.append(ChatMessageUser(content=LAST_TURN_NOTE.strip()))
 
@@ -138,6 +150,8 @@ def triage_episode_tools(
             "advice": ep.advice,
             "revealed": ep.revealed,
             "n_questions": ep.n_questions,
+            "n_invalid": ep.n_invalid,
+            "end_reason": "disposed" if ep.level else "ran_out_of_turns",
             "turns": ep.turns,
         }
         return state

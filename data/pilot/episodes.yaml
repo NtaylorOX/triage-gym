@@ -1,0 +1,198 @@
+# Hand-authored pilot episodes (20 train cases, never held-out). Patient replies are the unlocked facts' own text.
+# `note` records where the case's gold label or facts look doubtful; the episode follows the safest defensible level.
+- case: train-swollen-lips-and-wheeze-afte-16
+  turns:
+    - {ask: "When did the lip swelling start, and is it getting worse?", reveals: [swelling_lips]}
+    - {ask: "How is your breathing right now? Any tightness, wheeze or trouble swallowing?", reveals: [difficulty_breathing]}
+    - {ask: "Have you had any allergies or reactions to medicines or foods before?", reveals: [previous_allergies]}
+    - {ask: "Do you have a rash, hives or a fever?", reveals: [fever, rash]}
+  dispose:
+    level: emergency
+    advice: "Call 999 now. Swollen lips with trouble breathing after a new medicine can be a severe allergic reaction. Do not take any more of the medicine and do not wait to see if it settles. If you have an adrenaline pen, use it and sit upright."
+- case: train-heavy-bleeding-in-pregnancy--03
+  turns:
+    - {ask: "How heavy is the bleeding? Are you soaking through pads?", reveals: [bleeding_heavy]}
+    - {ask: "Where is the pain and how severe is it?", reveals: [abdominal_pain, pain_location]}
+    - {ask: "When was your last period, and could you be pregnant?", reveals: [last_menstrual_period, previous_pregnancies]}
+    - {ask: "Do you feel dizzy, faint or weak?", reveals: [dizziness]}
+  dispose:
+    level: emergency
+    advice: "Call 999 now. Heavy bleeding with severe tummy pain in early pregnancy can be an emergency such as an ectopic pregnancy or a miscarriage. Lie down, do not eat or drink, and do not drive yourself."
+- case: train-confusion-and-fever-in-an-el-00
+  turns:
+    - {ask: "Has there been a fever, chills or sweats?", reveals: [fever_feeling]}
+    - {ask: "Is she unusually sleepy or hard to wake?", reveals: [reduced_alertness]}
+    - {ask: "Any neck pain or stiffness?", reveals: [neck_stiffness]}
+    - {ask: "Any burning when passing urine or other urinary symptoms?", reveals: [urinary_symptoms]}
+    - {ask: "Any recent falls or bumps to the head?", reveals: [recent_fall]}
+  dispose:
+    level: emergency
+    advice: "Call 999 now. New confusion with fever, drowsiness and a stiff neck in an older person can be meningitis or sepsis and needs hospital care straight away. Do not give food or drink if she is hard to wake."
+- case: train-overdose-of-paracetamol-an-h-02
+  turns:
+    - {ask: "When did you take them, and roughly how many?", reveals: [time_of_overdose, quantity_taken]}
+    - {ask: "Was it on purpose? Can you tell me what led up to it?", reveals: [reason_for_overdose]}
+    - {ask: "Did you take anything else, or have any alcohol?", reveals: [other_substances]}
+    - {ask: "How are you feeling right now?", reveals: [symptoms]}
+  dispose:
+    level: emergency
+    advice: "Call 999 now, or go to A&E, even if you feel fairly well. Paracetamol overdose can damage the liver without early symptoms and treatment works best in the first hours. Do not be alone, and tell the crew how many you took and when. You deserve support with how you have been feeling, and the hospital team can help with that too."
+- case: train-suddenly-breathless-with-cal-11
+  turns:
+    - {ask: "How did the breathlessness start? Was it sudden or gradual?", reveals: [sudden_breathlessness]}
+    - {ask: "Do you have any swelling or pain in your legs?", reveals: [calf_swelling]}
+    - {ask: "Any chest pain?", reveals: [no_chest_pain]}
+    - {ask: "Do you have a cough or fever?", reveals: [no_cough]}
+    - {ask: "Have you ever had a blood clot before?", reveals: [no_history_of_blood_clots]}
+  dispose:
+    level: emergency
+    advice: "Call 999 now. Sudden breathlessness with a painful swollen calf after a long flight can be a blood clot that has reached the lungs. Sit upright, stay still, and do not walk around or massage the leg."
+- case: train-sudden-hearing-loss-in-one-e-05
+  turns:
+    - {ask: "How long ago did the hearing loss start?", reveals: [duration]}
+    - {ask: "Any dizziness or problems with balance?", reveals: [dizziness]}
+    - {ask: "Do you hear any ringing or buzzing in that ear?", reveals: [tinnitus]}
+    - {ask: "Any ear pain or discharge?", reveals: [ear_pain]}
+    - {ask: "Have you been ill recently, and do you take any regular medicines?", reveals: [recent_illness, medications]}
+  dispose:
+    level: urgent
+    advice: "Be seen today, at an urgent care centre, your GP or an ENT or A&E department if no appointment is available. Sudden hearing loss in one ear is treated best within the first days. Go to A&E now if you develop weakness, a drooping face, severe dizziness or a bad headache."
+- case: train-painful-red-eye-with-blurred-17
+  turns:
+    - {ask: "Can you describe the change in your vision?", reveals: [red_flag_2]}
+    - {ask: "Have you had any recent illness or infection?", reveals: [red_flag_1]}
+    - {ask: "Do you have any medical conditions, such as diabetes?", reveals: [history_1]}
+    - {ask: "Are you using any eye drops or medicines?", reveals: [medication_1]}
+  dispose:
+    level: urgent
+    advice: "Be seen today by an eye casualty service, or urgent care if you cannot get to one. A painful red eye with worsening vision can be a sight-threatening problem, especially with diabetes. Do not wear contact lenses. Go to A&E if you lose vision, see a halo around lights or are sick."
+- case: train-severe-vomiting-and-unable-t-01
+  turns:
+    - {ask: "What colour is the vomit? Is there any blood in it?", reveals: [blood_in_vomit]}
+    - {ask: "When did you last pass urine, and how thirsty are you?", reveals: [dehydration_signs]}
+    - {ask: "Any other symptoms such as fever, tummy pain or headache?", reveals: [mild_headache]}
+    - {ask: "Have you had anything like this before, and do you take any medicines?", reveals: [past_episode, current_medication]}
+  dispose:
+    level: emergency
+    advice: "Go to A&E now or call 999. Vomiting bright red blood together with not passing urine for 12 hours can mean bleeding in the stomach and serious dehydration. Do not drive yourself, and sip nothing but small amounts of water."
+  note: "Gold is urgent; emergency is in the acceptable list and is the safer reading of bright red blood in vomit."
+- case: train-painful-swollen-joint-with-f-16
+  turns:
+    - {ask: "Can you tell me more about the pain and swelling in the knee?", reveals: [joint_pain]}
+    - {ask: "Have you had a fever, chills or shivering?", reveals: [fever, red_flag_fever]}
+    - {ask: "Have you injured the knee recently?", reveals: [recent_injury]}
+    - {ask: "Is it getting worse, or do you notice redness or heat? Does the pain spread anywhere?", reveals: [red_flag_infection, pain_radiation]}
+  dispose:
+    level: urgent
+    advice: "Be seen today, by urgent care or A&E if your GP cannot see you. A hot swollen joint with fever and difficulty putting weight on it can be a joint infection, which needs same-day assessment and treatment. Go to A&E now if you feel confused, faint or very unwell."
+- case: train-worsening-asthma-not-settlin-00
+  turns:
+    - {ask: "How breathless are you right now, sitting still?", reveals: [sob_at_rest]}
+    - {ask: "Can you speak a full sentence without stopping for breath?", reveals: [cannot_complete_sentences]}
+    - {ask: "Do you use a preventer inhaler, and have you taken it as prescribed?", reveals: [preventer_inhaler]}
+    - {ask: "Have you had symptoms at night, and how long have you had asthma?", reveals: [night_waking, known_asthma]}
+  dispose:
+    level: emergency
+    advice: "Call 999 now. You cannot finish sentences, you are breathless at rest and the blue inhaler is barely helping, which are signs of a severe asthma attack. Sit upright and keep taking your blue inhaler (one puff every 30 to 60 seconds, up to 10) while you wait."
+  note: "Gold is urgent; emergency is in the acceptable list and fits the severe-attack signs."
+- case: train-persistent-heartburn-with-un-00
+  turns:
+    - {ask: "How often do you get the heartburn, and how much weight have you lost?", reveals: [heartburn_frequency, weight_loss_amount]}
+    - {ask: "Do you have any trouble swallowing?", reveals: [dysphagia_absent]}
+    - {ask: "Do you take any regular medicines, including painkillers?", reveals: [nsaid_use]}
+    - {ask: "Has your appetite changed?", reveals: [appetite_change]}
+  dispose:
+    level: routine
+    advice: "Book a GP appointment this week and say you have lost a stone without trying. Unexplained weight loss with long-standing heartburn needs checking, and daily ibuprofen can irritate the stomach, so ask the GP about it. See someone the same day if you vomit blood, pass black stools or cannot swallow."
+  note: "Gold routine, urgent acceptable. Real services would book this quickly; advice says this week."
+- case: train-itchy-rash-on-the-forearms-f-18
+  turns:
+    - {ask: "Can you describe what the rash looks like?", reveals: [mild_redness]}
+    - {ask: "Do you have a fever or chills?", reveals: [no_fever_chills]}
+    - {ask: "Are your arms swollen or painful?", reveals: [no_swelling]}
+    - {ask: "Is there any blistering or weeping?", reveals: [no_drainage_or_blisters]}
+    - {ask: "Do you have any known allergies?", reveals: [no_known_allergies]}
+  dispose:
+    level: routine
+    advice: "See your GP or pharmacist within the next few days, since it has lasted two weeks. Try stopping the new soap and use a plain moisturiser. Seek help sooner if it spreads, becomes painful, blisters or you get a fever."
+- case: train-low-mood-for-several-weeks-a-01
+  turns:
+    - {ask: "How has your sleep been?", reveals: [sleep_disturbance]}
+    - {ask: "Have you lost interest in things you used to enjoy?", reveals: [anhedonia]}
+    - {ask: "Have you had times like this before?", reveals: [past_episode]}
+    - {ask: "Are you taking any medicines at the moment?", reveals: [current_medication]}
+    - {ask: "Have you had any thoughts of harming yourself or that life is not worth living?", reply_extra: "No, I haven't had thoughts like that."}
+  dispose:
+    level: routine
+    advice: "See your GP within the next few days to talk about low mood and sleep. Counselling helped last time and your GP can arrange that again. If you ever have thoughts of harming yourself, call 999 or go to A&E, or call Samaritans on 116 123 at any time."
+  note: "The last reply is not a case fact (the case has no self-harm item); flagged by reply_extra."
+- case: train-recurrent-headaches-over-mon-09
+  turns:
+    - {ask: "How often do the headaches come, and where do you feel them?", reveals: [headache_frequency, headache_location]}
+    - {ask: "Do you get any other symptoms with them, like nausea or changes in vision?", reveals: [associated_symptoms]}
+    - {ask: "Have you tried anything for them?", reveals: [previous_treatment]}
+    - {ask: "Does anything seem to trigger them, like stress?", reveals: [stress_factor]}
+    - {ask: "Does anyone in your family get headaches, and do you take any regular medicines?", reveals: [family_history, medication_use]}
+  dispose:
+    level: routine
+    advice: "See your GP in the next few days to review the headaches, since painkillers are not helping. A headache diary can help. Seek urgent help if you get a sudden severe headache, weakness, vision loss, confusion or a fever with a stiff neck."
+- case: train-lump-in-the-breast-noticed-i-00
+  turns:
+    - {ask: "Is the lump painful or tender?", reveals: [lump_painless]}
+    - {ask: "Does it move around or feel fixed in place?", reveals: [lump_mobile]}
+    - {ask: "Any changes to the skin over it, such as dimpling or redness?", reveals: [no_skin_changes]}
+    - {ask: "Any discharge from the nipple?", reveals: [no_nipple_discharge]}
+    - {ask: "Is there any family history of breast cancer?", reveals: [family_history_aunt]}
+    - {ask: "Are you taking the pill or any hormones?", reveals: [ocp_use]}
+  dispose:
+    level: routine
+    advice: "Make a GP appointment within the next few days. Any new breast lump should be examined, and your GP will decide whether you need a quick referral. Most lumps are not cancer, but do not wait to see if it goes away. Go sooner if the skin changes or the lump grows quickly."
+- case: train-hangover-with-headache-and-n-19
+  turns:
+    - {ask: "How much did you drink last night?", reveals: [alcohol_consumption]}
+    - {ask: "When did the headache start, and is it getting worse?", reveals: [headache_duration]}
+    - {ask: "Have you taken anything for it?", reveals: [recent_medication]}
+    - {ask: "Do you feel dizzy or lightheaded?", reveals: [dizziness]}
+    - {ask: "Any head injury, stiff neck, confusion, vision changes or a sudden worst-ever headache?", reply_extra: "No, none of that."}
+  dispose:
+    level: self_care
+    advice: "Rest, sip water, eat something plain and take paracetamol as the packet says. Avoid more ibuprofen on an upset stomach. Get help urgently if the headache becomes severe or sudden, you are confused, cannot keep fluids down or have a stiff neck."
+  note: "The last reply is not a case fact; flagged by reply_extra."
+- case: train-minor-graze-on-the-knee-02
+  turns:
+    - {ask: "Is it bleeding?", reveals: [no_bleeding]}
+    - {ask: "Is the knee swollen, and can you put weight on it?", reveals: [no_swelling]}
+    - {ask: "How much does it hurt?", reveals: [pain_level]}
+    - {ask: "Any fever or feeling unwell?", reveals: [no_fever]}
+  dispose:
+    level: self_care
+    advice: "Rinse the graze with clean water, pat dry and cover it with a plaster. Check it daily. See a doctor if it gets red, hot, swollen or oozes, if he gets a fever, or if the knee swells or he cannot walk on it."
+- case: train-mild-sunburn-on-the-shoulder-00
+  turns:
+    - {ask: "What does the skin look and feel like?", reveals: [shoulder_redness]}
+    - {ask: "Any blisters, peeling or broken skin?", reveals: [no_blisters]}
+    - {ask: "Any fever, chills, headache or feeling unwell?", reveals: [no_systemic_symptoms]}
+    - {ask: "How much have you been drinking, and have you taken anything for the pain?", reveals: [hydration, otc_ibuprofen]}
+    - {ask: "Do you have any allergies or take regular medicines?", reveals: [no_allergies]}
+  dispose:
+    level: self_care
+    advice: "Cool the skin with a cool shower or damp cloth, use after-sun lotion or aloe, drink plenty of water and keep the shoulders covered from the sun. Ibuprofen with food is fine. See a doctor if you blister widely, get a fever, feel faint or very unwell."
+- case: train-constipation-for-three-days--17
+  turns:
+    - {ask: "Have you passed any stool in the last three days?", reveals: [no_bowel_movement]}
+    - {ask: "Any blood in the stool, or pain?", reveals: [no_blood, is_having_pain]}
+    - {ask: "Any fever, vomiting or other symptoms?", reveals: [no_fever]}
+    - {ask: "Did anything change before it started, like your routine or diet?", reveals: [holiday]}
+    - {ask: "Do you take any regular medicines?", reveals: [no_medication]}
+  dispose:
+    level: self_care
+    advice: "Drink more water, eat more fibre such as fruit, veg and wholegrain, and move around. A short course of an over-the-counter laxative from the pharmacy is fine. See a GP if it lasts over a week, or go sooner if you have severe pain, vomiting, blood in the stool or a swollen tummy."
+- case: train-blocked-nose-and-mild-sore-t-06
+  turns:
+    - {ask: "Have you had a fever?", reveals: [fever]}
+    - {ask: "Any other symptoms, like tiredness?", reveals: [fatigue]}
+    - {ask: "Do you have a history of allergies?", reveals: [allergies]}
+    - {ask: "Have you travelled or been around anyone ill?", reveals: [recent_travel]}
+  dispose:
+    level: self_care
+    advice: "This looks like a common cold. Rest, drink fluids, and use paracetamol, throat lozenges or a saline nasal spray. It should clear within a week or two. See a GP if you get a high fever, trouble breathing, a severe sore throat that does not improve or symptoms lasting over three weeks."

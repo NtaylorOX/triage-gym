@@ -1,0 +1,43 @@
+id: ctrl-period-cramps-usual
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 22
+  sex: female
+opening: My period started this morning and the cramps are quite sore.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: They feel the same as my usual period pains.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: The pain is lower tummy, about 4 out of 10, and comes and goes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks how bad the pain is or where it hurts
+  observable: true
+- id: supportive_2
+  text: Bleeding is normal for me and not heavy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about warning signs such as bleeding, fainting, vomiting or confusion
+  observable: true
+- id: history_3
+  text: I'm not pregnant and I'm not on any medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: Ibuprofen usually helps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+rationale: Usual primary dysmenorrhoea with normal bleeding. [Written by Claude, not
+  clinician-reviewed.]

@@ -12,7 +12,7 @@ from pathlib import Path
 from inspect_ai.log import read_eval_log
 
 from triage_gym.cases import Case, Disposition
-from triage_gym.scoring import score_episode
+from triage_gym.scoring import balanced_reward, score_episode
 
 COLUMNS = [
     "reward",
@@ -22,6 +22,7 @@ COLUMNS = [
     "red_flag_recall",
     "n_questions",
     "no_disposition",
+    "balanced_reward",
 ]
 
 
@@ -39,13 +40,14 @@ def summarise_log(path: str) -> dict[str, tuple[float, float]]:
 
 def rescore_log(path: str) -> dict[str, tuple[float, float]]:
     """Recompute the scores from the episodes in the log with the current `scoring.py` (no model calls)."""
-    values: dict[str, list[float]] = {c: [] for c in COLUMNS}
+    values: dict[str, list[float]] = {c: [] for c in COLUMNS if c != "balanced_reward"}
+    by_gold: list[tuple[Disposition, float]] = []
     for sample in read_eval_log(path).samples or []:
         ep = sample.metadata["episode"]
         predicted = Disposition(ep["disposition"]) if ep["disposition"] else None
-        s = score_episode(
-            Case.model_validate(sample.metadata["case"]), predicted, ep["revealed"], ep["n_questions"]
-        )
+        case = Case.model_validate(sample.metadata["case"])
+        s = score_episode(case, predicted, ep["revealed"], ep["n_questions"])
+        by_gold.append((case.disposition, s.reward))
         row = {
             "reward": s.reward,
             "correct": float(s.error == "correct"),
@@ -55,15 +57,22 @@ def rescore_log(path: str) -> dict[str, tuple[float, float]]:
             "n_questions": float(s.n_questions),
             "no_disposition": float(s.error == "none"),
         }
-        for c in COLUMNS:
+        for c in values:
             values[c].append(row[c])
-    return {c: (statistics.mean(v), statistics.stdev(v) / len(v) ** 0.5) for c, v in values.items()}
+    out = {c: (statistics.mean(v), statistics.stdev(v) / len(v) ** 0.5) for c, v in values.items()}
+    out["balanced_reward"] = (balanced_reward(by_gold), float("nan"))  # no simple standard error
+    return out
+
+
+def _cell(value: tuple[float, float]) -> str:
+    mean, se = value
+    return f"{mean:.2f}" if se != se else f"{mean:.2f} ({se:.2f})"  # NaN se: no standard error
 
 
 def table(rows: dict[str, dict[str, tuple[float, float]]]) -> str:
     lines = ["| agent | " + " | ".join(COLUMNS) + " |", "|---|" + "---|" * len(COLUMNS)]
     for name, m in rows.items():
-        cells = [f"{m[c][0]:.2f} ({m[c][1]:.2f})" if c in m else "n/a" for c in COLUMNS]
+        cells = [_cell(m[c]) if c in m else "n/a" for c in COLUMNS]
         lines.append(f"| {name} | " + " | ".join(cells) + " |")
     return "\n".join(lines)
 

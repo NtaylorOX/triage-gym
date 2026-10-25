@@ -1,0 +1,43 @@
+id: ctrl-recurrent-mouth-ulcers
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I keep getting mouth ulcers every few weeks.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: They've been coming for about six months.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: Each one lasts around ten days and I get one or two at a time.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No weight loss, no diarrhoea and no joint pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: history_3
+  text: My iron was slightly low last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: distractor_4
+  text: I use a whitening toothpaste.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: Recurrent aphthous ulceration without systemic features. [Written by Claude,
+  not clinician-reviewed.]

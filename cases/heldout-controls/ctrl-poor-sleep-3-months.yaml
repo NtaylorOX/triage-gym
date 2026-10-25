@@ -1,0 +1,43 @@
+id: ctrl-poor-sleep-3-months
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 44
+  sex: female
+opening: I haven't been sleeping well for about three months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: I wake at 4am and can't get back to sleep.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: I'm worried about money but don't feel hopeless.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: supportive_2
+  text: No thoughts of harming myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about warning signs such as bleeding, fainting, vomiting or confusion
+  observable: true
+- id: history_3
+  text: I've had a similar spell a few years ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: life_4
+  text: I drink a glass of wine most nights.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: 'Chronic insomnia with stress, no safety concerns: routine GP. [Written
+  by Claude, not clinician-reviewed.]'

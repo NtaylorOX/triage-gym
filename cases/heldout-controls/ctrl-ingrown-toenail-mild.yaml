@@ -1,0 +1,43 @@
+id: ctrl-ingrown-toenail-mild
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: My big toenail is digging into the skin.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: volunteered_1
+  text: It's been sore for two weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: A little red at the edge but no pus and no swelling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No fever and I can walk fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_3
+  text: I don't have diabetes or circulation problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: life_4
+  text: I cut my nails very short.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: Mild uninfected ingrown toenail. [Written by Claude, not clinician-reviewed.]

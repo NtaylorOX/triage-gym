@@ -1,0 +1,42 @@
+id: ctrl-wrist-tingling-night
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 53
+  sex: female
+opening: My hand tingles and wakes me at night.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: It's mostly the thumb and first two fingers.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: Shaking my hand helps. It's been going on for two months.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No weakness, no neck pain, no facial symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about warning signs such as bleeding, fainting, vomiting or confusion
+  observable: true
+- id: history_3
+  text: I type for a living.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+- id: supportive_4
+  text: I drop things sometimes but not often.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+rationale: Carpal tunnel pattern without red flags. [Written by Claude, not clinician-reviewed.]

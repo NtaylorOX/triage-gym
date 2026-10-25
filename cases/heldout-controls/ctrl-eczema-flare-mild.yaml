@@ -1,0 +1,43 @@
+id: ctrl-eczema-flare-mild
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 9
+  sex: female
+opening: I've got itchy red patches behind my knees.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: volunteered_1
+  text: I've had eczema since I was a baby.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: They flare up every few weeks and cream usually helps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No weeping, crusting or fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_3
+  text: My mum says it's worse in winter.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: Sleeping is a bit disturbed by itching.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+rationale: Known mild eczema flare, no infection. [Written by Claude, not clinician-reviewed.]

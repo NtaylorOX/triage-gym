@@ -1,0 +1,43 @@
+id: ctrl-mild-cold-cough
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 38
+  sex: male
+opening: I've had a cough and a runny nose for three days.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: My kids both had colds last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: The cough is dry and tickly, no phlegm with blood.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: Temperature was 37.4 and I'm eating and drinking fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: supportive_3
+  text: No breathlessness or wheeze.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about breathing, chest pain or wheeze
+  observable: true
+- id: history_4
+  text: I'm a non-smoker with no lung problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+rationale: Viral upper respiratory infection, improving, no red flags. [Written by
+  Claude, not clinician-reviewed.]

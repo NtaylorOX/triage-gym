@@ -1,0 +1,43 @@
+id: ctrl-heartburn-spicy-meal
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 41
+  sex: male
+opening: I've got a burning feeling behind my breastbone after dinner.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I had a very spicy curry about an hour ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It's a sour taste and burning, and it eases when I sip milk.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No chest pressure, no sweating, no pain in my arm or jaw.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about breathing, chest pain or wheeze
+  observable: true
+- id: history_3
+  text: This is the first time and I take no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: distractor_4
+  text: I also had two beers.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: One-off heartburn after trigger food, typical features, no cardiac features.
+  [Written by Claude, not clinician-reviewed.]

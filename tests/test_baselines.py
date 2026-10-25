@@ -26,3 +26,11 @@ def test_prompts_format_and_differ() -> None:
     assert "at most 11 questions" in zero.format(max_questions=11)
     with pytest.raises(ValueError, match="prompt"):
         get_prompt("nope")
+
+
+def test_balanced_reward_stops_constant_answers_winning() -> None:
+    from triage_gym.baselines import floor_summary
+    from triage_gym.cases import load_cases
+
+    cases = load_cases(DEV)
+    assert floor_summary(cases, Disposition.EMERGENCY)["balanced"] < 0.2

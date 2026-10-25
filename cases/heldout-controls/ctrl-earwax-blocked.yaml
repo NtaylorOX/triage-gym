@@ -1,0 +1,43 @@
+id: ctrl-earwax-blocked
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 62
+  sex: female
+opening: My right ear feels blocked and sounds are muffled.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: volunteered_1
+  text: It's been like this for about a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: No pain, no discharge and no dizziness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: I use cotton buds in my ears.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+- id: history_3
+  text: I wear a hearing aid on the left.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: No fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+rationale: 'Probable earwax: GP or nurse review in days. [Written by Claude, not clinician-reviewed.]'

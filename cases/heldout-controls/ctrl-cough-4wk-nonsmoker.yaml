@@ -1,0 +1,43 @@
+id: ctrl-cough-4wk-nonsmoker
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 36
+  sex: female
+opening: I've had a nagging cough for about four weeks.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: It started after a cold that cleared up.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It's dry, worse at night, no blood and no breathlessness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No fever or night sweats and my weight is stable.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about weight, appetite or tiredness
+  observable: true
+- id: history_3
+  text: I've never smoked and I have mild hay fever.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: It isn't getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+rationale: 'Post-viral cough over three weeks without red flags: GP review in days.
+  [Written by Claude, not clinician-reviewed.]'

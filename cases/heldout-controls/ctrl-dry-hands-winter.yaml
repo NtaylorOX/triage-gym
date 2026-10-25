@@ -1,0 +1,43 @@
+id: ctrl-dry-hands-winter
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: My hands are very dry and a bit cracked.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: It happens every winter.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: No rash, no weeping and no pain, just tight skin.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: life_2
+  text: I wash my hands a lot at work.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+- id: history_3
+  text: No eczema or other skin conditions.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: Hand cream helps a bit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+rationale: Seasonal dry skin, no features of dermatitis or infection. [Written by
+  Claude, not clinician-reviewed.]

@@ -1,0 +1,43 @@
+id: ctrl-tired-2-months
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 39
+  sex: female
+opening: I've been tired for about two months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: Even after a full night's sleep I feel flat.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: I haven't lost weight and my appetite is fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about weight, appetite or tiredness
+  observable: true
+- id: supportive_2
+  text: No fever, night sweats or lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_3
+  text: My periods are a bit heavy but regular.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: life_4
+  text: I've been stressed and busy with work.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: 'Non-specific fatigue without alarm features: GP blood tests in days. [Written
+  by Claude, not clinician-reviewed.]'

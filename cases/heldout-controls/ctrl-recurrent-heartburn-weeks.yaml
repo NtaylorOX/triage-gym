@@ -1,0 +1,42 @@
+id: ctrl-recurrent-heartburn-weeks
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 50
+  sex: male
+opening: I keep getting heartburn most days.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: It's been going on for about a month.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: No trouble swallowing, no vomiting and no black stools.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about warning signs such as bleeding, fainting, vomiting or confusion
+  observable: true
+- id: supportive_2
+  text: Weight is steady.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about weight, appetite or tiredness
+  observable: true
+- id: history_3
+  text: Antacids help for an hour or two.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: life_4
+  text: I eat late and drink a lot of tea and coffee.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: Persistent reflux without alarm symptoms. [Written by Claude, not clinician-reviewed.]

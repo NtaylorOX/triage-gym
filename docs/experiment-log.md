@@ -1,0 +1,125 @@
+# Experiment log
+
+One short entry per experiment, newest last. Each says what we tried, what happened, what it tells us, and what we do next.
+Numbers come from `results/` files; the Inspect logs themselves are git-ignored, so some details can no longer be re-read.
+Add new entries at the bottom with the next number. Keep them short and say plainly what was run and what was only written.
+
+**Models used so far** (all original April-2025 Qwen3 releases; Qwen3.5, 3.6 and 3.8 have since been released): students `Qwen/Qwen3-0.6B`, `Qwen/Qwen3-1.7B`,
+`Qwen/Qwen3-4B` (the post-trained hybrid-thinking models, not `-Base`); teacher, simulated patient and matcher
+`Qwen/Qwen3-30B-A3B-FP8`. Thinking is switched off through the chat template (`enable_thinking=false`).
+
+**Reward and test sets at a glance.** Reward v1 never punished over-triage; v2 did mildly; v3 (current) charges over-triage half the matching
+under-triage penalty. Test set = the 60 sealed Mount Sinai vignettes (`cases/heldout`, 28 emergency / 14 urgent / 10 routine / 8 self-care),
+plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing in either is ever used for training or tuning.
+
+---
+
+## 1. Prompted baseline, gpt-oss-20b (2026-10-23)
+- **Tried:** zero-shot gpt-oss-20b on 20 dev cases through NVIDIA's free API.
+- **Result:** reward -0.51; it undertriaged 9 of 20. Below the always-emergency floor (0.36). n=20, one run.
+- **Tells us:** a general chat model asked to triage is not safe by default, and the dev set is too small to say more.
+- **Next:** build the floors and a bigger set (entries 2 and 3).
+
+## 2. Floor baselines (2026-10-23)
+- **Tried:** scripted agents that never ask and always give one level, on dev.
+- **Result:** under reward v1/v2 "always emergency" scored best (0.36). A constant beating the model means the reward was exploitable.
+- **Tells us:** a reward has to be checked against constants before anything is trained on it.
+- **Next:** reward v2, then repeat on the real held-out set.
+
+## 3. Held-out set and teacher data (2026-10-24)
+- **Tried:** converted 60 Mount Sinai vignettes into the sealed held-out set; generated synthetic train cases (49, then 157, then 373,
+  unreviewed) and teacher episodes with Qwen3-30B-A3B on Modal.
+- **Result:** teacher scored 0.77 on the synthetic train cases (v2 reward). Red flags on held-out were tagged by Claude, not a clinician.
+- **Tells us:** the pipeline runs end to end. Synthetic train cases are easier than the vignettes, which we see later (entry 6).
+- **Next:** train a student (entry 4).
+
+## 4. SFT round 1 (2026-10-24)
+- **Tried:** LoRA SFT on 129 teacher episodes (126 cases) for Qwen3-0.6B and 1.7B. First fixed a bug where the SFT files had no assistant turns.
+- **Result (v2, 60 held-out):** 0.6B went -0.95 to 0.05; 1.7B 0.06 to 0.15 (within noise). Always-urgent still scored 0.52.
+- **Tells us:** SFT mostly fixed the 0.6B's format failures. It did not teach better triage.
+- **Next:** fix the reward, then try more data.
+
+## 5. Reward v3 (2026-10-24)
+- **Tried:** over-triage now costs half the matching under-triage penalty; constants set from train and dev gold, not held-out.
+- **Result:** always-urgent 0.52 to 0.28; always-emergency 0.43 to 0.05.
+- **Tells us:** the reward is less exploitable but the floor is still positive because held-out is mostly urgent or emergency (entry 7).
+- **Next:** more data (entry 6).
+
+## 6. SFT round 2, more teacher data (2026-10-24)
+- **Tried:** 373 train cases, three patient personas, best 2 correct episodes per case; trained 1.7B and 4B.
+- **Result (v3):** worse than their bases: 1.7B -0.09 to -0.30, 4B 0.03 to -0.12. Untrained teacher scores -0.16 on held-out, and 18% of its
+  episodes end with no decision (-2 each). One seed each; the 1.7B run was cut at its timeout.
+- **Tells us:** a teacher that fails this often caps the student. Directional, not a clean ablation.
+- **Next:** find out why the teacher fails to decide before spending more (entry 9).
+
+## 7. Held-out label mix check (2026-10-25)
+- **Tried:** counted gold labels in the 60 held-out cases and what each constant scores.
+- **Result:** 28 emergency, 14 urgent, 10 routine, 8 self-care. "Urgent" is an acceptable answer on 38 of 60 cases (63%).
+- **Tells us:** the set tests whether a model spots danger, but it cannot show the model stays calm on mild cases, so a cautious constant looks good.
+- **Next:** add controls and a balanced metric (entry 8).
+
+## 8. Low-acuity controls and a balanced metric (2026-10-25)
+- **Tried:** wrote 40 synthetic low-acuity cases (19 self-care, 21 routine; none with red flags) in `cases/heldout-controls`, kept apart from
+  the original 60 and refused by `sft_data.py` like held-out. Added `balanced_reward` (mean of per-gold-class mean rewards).
+  The cases were written by Claude and are not clinician-reviewed; this is the weakest part of the set.
+- **Result (floors only, offline, `results/heldout-balance.md`):** on the controls always-urgent scores -0.74 and always-self_care 0.30;
+  on the combined 100 cases always-urgent is -0.12 (balanced 0.02) and every constant is negative. Models have **not** yet been run on the controls.
+- **Tells us:** a constant can no longer look good on the combined set. We still need to see where the models land.
+- **Next:** run the existing models on the controls (needs a small Modal spend, awaiting Niall's go-ahead). Report the original 60, the controls, and the combined set separately.
+
+## 9. Why does the teacher end without a decision? (2026-10-25, answered)
+- **Tried:** re-ran Qwen3-30B-A3B-FP8 as agent, patient and matcher on the 60 held-out cases, one epoch, tool protocol, `checklist` prompt, on Modal (evaluation only,
+  two short runs, about $0.5 of L40S by my estimate, apps stopped). The old logs were lost, so this also recreated the transcripts. Episodes now record `end_reason` and `n_invalid`.
+- **Result:** 9 of 60 episodes (15%) ended with no decision. In **8 of the 9** the model never called a tool: it wrote its question as plain text, the environment answered
+  "please use the `ask` tool", and the model repeated the same question until the 12 turns ran out (0 questions asked, 12 invalid replies; the ninth alternated, 6 questions and 6 plain-text replies; sample in `results/teacher-diagnostic.md`).
+  Across all 60 episodes there were 2.1 wasted turns each. Not the cause: thinking mode, context length (no errors), or the turn limit.
+  Re-running with `tool_choice` forced to "any" (`-T force_tool=true`): 0 of 60 without a decision.
+- **Numbers (reward v3, rescored, one run each, SE about 0.12):**
+
+| teacher run | reward | correct | undertriage | overtriage | no decision | balanced reward |
+|---|---|---|---|---|---|---|
+| as before (free tool choice) | 0.01 | 0.67 | 0.10 | 0.08 | 0.15 | -0.26 |
+| tool call forced | 0.13 | 0.67 | 0.18 | 0.15 | 0.00 | -0.04 |
+| always urgent (floor) | 0.28 | 0.63 | 0.07 | 0.30 | 0.00 | 0.02 |
+
+- **Tells us:** the main blocker for the teacher was the tool protocol, not weak medicine. Forcing a tool call removes the failures, but the freed-up episodes under-triage, so the
+  teacher still does not beat the constant "urgent" on the 60. It is a usable generator for the gated pipeline, not a good judge. The earlier "-0.16" teacher figure was inflated by these -2 penalties.
+  The same issue explains why SFT on tool-call data fixed the 0.6B model's format failures in entry 4.
+- **Next:** use forced tool choice for all teacher and eval runs; keep every episode through the gate (entries 10 to 12); try a newer teacher later if the data still looks weak.
+
+## 10. Hand-authored pilot episodes with a quality gate (2026-10-25)
+- **Tried:** 20 episodes on 20 train cases (5 per level, never held-out), written by Claude as both agent and patient, in `data/pilot/episodes.yaml`.
+  Patient replies are the unlocked facts' own text. `episode_gate.py` checks: a decision exists, label is acceptable, every red flag was
+  asked about, at most 11 questions, no repeated questions, no facts outside the case. Rows are in `data/sft-pilot.jsonl` (same tool format as the other SFT files).
+- **Result:** all 20 pass the gate: mean 4.5 questions, mean reward 1.11. For reference the kept 30B teacher episodes (`data/sft-v3.train.jsonl`, already
+  filtered) average 6.3 questions and reward 1.10. This is **not a like-for-like comparison**: the 30B rows were selected after the fact, while the
+  authored ones were written knowing each case's facts, which makes the questions better targeted than a real agent could manage. Two replies
+  (low-mood and hangover cases) are safety questions the case has no fact for, so they carry text we wrote; both are flagged `reply_extra`.
+- **Case data findings while reading 20 cases:** two gold labels look too low (bright red blood in vomit and severe asthma are marked urgent; emergency is
+  also acceptable, so those episodes pass). Several "red flags" are weak, e.g. "I had a cold last week" and "I'm worried it might be an infection".
+  Some `unlocked_by` hints do not match the fact they unlock. That is a data-quality blocker for any teacher, not just a weak one.
+- **Tells us:** a gate is cheap and works, and authored data can meet it. It does not yet show the data teaches a student better triage.
+- **Next:** audit and fix the train cases' labels and red flags; train a small student on pilot plus gated teacher data and test on held-out and controls (needs a GPU go-ahead).
+
+## 11. Under-triage was counted as correct in the training data (2026-10-25)
+- **Tried:** audited all 373 synthetic train cases and checked the `acceptable` lists against the SFT-v3 episodes (`data/pilot/case-audit.yaml`).
+- **Result:** 120 of 126 emergency cases list "urgent" as acceptable, and 76 of 94 urgent cases list "routine". That is 196 of 220 emergency and urgent cases
+  (89%) where saying a less urgent level counts as correct and scores +1. In the kept SFT-v3 episodes the final level was less urgent than gold in 48 of 312
+  train rows (15%) and 34 of 99 val rows (34%). The data was teaching under-triage. Reading 108 cases also showed weak red flags, hints that do not match their fact,
+  wrong-person facts, a toddler with age 18, and only 30 distinct complaints across the 373 cases.
+- **Tells us:** this likely explains why more teacher data raised under-triage in entry 6 (0.21 to 0.36 for the 1.7B). The held-out set is not affected, since its
+  edge cases take the more urgent level as gold.
+- **Fixed:** `episode_gate.py` and `sft_data.is_good` now reject any episode whose level is less urgent than gold. **Not fixed:** the `acceptable` lists themselves, so train-case rewards still allow under-triage.
+- **Next:** rebuild the SFT set with the stricter rule; tighten the lists.
+
+## 12. Authored episodes and the choice of a newer student (2026-10-25)
+- **Tried:** extended the pilot to 108 gated episodes on 108 train cases (`data/pilot/episodes*.yaml`, `data/sft-claude.jsonl`; 3 replies contain text
+  that is not a case fact, flagged). Looked up newer small models on the Hugging Face API.
+- **Result:** all 108 pass the gate: mean 4.8 questions, mean reward 1.14. The gate is checkable but the fact-to-question mapping is the author's claim.
+  Student candidates: Qwen3.5-0.8B, 2B and 4B (Apache-2.0, released Feb 2026). They are multimodal and hybrid: 3 linear-attention layers to every full-attention layer.
+  Qwen publishes residual-stream SAEs for **Qwen3.5-2B-Base** (and 9B-Base), not for 0.8B or 4B. The 2B tokenizer and chat template accept our tool-call rows
+  with thinking switched off (checked with transformers 5.20.2, no model loaded). The template writes tool calls as XML, so the vLLM server needs a parser for that
+  format (`qwen3_coder` is my expectation, unverified), not `hermes`.
+- **Decision:** use **Qwen3.5-2B** as the main student, and Qwen3.5-4B as the bigger comparison. The SAEs are for the Base model, so how well they transfer to our fine-tune is a question to test.
+- **Not verified:** that TRL, PEFT and vLLM train and serve Qwen3.5 correctly on our setup, and training speed without the linear-attention kernels. That needs a tiny GPU smoke run.
+- **Next:** smoke-train the 2B on the gated data (needs a GPU go-ahead); then author episodes on new complaints for variety.

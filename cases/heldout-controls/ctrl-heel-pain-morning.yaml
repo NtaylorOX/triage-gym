@@ -1,0 +1,42 @@
+id: ctrl-heel-pain-morning
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 46
+  sex: female
+opening: My heel hurts when I first get up.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: It's been like this for six weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It's worst with the first steps and eases after a few minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No injury, no swelling and no redness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any injury or what caused it
+  observable: true
+- id: history_3
+  text: I started running a few months ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+- id: supportive_4
+  text: I can still walk and run short distances.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+rationale: Typical plantar fasciitis presentation. [Written by Claude, not clinician-reviewed.]

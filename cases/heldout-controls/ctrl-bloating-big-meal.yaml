@@ -1,0 +1,43 @@
+id: ctrl-bloating-big-meal
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 47
+  sex: female
+opening: My tummy feels bloated and full.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I had a big family meal last night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It's uncomfortable but not painful and I've passed wind.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No vomiting and my bowels are normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about warning signs such as bleeding, fainting, vomiting or confusion
+  observable: true
+- id: supportive_3
+  text: No weight loss and appetite is normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about weight, appetite or tiredness
+  observable: true
+- id: history_4
+  text: No bowel problems before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+rationale: Transient post-meal bloating, no alarm features. [Written by Claude, not
+  clinician-reviewed.]
