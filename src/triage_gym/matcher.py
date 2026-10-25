@@ -21,14 +21,17 @@ You decide which facts a patient would reveal in answer to a question.
 
 Question: {question}
 
-Locked facts (id: when it is revealed):
+Hidden facts, each with a topic label saying what a question must ask about (id: topic):
 {facts}
 
 Rules:
-- A fact is revealed only if the question specifically asks about it, as described after its id.
+- A fact is revealed when the question asks about its topic, even in general terms or in different words.
+  Example: "Do you take any medicines?" reveals a fact whose topic is
+  "asks about medical history, medicines or past episodes".
+- Reveal every fact whose topic the question covers, up to the facts listed.
+- Do not reveal a fact if the question is about something else entirely.
 - Facts marked [SPECIFIC] need a question that names that exact symptom or topic; a general question
   such as "any other symptoms?" never reveals them.
-- If the question reveals nothing, return an empty list.
 
 Reply with JSON only: {{"revealed": ["fact_id", ...]}}"""
 
