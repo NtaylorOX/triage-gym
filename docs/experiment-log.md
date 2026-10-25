@@ -167,3 +167,14 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
   Still below the always-urgent floor on held-out, so this is not yet a useful agent. SEs are 0.13 to 0.17, one run per case.
 - **Not verified:** whether the cause is too few questions in the data (mean 4.6), the authored questions being too targeted to ask what an unseen vignette needs, or too few emergency examples. Not checked.
 - **Next:** look at the held-out episodes the full model under-triages (traces) to find the cause before more training; check the emergency share of the training set.
+
+## 18. Why the fine-tuned 2B under-triages held-out (audit, 2026-10-25)
+- **Checked:** class mix, opening style, template and masking, eval format, overfitting, and the wrong held-out episodes (logs `q35-v2-heldout`).
+- **Found:** class mix is not the cause (training 31% emergency / 26% urgent / 22% routine / 21% self-care; held-out 47 / 23 / 17 / 13). Format matches: same checklist system prompt and tool schema, thinking off in both, loss only on assistant turns
+  (prompt/completion pairs). Not overfitting: the 30-step smoke model already under-triages (0.45) as much as the 189-step one (0.52).
+  The cause is the openings. All 56 training emergencies open with an alarming, explicit complaint ("can't breathe", "crushing chest pain") and none of their 371 red-flag facts is volunteered. The held-out emergencies open mild or minimised
+  ("mostly fine, mild muscle cramps", "one black tarry stool", "arm numb for 15 minutes, resolved") and only a targeted question reveals the danger. The model learned the opening's tone as the label and then stops after about 5 generic questions.
+  Of 28 held-out emergencies the trained model gets 2 right and calls 17 routine or self-care; the base model, which asks about 9 questions, gets 8 right.
+- **Tells us:** this is a data design problem, not a training bug. The authored questions are chosen knowing the hidden fact, so the model never has to discover one.
+- **Not verified:** that adding concealed-emergency training cases fixes it.
+- **Next:** author emergency/urgent cases whose opening sounds mild, with the red flag only revealed by a specific question (and matching low-acuity cases with an alarming-sounding but benign opening); write the questions as generic screening, not fact-targeted; then retrain and re-score.
