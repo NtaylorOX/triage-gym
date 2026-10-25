@@ -1,0 +1,60 @@
+id: train-confusion-and-fever-in-an-el-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 78
+  sex: female
+opening: I just don't feel right, my head's all over the place and I feel hot.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: confusion
+  text: I'm confused about what day it is and where I am.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me more about how you're feeling?
+  observable: true
+- id: fever
+  text: I've had a temperature for the past two days.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+- id: recent_infection
+  text: I had a cold a week ago, but it's not really bothering me now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses or infections?
+  observable: true
+- id: medications
+  text: I take blood pressure pills and a pill for my heart.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: What medications are you currently taking?
+  observable: true
+- id: dizziness
+  text: I felt dizzy when I got up this morning.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you experienced any dizziness or lightheadedness?
+  observable: true
+- id: urinary_symptoms
+  text: I've had to go to the bathroom more often lately.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any changes in your urinary habits?
+  observable: true
+- id: distractor
+  text: I was helping my grandchild with their homework yesterday.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with confusion and fever, both of which are red flags
+  in an elderly individual. Confusion can indicate a serious underlying condition
+  such as sepsis, stroke, or delirium, especially when accompanied by fever. The presence
+  of multiple red flags (confusion, fever, dizziness) supports an emergency disposition.
+  The patient's age and the acute nature of the symptoms necessitate immediate medical
+  evaluation.

@@ -1,0 +1,69 @@
+id: train-itchy-rash-on-the-forearms-f-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had this really itchy rash on my arms for about two weeks now, and it
+  doesn't seem to be getting better.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had this really itchy rash on my arms for about two weeks now, and it
+    doesn't seem to be getting better.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_fever_chills
+  text: I haven't had a fever or chills, though.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any fever or chills?
+  observable: true
+- id: no_swelling_or_redness
+  text: The rash doesn't seem to be swelling or getting more red.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling or increased redness?
+  observable: true
+- id: no_joint_pain
+  text: I haven't had any pain in my joints either.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any joint pain or swelling?
+  observable: true
+- id: uses_creams
+  text: I tried using some over-the-counter hydrocortisone cream, but it didn't help
+    much.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you tried any treatments at home?
+  observable: true
+- id: allergic_reaction
+  text: I don't think it's an allergic reaction, but I'm not sure.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you think it might be an allergic reaction?
+  observable: true
+- id: recent_travel
+  text: I didn't travel anywhere recently, though.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you traveled anywhere recently?
+  observable: true
+- id: no_weight_loss
+  text: I haven't lost any weight or had any other symptoms.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms or changes in your health?
+  observable: true
+rationale: The patient presents with an itchy rash on the forearms lasting two weeks.
+  There are no red flags such as fever, swelling, or systemic symptoms. The rash is
+  not improving with over-the-counter treatments, but the patient is not in distress.
+  The case is consistent with a routine referral to a GP for further evaluation, such
+  as possible eczema or contact dermatitis. No urgent or emergency intervention is
+  required.

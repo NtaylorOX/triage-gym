@@ -1,0 +1,55 @@
+id: train-painful-red-eye-with-blurred-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've got this really sore eye that's red and I can't see clearly anymore.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: red_flag_1
+  text: I had a really bad headache earlier and my vision got blurry for a minute.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Did you have any changes in your vision or headaches?
+  observable: true
+- id: red_flag_2
+  text: I've been having nausea and vomiting for the last few hours.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any nausea or vomiting?
+  observable: true
+- id: supportive_1
+  text: I've had this eye problem before, but it's never been this bad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: history_1
+  text: I have diabetes and take insulin every day.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any chronic medical conditions?
+  observable: true
+- id: medication_1
+  text: I've been using eye drops for my dry eyes for a couple of weeks.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you been using any eye drops or medications?
+  observable: true
+- id: distractor_1
+  text: I've been feeling a bit tired lately and had a cold last week.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses or fatigue?
+  observable: true
+rationale: The patient presents with a painful red eye and blurred vision, which are
+  concerning symptoms. The presence of a headache with transient visual changes and
+  nausea/vomiting raises the possibility of a more serious condition, such as optic
+  neuritis or increased intracranial pressure. These red flags necessitate an urgent
+  assessment. The patient's history of diabetes and use of eye drops provide relevant
+  context but do not explain the acute presentation. The distractor about a recent
+  cold is not directly related to the current symptoms.

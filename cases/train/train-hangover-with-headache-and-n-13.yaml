@@ -1,0 +1,53 @@
+id: train-hangover-with-headache-and-n-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I've got a really bad headache and feel sick, but I think it's just from
+  last night.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: headache
+  text: I've got a really bad headache
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nausea
+  text: and feel sick
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: alcohol_use
+  text: I had a few drinks last night
+  kind: history
+  reveal: on_ask
+  unlocked_by: How much alcohol did you have last night?
+  observable: true
+- id: no_fever
+  text: I don't have a fever
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a fever?
+  observable: true
+- id: no_vomiting
+  text: I haven't thrown up
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been sick?
+  observable: true
+- id: no_chest_pain
+  text: No chest pain or shortness of breath
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Are you having any chest pain or difficulty breathing?
+  observable: true
+rationale: The patient presents with a headache and nausea, likely due to a hangover.
+  No red flags are present, and the symptoms are consistent with self-care. The patient
+  denies fever, vomiting, and chest pain, which helps rule out more serious conditions.
+  The case is classified as self-care.

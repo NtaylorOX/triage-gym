@@ -1,0 +1,65 @@
+id: train-hay-fever-not-controlled-by--12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been sneezing a lot lately and my nose is really stuffy, but the tablets
+  I'm taking aren't helping
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: runny_nose
+  text: My nose has been running a lot
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sneezing
+  text: I've been sneezing all the time
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nasal_congestion
+  text: My nose feels blocked and I can't breathe through it
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you describe your nasal symptoms?
+  observable: true
+- id: hay_fever_history
+  text: I've had hay fever before, but this is worse
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a history of allergies?
+  observable: true
+- id: over_the_counter_medication
+  text: I've been taking some tablets for allergies, but they don't work anymore
+  kind: medication
+  reveal: on_ask
+  unlocked_by: What treatments have you tried?
+  observable: true
+- id: sleep_disturbance
+  text: I've been having trouble sleeping because of my nose
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are your symptoms affecting your daily life?
+  observable: true
+- id: dust_allergy
+  text: I'm allergic to dust and pollen
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What do you think is causing your symptoms?
+  observable: true
+- id: exercise_tolerance
+  text: I don't feel like doing any exercise lately
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have your symptoms affected your activities?
+  observable: true
+rationale: The patient presents with uncontrolled hay fever symptoms despite medication.
+  There are no red flags indicating an emergency or urgent issue. The symptoms are
+  consistent with a routine case that can be managed by a GP. The patient's quality
+  of life is affected, but not acutely.

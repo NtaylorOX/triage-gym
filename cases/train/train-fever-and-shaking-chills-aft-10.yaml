@@ -1,0 +1,61 @@
+id: train-fever-and-shaking-chills-aft-10
+source: synthetic
+reviewed_by: null
+patient:
+  age: 72
+  sex: male
+opening: I've had a fever and shaking chills for a couple of days now, and I'm really
+  not feeling well.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever
+  text: I've had a fever and shaking chills for a couple of days now, and I'm really
+    not feeling well.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: I had a urinary catheter put in last week because I was having trouble urinating.
+  kind: history
+  reveal: on_ask
+  unlocked_by: When did you have the urinary catheter inserted?
+  observable: true
+- id: pain_in_urination
+  text: It's been painful to urinate since the catheter was in.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any pain or discomfort when urinating?
+  observable: true
+- id: confusion
+  text: I've been feeling a bit confused and out of it lately.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any changes in your mental state?
+  observable: true
+- id: flank_pain
+  text: I have a sharp pain in my side, just below my ribs.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you have any pain in your back or side?
+  observable: true
+- id: recent_surgery
+  text: I had a minor surgery a few weeks ago.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent surgeries or medical procedures?
+  observable: true
+- id: antibiotics
+  text: I started taking some antibiotics a few days ago, but it didn't seem to help.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken any medications recently?
+  observable: true
+rationale: The patient presents with fever and shaking chills following a urinary
+  catheter, which raises concern for a urinary tract infection (UTI) that may have
+  progressed to pyelonephritis or sepsis. The presence of confusion and flank pain
+  are red flags indicating possible sepsis or upper UTI, warranting urgent evaluation
+  in an emergency setting.

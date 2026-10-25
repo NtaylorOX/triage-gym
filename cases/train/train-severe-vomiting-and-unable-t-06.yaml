@@ -1,0 +1,59 @@
+id: train-severe-vomiting-and-unable-t-06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've been throwing up all day and can't keep anything down, not even water
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: vomiting
+  text: I've been throwing up all day and can't keep anything down, not even water
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration
+  text: It's been going on for a whole day now
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has the vomiting been going on?
+  observable: true
+- id: dehydration
+  text: I feel really dizzy and my mouth is so dry
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any signs of dehydration?
+  observable: true
+- id: abdominal_pain
+  text: My stomach hurts a lot, especially after I try to eat
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Is there any pain or discomfort in your abdomen?
+  observable: true
+- id: recent_travel
+  text: I went to a beach vacation last week
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled anywhere recently?
+  observable: true
+- id: medication
+  text: I'm on birth control pills
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: fluid_intake
+  text: I tried to drink some water, but it just came back up
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you tried to drink any fluids?
+  observable: true
+rationale: The patient presents with severe vomiting lasting 24 hours, inability to
+  retain fluids, and signs of dehydration. Two red flags (dehydration and abdominal
+  pain) are present, necessitating urgent evaluation. The case is classified as urgent
+  due to the risk of severe dehydration and potential underlying causes requiring
+  immediate intervention.

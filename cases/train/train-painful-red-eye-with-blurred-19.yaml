@@ -1,0 +1,54 @@
+id: train-painful-red-eye-with-blurred-19
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: female
+opening: I've got a really sore eye and my vision is blurry, I can't see very well.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: red_flag_1
+  text: I've had this eye pain for about an hour and it's gotten worse.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How long has the eye pain been going on?
+  observable: true
+- id: red_flag_2
+  text: There's a lot of redness and my eye feels really hot.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the redness and any other sensations?
+  observable: true
+- id: supportive_1
+  text: I've been using my computer a lot lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: history_1
+  text: I have a history of dry eyes.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have any pre-existing eye conditions?
+  observable: true
+- id: distractor_1
+  text: I had a headache earlier today.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: medication_1
+  text: I'm on blood pressure medication.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Are you currently taking any medications?
+  observable: true
+rationale: The patient presents with a painful red eye and blurred vision, which are
+  concerning signs that may indicate a serious ocular condition such as acute glaucoma
+  or corneal ulcer. The presence of red flags (worsening pain, redness, and heat)
+  necessitates urgent evaluation. The patient's history of dry eyes and computer use
+  are supportive but not definitive. The headache is a distractor and not directly
+  related to the ocular symptoms.

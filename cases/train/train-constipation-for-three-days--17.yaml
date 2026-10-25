@@ -1,0 +1,60 @@
+id: train-constipation-for-three-days--17
+source: synthetic
+reviewed_by: null
+patient:
+  age: 48
+  sex: female
+opening: I've been having trouble going to the bathroom for a few days, and it's been
+  really frustrating.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: has_constipation
+  text: I've been constipated for three days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: holiday
+  text: I was on holiday and didn't have much of a routine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were you doing before this started?
+  observable: true
+- id: no_bowel_movement
+  text: I haven't had a bowel movement in three days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you been constipated?
+  observable: true
+- id: no_blood
+  text: There's no blood in my stool.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood or pain?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you experiencing any other symptoms?
+  observable: true
+- id: no_medication
+  text: I'm not on any medications that would cause this.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: is_having_pain
+  text: I do feel some discomfort in my belly.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+rationale: The patient has had constipation for three days, which is not severe or
+  associated with red flags like bleeding, fever, or severe pain. The symptoms are
+  consistent with a routine or self-care case. No red flags were volunteered, and
+  only one distractor (mild abdominal discomfort) was present. The patient's symptoms
+  are likely due to lifestyle changes during a holiday.

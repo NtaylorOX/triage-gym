@@ -1,0 +1,64 @@
+id: train-ankle-sprain-can-bear-weight-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I twisted my ankle earlier today and it's a bit sore, but I can still walk
+  on it.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: ankle_pain
+  text: I twisted my ankle earlier today and it's a bit sore
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: can_bear_weight
+  text: but I can still walk on it
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_swelling
+  text: I don't think it's swollen
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any swelling?
+  observable: true
+- id: no_popping
+  text: I didn't hear any popping or cracking
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you hear any popping or cracking when it happened?
+  observable: true
+- id: no_previous_injury
+  text: I've never had an ankle injury before
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any previous ankle injuries?
+  observable: true
+- id: no_chronic_conditions
+  text: I don't have any chronic health conditions
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any chronic health conditions?
+  observable: true
+- id: coffee_intake
+  text: I had two cups of coffee this morning
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What have you been drinking today?
+  observable: true
+- id: no_red_flags
+  text: I don't think there's anything else going on
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are there any other symptoms you're experiencing?
+  observable: true
+rationale: The patient presents with a sprained ankle that is not severe enough to
+  require urgent or emergency care. She can bear weight, there is no swelling, no
+  popping sound, and no red flags. The case is suitable for routine care with a GP.

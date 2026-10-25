@@ -1,0 +1,58 @@
+id: train-minor-graze-on-the-knee-11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I fell off my bike and got a little cut on my knee, but it's not too bad.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: knee_injury
+  text: I fell off my bike and got a little cut on my knee
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_blood_loss
+  text: It's not bleeding too much, just a small graze
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much is it bleeding?
+  observable: true
+- id: no_pain
+  text: It doesn't really hurt, just a bit sore
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is it painful?
+  observable: true
+- id: no_swelling
+  text: There's no swelling or redness around it
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any swelling or redness?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or feel unwell
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever or felt unwell?
+  observable: true
+- id: bike_accident
+  text: I was riding my bike when I lost balance
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_allergies
+  text: I don't have any allergies
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+rationale: The patient presents with a minor graze on the knee after a bike accident.
+  There are no red flags, and the injury appears to be manageable at home. The patient
+  reports no pain, minimal bleeding, and no systemic symptoms. The case is appropriately
+  classified as self-care.

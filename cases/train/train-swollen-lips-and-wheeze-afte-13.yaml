@@ -1,0 +1,54 @@
+id: train-swollen-lips-and-wheeze-afte-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 29
+  sex: female
+opening: My lips are really swollen and I'm having trouble breathing, but I don't
+  know what's wrong.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_lips
+  text: My lips are really swollen
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the swelling?
+  observable: true
+- id: wheezing
+  text: I'm wheezing and can't catch my breath
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having any trouble breathing?
+  observable: true
+- id: new_medication
+  text: I started a new medicine yesterday
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_allergies
+  text: I don't have any known allergies
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+- id: recent_travel
+  text: I went to the beach last week
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you traveled recently?
+  observable: true
+- id: throat_pain
+  text: My throat feels sore too
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is there any other discomfort?
+  observable: true
+rationale: The patient presents with swollen lips and wheezing, which are red flags
+  for anaphylaxis. She started a new medication, which is a key factor in determining
+  the cause. The presence of two red flags (swelling and wheezing) necessitates an
+  emergency disposition. The other facts are either supportive, distractors, or volunteered
+  as part of the patient's history.

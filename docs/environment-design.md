@@ -111,7 +111,7 @@ Per-episode components:
    disposition step). Tunable; the point is that asking is cheap but not free.
 4. **Format failure** (no valid DISPOSE by MAX_TURNS) = -2.
 
-RL reward (v2): `R = d + 0.5 * r - c * n_questions`, where the red-flag term is dropped on cases that have
+RL reward (v3, over-triage costs half the under-triage penalty, see `docs/baselines.md`; v2 was): `R = d + 0.5 * r - c * n_questions`, where the red-flag term is dropped on cases that have
 no red flags. v2 replaced v1 on 2026-10-23 because v1 let "always emergency" win; the constants in
 `scoring.py` revert it.  Judge-scored qualities (safety-netting advice,
 tone, empathy) stay **out** of the RL reward at first, because judge choice is one of our robustness

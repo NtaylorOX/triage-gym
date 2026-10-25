@@ -1,0 +1,58 @@
+id: train-sudden-hearing-loss-in-one-e-16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just woke up and can't hear out of my left ear at all. It's really strange.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: hearing_loss_sudden
+  text: I just woke up and can't hear out of my left ear at all. It's really strange.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_previous_issues
+  text: I've never had anything like this before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any issues with your hearing before?
+  observable: true
+- id: dizziness
+  text: I feel a bit dizzy too, like the room is spinning.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you experienced any dizziness or balance problems?
+  observable: true
+- id: tinnitus
+  text: There's a loud ringing in my ear too.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you hear any ringing or buzzing in your ear?
+  observable: true
+- id: recent_illness
+  text: I had a cold a few weeks ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses or infections?
+  observable: true
+- id: ear_pain
+  text: It doesn't hurt, but it feels strange.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any pain or discomfort in the ear?
+  observable: true
+- id: medication_use
+  text: I take a blood pressure pill every day.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you currently taking any medications?
+  observable: true
+rationale: The patient presents with sudden hearing loss in one ear, accompanied by
+  dizziness and tinnitus. These symptoms are concerning for conditions such as sudden
+  sensorineural hearing loss (SSNHL), which requires urgent evaluation. The presence
+  of two red flags (dizziness and tinnitus) supports the urgent disposition.

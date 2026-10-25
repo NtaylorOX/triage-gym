@@ -1,0 +1,59 @@
+id: train-sudden-severe-headache-like--17
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just got this really bad headache, like something exploded in my head.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: headache_onset
+  text: It started suddenly and it's the worst I've ever felt.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: When did the headache start and how would you describe it?
+  observable: true
+- id: neck_pain
+  text: My neck feels stiff and sore too.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any neck pain or stiffness?
+  observable: true
+- id: recent_exertion
+  text: I was lifting weights earlier today.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vision_changes
+  text: I saw spots in my vision for a second.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any changes in your vision?
+  observable: true
+- id: family_history
+  text: My brother had a brain aneurysm.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a family history of neurological conditions?
+  observable: true
+- id: blood_pressure
+  text: I had high blood pressure a few months ago.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent health issues?
+  observable: true
+- id: caffeine_intake
+  text: I had three cups of coffee this morning.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with a sudden, severe headache described as "like
+  a thunderclap," which is a classic red flag for subarachnoid haemorrhage. The presence
+  of neck pain and vision changes further supports the need for urgent evaluation.
+  The red flags are not volunteered but are revealed through specific questioning.
+  The case meets the criteria for emergency disposition.

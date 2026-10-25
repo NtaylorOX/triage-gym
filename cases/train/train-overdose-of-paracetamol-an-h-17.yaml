@@ -1,0 +1,61 @@
+id: train-overdose-of-paracetamol-an-h-17
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I think I might have taken too much of my painkiller, but I'm not sure how
+  much it was.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: taking_painkiller
+  text: I think I might have taken too much of my painkiller
+  kind: medication
+  reveal: on_ask
+  unlocked_by: How much of the painkiller did you take?
+  observable: true
+- id: time_of_overdose
+  text: It was about an hour ago
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: feeling_nauseous
+  text: I feel a bit sick and dizzy
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you experiencing any unusual symptoms?
+  observable: true
+- id: abdominal_pain
+  text: My stomach is hurting a bit
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any pain or discomfort?
+  observable: true
+- id: no_vomiting
+  text: I haven't thrown up yet
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you been sick?
+  observable: true
+- id: alcohol_use
+  text: I had a couple of drinks earlier
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you been drinking or taking any other substances?
+  observable: true
+- id: previous_overdose
+  text: I've never done this before
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had an overdose like this before?
+  observable: true
+rationale: The patient presented with a possible paracetamol overdose an hour ago,
+  and is experiencing nausea, dizziness, and abdominal pain—key red flags. Immediate
+  medical attention is required due to the risk of liver damage. The presence of two
+  red flags (nausea/dizziness and abdominal pain) supports the emergency disposition.
+  The alcohol use is a distractor, and the patient’s lack of prior overdose history
+  is supportive.

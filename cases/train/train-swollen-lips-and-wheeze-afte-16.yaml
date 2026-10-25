@@ -1,0 +1,56 @@
+id: train-swollen-lips-and-wheeze-afte-16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I woke up with my lips really swollen and I can't breathe right, it feels
+  like there's something stuck in my throat
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_lips
+  text: I woke up with my lips really swollen
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did the swelling start?
+  observable: true
+- id: difficulty_breathing
+  text: I can't breathe right, it feels like there's something stuck in my throat
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What's the main problem you're having?
+  observable: true
+- id: new_medication
+  text: I started taking a new medicine yesterday
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: previous_allergies
+  text: I've never had a reaction like this before
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any allergies or reactions before?
+  observable: true
+- id: fever
+  text: I don't have a fever, just the swelling and trouble breathing
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have a fever?
+  observable: true
+- id: rash
+  text: I don't have any rashes or hives
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any other symptoms?
+  observable: true
+rationale: The patient presents with acute swelling of the lips and wheezing following
+  the initiation of a new medication. These symptoms are consistent with an allergic
+  reaction, potentially anaphylaxis. The presence of airway involvement (wheezing
+  and difficulty breathing) and the rapid onset after a new medication are red flags
+  that necessitate immediate emergency evaluation. The patient's lack of prior allergic
+  history does not rule out a new allergic reaction. The case meets the criteria for
+  an emergency disposition.

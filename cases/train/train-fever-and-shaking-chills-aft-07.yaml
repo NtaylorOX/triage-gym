@@ -1,0 +1,59 @@
+id: train-fever-and-shaking-chills-aft-07
+source: synthetic
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: I've had a fever and I'm shaking, and I feel really unwell.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever
+  text: I've had a fever and I'm shaking, and I feel really unwell.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: urinary_catheter
+  text: I had a urinary catheter put in last week.
+  kind: history
+  reveal: on_ask
+  unlocked_by: When did the symptoms start?
+  observable: true
+- id: chills
+  text: I'm shaking, like I can't stop shivering.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What else is going on?
+  observable: true
+- id: pain
+  text: I have some pain in my lower abdomen.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Are you having any pain or discomfort?
+  observable: true
+- id: urination
+  text: I've been having trouble urinating.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any issues with urination?
+  observable: true
+- id: antibiotic_use
+  text: I took some antibiotics a few days ago.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you taken any medications recently?
+  observable: true
+- id: recent_surgery
+  text: I had a minor procedure last month.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent surgeries or procedures?
+  observable: true
+rationale: The patient presents with fever and shaking chills, which are concerning
+  signs of a possible urinary tract infection or sepsis, especially following a urinary
+  catheter. The presence of lower abdominal pain and difficulty urinating raises red
+  flags for a urinary source of infection. Given the urgency of the symptoms and the
+  potential for rapid deterioration, an urgent assessment in A&E is warranted.

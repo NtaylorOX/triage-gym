@@ -1,0 +1,60 @@
+id: train-severe-testicular-pain-of-su-16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: I woke up with really bad pain in my testicle, it's been like this for about
+  an hour now.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: pain_location
+  text: It's on the right side, really sharp and doesn't go away.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration
+  text: It started suddenly when I was getting out of bed this morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: red_flag_testicular_torsion
+  text: I had a similar pain before but it went away after a few hours.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any previous episodes of testicular pain?
+  observable: true
+- id: red_flag_infection
+  text: I haven't had any fever or swelling, just the pain.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling or redness?
+  observable: true
+- id: history_of_injury
+  text: I was playing football yesterday and got kicked in the groin.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent trauma to the area?
+  observable: true
+- id: distractor_medication
+  text: I took some ibuprofen, but it didn't help much.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you tried any medications for the pain?
+  observable: true
+- id: red_flag_nausea
+  text: I felt a bit sick, but not sure if it's from the pain or something else.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you felt any nausea or vomiting?
+  observable: true
+rationale: The patient presents with sudden, severe testicular pain, which is a key
+  red flag for testicular torsion. The presence of prior similar episodes, trauma,
+  and associated nausea further supports the need for urgent evaluation. The case
+  meets the criteria for emergency disposition due to the potential for testicular
+  ischemia and the need for immediate surgical intervention.

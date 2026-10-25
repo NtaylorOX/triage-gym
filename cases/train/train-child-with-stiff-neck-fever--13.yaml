@@ -1,0 +1,54 @@
+id: train-child-with-stiff-neck-fever--13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 7
+  sex: male
+opening: My son has a fever and a rash that won't go away when I press on it.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: fever
+  text: He has a fever.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: rash_does_not_fade
+  text: The rash doesn't fade when I press on it.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Does the rash change when you press on it?
+  observable: true
+- id: stiff_neck
+  text: He has a stiff neck and can't move his head much.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Has he had any trouble moving his neck?
+  observable: true
+- id: recent_travel
+  text: We went to the park last week.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever_duration
+  text: The fever started two days ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has he had the fever?
+  observable: true
+- id: rash_location
+  text: The rash is on his arms and legs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Where is the rash located?
+  observable: true
+rationale: The child presents with fever, a non-blanching rash, and a stiff neck,
+  which are classic signs of meningitis. These red flags necessitate immediate emergency
+  assessment. The presence of a non-blanching rash and neck stiffness, along with
+  the child's age, places this case in the emergency category. The distractor about
+  recent travel is included to test the triage assistant's ability to focus on critical
+  symptoms.

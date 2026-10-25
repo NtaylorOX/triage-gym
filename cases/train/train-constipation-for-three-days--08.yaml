@@ -1,0 +1,67 @@
+id: train-constipation-for-three-days--08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: female
+opening: I've been having trouble going to the bathroom for a few days now, and it's
+  really frustrating.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: has_constipation
+  text: I haven't had a bowel movement in three days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last have a bowel movement?
+  observable: true
+- id: holiday
+  text: I was on holiday and didn't eat as regularly as usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What have you been doing differently lately?
+  observable: true
+- id: no_abdominal_pain
+  text: I don't have any pain or cramping.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any pain or discomfort?
+  observable: true
+- id: no_blood
+  text: I haven't seen any blood or mucus.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood or unusual substances?
+  observable: true
+- id: no_nausea
+  text: I don't feel sick or vomit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt unwell or vomited?
+  observable: true
+- id: laxative_use
+  text: I tried a laxative, but it didn't help.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you tried anything to help?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or chills.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+- id: diet_change
+  text: I ate a lot of rich food and drank less water while I was away.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient has had constipation for three days, which is likely due to
+  dietary changes and reduced fluid intake during a holiday. There are no red flags
+  such as abdominal pain, bleeding, fever, or severe symptoms. The patient has tried
+  a laxative without success, but this is not concerning enough to warrant urgent
+  or emergency care. The case is best managed with self-care and possibly a follow-up
+  with a GP if the issue persists.

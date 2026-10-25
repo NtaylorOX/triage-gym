@@ -1,0 +1,52 @@
+id: train-suddenly-breathless-with-cal-14
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just got off a long flight and I can't catch my breath, and my leg feels
+  really swollen.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_in_calf
+  text: My left calf is really swollen and hurts when I walk.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Did you notice any swelling or pain in your legs?
+  observable: true
+- id: recent_travel
+  text: I just came back from a 10-hour flight to Europe.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sudden_shortness_of_breath
+  text: I suddenly can't breathe right and feel dizzy.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any difficulty breathing or dizziness?
+  observable: true
+- id: previous_dvt
+  text: I had a blood clot in my leg a few years ago.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any previous blood clots or vein issues?
+  observable: true
+- id: no_cough
+  text: I don't have a cough or chest pain.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Do you have a cough or chest pain?
+  observable: true
+- id: birth_control_pills
+  text: I'm on the pill for birth control.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Are you taking any medications or birth control?
+  observable: true
+rationale: The patient presents with sudden breathlessness and calf swelling after
+  a long flight, both of which are red flags for pulmonary embolism. The history of
+  previous DVT increases the risk. Immediate emergency evaluation is required.

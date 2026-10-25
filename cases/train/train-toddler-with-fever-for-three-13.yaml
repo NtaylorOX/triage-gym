@@ -1,0 +1,58 @@
+id: train-toddler-with-fever-for-three-13
+source: synthetic
+reviewed_by: null
+patient:
+  age: 18
+  sex: female
+opening: My daughter has had a fever for a few days and isn't drinking much.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: fever_duration
+  text: My daughter has had a fever for a few days
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: low_fluid_intake
+  text: She isn't drinking much
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: irritability
+  text: She's been very fussy and hard to console
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is she acting differently than usual?
+  observable: true
+- id: rash
+  text: I noticed a few red spots on her arms
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any rashes or unusual skin changes?
+  observable: true
+- id: vomiting
+  text: She threw up once this morning
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has she had any vomiting or diarrhea?
+  observable: true
+- id: travel_history
+  text: We went to the park a few days ago, but I don't think she was exposed to anything
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been anywhere recently where she might have gotten sick?
+  observable: true
+- id: immunization_status
+  text: She's up to date on her vaccines
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is she current with her immunizations?
+  observable: true
+rationale: The patient is an 18-month-old female with a three-day fever, low fluid
+  intake, irritability, and a rash. These symptoms suggest a possible serious infection,
+  such as meningitis or sepsis, which requires urgent evaluation. The presence of
+  two red flags (irritability and rash) supports the urgent disposition.

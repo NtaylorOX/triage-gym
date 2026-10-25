@@ -1,0 +1,52 @@
+id: train-swollen-lips-and-wheeze-afte-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've got a funny feeling in my mouth and it's hard to breathe.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: swelling_lips
+  text: My lips are really swollen.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any swelling?
+  observable: true
+- id: wheeze
+  text: I'm wheezing and it's really loud.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you have any difficulty breathing?
+  observable: true
+- id: new_medication
+  text: I started taking a new pill yesterday.
+  kind: medication
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: rash
+  text: I also have a rash on my arms.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any skin reactions?
+  observable: true
+- id: fever
+  text: I feel warm and my head hurts.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any fever or headache?
+  observable: true
+- id: previous_reaction
+  text: I've never had a reaction like this before.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any allergic reactions before?
+  observable: true
+rationale: The patient presents with swollen lips and wheeze following a new medication,
+  both of which are red flags indicating a potential anaphylactic reaction. The presence
+  of respiratory symptoms and facial swelling necessitates immediate emergency care.
+  The case includes a distractor (rash) and a volunteered fact (new medication).

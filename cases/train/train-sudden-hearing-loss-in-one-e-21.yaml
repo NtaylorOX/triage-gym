@@ -1,0 +1,55 @@
+id: train-sudden-hearing-loss-in-one-e-21
+source: synthetic
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: I just woke up and my left ear is completely quiet, like something's blocking
+  it.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: hearing_loss_sudden
+  text: I just woke up and my left ear is completely quiet, like something's blocking
+    it.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_infection
+  text: I had a cold last week that didn't really go away.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you have any recent illnesses or infections?
+  observable: true
+- id: tinnitus
+  text: I also hear a ringing in my left ear now.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any other symptoms associated with the hearing loss?
+  observable: true
+- id: dizziness
+  text: I felt a bit dizzy when I got out of bed this morning.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you experienced any dizziness or balance issues?
+  observable: true
+- id: migraines
+  text: I've been having more migraines lately, but they're not too bad.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a history of migraines or headaches?
+  observable: true
+- id: blood_pressure
+  text: I take medication for high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any chronic medical conditions?
+  observable: true
+rationale: The patient presents with sudden unilateral hearing loss, a red flag for
+  potential acoustic neuroma or other serious conditions. The presence of tinnitus
+  and dizziness further supports the need for urgent evaluation. The patient's age
+  and history of recent infection are supportive, while migraines serve as a distractor.
+  Blood pressure medication is a relevant medical history.

@@ -1,0 +1,60 @@
+id: train-recurrent-headaches-over-mon-11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been getting these headaches a lot lately, and they don't seem to go
+  away.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: headache_duration
+  text: It's been going on for months now, I think.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: How long have you been experiencing the headaches?
+  observable: true
+- id: headache_pattern
+  text: They come and go, sometimes they're worse in the morning.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the pattern of your headaches?
+  observable: true
+- id: medication_use
+  text: I take some ibuprofen when they get too bad.
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Do you take any medication for the headaches?
+  observable: true
+- id: stress_level
+  text: I've been under a lot of stress at work lately.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any factors that make the headaches worse?
+  observable: true
+- id: sleep_quality
+  text: I don't sleep very well at night, I think that's part of it.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How has your sleep been lately?
+  observable: true
+- id: distractor_1
+  text: I had a cold last week, but that's probably not related.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vision_changes
+  text: Sometimes my vision gets a little blurry when the headache is bad.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any other symptoms along with the headaches?
+  observable: true
+rationale: The patient presents with recurrent headaches over months, with no red
+  flags identified. The symptoms are described in lay terms, and the patient is not
+  in distress. The presence of stress and poor sleep are supportive factors, and the
+  case does not meet criteria for emergency or urgent care. The patient is advised
+  to see a GP for further evaluation.

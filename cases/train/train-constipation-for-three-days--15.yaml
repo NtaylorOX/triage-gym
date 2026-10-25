@@ -1,0 +1,59 @@
+id: train-constipation-for-three-days--15
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been having trouble going to the bathroom for a few days now, and it's
+  been really frustrating.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: has_constipation
+  text: I've been constipated for three days now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: holiday
+  text: It started after I was on a holiday where I didn't eat as regularly as usual.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_blood
+  text: I haven't seen any blood in my stools.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any blood in your stools?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or any pain in my belly.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Do you have any other symptoms like fever or abdominal pain?
+  observable: true
+- id: no_weight_loss
+  text: I haven't lost any weight recently.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you lost any weight lately?
+  observable: true
+- id: coffee_consumption
+  text: I've been drinking a lot of coffee lately.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: laxative_use
+  text: I tried using a laxative once but didn't feel much better.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you tried any remedies for the constipation?
+  observable: true
+rationale: The patient presents with constipation for three days, which started after
+  a holiday. There are no red flags such as blood in stool, severe pain, fever, or
+  weight loss. The patient is able to manage symptoms at home and does not require
+  immediate medical attention. The case is suitable for self-care.

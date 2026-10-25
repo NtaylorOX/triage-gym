@@ -1,0 +1,58 @@
+id: train-sudden-hearing-loss-in-one-e-08
+source: synthetic
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I just woke up and I can't hear out of my left ear at all.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: hearing_loss_onset
+  text: I just woke up and I can't hear out of my left ear at all.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_illness
+  text: I had a bad cold last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you have any recent illness or infection?
+  observable: true
+- id: tinnitus
+  text: There's a ringing in my left ear too.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any ringing or buzzing in your ears?
+  observable: true
+- id: dizziness
+  text: I feel a bit dizzy when I stand up.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you experienced any dizziness or balance issues?
+  observable: true
+- id: hypertension
+  text: I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any pre-existing medical conditions?
+  observable: true
+- id: ear_pain
+  text: My ear doesn't hurt, but it feels blocked.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any pain or discomfort in your ear?
+  observable: true
+- id: smoking_history
+  text: I used to smoke, but I quit 10 years ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a history of smoking or other lifestyle factors?
+  observable: true
+rationale: The patient presents with sudden unilateral hearing loss, a classic red
+  flag for acute sensorineural hearing loss, which requires urgent evaluation. The
+  presence of tinnitus and dizziness further supports the need for urgent care. The
+  case includes two red flag findings and meets the criteria for an urgent disposition.

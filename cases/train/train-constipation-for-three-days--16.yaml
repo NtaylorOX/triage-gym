@@ -1,0 +1,60 @@
+id: train-constipation-for-three-days--16
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been having trouble going to the bathroom for a few days now, and it's
+  really bothering me.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: constipation_duration
+  text: It's been three days since I last had a bowel movement.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_travel
+  text: I was on holiday last week and ate a lot of rich food.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: abdominal_pain
+  text: I don't have any pain, just a feeling of being blocked.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any pain or discomfort?
+  observable: true
+- id: dietary_changes
+  text: I've been eating more snacks and less vegetables since I got back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any changes in your diet or routine?
+  observable: true
+- id: blood_in_stool
+  text: I didn't see any blood, but I'm a bit worried.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood in your stool?
+  observable: true
+- id: laxative_use
+  text: I tried a laxative once, but it didn't help much.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you tried anything to help with the constipation?
+  observable: true
+- id: family_history
+  text: My sister has had similar issues before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a family history of bowel problems?
+  observable: true
+rationale: The patient presents with constipation lasting three days, which is not
+  severe enough to require urgent or emergency care. The symptoms are consistent with
+  a self-care scenario, with no red flags such as severe pain, rectal bleeding, or
+  signs of obstruction. The patient has tried a laxative without success, but there
+  is no evidence of a serious underlying condition.

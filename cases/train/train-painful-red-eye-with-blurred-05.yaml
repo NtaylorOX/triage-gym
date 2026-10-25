@@ -1,0 +1,54 @@
+id: train-painful-red-eye-with-blurred-05
+source: synthetic
+reviewed_by: null
+patient:
+  age: 67
+  sex: female
+opening: I've got a really sore eye and it's blurry, and it's been getting worse over
+  the last day
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: red_flag_1
+  text: I don't think I've had anything in my eye
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had anything in your eye?
+  observable: true
+- id: red_flag_2
+  text: My vision has been getting worse all day
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How has your vision been?
+  observable: true
+- id: supportive_1
+  text: It's been really painful, like a sharp ache
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: history_1
+  text: I had a cold a few weeks ago
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent illnesses?
+  observable: true
+- id: medication_1
+  text: I take a blood pressure pill every morning
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: Are you on any medications?
+  observable: true
+- id: distractor_1
+  text: I've been feeling a bit dizzy lately
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+rationale: The patient presents with a painful red eye and worsening blurred vision,
+  which are concerning for conditions like acute angle-closure glaucoma or corneal
+  ulcer. Two red flags (worsening vision and absence of foreign body) suggest the
+  need for urgent assessment. The case is classified as urgent due to the potential
+  for rapid visual loss or systemic complications.

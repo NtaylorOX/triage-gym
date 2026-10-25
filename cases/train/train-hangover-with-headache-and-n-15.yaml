@@ -1,0 +1,53 @@
+id: train-hangover-with-headache-and-n-15
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I feel terrible, like I have a really bad headache and I'm feeling sick.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: has_headache
+  text: I have a really bad headache.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: feels_sick
+  text: I'm feeling really sick and nauseous.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: drank_heavily_last_night
+  text: I had a lot to drink last night.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Did you drink anything last night?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or a sore throat.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have a fever or a sore throat?
+  observable: true
+- id: no_chest_pain
+  text: I don't have any chest pain or shortness of breath.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain or trouble breathing?
+  observable: true
+- id: no_history_of_head_injury
+  text: I haven't hit my head or had any accidents.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any head injuries recently?
+  observable: true
+rationale: The patient presents with a headache and nausea following heavy alcohol
+  consumption, consistent with a hangover. There are no red flags, and the symptoms
+  are typical of self-care. The patient is not in distress, and no urgent or emergency
+  interventions are required. The case is appropriate for home care with advice to
+  rest, stay hydrated, and avoid alcohol.

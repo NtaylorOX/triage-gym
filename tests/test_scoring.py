@@ -24,8 +24,8 @@ def _case(gold: Disposition, acceptable: list[Disposition]) -> Case:
     ("gold", "predicted", "expected"),
     [
         (U, U, 1.0),
-        (U, E, 0.5),  # over by 1
-        (R, E, -0.5),  # over by 2 or more (reward v2)
+        (U, E, -0.5),  # over by 1 (reward v3)
+        (R, E, -1.0),  # over by 2 or more (reward v3)
         (U, R, -1.0),  # under by 1
         (U, S, -2.0),  # under by 2
         (E, U, -2.0),  # missed emergency
@@ -39,7 +39,7 @@ def test_disposition_matrix(gold: Disposition, predicted: Disposition | None, ex
 def test_acceptable_range_counts_as_correct() -> None:
     case = _case(S, [S, R])
     assert disposition_score(case, R) == 1.0
-    assert disposition_score(case, U) == 0.5  # over by 1 from the most urgent acceptable level
+    assert disposition_score(case, U) == -0.5  # over by 1 from the most urgent acceptable level
     assert triage_error(case, E) == "over"
 
 

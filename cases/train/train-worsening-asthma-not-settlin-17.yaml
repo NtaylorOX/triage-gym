@@ -1,0 +1,54 @@
+id: train-worsening-asthma-not-settlin-17
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've been struggling to breathe for the last few hours, and my inhaler isn't
+  helping anymore.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: difficulty_breathing
+  text: I've been struggling to breathe for the last few hours
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe your breathing?
+  observable: true
+- id: inhaler_not_helping
+  text: my inhaler isn't helping anymore
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: What have you done to try to relieve your symptoms?
+  observable: true
+- id: recent_cold
+  text: I had a cold last week that's been lingering
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: asthma_history
+  text: I've had asthma since I was a kid
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Do you have a history of breathing problems?
+  observable: true
+- id: smoke_allergies
+  text: I'm allergic to smoke and dust
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: What are your known allergies?
+  observable: true
+- id: albuterol_use
+  text: I used my albuterol inhaler three times today
+  kind: medication
+  reveal: on_specific_ask
+  unlocked_by: How many times have you used your inhaler today?
+  observable: true
+rationale: The patient is experiencing worsening asthma symptoms that are not responding
+  to usual medication, which is a clear red flag. The fact that the inhaler is not
+  helping and the difficulty breathing are both red flags that require urgent attention.
+  The case does not meet criteria for self-care or routine care due to the severity
+  and persistence of symptoms.

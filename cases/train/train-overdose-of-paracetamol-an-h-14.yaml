@@ -1,0 +1,55 @@
+id: train-overdose-of-paracetamol-an-h-14
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I think I took too much of my painkiller, but I'm not sure how much
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: intake
+  text: I took about 10 tablets of the blue ones, but I'm not sure if they're the
+    ones for pain
+  kind: medication
+  reveal: on_ask
+  unlocked_by: How many tablets did you take and what were they?
+  observable: true
+- id: time
+  text: It was about an hour ago, maybe a little longer
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: symptoms
+  text: I feel a bit sick, but nothing too bad
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you experiencing any symptoms?
+  observable: true
+- id: red_flag_abdominal_pain
+  text: My stomach is a bit sore
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any pain or discomfort in your abdomen?
+  observable: true
+- id: red_flag_liver_damage
+  text: I've heard that paracetamol can hurt the liver if you take too much
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Do you know anything about the effects of taking too much paracetamol?
+  observable: true
+- id: distractor
+  text: I had a headache all day, that's why I took them
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What were you trying to treat with the tablets?
+  observable: true
+rationale: The patient presented with a possible paracetamol overdose, which is a
+  medical emergency. She reported taking 10 tablets of an unspecified medication,
+  and although she did not explicitly state it was paracetamol, the context and her
+  mention of liver damage suggest a high risk. She also reported abdominal pain, a
+  red flag for liver toxicity. Given the potential for severe liver damage and the
+  need for immediate medical intervention, the gold disposition is emergency.

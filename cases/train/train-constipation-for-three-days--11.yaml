@@ -1,0 +1,66 @@
+id: train-constipation-for-three-days--11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 67
+  sex: female
+opening: I've been really constipated for a few days now, and I'm not sure what to
+  do about it.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: constipation_duration
+  text: It's been three days since I started feeling like this.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: recent_holiday
+  text: I was on a holiday and didn't have a regular routine.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_bowel_movement
+  text: I haven't had a bowel movement in three days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a bowel movement recently?
+  observable: true
+- id: no_abdominal_pain
+  text: I don't have any pain or cramping.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any pain or discomfort?
+  observable: true
+- id: no_blood_in_stool
+  text: There's no blood in my stool.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood?
+  observable: true
+- id: no_fever
+  text: I don't have a fever or nausea.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms?
+  observable: true
+- id: recent_medication
+  text: I took some over-the-counter laxatives last night.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you taken any medication for this?
+  observable: true
+- id: no_history_of_constipation
+  text: This is the first time I've had this problem.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had constipation before?
+  observable: true
+rationale: The patient presents with constipation lasting three days, following a
+  holiday. She has no red flags such as abdominal pain, bleeding, fever, or severe
+  discomfort. She has attempted self-care with over-the-counter laxatives and reports
+  no significant medical history. Given the absence of red flags and the patient's
+  ability to manage at home, self-care is appropriate.

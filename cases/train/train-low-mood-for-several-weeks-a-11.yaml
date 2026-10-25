@@ -1,0 +1,58 @@
+id: train-low-mood-for-several-weeks-a-11
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've just been feeling really down lately, like nothing's going right.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: feeling_down
+  text: I've just been feeling really down lately, like nothing's going right.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sleep_problem
+  text: I haven't been sleeping well at all, I lie awake for hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has your sleep been?
+  observable: true
+- id: work_impact
+  text: It's affecting my work, I can't concentrate like I used to.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has this been affecting your daily life?
+  observable: true
+- id: previous_diagnosis
+  text: I was diagnosed with anxiety a few years ago, but I stopped taking the pills.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had any mental health issues before?
+  observable: true
+- id: family_history
+  text: My mom had depression, but I never thought it would happen to me.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Is there a family history of mental health issues?
+  observable: true
+- id: medication_use
+  text: I take a multivitamin and occasional ibuprofen for headaches.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: alcohol_use
+  text: I don't drink much, maybe a glass of wine once in a while.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you use alcohol or drugs?
+  observable: true
+rationale: The patient presents with a low mood lasting several weeks, impacting sleep
+  and work. There is no indication of immediate risk or severe symptoms. The patient
+  has a history of anxiety and a family history of depression, but no red flags are
+  volunteered. The case is appropriate for a routine referral to a GP.

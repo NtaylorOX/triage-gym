@@ -1,0 +1,58 @@
+id: train-minor-graze-on-the-knee-09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 7
+  sex: male
+opening: I fell off my bike and scraped my knee, but it's not too bad.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: knee_injury
+  text: I fell off my bike and scraped my knee
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain_level
+  text: It doesn't hurt much, just a bit of a burn
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How bad does it hurt?
+  observable: true
+- id: bleeding
+  text: It's not bleeding much, just a little
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is it bleeding?
+  observable: true
+- id: fever
+  text: I don't feel hot or sick
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: tetanus_vaccine
+  text: I had my last tetanus shot a few years ago
+  kind: history
+  reveal: on_ask
+  unlocked_by: When was your last tetanus shot?
+  observable: true
+- id: allergy
+  text: I'm not allergic to anything
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any allergies?
+  observable: true
+- id: wound_cleanliness
+  text: I washed it with water and soap
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you cleaned the wound?
+  observable: true
+rationale: The child has a minor graze with no red flags. The injury is not bleeding
+  heavily, the patient is not in pain, and there is no fever. The wound was cleaned,
+  and the patient has a current tetanus vaccination. No further medical intervention
+  is needed beyond self-care.

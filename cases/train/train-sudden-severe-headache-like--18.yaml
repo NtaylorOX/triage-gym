@@ -1,0 +1,61 @@
+id: train-sudden-severe-headache-like--18
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I just got this really bad headache, like something exploded in my head.
+  It came out of nowhere.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: headache_onset
+  text: It came out of nowhere.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: When did the headache start?
+  observable: true
+- id: headache_description
+  text: Like something exploded in my head.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe the headache?
+  observable: true
+- id: recent_activity
+  text: I was at the gym this morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: nausea
+  text: I feel sick to my stomach.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any nausea or vomiting?
+  observable: true
+- id: history_migraine
+  text: I get migraines sometimes.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a history of headaches?
+  observable: true
+- id: medication_aspirin
+  text: I took an aspirin earlier.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you taken any medication?
+  observable: true
+- id: distracted_by_weather
+  text: The weather has been so weird lately.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with a sudden, severe headache described as "like
+  a thunderclap," which is a classic red flag for subarachnoid hemorrhage. Additional
+  red flags include the abrupt onset and the severity of the pain. The patient's age
+  and sex are within a demographic that can be affected by such conditions. The presence
+  of nausea supports the concern for a serious underlying cause. The case meets the
+  criteria for emergency disposition due to the high risk of a life-threatening condition.

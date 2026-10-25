@@ -1,0 +1,62 @@
+id: train-itchy-rash-on-the-forearms-f-06
+source: synthetic
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a rash on my arms that's been itchy for a while now, but it doesn't
+  seem too bad.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: rash_on_forearms
+  text: I've had a rash on my arms that's been itchy for a while now, but it doesn't
+    seem too bad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_fever
+  text: I don't have a fever or feel unwell otherwise.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+- id: no_swelling
+  text: The rash isn't swollen or painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the rash painful or swollen?
+  observable: true
+- id: no_allergies
+  text: I haven't been exposed to anything new or had any new products.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been using any new products or medications?
+  observable: true
+- id: daily_scratching
+  text: I've been scratching it a lot, especially at night.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How bad is the itching?
+  observable: true
+- id: no_chronic_illness
+  text: I don't have any chronic health issues.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any underlying health conditions?
+  observable: true
+- id: no_contact_with_animals
+  text: I haven't been around any animals recently.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you been around any animals or plants?
+  observable: true
+rationale: The patient presents with an itchy rash on the forearms lasting two weeks.
+  The symptoms are not associated with fever, swelling, or pain, and there are no
+  red flags. The rash is persistent but not severe, and the patient is otherwise well.
+  This case is appropriate for routine care, with the possibility of self-care if
+  the patient prefers. No red flags are present, and the case does not require urgent
+  or emergency intervention.

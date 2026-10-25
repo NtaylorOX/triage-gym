@@ -1,0 +1,59 @@
+id: train-painful-red-eye-with-blurred-09
+source: synthetic
+reviewed_by: null
+patient:
+  age: 62
+  sex: female
+opening: My eye has been really sore and it's going blurry, I can't see properly.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: red_flag_painful_red_eye
+  text: It really hurts, like something is in my eye.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What's the main issue with your eye?
+  observable: true
+- id: red_flag_blurred_vision
+  text: I can't see clearly, it's like everything is out of focus.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your vision?
+  observable: true
+- id: supportive_conjunctivitis_symptoms
+  text: It's been like this for a couple of days, and it's gotten worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had these symptoms?
+  observable: true
+- id: history_diabetes
+  text: I have diabetes, but I'm managing it with tablets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any underlying medical conditions?
+  observable: true
+- id: medication_insulin
+  text: No, I don't take insulin, just oral medication.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you on any medications?
+  observable: true
+- id: distractor_eyelid_swelling
+  text: My eyelid is a bit swollen, but I think it's just from rubbing it.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any swelling or redness?
+  observable: true
+- id: volunteered_conjunctivitis
+  text: I think it might be an infection, like conjunctivitis.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+rationale: The patient presents with a painful red eye and blurred vision, both of
+  which are red flags. These symptoms could indicate serious conditions such as acute
+  glaucoma or corneal ulceration. The presence of diabetes further increases the risk
+  of complications. Given the urgency of the symptoms and the potential for rapid
+  visual loss, an urgent triage is appropriate.

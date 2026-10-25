@@ -1,0 +1,53 @@
+id: train-severe-vomiting-and-unable-t-19
+source: synthetic
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: I've been throwing up all day and can't keep anything down, not even water.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: vomiting_duration
+  text: I've been throwing up all day and can't keep anything down, not even water.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: dehydration_signs
+  text: I feel really dizzy and my mouth is super dry.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you feeling dizzy or lightheaded?
+  observable: true
+- id: abdominal_pain
+  text: My stomach hurts really bad, especially on the right side.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any pain or discomfort in your stomach?
+  observable: true
+- id: recent_travel
+  text: I went to a beach resort last week.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you traveled anywhere recently?
+  observable: true
+- id: medication_use
+  text: I take a pill for my anxiety every day.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: fluid_intake
+  text: I tried to drink some water, but it just came back up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you tried to drink anything?
+  observable: true
+rationale: The patient presents with severe vomiting and inability to retain fluids,
+  which are concerning for dehydration. The presence of dizziness and abdominal pain
+  raises red flags for potential complications such as gastroenteritis with dehydration
+  or acute abdomen. The patient requires urgent evaluation to prevent further deterioration
+  and to determine the need for IV fluids or further investigation.

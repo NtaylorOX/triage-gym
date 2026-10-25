@@ -1,0 +1,52 @@
+id: train-worsening-asthma-not-settlin-04
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I've been having trouble breathing, and my inhaler isn't helping anymore.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: shortness_of_breath
+  text: I feel like I can't catch my breath, even when I'm sitting still.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Can you describe your breathing difficulty?
+  observable: true
+- id: asthma_history
+  text: I've had asthma since I was a kid, but this is worse than usual.
+  kind: history
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: inhaler_use
+  text: I've been using my blue inhaler every hour, but it's not working.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often have you been using your inhaler?
+  observable: true
+- id: chest_tightness
+  text: My chest feels really tight and heavy.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any tightness in your chest?
+  observable: true
+- id: recent_cold
+  text: I had a cold last week, but I thought I was over it.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses?
+  observable: true
+- id: activity_level
+  text: I've been staying in bed because I'm too tired to move.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has your activity level been lately?
+  observable: true
+rationale: The patient is experiencing worsening asthma symptoms that are not responding
+  to standard treatment. The presence of shortness of breath at rest and chest tightness
+  are red flags indicating potential respiratory distress. The patient's history of
+  asthma and increased inhaler use further support an urgent assessment.

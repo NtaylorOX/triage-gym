@@ -1,0 +1,54 @@
+id: train-confusion-and-fever-in-an-el-12
+source: synthetic
+reviewed_by: null
+patient:
+  age: 82
+  sex: female
+opening: I'm feeling really confused and my head is hot, but I don't know what's wrong.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: confusion
+  text: I'm feeling really confused and my head is hot, but I don't know what's wrong.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: I have a temperature, I think.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a fever?
+  observable: true
+- id: recent_infection
+  text: I had a cold a few days ago, but it's gone now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent illnesses?
+  observable: true
+- id: urinary_symptoms
+  text: I've been needing to go to the bathroom more than usual, but it doesn't hurt.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any changes in your urinary habits?
+  observable: true
+- id: medications
+  text: I take a pill for my blood pressure and another for my heart.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: What medications are you currently taking?
+  observable: true
+- id: falls_history
+  text: I tripped last week but didn't hurt myself.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any recent falls or injuries?
+  observable: true
+rationale: The patient presents with confusion and fever, both of which are concerning
+  in an elderly individual. The presence of fever suggests an infectious process,
+  while confusion may indicate a more severe underlying condition such as sepsis or
+  a central nervous system infection. The additional red flags of recent urinary symptoms
+  and the patient's age further support the need for immediate evaluation in an emergency
+  setting.

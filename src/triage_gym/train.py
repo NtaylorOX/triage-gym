@@ -13,6 +13,7 @@ API from memory (unverified); expect small fixes on the first real run.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 from pathlib import Path
@@ -36,6 +37,8 @@ class TrainConfig(BaseModel):
     max_length: int = 2048
     lora_r: int = 16
     lora_alpha: int = 32
+    lora_target: str = "all-linear"
+    epochs: float | None = None  # when set, overrides max_steps
     logging_steps: int = 5
     seed: int = 0
 
@@ -56,6 +59,28 @@ def prepare_resume(
     if hub is None or not repo or not run_id:
         return None
     return checkpoint.resume(hub, repo, run_id, out / "hub")
+
+
+def per_turn_examples(rows: list[dict[str, Any]], tokenizer: Any) -> list[dict[str, str]]:
+    """One prompt/completion pair per assistant turn, rendered with the model's own chat template.
+
+    Rendering to strings here (rather than handing TRL message lists) keeps tool-call arguments as the
+    template expects them, and lets the trainer put the loss on the completion only: the system prompt and
+    the simulated patient's replies are not trained on. Qwen3 runs with thinking off, as at inference.
+    """
+    out = []
+    for row in rows:
+        msgs, tools = row["messages"], row.get("tools")
+        for k, m in enumerate(msgs):
+            if m["role"] != "assistant":
+                continue
+            kw = {"tools": tools, "tokenize": False, "enable_thinking": False}
+            prompt = tokenizer.apply_chat_template(msgs[:k], add_generation_prompt=True, **kw)
+            full = tokenizer.apply_chat_template(msgs[: k + 1], add_generation_prompt=False, **kw)
+            if not full.startswith(prompt):
+                raise ValueError(f"template is not prefix-stable at turn {k} of {row.get('case_id')}")
+            out.append({"prompt": prompt, "completion": full[len(prompt) :]})
+    return out
 
 
 def make_push_callback(hub: checkpoint.HubLike, repo: str, run_id: str, log_dir: Path) -> Any:
@@ -79,7 +104,6 @@ def main(argv: list[str] | None = None) -> int:
     cfg = load_config(ap.parse_args(argv).config)
     run_id, repo = os.environ.get("TRIAGE_RUN_ID"), os.environ.get("TRIAGE_HUB_REPO")
 
-    from datasets import load_dataset
     from peft import LoraConfig
     from trl import SFTConfig, SFTTrainer
 
@@ -90,12 +114,21 @@ def main(argv: list[str] | None = None) -> int:
     resume_from = prepare_resume(hub, repo, run_id, out)
     callbacks = [make_push_callback(hub, repo, run_id, out / "logs")] if hub and repo and run_id else []
 
+    from datasets import Dataset
+    from transformers import AutoTokenizer
+
+    rows = [json.loads(line) for line in Path(cfg.data).read_text().splitlines() if line.strip()]
+    examples = per_turn_examples(rows, AutoTokenizer.from_pretrained(cfg.base_model))
+    print(f"{len(rows)} episodes -> {len(examples)} assistant-turn examples")
+    print("--- example completion ---\n" + examples[0]["completion"])
+
     trainer = SFTTrainer(
         model=cfg.base_model,
-        train_dataset=load_dataset("json", data_files=cfg.data, split="train"),
+        train_dataset=Dataset.from_list(examples),
         args=SFTConfig(
             output_dir=str(out),
-            max_steps=cfg.max_steps,
+            max_steps=cfg.max_steps if cfg.epochs is None else -1,
+            num_train_epochs=cfg.epochs if cfg.epochs is not None else 3.0,
             save_steps=cfg.save_steps,
             per_device_train_batch_size=cfg.per_device_batch_size,
             gradient_accumulation_steps=cfg.grad_accum,
@@ -106,7 +139,9 @@ def main(argv: list[str] | None = None) -> int:
             logging_steps=cfg.logging_steps,
             bf16=True,
         ),
-        peft_config=LoraConfig(r=cfg.lora_r, lora_alpha=cfg.lora_alpha, task_type="CAUSAL_LM"),
+        peft_config=LoraConfig(
+            r=cfg.lora_r, lora_alpha=cfg.lora_alpha, target_modules=cfg.lora_target, task_type="CAUSAL_LM"
+        ),
         callbacks=callbacks,
     )
     trainer.train(resume_from_checkpoint=str(resume_from) if resume_from else None)

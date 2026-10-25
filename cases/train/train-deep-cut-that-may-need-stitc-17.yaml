@@ -1,0 +1,65 @@
+id: train-deep-cut-that-may-need-stitc-17
+source: synthetic
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I cut myself pretty deep while I was chopping vegetables, and it's still
+  bleeding a lot.
+disposition: urgent
+acceptable:
+- urgent
+- routine
+facts:
+- id: cut_location
+  text: It's on my hand, near the wrist.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Where exactly is the cut located?
+  observable: true
+- id: bleeding_duration
+  text: It's been bleeding for about 20 minutes, and I can't seem to stop it.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How long has the bleeding been going on?
+  observable: true
+- id: wound_depth
+  text: It's pretty deep, and I think I might need stitches.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: How deep is the wound?
+  observable: true
+- id: recent_injury
+  text: I didn't do anything else today, just this cut.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had any other injuries today?
+  observable: true
+- id: first_aid_attempts
+  text: I tried to clean it with soap and water, but it still hurts a lot.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: What have you done to treat the cut so far?
+  observable: true
+- id: pain_level
+  text: It's throbbing and really uncomfortable.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: How would you describe the pain?
+  observable: true
+- id: distractor_allergies
+  text: I'm allergic to penicillin, but I don't think that's related.
+  kind: distractor
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: previous_stitches
+  text: I had stitches before, but that was years ago.
+  kind: supportive
+  reveal: on_specific_ask
+  unlocked_by: Have you had stitches before?
+  observable: true
+rationale: The patient has a deep cut that is still bleeding after 20 minutes, which
+  is a red flag for potential need of stitches. The location near the wrist and the
+  persistent pain also support the urgent disposition. The patient's volunteered mention
+  of a penicillin allergy is a distractor and does not affect triage.

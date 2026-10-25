@@ -1,0 +1,59 @@
+id: train-confusion-and-fever-in-an-el-10
+source: synthetic
+reviewed_by: null
+patient:
+  age: 78
+  sex: female
+opening: I'm feeling really confused and my head is hot, but I don't know what's wrong.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: confusion
+  text: I'm feeling really confused and my head is hot, but I don't know what's wrong.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: fever
+  text: I think I have a fever, but I haven't checked my temperature yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a fever?
+  observable: true
+- id: recent_infection
+  text: I had a urinary tract infection a week ago, and I was on antibiotics.
+  kind: history
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent infections or illnesses?
+  observable: true
+- id: altered_mental_status
+  text: I'm not sure if I'm thinking clearly. I keep forgetting things.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you noticed any changes in your thinking or memory?
+  observable: true
+- id: dehydration
+  text: I haven't been drinking much because I didn't feel like eating.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you been eating or drinking normally?
+  observable: true
+- id: medication_use
+  text: I take a pill every morning for my blood pressure.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you taking any medications?
+  observable: true
+- id: headache
+  text: I also have a bad headache that won't go away.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any other symptoms?
+  observable: true
+rationale: The patient presents with confusion and fever, which are concerning in
+  an elderly individual. The presence of altered mental status and dehydration are
+  red flags that indicate a potential serious condition such as sepsis, urinary tract
+  infection with systemic involvement, or delirium. These require immediate evaluation
+  in an emergency setting.

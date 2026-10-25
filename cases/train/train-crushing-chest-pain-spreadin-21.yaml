@@ -1,0 +1,67 @@
+id: train-crushing-chest-pain-spreadin-21
+source: synthetic
+reviewed_by: null
+patient:
+  age: 62
+  sex: male
+opening: I've been having this really bad pain in my chest that feels like something's
+  crushing it, and it's going down to my jaw.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: chest_pain
+  text: I've been having this really bad pain in my chest that feels like something's
+    crushing it, and it's going down to my jaw.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: jaw_pain
+  text: It's going down to my jaw.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the pain go anywhere else?
+  observable: true
+- id: shortness_of_breath
+  text: I also feel like I can't catch my breath.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you had any trouble breathing?
+  observable: true
+- id: nausea
+  text: I feel sick to my stomach.
+  kind: red_flag
+  reveal: on_specific_ask
+  unlocked_by: Have you felt any nausea or vomiting?
+  observable: true
+- id: family_history
+  text: My father had a heart attack when he was my age.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any family history of heart disease?
+  observable: true
+- id: smoking_history
+  text: I used to smoke, but I quit a few years ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you ever smoked?
+  observable: true
+- id: aspirin_use
+  text: I take an aspirin every day.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Are you on any medications?
+  observable: true
+- id: coffee_consumption
+  text: I drink a lot of coffee.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What else do you consume?
+  observable: true
+rationale: The patient presents with crushing chest pain radiating to the jaw, which
+  is a classic sign of acute coronary syndrome. The presence of shortness of breath
+  and nausea further supports the need for immediate emergency evaluation. The family
+  history of heart disease and aspirin use are relevant but not red flags. The coffee
+  consumption is a distractor and does not impact the triage decision.

@@ -1,0 +1,60 @@
+id: train-severe-testicular-pain-of-su-21
+source: synthetic
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: I woke up with really bad pain in my testicle, it's been like this for about
+  an hour now.
+disposition: emergency
+acceptable:
+- emergency
+- urgent
+facts:
+- id: pain_onset
+  text: I woke up with really bad pain in my testicle, it's been like this for about
+    an hour now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: testicular_swelling
+  text: It feels a bit swollen too, like it's bigger than usual.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any changes in the size or appearance of the testicle?
+  observable: true
+- id: nausea_vomiting
+  text: I also feel sick and had to throw up once.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any other symptoms like nausea or vomiting?
+  observable: true
+- id: recent_injury
+  text: I fell off my bike a few days ago, but I didn't think it was that bad.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent injuries or accidents?
+  observable: true
+- id: fever
+  text: I don't think I have a fever, but I'm not sure.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever or chills?
+  observable: true
+- id: sexual_activity
+  text: I had sex a couple of days ago, but it didn't hurt then.
+  kind: distractor
+  reveal: on_specific_ask
+  unlocked_by: Have you had any recent sexual activity?
+  observable: true
+- id: previous_scrotal_issues
+  text: I've never had anything like this before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any previous issues with your scrotum or testicles?
+  observable: true
+rationale: The patient presents with sudden, severe testicular pain, which is a classic
+  sign of testicular torsion. The presence of swelling and nausea increases the concern
+  for a serious condition. The patient’s age and lack of prior issues make this a
+  high-risk scenario requiring immediate evaluation in A&E.
