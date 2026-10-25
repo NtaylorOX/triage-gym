@@ -6,8 +6,8 @@
 
 `TRIAGE_AGENT_LORAS` is `name=run_id,...`: each run's newest checkpoint is fetched from the checkpoint repo
 (`runs/<run_id>/checkpoint-<step>/`, see checkpoint.py) and served under `name`, next to the base, so one
-server answers for the baseline and the fine-tuned agent. Same tool-call and no-thinking settings as
-vllm_serve.py. One L4, one container, hard timeout; the GPU bills only while the container is up.
+server answers for the baseline and the fine-tuned agent. Same no-thinking settings as
+vllm_serve.py; `TRIAGE_AGENT_PARSER` picks the tool-call parser (hermes for Qwen3, qwen3_coder for Qwen3.5). One L4, one container, hard timeout; the GPU bills only while the container is up.
 """
 
 from __future__ import annotations
@@ -20,6 +20,7 @@ import modal
 MODEL = os.environ.get("TRIAGE_AGENT_MODEL", "Qwen/Qwen3-1.7B")
 TAG = os.environ.get("TRIAGE_AGENT_TAG", "1p7b")
 LORAS = os.environ.get("TRIAGE_AGENT_LORAS", "")  # "name=run_id,name2=run_id2"
+PARSER = os.environ.get("TRIAGE_AGENT_PARSER", "hermes")  # Qwen3.5 writes XML tool calls: qwen3_coder (unverified)
 HUB_REPO = os.environ.get("TRIAGE_HUB_REPO", "NTaylor/triage-gym-checkpoints")
 GPU = "L4"
 PORT = 8000
@@ -35,6 +36,7 @@ image = (
             "TRIAGE_AGENT_MODEL": MODEL,
             "TRIAGE_AGENT_TAG": TAG,
             "TRIAGE_AGENT_LORAS": LORAS,
+            "TRIAGE_AGENT_PARSER": PARSER,
             "TRIAGE_HUB_REPO": HUB_REPO,
         }
     )
@@ -77,7 +79,7 @@ def serve() -> None:
         "--gpu-memory-utilization", "0.90",
         "--max-num-seqs", "64",
         "--default-chat-template-kwargs", "'{\"enable_thinking\": false}'",
-        "--enable-auto-tool-choice", "--tool-call-parser", "hermes",
+        "--enable-auto-tool-choice", "--tool-call-parser", PARSER,
         "--api-key", "$VLLM_API_KEY",
     ]  # fmt: skip
     if LORAS:
