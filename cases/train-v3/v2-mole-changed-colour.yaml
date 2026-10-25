@@ -1,0 +1,57 @@
+id: v2-mole-changed-colour
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: female
+opening: I think my mole has turned black and I am sure it is skin cancer.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I got sunburnt a lot as a teenager.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I noticed it about two months ago and it has not changed in size since.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: It has never bled or crusted.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: It is flat, round and evenly dark and it does not hurt.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s6
+  text: There is no history of skin cancer in the family.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

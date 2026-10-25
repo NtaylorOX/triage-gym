@@ -1,0 +1,58 @@
+id: v2-child-spots-everywhere
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 6
+  sex: female
+opening: My daughter is covered in spots and I am panicking that it is meningitis.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: She is bright and happy and wants to go to school.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The spots appeared yesterday and more arrive in crops.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: She is alert and talking normally.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: They are itchy small blisters and spots that fade when pressed with a glass,
+    and she has a mild temperature.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: She has not had chickenpox before and her cousin had it last week.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

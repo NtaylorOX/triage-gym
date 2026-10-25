@@ -1,0 +1,57 @@
+id: v2-cough-for-weeks-night-sweats
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: male
+opening: I have had a cough for a few weeks.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I smoke a bit.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started three weeks ago and has not improved.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: I get a bit breathless on hills.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: I have coughed up blood-streaked phlegm a few times.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: I wake soaked in sweat and I have lost a stone and a half without trying.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: I was born in a country with a lot of TB and I had a long trip recently.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'
