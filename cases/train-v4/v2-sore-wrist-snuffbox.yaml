@@ -1,0 +1,77 @@
+id: v2-sore-wrist-snuffbox
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 24
+  sex: male
+opening: I fell on my wrist and it is a bit sore.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I play football.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Yesterday, and it is still sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: My thumb feels weak and tingly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: Moderate pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s6
+  text: No other conditions, no regular medicines, and no allergies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s7
+  text: Nothing yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s8
+  text: I have not checked any readings.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: s9
+  text: Very tender in the hollow at the base of my thumb and it hurts when I squeeze
+    my thumb and finger together.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

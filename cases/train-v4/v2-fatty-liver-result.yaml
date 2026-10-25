@@ -1,0 +1,76 @@
+id: v2-fatty-liver-result
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 46
+  sex: male
+opening: My liver blood test came back abnormal and I think I have cirrhosis.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I drink at weekends.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The result came yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No yellowing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: No other conditions, no regular medicines, and no allergies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+- id: s7
+  text: ALT 74 (below 45) mildly HIGH; other liver tests normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as blood tests or an ECG?
+  observable: true
+- id: s8
+  text: BP 134/86, pulse 72.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last readings for blood pressure, pulse, temperature
+    and oxygen?
+  observable: true
+- id: s9
+  text: The tummy is soft and not tender.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

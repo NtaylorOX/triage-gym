@@ -24,11 +24,14 @@ from triage_gym.cases import Case, Disposition, load_case
 from triage_gym.perturb import first_message
 from triage_gym.prompts import tool_prompt
 from triage_gym.scoring import score_episode
-from triage_gym.sft_data import MIN_REWARD, TOOLS
+from triage_gym.sft_data import TOOLS
 
 MAX_QUESTIONS = 11  # as in the tool prompt for max_turns=12
 NO_FACT_REPLY = "I'm not sure, I haven't noticed anything else."
 SEALED = ("heldout", "heldout-controls")
+
+# Lower than the 0.8 used for simulated logs: the nine-question screening battery costs 0.27 on its own.
+MIN_AUTHORED_REWARD = 0.7
 
 
 @dataclass(frozen=True)
@@ -99,8 +102,8 @@ def check_episode(case: Case, ep: AuthoredEpisode) -> list[str]:
     if missed:
         problems.append(f"red flags never asked about: {sorted(missed)}")
     score = score_episode(case, level, [f.id for f in case.volunteered] + revealed, len(ep.turns))
-    if score.reward < MIN_REWARD:
-        problems.append(f"reward {score.reward:.2f} < {MIN_REWARD}")
+    if score.reward < MIN_AUTHORED_REWARD:
+        problems.append(f"reward {score.reward:.2f} < {MIN_AUTHORED_REWARD}")
     return problems
 
 
