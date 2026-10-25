@@ -1,0 +1,78 @@
+id: v5-tinnitus-hearing-loss-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 69
+  sex: male
+opening: Hi. There is a constant whistling in my left ear and it is worse at night.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have been stressed and sleeping poorly.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has been there for about three months, no change lately.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: No facial droop, no weakness, no dizziness, no sudden hearing loss.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: No ear surgery; no medicines other than occasional aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: vitals
+  text: Blood pressure 140/88, pulse 75.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: A hearing test showed mild bilateral high-frequency loss; no scans so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Wax in the right ear, normal eardrums, and a mild symmetrical high-frequency
+    hearing loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Long-standing tinnitus on both sides with mild high-frequency hearing loss
+  and no sudden change is common and a GP can review it in the next few days. [Written
+  by Claude, not clinician-reviewed.]

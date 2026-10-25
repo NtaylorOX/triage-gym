@@ -1,0 +1,79 @@
+id: v5-minor-kitchen-burn-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: male
+opening: Hello, I burned my hand on a pan, it's red and stinging.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I ran it under the cold tap for ten minutes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: An hour ago, and it's stinging less now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No blisters bigger than a coin, no numbness, and it's not on my face, hands
+    joints or genitals.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 76, blood pressure 124/78, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: A small red area of about 2 cm with no blister or charring, normal feeling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: A small first-degree burn heals in a few days. Cool it under running water,
+  keep it clean, use a non-stick dressing and take paracetamol. Seek help if it blisters,
+  is bigger than your palm, or turns white or numb. [Written by Claude, not clinician-reviewed.]

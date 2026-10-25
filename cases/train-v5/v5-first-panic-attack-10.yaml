@@ -1,0 +1,89 @@
+id: v5-first-panic-attack-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: female
+opening: Hello, I couldn't breathe and my hands went tingly, then it passed.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I've had a lot of stress and drink a lot of coffee.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It happened while stuck in traffic.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started ten minutes into a stressful meeting, peaked and settled in 20
+    minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: The pain was a tightness, no radiation, no sweating, and I'm now back to normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: vitals
+  text: Pulse 81, blood pressure 134/73, temperature 37.1, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: ECG and troponin normal, pulse back to normal, blood pressure normal, clear
+    chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: 'This looks like a panic attack: frightening but not dangerous. Slow breathing,
+  reduce caffeine, and book a GP appointment if it recurs. Seek urgent help if you
+  get exertional chest pain, sweating, or pain spreading to the arm or jaw. [Written
+  by Claude, not clinician-reviewed.]'

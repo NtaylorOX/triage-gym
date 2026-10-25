@@ -1,0 +1,86 @@
+id: v5-aortic-dissection-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 59
+  sex: male
+opening: 'Quick question: I have a bit of an ache between my shoulder blades, I think
+  I slept awkwardly.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am a long-term smoker.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It came on suddenly two hours ago, and it has spread down my back since.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: vitals
+  text: Blood pressure 188/113 in the right arm and 124/79 in the left arm, pulse
+    104.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Chest X-ray showed a widened mediastinum; the ECG was not a heart attack.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Different blood pressure and pulse in the two arms, and a soft murmur the
+    doctor had not heard before.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol, on amlodipine; my father died suddenly
+    at 52.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: My left arm feels a bit heavy and my vision went blurry for a minute.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: The pain is sharp and ripping, moves from my chest to my back, and I feel
+    sweaty and faint.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+rationale: Sudden tearing chest and back pain with different blood pressure in each
+  arm is an aortic dissection until proven otherwise and needs 999. [Written by Claude,
+  not clinician-reviewed.]

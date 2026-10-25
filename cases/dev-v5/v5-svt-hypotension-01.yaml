@@ -1,0 +1,83 @@
+id: v5-svt-hypotension-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: Sorry to bother you, I feel a bit odd, my pulse feels fast and my vision
+  keeps going grey at the edges.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had short episodes of fast heartbeat before that settled by themselves.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started suddenly three hours ago and has not stopped, unlike my usual episodes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s2
+  text: Chest pressure with the racing heart, breathless and I nearly fainted twice.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: No regular medicines apart from carbimazole; I have been ill recently.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: exam
+  text: Pale, cold hands, and a very fast regular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: The ECG shows a regular narrow-complex tachycardia at 182 per minute.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 201, blood pressure 79/50, oxygen 94%, clammy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: A very fast heart rate with chest pressure, near-fainting and low blood
+  pressure means the rhythm is not tolerated and needs 999 and urgent treatment. [Written
+  by Claude, not clinician-reviewed.]

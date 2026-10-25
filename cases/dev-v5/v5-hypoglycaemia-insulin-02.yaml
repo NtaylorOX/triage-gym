@@ -1,0 +1,79 @@
+id: v5-hypoglycaemia-insulin-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: female
+opening: Hi. My dad is acting drunk but he has not had a drink, he seems a bit vague.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take insulin for diabetes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started about an hour ago and the confusion is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: Yes, I am confused, my speech is slurred and I cannot do simple things.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: Type 1 diabetes on insulin, and I took my usual dose and then did not eat.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: exam
+  text: Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Finger-prick glucose 1.2 mmol/L and the glucose gel did not help.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 119, blood pressure 132/90, sweaty, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: A glucose below 2 with confusion and slurred speech on insulin is severe
+  hypoglycaemia and needs 999 because they cannot safely swallow sugar. [Written by
+  Claude, not clinician-reviewed.]

@@ -1,0 +1,85 @@
+id: v5-cellulitis-leg-07
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 77
+  sex: male
+opening: I have a red patch on my shin that I noticed this morning, it is a bit warm.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I get athlete's foot between my toes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a scratch from the garden last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began two days ago as a small patch and has doubled in size since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: hist
+  text: I have type 2 diabetes; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: I felt feverish last night with a temperature of 38.3, and the red area is
+    spreading up the leg.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: exam
+  text: A hot, red, swollen area of about 15 cm on the shin with a clear edge, spreading
+    since the pen mark was drawn.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Temperature 38.3 C, pulse 101, blood pressure 131/72, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: White cells 15 (4-11) HIGH and CRP 104 HIGH at the walk-in centre.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: A hot, red, spreading area with fever and a raised white cell count is
+  cellulitis that needs antibiotics today. [Written by Claude, not clinician-reviewed.]

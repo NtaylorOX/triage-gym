@@ -1,0 +1,77 @@
+id: v5-fatigue-vitamin-d-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 51
+  sex: female
+opening: I am exhausted all the time and I ache everywhere.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I work indoors and rarely go outside.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over several months, with no sudden change.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: vitals
+  text: Pulse 67, blood pressure 122/69, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Vitamin D 26 nmol/L (below 30) LOW, haemoglobin and thyroid tests normal,
+    glucose normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Generally well, a normal examination, with mild tenderness in the shins.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever, no night sweats, no weight loss, and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: Vegan diet; no medicines; not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+rationale: Months of tiredness and aching with a low vitamin D and otherwise normal
+  tests is common and a GP can recommend supplements in the next few days. [Written
+  by Claude, not clinician-reviewed.]

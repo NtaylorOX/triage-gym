@@ -1,0 +1,89 @@
+id: v5-pulmonary-embolism-12
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: female
+opening: I have had a bit of a stitch in my side when I breathe in, since the weekend.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take the contraceptive pill and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I flew back from Australia four days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It crept on over four days and has been worse today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: Sharp pain on the right when I breathe in, I get breathless walking across
+    the room, and my heart is racing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, no rash, but my left calf is swollen and sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: I had an operation recently and I take the pill; no blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: vitals
+  text: Pulse 119, oxygen 89% on air, blood pressure 107/64, breathing 28 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: D-dimer was 2411 (below 500) HIGH, and the ECG showed a fast rate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: The left calf is swollen and tender, and the nurse heard nothing wrong in
+    my chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Breathlessness with pleuritic pain, a fast pulse and low oxygen after a
+  recent operation or long flight is a suspected pulmonary embolism and needs 999.
+  [Written by Claude, not clinician-reviewed.]

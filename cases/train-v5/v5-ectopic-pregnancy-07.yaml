@@ -1,0 +1,84 @@
+id: v5-ectopic-pregnancy-07
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: I have had some low tummy discomfort on one side since yesterday, probably
+  my period starting.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a coil fitted before and I had a chlamydia infection two years
+    ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The ache began yesterday and became sharper this afternoon, mostly on the
+    left.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s3
+  text: Some dark spotting for two days; the pain is now sharp and my shoulder tip
+    hurts.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: No regular medicines; I had a coil removed last month and I am not sure if
+    I am pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: exam
+  text: Tender on the left of the lower tummy with guarding, and pale and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: A home pregnancy test was positive and the clinic blood hCG was 3072, with
+    no pregnancy seen in the womb on the scan.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 112, blood pressure 89/50, oxygen 99%, temperature 36.9 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: A positive pregnancy test, one-sided pain, shoulder-tip pain and a low
+  blood pressure with a fast pulse suggest a ruptured ectopic pregnancy and need 999.
+  [Written by Claude, not clinician-reviewed.]

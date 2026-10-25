@@ -1,0 +1,87 @@
+id: v5-hyperkalaemia-kidney-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 65
+  sex: male
+opening: Hi. My legs feel weak and heavy today, I think I overdid the gardening.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I started a new tablet for my blood pressure last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have kidney disease and see the renal clinic twice a year.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days, slowly worsening, and my legs are now quite weak.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: My heart is skipping and fluttering and I felt faint once, but no chest pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: Chronic kidney disease, on ramipril and spironolactone, plus a potassium-rich
+    salt substitute.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: vitals
+  text: Pulse 46 and irregular, blood pressure 97/56, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Weak legs with reduced reflexes and a slow irregular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Potassium 7.2 mmol/L (3.5-5.3) HIGH, creatinine 338 (60-110) HIGH, and the
+    ECG showed tall peaked T waves.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: A potassium above 6.5 with ECG changes and a slow irregular pulse in kidney
+  disease is life-threatening hyperkalaemia and needs 999. [Written by Claude, not
+  clinician-reviewed.]

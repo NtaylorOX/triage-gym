@@ -1,0 +1,85 @@
+id: v5-strangulated-hernia-12
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: female
+opening: 'Quick question: I have been a bit sick and constipated, and a bit of a lump
+  in my groin is sore.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a hernia on the right for years.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The lump became painful 12 hours ago and does not go back in, and the pain
+    is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s3
+  text: I have been vomiting green fluid, and I have not passed wind or stool since
+    yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No rash, but the area over the lump is red and the pain is severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: vitals
+  text: Pulse 116, temperature 38.3 C, blood pressure 119/76.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Lactate 3.1 mmol/L HIGH and white cells 15 HIGH on arrival.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: A firm, tender, red lump in the right groin that cannot be pushed back, and
+    a swollen tummy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: A painful, red hernia that will not go back in with green vomiting and
+  a swollen tummy is a strangulated hernia with bowel obstruction and needs 999 for
+  emergency surgery. [Written by Claude, not clinician-reviewed.]

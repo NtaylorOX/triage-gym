@@ -1,0 +1,81 @@
+id: v5-acute-cholecystitis-14
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: female
+opening: Hi. I have had a pain under my ribs on the right since last night, probably
+  wind.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I get discomfort after fatty food sometimes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started after a fatty meal 18 hours ago and has not eased, getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: A temperature of 38.4, and a sharp pain under the right ribs that catches
+    my breath when I breathe in.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: I vomited twice, no blood, and my stools are paler than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: vitals
+  text: Temperature 38.5 C, pulse 96, blood pressure 126/86.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Tender in the right upper tummy, and I stop breathing in when the doctor presses
+    there (Murphy's sign).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: White cells 16 HIGH, CRP 84 HIGH, bilirubin normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: Right upper tummy pain with fever, vomiting and a positive Murphy's sign
+  suggests acute cholecystitis that needs same-day assessment and antibiotics. [Written
+  by Claude, not clinician-reviewed.]

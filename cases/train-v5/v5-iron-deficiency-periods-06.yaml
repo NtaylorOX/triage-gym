@@ -1,0 +1,81 @@
+id: v5-iron-deficiency-periods-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: female
+opening: I look pale and my hair is falling out, I feel exhausted.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My periods have been very heavy for a year.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has crept up over four months and has not changed in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: hist
+  text: Heavy periods, no medicines, I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s2
+  text: A bit breathless with effort and my heart thumps on stairs, but no chest pain
+    or fainting.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: exam
+  text: Pale inside the lower eyelids, otherwise normal, with a soft tummy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 87, blood pressure 112/71, oxygen 98%, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Haemoglobin 104 g/L (120-150) LOW, ferritin 5 LOW from my GP bloods; no other
+    results.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: A mildly low haemoglobin with low iron stores is common with heavy periods
+  and is not an emergency. [Written by Claude, not clinician-reviewed.]

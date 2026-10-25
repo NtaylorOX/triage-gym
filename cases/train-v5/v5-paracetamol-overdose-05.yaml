@@ -1,0 +1,89 @@
+id: v5-paracetamol-overdose-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 47
+  sex: male
+opening: Hi. I did something silly last night but I feel fine now, just a bit queasy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had a bad argument yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have been very low in mood recently.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started last night and I have been sick a few times since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: I took a whole packet of paracetamol and ibuprofen about 14 hours ago because
+    I was upset.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: vitals
+  text: Pulse 99, blood pressure 112/74, temperature 37.2 C, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: Paracetamol level 339 mg/L at 14 hours, well above the treatment line; ALT
+    77 (rising) and INR 1.3.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Tender in the upper right tummy but otherwise well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Taking a large amount of paracetamol can cause fatal liver failure even
+  when you feel well at first; this needs 999 and treatment with acetylcysteine today,
+  and a mental health assessment. [Written by Claude, not clinician-reviewed.]

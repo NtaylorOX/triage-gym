@@ -1,0 +1,86 @@
+id: v5-pneumonia-moderate-07
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 76
+  sex: female
+opening: Hello, I have had a cough for a week and now I have a temperature and feel
+  rough.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I smoke ten a day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a cold that went to my chest.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A cold for five days, then in the last two days a fever and a worse cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: vitals
+  text: Oxygen 92% on air, pulse 104, breathing 26 a minute, blood pressure 114/76.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Chest X-ray shows right lower lobe consolidation; CRP 131, white cells 15,
+    urea normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Crackles and bronchial breathing at the right base, alert and talking in sentences.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s2
+  text: A sharp pain on the right side when I breathe in, and I am breathless on walking.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: Temperature of 38.8, sweats and shivers, and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+rationale: A chest infection with pleurisy, fever and oxygen around 93% needs same-day
+  assessment for antibiotics and checking whether it needs hospital. [Written by Claude,
+  not clinician-reviewed.]

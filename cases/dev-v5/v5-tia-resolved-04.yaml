@@ -1,0 +1,87 @@
+id: v5-tia-resolved-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 76
+  sex: male
+opening: My arm went numb and heavy for a bit this morning but it is fine now.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have high blood pressure and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I feel completely normal now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened once about three hours ago, lasted 15 minutes and has not come
+    back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: My right arm was weak and my speech was slurred for 15 minutes, but now all
+    normal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol; I take a statin but no aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: exam
+  text: Normal now, with a soft noise heard over the right neck artery.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Blood pressure 177/98, pulse 100 irregular, glucose normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: The ECG showed atrial fibrillation; CT head showed no bleed.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: Temporary weakness and slurred speech that has settled is a TIA and has
+  a high early stroke risk, so it needs a same-day specialist review rather than waiting.
+  [Written by Claude, not clinician-reviewed.]

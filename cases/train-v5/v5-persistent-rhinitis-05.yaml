@@ -1,0 +1,77 @@
+id: v5-persistent-rhinitis-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: male
+opening: I think I have a permanent cold that has not gone away in three months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It is worse in spring but never fully goes away.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over three months, a little worse in the last few weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: A bit of a wheeze at night, but no breathlessness and no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: No fever, no facial pain, and no discoloured discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: Mild eczema as a child; no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: vitals
+  text: Pulse 73, blood pressure 125/68, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: No tests done so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Pale swollen nasal lining and clear discharge, and clear lungs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Months of blocked, streaming nose and itchy eyes without fever is allergic
+  rhinitis; a GP can review the treatment in the next few days. [Written by Claude,
+  not clinician-reviewed.]

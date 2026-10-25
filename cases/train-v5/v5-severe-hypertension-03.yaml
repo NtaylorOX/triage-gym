@@ -1,0 +1,83 @@
+id: v5-severe-hypertension-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: male
+opening: I have had a headache all week and I felt my face was flushed, so I took
+  my blood pressure.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have a family history of strokes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: For about a week the headaches have been getting worse, and the blurry vision
+    started yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: Blurred vision on and off, no weakness and no numbness, and my speech is fine.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: Hypertension on amlodipine and ramipril that I stopped three weeks ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: exam
+  text: Eye exam shows retinal haemorrhages, the chest is clear, and neurology is
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Blood pressure 214/128 on two readings, pulse 87, oxygen 98%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: Dipstick shows protein 1+ and creatinine 120 (baseline 90).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: A blood pressure above 200/120 with headache, blurred vision and retinal
+  bleeds needs same-day assessment and controlled lowering, and 999 if you develop
+  confusion or weakness. [Written by Claude, not clinician-reviewed.]

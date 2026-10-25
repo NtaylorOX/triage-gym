@@ -1,0 +1,81 @@
+id: v5-allergic-reaction-airway-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 19
+  sex: female
+opening: I have come out in a few itchy hives after dinner and my lips feel a bit
+  tingly.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am allergic to nuts but I thought the sauce was safe.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started 20 minutes after eating and is getting worse every few minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: hist
+  text: Hay fever and asthma; I carry an adrenaline pen that I have not used yet.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: My throat feels tight, my voice is hoarse, I am wheezing and I feel faint.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: tests
+  text: No tests; the paramedic noted oxygen 93%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 131, blood pressure 91/51, oxygen 91%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Swollen lips and tongue, widespread hives, and a wheeze on breathing out.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Hives with lip and tongue swelling, a tight throat, wheeze and low blood
+  pressure after food is anaphylaxis and needs adrenaline and 999 now. [Written by
+  Claude, not clinician-reviewed.]

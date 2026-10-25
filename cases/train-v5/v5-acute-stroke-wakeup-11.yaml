@@ -1,0 +1,82 @@
+id: v5-acute-stroke-wakeup-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 67
+  sex: male
+opening: Hello, I woke up a bit clumsy on my right side and my mouth feels odd.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I woke up at 7 and was fine at 11 the night before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I found it when I woke up three hours ago; it has not changed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: The right side of my face droops, my right arm drifts down and my speech is
+    slurred.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: Atrial fibrillation and high blood pressure; I take apixaban but I missed
+    a few doses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: No fever and no rash, no headache, but I dropped my cup.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: exam
+  text: Right facial droop, right arm drift, slurred speech, and reduced power in
+    the right hand.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Blood pressure 198/100, pulse 101 irregular, glucose 7.3 mmol/L.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: Facial droop, arm weakness and slurred speech are the signs of a stroke,
+  and 999 is needed now because clot-busting treatment works only in the first hours.
+  [Written by Claude, not clinician-reviewed.]

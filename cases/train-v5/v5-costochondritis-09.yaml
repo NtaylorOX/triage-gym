@@ -1,0 +1,91 @@
+id: v5-costochondritis-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 48
+  sex: male
+opening: 'Quick question: I have chest pain when I take a deep breath and it hurts
+  when I press on it.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I started a new weights routine last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had a nasty cough for a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days ago after the gym, a bit better today, and unchanged since an hour
+    ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: The pain is sharp and local, worse on moving my arm or breathing in, not spreading,
+    and I am not short of breath or sweaty.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: Fit and well; I do not smoke and I take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: exam
+  text: Tender over the left costochondral joint, and pressing on it reproduces the
+    pain exactly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 80, blood pressure 120/72, oxygen 99%, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: The ECG and troponin were normal at the walk-in centre, and the chest X-ray
+    was clear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: Sharp, local chest pain reproduced by pressing the ribs, with a normal
+  ECG and troponin, is costochondritis. Rest and painkillers help; seek help if it
+  spreads, you get sweaty or breathless. [Written by Claude, not clinician-reviewed.]

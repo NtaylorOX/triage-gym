@@ -1,0 +1,85 @@
+id: v5-haemorrhoids-bleeding-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: Sorry to bother you, I noticed bright red blood in the toilet after I went
+  this morning.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have been constipated and straining.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I sit for long periods at work.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A few weeks, on and off, and always after hard stools.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s3
+  text: Bright red blood on the paper only; stools are not black; no weight loss and
+    no change in bowel habit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever, no severe pain, no lumps that cannot be pushed back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: No family history of bowel cancer; no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: exam
+  text: Small external piles, a soft tummy and no masses.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 74, blood pressure 123/78, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Blood tests, including a blood count, were normal last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Bright red blood on the paper after straining with normal bloods is usually
+  haemorrhoids; a GP review in the next few days can confirm it and discuss treatment.
+  [Written by Claude, not clinician-reviewed.]

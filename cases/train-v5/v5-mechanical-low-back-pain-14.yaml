@@ -1,0 +1,79 @@
+id: v5-mechanical-low-back-pain-14
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 46
+  sex: female
+opening: I have had back pain for ten days and it is not getting better quickly.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I sit all day at a desk.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A sudden twinge during lifting ten days ago, slowly improving but still sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: No numbness, no leg weakness, and no tingling in the saddle area.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: No trouble passing water or opening my bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: No cancer, no steroids, no previous back surgery.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Tender muscles on both sides of the lower back, normal leg strength and reflexes,
+    and a straight leg raise is negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: No scans; none needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Pulse 68, blood pressure 121/81, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Back pain after lifting with normal strength, normal bladder and bowel
+  function and no numbness is a mechanical strain; keep moving, use painkillers and
+  book a GP review if it is not better in a few days. [Written by Claude, not clinician-reviewed.]

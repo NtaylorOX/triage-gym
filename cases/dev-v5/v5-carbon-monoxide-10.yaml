@@ -1,0 +1,81 @@
+id: v5-carbon-monoxide-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: male
+opening: We have all been tired and headachy this week, I cannot work out why.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: The whole family has had similar symptoms, and the dog has been lethargic.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has built up over a week and it gets better when I am away from the house.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: I feel muddled and have vision problems, and I nearly fainted this morning.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No medical problems; my boiler has not been serviced for three years.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: I have chest tightness, and my heart is racing even when I rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: exam
+  text: Cherry-pink flushed skin, unsteady walking, and slow thinking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: The fire service meter showed carbon monoxide at 126 ppm in the kitchen; the
+    COHb on my blood gas was 26.0% (below 3 normally).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 112, blood pressure 134/88; oxygen 100% on the finger probe, which can
+    be falsely normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: Headaches, dizziness and confusion in several people at home that improve
+  away from it, with a high carboxyhaemoglobin, is carbon monoxide poisoning; leave
+  the house and call 999. [Written by Claude, not clinician-reviewed.]

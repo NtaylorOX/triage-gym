@@ -1,0 +1,80 @@
+id: v5-elderly-dehydration-14
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 71
+  sex: female
+opening: I have had the runs for three days and I feel weak and wobbly.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I take a water tablet and one for my blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of diarrhoea and vomiting and I have drunk very little.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: tests
+  text: Creatinine 184 (baseline 85) HIGH, sodium 129 LOW, urea 20 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Dry mouth, sunken eyes, reduced skin turgor, but no abdominal tenderness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Lying blood pressure 116/62, standing 87/50, pulse 107, temperature 37.2 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: Watery diarrhoea six or seven times a day, no blood, and I have passed very
+    little urine, which is dark.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: High blood pressure on ramipril and furosemide; no diabetes.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+rationale: Dehydration with a rising creatinine and a blood pressure drop on standing
+  in someone on a water tablet and an ACE inhibitor needs same-day assessment and
+  fluids. [Written by Claude, not clinician-reviewed.]

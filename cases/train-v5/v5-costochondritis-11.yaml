@@ -1,0 +1,83 @@
+id: v5-costochondritis-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: female
+opening: I have a sharp pain in the left side of my chest that has been there since
+  yesterday.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have had a nasty cough for a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days ago after the gym, a bit better today, and unchanged since an hour
+    ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: The pain is sharp and local, worse on moving my arm or breathing in, not spreading,
+    and I am not short of breath or sweaty.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: Fit and well; I do not smoke and I take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: vitals
+  text: Pulse 77, blood pressure 129/71, oxygen 99%, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: The ECG and troponin were normal at the walk-in centre, and the chest X-ray
+    was clear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Tender over the left costochondral joint, and pressing on it reproduces the
+    pain exactly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Sharp, local chest pain reproduced by pressing the ribs, with a normal
+  ECG and troponin, is costochondritis. Rest and painkillers help; seek help if it
+  spreads, you get sweaty or breathless. [Written by Claude, not clinician-reviewed.]

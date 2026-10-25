@@ -1,0 +1,81 @@
+id: v5-dental-abscess-spreading-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: female
+opening: Sorry to bother you, I have a bad toothache and my cheek has got puffy.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I took ibuprofen and it only helped a bit.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A week of toothache; the swelling began two days ago and doubled today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: Temperature 38.3, a swollen red cheek that spreads towards the eye, and a
+    bad taste in my mouth.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No regular medicines; allergy to nothing known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: No breathlessness and no problems swallowing, but I feel a bit hot.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: vitals
+  text: Temperature 38.4 C, pulse 94, oxygen 98%; no trouble breathing or swallowing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: A visible swelling of the cheek extending under the eye, tender gum swelling
+    over the upper molar, and I can open my mouth three fingers' width.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: White cells 17 HIGH, CRP 68 HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: A spreading facial swelling with fever from a dental abscess needs same-day
+  dental or hospital care for antibiotics and drainage, and 999 if swallowing or breathing
+  becomes difficult. [Written by Claude, not clinician-reviewed.]

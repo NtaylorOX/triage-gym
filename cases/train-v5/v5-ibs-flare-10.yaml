@@ -1,0 +1,88 @@
+id: v5-ibs-flare-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 49
+  sex: male
+opening: Hello, I get stomach pains that ease after I go to the toilet, and it keeps
+  coming back.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: Dairy seems to make it worse.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It is worse when I am stressed.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: On and off for over a year; worse for the past three weeks, but no change
+    this week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: No blood in my stools and no vomiting; I have not lost any weight.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, no night-time symptoms, and the pain is mild to moderate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: No medicines; no family history of bowel cancer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: Blood tests, coeliac screen and a stool test for calprotectin were all normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 68, blood pressure 120/74, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Soft tummy with mild tenderness across the lower part, no lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Long-standing crampy pain and changing bowel habit with normal bloods and
+  a normal calprotectin is irritable bowel syndrome; book a GP appointment in a few
+  days to review diet and treatment. [Written by Claude, not clinician-reviewed.]

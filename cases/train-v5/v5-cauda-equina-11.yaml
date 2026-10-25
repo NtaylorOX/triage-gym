@@ -1,0 +1,82 @@
+id: v5-cauda-equina-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 59
+  sex: male
+opening: I have had a bad back for a week and now it is a bit worse, with some numbness.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I did some heavy lifting a week ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A week of sciatica down both legs, but in the last day it has got much worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I am having trouble passing water, I cannot feel when I need to go, and I
+    have leaked a little.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: Numb in the saddle area, between my legs, and both legs feel weak.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: vitals
+  text: Pulse 80, blood pressure 131/85, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Reduced sensation in the saddle area, weak ankles, reduced reflexes, and a
+    loose anal tone.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: A bladder scan found 784 ml retained after passing water.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: Back pain with numbness between the legs, trouble passing water and weak
+  legs is cauda equina syndrome and needs 999 for an urgent MRI and surgery. [Written
+  by Claude, not clinician-reviewed.]

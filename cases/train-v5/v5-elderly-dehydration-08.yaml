@@ -1,0 +1,81 @@
+id: v5-elderly-dehydration-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 89
+  sex: male
+opening: Sorry to bother you, my mother has had a sickness bug and hasn't been drinking
+  much, she is very sleepy.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I live on my own and it is hard to get to the shops.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of diarrhoea and vomiting and I have drunk very little.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: High blood pressure on ramipril and furosemide; no diabetes.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: Watery diarrhoea six or seven times a day, no blood, and I have passed very
+    little urine, which is dark.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: tests
+  text: Creatinine 197 (baseline 85) HIGH, sodium 129 LOW, urea 19 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Lying blood pressure 109/62, standing 91/50, pulse 108, temperature 37.2 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Dry mouth, sunken eyes, reduced skin turgor, but no abdominal tenderness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: Dehydration with a rising creatinine and a blood pressure drop on standing
+  in someone on a water tablet and an ACE inhibitor needs same-day assessment and
+  fluids. [Written by Claude, not clinician-reviewed.]

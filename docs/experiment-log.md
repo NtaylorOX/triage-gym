@@ -199,3 +199,14 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
   Every case is screened with nine standard questions: the six symptom questions of entry 20 plus recent tests, vital signs and examination. Conditions and numbers are my own, chosen to differ from the sealed held-out set (which I read only for the audit in entry 18, so overlap in topic is possible; unchecked).
 - **Result:** 46 of 46 pass the gate (mean 9 questions, mean reward 1.06). The gate's reward floor for authored episodes dropped from 0.8 to 0.7, because nine questions cost 0.27 on their own. `data/sft-claude-v4.jsonl` (333 episodes) and `configs/sft-claude-v4-qwen35-2b.yaml` are ready.
 - **Not verified:** that training on this fixes under-triage. The retrain (about $2) is held until the Modal budget is split with the other thread.
+
+## 22. A much larger authored training set: 1,148 episodes from 82 conditions (2026-10-25)
+- **Tried:** wrote a library of 98 clinical conditions (`data/conditions/`, 24 to 25 per acuity) and a generator (`casebank.py`) that draws many patients from each: age, sex, one of three openings, one wording per hidden fact, lab and vital numbers inside ranges,
+  and the nine screening questions (six symptom questions plus tests, vitals and exam) in varied wording and order. Emergencies and urgent cases open mild or neutral (a test enforces no alarm words); benign cases include alarming-sounding openings (chest pain, palpitations, faint, panic).
+  Many decisions rest on labs, vitals or exam. Conditions are my own and I did not read `cases/heldout`, so topic overlap with it is possible by chance and unchecked.
+- **Split:** by condition, every 6th per acuity is dev. Train: 1,148 cases from 82 conditions (`cases/train-v5/`, `data/sft-claude-v5.jsonl`). Dev: 160 cases from 16 conditions (`cases/dev-v5/`, `data/sft-claude-v5-dev.jsonl`).
+- **Result:** all 1,308 episodes pass the gate (no under-triage label, all red flags asked, mean 9 questions, mean reward 0.98). Acuity mix 26 / 24 / 26 / 24% (emergency / urgent / routine / self-care), 2.3 red-flag facts per emergency or urgent case,
+  695 distinct opening messages, age 12 to 91. Stats in `results/casebank-v5-stats.md`.
+- **Tells us:** the set has 82 genuinely different conditions (was 30 complaints), but each is expanded about 14 times by rewording and number changes, so the real diversity is the 82, not the 1,148. Not clinician-reviewed.
+- **Not verified:** that training on it helps held-out; no run yet (Modal budget is held). Whether the fixed nine-question pattern still limits the agent is untested: question order and wording vary, the topics do not.
+- **Next:** retrain Qwen3.5-2B on `data/sft-claude-v5.jsonl` (config to be added with the run), validate on the dev split, then score on held-out.

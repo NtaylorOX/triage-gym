@@ -1,0 +1,82 @@
+id: v5-gout-first-toe-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: Sorry to bother you, I woke in the night with a hot painful toe, I can't
+  put a sock on.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I take a water tablet for my blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started in the night two days ago and peaked yesterday, a little better
+    this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever and no chills; the joint is hot and red but I feel well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: High blood pressure on bendroflumethiazide; I drink beer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Temperature 36.8 C, pulse 82, blood pressure 138/86.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: A red, hot, swollen first toe joint, very tender, with no wound or skin break
+    and no other joint involved.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Uric acid 0.56 mmol/L HIGH, white cells and CRP normal or mildly raised.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: A hot, red, very painful big toe joint without fever or a wound after alcohol
+  and rich food is typical of gout; see a GP in the next few days for treatment. [Written
+  by Claude, not clinician-reviewed.]

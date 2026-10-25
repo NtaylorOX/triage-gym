@@ -1,0 +1,80 @@
+id: v5-subarachnoid-haemorrhage-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: male
+opening: Hello, I had a headache come on while I was out running, I have taken paracetamol.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I rarely get headaches.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It hit me within a second, like being struck on the back of the head, about
+    three hours ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: I felt sick, I was briefly confused, and light hurts my eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: My neck is stiff and I vomited twice, but no rash and no temperature.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: exam
+  text: Neck stiffness and the pupils were not quite equal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Blood pressure 180/100, pulse 60, temperature 37.0 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: The CT head scan done within six hours showed blood around the brain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: A sudden worst-ever headache that peaks within seconds, with vomiting,
+  neck stiffness and light sensitivity, may be a subarachnoid haemorrhage and needs
+  999. [Written by Claude, not clinician-reviewed.]

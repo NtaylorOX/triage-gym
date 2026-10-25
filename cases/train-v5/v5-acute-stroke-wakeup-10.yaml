@@ -1,0 +1,90 @@
+id: v5-acute-stroke-wakeup-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: male
+opening: I have been a bit slurry when I talk since I woke, probably just tired.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have atrial fibrillation and high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I woke up at 7 and was fine at 11 the night before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I found it when I woke up three hours ago; it has not changed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: No fever and no rash, no headache, but I dropped my cup.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: Atrial fibrillation and high blood pressure; I take apixaban but I missed
+    a few doses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: The right side of my face droops, my right arm drifts down and my speech is
+    slurred.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: exam
+  text: Right facial droop, right arm drift, slurred speech, and reduced power in
+    the right hand.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Blood pressure 178/108, pulse 88 irregular, glucose 5.7 mmol/L.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Facial droop, arm weakness and slurred speech are the signs of a stroke,
+  and 999 is needed now because clot-busting treatment works only in the first hours.
+  [Written by Claude, not clinician-reviewed.]

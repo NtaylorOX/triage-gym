@@ -1,0 +1,83 @@
+id: v5-renal-colic-severe-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: Hi. I think I have a kidney problem, I have had a side pain since last night
+  and some pink urine.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had kidney stones a few years ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began suddenly 8 hours ago, comes in waves, and the pain moves down toward
+    my groin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: Pink urine, I vomited once, and no problems passing water but it is painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever, but waves of severe pain that make me writhe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: vitals
+  text: Temperature 36.9 C, pulse 91, blood pressure 146/91, pain 9/10.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Tender in the right loin and groin, with no signs of infection or peritonitis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Urine blood 3+, no nitrites; creatinine slightly up at 118, CT shows a 7 mm
+    stone at the right ureter.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: Severe colicky loin pain with blood in the urine and a ureteric stone needs
+  same-day assessment for pain relief and checks of kidney function. [Written by Claude,
+  not clinician-reviewed.]

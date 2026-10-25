@@ -1,0 +1,77 @@
+id: v5-hypoglycaemia-insulin-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 51
+  sex: female
+opening: Hi. My dad is acting drunk but he has not had a drink, he seems a bit vague.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take insulin for diabetes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started about an hour ago and the confusion is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: vitals
+  text: Pulse 108, blood pressure 138/84, sweaty, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Finger-prick glucose 1.8 mmol/L and the glucose gel did not help.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: hist
+  text: Type 1 diabetes on insulin, and I took my usual dose and then did not eat.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: Yes, I am confused, my speech is slurred and I cannot do simple things.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+rationale: A glucose below 2 with confusion and slurred speech on insulin is severe
+  hypoglycaemia and needs 999 because they cannot safely swallow sugar. [Written by
+  Claude, not clinician-reviewed.]

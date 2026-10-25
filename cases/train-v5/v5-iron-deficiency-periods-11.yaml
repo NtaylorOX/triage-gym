@@ -1,0 +1,89 @@
+id: v5-iron-deficiency-periods-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: Sorry to bother you, I have been so tired for months and I get breathless
+  on the stairs.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My periods have been very heavy for a year.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I eat very little red meat.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has crept up over four months and has not changed in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s2
+  text: A bit breathless with effort and my heart thumps on stairs, but no chest pain
+    or fainting.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: Heavy periods, no medicines, I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: vitals
+  text: Pulse 78, blood pressure 116/68, oxygen 98%, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Pale inside the lower eyelids, otherwise normal, with a soft tummy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Haemoglobin 98 g/L (120-150) LOW, ferritin 7 LOW from my GP bloods; no other
+    results.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: A mildly low haemoglobin with low iron stores is common with heavy periods
+  and is not an emergency. [Written by Claude, not clinician-reviewed.]

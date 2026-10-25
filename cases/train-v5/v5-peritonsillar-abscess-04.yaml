@@ -1,0 +1,81 @@
+id: v5-peritonsillar-abscess-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: My tonsils hurt and my voice is muffled, the antibiotics don't seem to be
+  working.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have been drooling a bit because swallowing hurts.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Four days of sore throat, much worse on the left side in the last day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No regular medicines; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s5
+  text: Temperature 38.8, muffled voice, and I can only open my mouth a finger-width.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s2
+  text: No chest pain or breathlessness, but swallowing is very painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: tests
+  text: Strep swab positive; white cells 18 HIGH, CRP 173 HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 38.5 C, pulse 113, oxygen 98%, no stridor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: The left tonsil is swollen and pushed to the middle, the uvula is deviated,
+    and the jaw opens poorly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: A one-sided sore throat with a muffled voice, trouble opening the mouth
+  and a pushed-over tonsil suggests a quinsy that needs same-day drainage and antibiotics.
+  [Written by Claude, not clinician-reviewed.]

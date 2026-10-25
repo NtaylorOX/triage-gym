@@ -1,0 +1,90 @@
+id: v5-reflux-heartburn-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: female
+opening: My throat feels sour and I have a nagging chest pain when I bend over.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I take antacids a few times a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It is worse after spicy food and when I lie down.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over two months, worse in the last two weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: vitals
+  text: Pulse 66, blood pressure 136/80, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Mild tenderness in the upper tummy, otherwise a normal examination.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: The ECG was normal two weeks ago, and my bloods, including haemoglobin, were
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: A burning in the middle of my chest after meals, not with exertion, no sweating,
+    and no breathlessness.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: A sour taste in my mouth; no vomiting, no black stools, no difficulty swallowing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: hist
+  text: Overweight; I drink two glasses of wine most nights; no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+rationale: Burning after meals that is not linked to exertion, with a normal ECG and
+  bloods, is reflux. A GP can review it in a few days; seek urgent help if it comes
+  with exertion, sweating or spreads to your arm. [Written by Claude, not clinician-reviewed.]

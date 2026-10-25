@@ -1,0 +1,80 @@
+id: v5-asymptomatic-hypertension-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 43
+  sex: female
+opening: I took my blood pressure at home and the numbers are high, but I feel fine.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My father had high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I only noticed it this week; I have had no symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: No chest pain, no breathlessness, no sweating and no faintness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: No regular medicines; I smoke occasionally.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: No headache, no vision changes, no weakness and no confusion.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: tests
+  text: The kidney tests and urine dipstick were normal and the ECG was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Normal heart sounds, a clear chest, and no swelling of the ankles; the eyes
+    were healthy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Blood pressure 164/97 on three readings, pulse 80, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: A blood pressure of about 165/100 without symptoms, with a normal ECG and
+  kidney tests, needs a GP review in the next few days and not an emergency. [Written
+  by Claude, not clinician-reviewed.]

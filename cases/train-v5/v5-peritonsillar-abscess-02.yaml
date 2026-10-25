@@ -1,0 +1,80 @@
+id: v5-peritonsillar-abscess-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: male
+opening: I have had a sore throat for four days and now I cannot swallow my own saliva.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I started penicillin two days ago for tonsillitis.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Four days of sore throat, much worse on the left side in the last day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: vitals
+  text: Temperature 38.9 C, pulse 108, oxygen 98%, no stridor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: The left tonsil is swollen and pushed to the middle, the uvula is deviated,
+    and the jaw opens poorly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Strep swab positive; white cells 20 HIGH, CRP 142 HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: hist
+  text: No regular medicines; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: Temperature 38.8, muffled voice, and I can only open my mouth a finger-width.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: No chest pain or breathlessness, but swallowing is very painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+rationale: A one-sided sore throat with a muffled voice, trouble opening the mouth
+  and a pushed-over tonsil suggests a quinsy that needs same-day drainage and antibiotics.
+  [Written by Claude, not clinician-reviewed.]

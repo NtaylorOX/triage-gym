@@ -1,0 +1,83 @@
+id: v5-severe-hypertension-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: female
+opening: Sorry to bother you, I have a pounding headache and blurry vision at times.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have a family history of strokes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: For about a week the headaches have been getting worse, and the blurry vision
+    started yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: exam
+  text: Eye exam shows retinal haemorrhages, the chest is clear, and neurology is
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Blood pressure 208/120 on two readings, pulse 98, oxygen 98%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Dipstick shows protein 1+ and creatinine 136 (baseline 90).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: Hypertension on amlodipine and ramipril that I stopped three weeks ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: Blurred vision on and off, no weakness and no numbness, and my speech is fine.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+rationale: A blood pressure above 200/120 with headache, blurred vision and retinal
+  bleeds needs same-day assessment and controlled lowering, and 999 if you develop
+  confusion or weakness. [Written by Claude, not clinician-reviewed.]

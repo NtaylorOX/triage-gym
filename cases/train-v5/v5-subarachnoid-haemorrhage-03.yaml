@@ -1,0 +1,80 @@
+id: v5-subarachnoid-haemorrhage-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: female
+opening: My neck is a bit stiff and I have a sore head, I think I slept wrong.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am a smoker and my mother had a brain aneurysm.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It came on instantly during exercise and reached its worst in seconds.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: I felt sick, I was briefly confused, and light hurts my eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: My neck is stiff and I vomited twice, but no rash and no temperature.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Neck stiffness and the pupils were not quite equal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Blood pressure 169/99, pulse 62, temperature 37.0 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: The CT head scan done within six hours showed blood around the brain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: A sudden worst-ever headache that peaks within seconds, with vomiting,
+  neck stiffness and light sensitivity, may be a subarachnoid haemorrhage and needs
+  999. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,88 @@
+id: v5-head-injury-anticoagulated-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 74
+  sex: female
+opening: 'Quick question: My mother fell and hit her head, she says she is OK.'
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have a small lump on the right side of my forehead.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I did not lose consciousness.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened four hours ago and I have a mild headache that is getting a little
+    worse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: I felt sick once, but no vomiting and no bleeding from the ears or nose.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: I take apixaban twice a day for atrial fibrillation.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Blood pressure 153/83, pulse 74, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: A 4 cm swelling on the forehead, alert and orientated, no neurological problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: No tests yet; my last INR a week ago was 4.4.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: A head injury while on a blood thinner with a growing headache can cause
+  a delayed bleed inside the head, so you need a same-day scan even if you feel well.
+  [Written by Claude, not clinician-reviewed.]
