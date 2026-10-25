@@ -157,3 +157,13 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Fixed:** `tracing run <run-id> -- <inspect eval args>` now runs the eval, uploads the logs every 60 s and once more at the end even if the eval fails. `mlflow` now finds `.eval` files in nested folders (it silently imported nothing when pointed at a pulled parent folder).
 - **Result:** the repo now exists (private) with the two teacher-diagnostic logs from today. Checked for real: push, pull, and MLflow import of the pulled log, plus a mock-model eval through `tracing run`. Not checked: a run on Modal.
 - **Next:** use `tracing run` for every eval, including the held-out scoring.
+
+## 17. Qwen3.5-2B: SFT on 181 authored episodes, scored (2026-10-25)
+- **Tried:** trained Qwen3.5-2B (LoRA r16, 189 steps, loss 0.8 to about 0.25, checkpoint per epoch) on the 181 gated episodes; served base, smoke and full adapters with vLLM (parser `qwen3_coder`, works with LoRA);
+  scored all three on the 60 held-out cases and the 40 controls, one episode per case. Traces are in the Hub dataset (`q35-<agent>-<set>`). Cost about $2 by the local ledger (estimate).
+- **Result:** (full tables in `results/qwen35-2b-sft.md`) held-out reward: base 0.03, smoke -0.57, full -0.57, always-urgent 0.28. Full model under-triages 52% of held-out cases and red-flag recall stays 0.44.
+  Controls: base 0.20 correct (over-triages 78%), full 0.93 correct, reward 0.73.
+- **Tells us:** SFT moved the model from over-triage to under-triage on the independent held-out set. It asks fewer questions (4.6 vs 9.0) and not the red-flag ones. The control gain is likely inflated, since controls and training episodes share an author.
+  Still below the always-urgent floor on held-out, so this is not yet a useful agent. SEs are 0.13 to 0.17, one run per case.
+- **Not verified:** whether the cause is too few questions in the data (mean 4.6), the authored questions being too targeted to ask what an unseen vignette needs, or too few emergency examples. Not checked.
+- **Next:** look at the held-out episodes the full model under-triages (traces) to find the cause before more training; check the emergency share of the training set.
