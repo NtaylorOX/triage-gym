@@ -98,3 +98,11 @@ def test_logs_in_finds_eval_files_in_nested_pulled_folders(tmp_path: Path) -> No
     (nested / "a.eval").write_bytes(b"")
     (tmp_path / "notes.txt").write_text("x")
     assert tracing._logs_in(tmp_path) == [nested / "a.eval"]
+
+
+def test_pull_logs_unknown_run_id_exits_with_a_hint(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import huggingface_hub
+
+    monkeypatch.setattr(huggingface_hub, "snapshot_download", lambda **kw: None)
+    with pytest.raises(SystemExit, match="no logs for run id 'nope'"):
+        tracing.pull_logs("me/traces", "nope", tmp_path)

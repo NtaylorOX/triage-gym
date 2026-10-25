@@ -118,12 +118,36 @@ def push_logs(hub: DatasetHub, repo_id: str, run_id: str, folder: Path) -> None:
 
 
 def pull_logs(repo_id: str, run_id: str, dest: Path) -> list[Path]:
+    """Download a run's logs; exits with a one-line hint on a missing login or an unknown run id."""
     from huggingface_hub import snapshot_download
+    from huggingface_hub.errors import HfHubHTTPError
 
-    snapshot_download(
-        repo_id=repo_id, repo_type="dataset", allow_patterns=f"inspect/{run_id}/*.eval", local_dir=str(dest)
-    )
-    return sorted((dest / "inspect" / run_id).glob("*.eval"))
+    try:
+        snapshot_download(
+            repo_id=repo_id,
+            repo_type="dataset",
+            allow_patterns=f"inspect/{run_id}/*.eval",
+            local_dir=str(dest),
+        )
+    except HfHubHTTPError as err:
+        status = getattr(err.response, "status_code", None)
+        if status in (401, 403, 404):
+            raise SystemExit(
+                f"cannot read {repo_id} (HTTP {status}): log in with `hf auth login` or set HF_TOKEN, "
+                "and check the repo name"
+            ) from None
+        raise
+    found = sorted((dest / "inspect" / run_id).glob("*.eval"))
+    if not found:
+        raise SystemExit(f"no logs for run id {run_id!r} in {repo_id}; list runs with `tracing runs`")
+    return found
+
+
+def list_runs(repo_id: str) -> list[str]:
+    from huggingface_hub import HfApi
+
+    files = HfApi().list_repo_files(repo_id, repo_type="dataset")
+    return sorted({f.split("/")[1] for f in files if f.startswith("inspect/") and f.endswith(".eval")})
 
 
 # --- MLflow: runs, metrics and one trace per episode ----------------------------------------------
@@ -292,6 +316,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     r.add_argument("--repo", default=os.environ.get("TRIAGE_TRACES_REPO", DEFAULT_TRACES_REPO))
     r.add_argument("--every", type=int, default=60, help="seconds between uploads while the eval runs")
     r.add_argument("inspect_args", nargs=argparse.REMAINDER, help="after `--`: arguments for `inspect eval`")
+    ls = sub.add_parser("runs", help="list run ids in the traces dataset")
+    ls.add_argument("--repo", default=os.environ.get("TRIAGE_TRACES_REPO", DEFAULT_TRACES_REPO))
     m = sub.add_parser("mlflow", help="import logs into MLflow (MLFLOW_TRACKING_URI, default ./mlruns.db)")
     m.add_argument("logs", nargs="+", type=Path)
     m.add_argument("--experiment", default="triage-gym")
@@ -311,6 +337,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             time.sleep(args.watch)
     elif args.cmd == "run":
         return run_with_push(args.run_id, args.repo, [a for a in args.inspect_args if a != "--"], args.every)
+    elif args.cmd == "runs":
+        print("\n".join(list_runs(args.repo)))
     elif args.cmd == "pull":
         for path in pull_logs(args.repo, args.run_id, args.dest):
             print(path)
