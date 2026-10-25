@@ -1,4 +1,4 @@
-.PHONY: install check hooks
+.PHONY: install check hooks traces
 
 install:
 	uv sync
@@ -12,3 +12,8 @@ check:
 
 hooks:
 	uv run pre-commit install
+
+# Browse Inspect logs: `inspect view` for transcripts; `make traces` imports logs/ into MLflow (needs --extra tracking).
+traces:
+	uv run --extra tracking python -m triage_gym.tracing mlflow logs
+	uv run --extra tracking mlflow ui --backend-store-uri sqlite:///mlruns.db

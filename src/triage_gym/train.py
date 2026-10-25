@@ -135,7 +135,8 @@ def main(argv: list[str] | None = None) -> int:
             learning_rate=cfg.learning_rate,
             max_length=cfg.max_length,
             seed=cfg.seed,
-            report_to="tensorboard",
+            # MLflow only when a tracking server or store is configured (docs/tracing.md); never required.
+            report_to=["tensorboard", "mlflow"] if os.environ.get("MLFLOW_TRACKING_URI") else "tensorboard",
             logging_steps=cfg.logging_steps,
             bf16=True,
         ),

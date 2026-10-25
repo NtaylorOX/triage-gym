@@ -89,3 +89,12 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
   Some `unlocked_by` hints do not match the fact they unlock. That is a data-quality blocker for any teacher, not just a weak one.
 - **Tells us:** a gate is cheap and works, and authored data can meet it. It does not yet show the data teaches a student better triage.
 - **Next:** audit and fix the train cases' labels and red flags; train a small student on pilot plus gated teacher data and test on held-out and controls (needs a GPU go-ahead).
+
+## 11. Keep and browse every generated text (2026-10-25)
+- **Tried:** added `tracing.py` and `docs/tracing.md`: Inspect logs pushed to a private HF dataset, an end-reason diagnosis (`out_of_turns`,
+  `invalid_format`, `invalid_then_asking`, `error`), and an importer that turns each Inspect log into an MLflow run with one trace per
+  episode (a span per agent, patient and matcher call). TensorBoard stays for training curves; MLflow is optional in `train.py`.
+- **Result:** offline only. Tests pass, and three scripted episodes (decided, out of turns, invalid replies) showed up correctly in a local MLflow 3.17 UI
+  and in `diagnose`. Hub push/pull and the `train.py` switch are written but not run; no real model episodes were traced.
+- **Tells us:** from now on no run should happen without its logs being pushed, so entry 9's question can be answered from transcripts.
+- **Next:** push logs from the teacher diagnostic run (entry 9), then use `diagnose` on them.
