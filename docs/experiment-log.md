@@ -178,3 +178,18 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** this is a data design problem, not a training bug. The authored questions are chosen knowing the hidden fact, so the model never has to discover one.
 - **Not verified:** that adding concealed-emergency training cases fixes it.
 - **Next:** author emergency/urgent cases whose opening sounds mild, with the red flag only revealed by a specific question (and matching low-acuity cases with an alarming-sounding but benign opening); write the questions as generic screening, not fact-targeted; then retrain and re-score.
+
+## 19. The matcher was too strict, so held-out scores were understated (2026-10-25)
+- **Found:** in the `sinai-e16` trace, "Do you take any medicines?" unlocked nothing although the case keys a red flag to exactly that. Probing the matcher with canonical questions for each fact topic, with all facts available as in a real episode,
+  unlocked 19% (symptoms in more detail), 96% (tests), 51% (medicines) and 86% (examination) of the facts allowed by the 2-fact answer cap.
+- **Fixed:** loosened the matcher prompt (topic-level match, with an example). Probe recall is now 99 to 100% in all four topics; 19 of 240 irrelevant questions (8%) unlock something, not inspected (I suspect "Do you smoke or drink?" opening the history fact). Not checked: a clinician's view of those.
+- **Result:** red-flag recall went from about 0.45 to 0.85 for all agents. Reward moved: base 0.03 to 0.29 (always-urgent floor 0.28), full v2 -0.57 to -0.15. Under-triage stayed at 0.40 to 0.48 for the fine-tuned agents (`results/qwen35-2b-sft.md`, runs `-m2`).
+- **Tells us:** the earlier "SFT makes it worse" was partly measurement. The remaining gap is a decision problem: the agents reveal the red flags but still under-triage, and the held-out emergencies are mostly decided by labs, vitals and exam findings, which our agents never ask for.
+- **Next:** author lab-, vitals- and exam-driven cases (different conditions from the held-out set) and add test-result, vitals and exam questions to the screening battery; retrain; re-score.
+
+## 20. Concealed-emergency cases (v3) did not help (2026-10-25)
+- **Tried:** 60 cases (19 emergency, 18 urgent, 12 routine, 11 self-care) with mild openings and red flags only revealed by six standard screening questions, plus benign cases with alarming openings (`data/pilot/bundles/b05.yaml`, `cases/train-v3/`);
+  trained Qwen3.5-2B on 301 episodes for 348 steps (loss falls; cost about $1.4 by my estimate).
+- **Result:** held-out reward -0.35 (v2 -0.15), under-triage 0.48, no emergency answers at all. Controls 0.85 correct.
+- **Tells us:** hiding the red flag in the opening was not the main issue. The cases are decided by explicit alarm statements; the held-out ones by lab values and findings. The checklist-style screening also locked the agent into six fixed symptom questions.
+- **Not verified:** whether more diverse screening or lab-driven cases fix it.
