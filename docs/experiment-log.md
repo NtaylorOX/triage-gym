@@ -1,0 +1,77 @@
+# Experiment log
+
+One short entry per experiment, newest last. Each says what we tried, what happened, what it tells us, and what we do next.
+Numbers come from `results/` files; the Inspect logs themselves are git-ignored, so some details can no longer be re-read.
+Add new entries at the bottom with the next number. Keep them short and say plainly what was run and what was only written.
+
+**Models used so far** (all original April-2025 Qwen3 releases, not the 2507 refresh): students `Qwen/Qwen3-0.6B`, `Qwen/Qwen3-1.7B`,
+`Qwen/Qwen3-4B` (the post-trained hybrid-thinking models, not `-Base`); teacher, simulated patient and matcher
+`Qwen/Qwen3-30B-A3B-FP8`. Thinking is switched off through the chat template (`enable_thinking=false`).
+
+**Reward and test sets at a glance.** Reward v1 never punished over-triage; v2 did mildly; v3 (current) charges over-triage half the matching
+under-triage penalty. Test set = the 60 sealed Mount Sinai vignettes (`cases/heldout`, 28 emergency / 14 urgent / 10 routine / 8 self-care),
+plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing in either is ever used for training or tuning.
+
+---
+
+## 1. Prompted baseline, gpt-oss-20b (2026-10-23)
+- **Tried:** zero-shot gpt-oss-20b on 20 dev cases through NVIDIA's free API.
+- **Result:** reward -0.51; it undertriaged 9 of 20. Below the always-emergency floor (0.36). n=20, one run.
+- **Tells us:** a general chat model asked to triage is not safe by default, and the dev set is too small to say more.
+- **Next:** build the floors and a bigger set (entries 2 and 3).
+
+## 2. Floor baselines (2026-10-23)
+- **Tried:** scripted agents that never ask and always give one level, on dev.
+- **Result:** under reward v1/v2 "always emergency" scored best (0.36). A constant beating the model means the reward was exploitable.
+- **Tells us:** a reward has to be checked against constants before anything is trained on it.
+- **Next:** reward v2, then repeat on the real held-out set.
+
+## 3. Held-out set and teacher data (2026-10-24)
+- **Tried:** converted 60 Mount Sinai vignettes into the sealed held-out set; generated synthetic train cases (49, then 157, then 373,
+  unreviewed) and teacher episodes with Qwen3-30B-A3B on Modal.
+- **Result:** teacher scored 0.77 on the synthetic train cases (v2 reward). Red flags on held-out were tagged by Claude, not a clinician.
+- **Tells us:** the pipeline runs end to end. Synthetic train cases are easier than the vignettes, which we see later (entry 6).
+- **Next:** train a student (entry 4).
+
+## 4. SFT round 1 (2026-10-24)
+- **Tried:** LoRA SFT on 129 teacher episodes (126 cases) for Qwen3-0.6B and 1.7B. First fixed a bug where the SFT files had no assistant turns.
+- **Result (v2, 60 held-out):** 0.6B went -0.95 to 0.05; 1.7B 0.06 to 0.15 (within noise). Always-urgent still scored 0.52.
+- **Tells us:** SFT mostly fixed the 0.6B's format failures. It did not teach better triage.
+- **Next:** fix the reward, then try more data.
+
+## 5. Reward v3 (2026-10-24)
+- **Tried:** over-triage now costs half the matching under-triage penalty; constants set from train and dev gold, not held-out.
+- **Result:** always-urgent 0.52 to 0.28; always-emergency 0.43 to 0.05.
+- **Tells us:** the reward is less exploitable but the floor is still positive because held-out is mostly urgent or emergency (entry 7).
+- **Next:** more data (entry 6).
+
+## 6. SFT round 2, more teacher data (2026-10-24)
+- **Tried:** 373 train cases, three patient personas, best 2 correct episodes per case; trained 1.7B and 4B.
+- **Result (v3):** worse than their bases: 1.7B -0.09 to -0.30, 4B 0.03 to -0.12. Untrained teacher scores -0.16 on held-out, and 18% of its
+  episodes end with no decision (-2 each). One seed each; the 1.7B run was cut at its timeout.
+- **Tells us:** a teacher that fails this often caps the student. Directional, not a clean ablation.
+- **Next:** find out why the teacher fails to decide before spending more (entry 9).
+
+## 7. Held-out label mix check (2026-10-25)
+- **Tried:** counted gold labels in the 60 held-out cases and what each constant scores.
+- **Result:** 28 emergency, 14 urgent, 10 routine, 8 self-care. "Urgent" is an acceptable answer on 38 of 60 cases (63%).
+- **Tells us:** the set tests whether a model spots danger, but it cannot show the model stays calm on mild cases, so a cautious constant looks good.
+- **Next:** add controls and a balanced metric (entry 8).
+
+## 8. Low-acuity controls and a balanced metric (2026-10-25)
+- **Tried:** wrote 40 synthetic low-acuity cases (19 self-care, 21 routine; none with red flags) in `cases/heldout-controls`, kept apart from
+  the original 60 and refused by `sft_data.py` like held-out. Added `balanced_reward` (mean of per-gold-class mean rewards).
+  The cases were written by Claude and are not clinician-reviewed; this is the weakest part of the set.
+- **Result (floors only, offline, `results/heldout-balance.md`):** on the controls always-urgent scores -0.74 and always-self_care 0.30;
+  on the combined 100 cases always-urgent is -0.12 (balanced 0.02) and every constant is negative. Models have **not** yet been run on the controls.
+- **Tells us:** a constant can no longer look good on the combined set. We still need to see where the models land.
+- **Next:** run the existing models on the controls (needs a small Modal spend, awaiting Niall's go-ahead). Report the original 60, the controls, and the combined set separately.
+
+## 9. Why does the teacher end without a decision? (2026-10-25, not resolved)
+- **Tried:** read the code paths without GPU. The old Inspect logs are gone (git-ignored), so the failed transcripts cannot be read.
+- **Result:** the code cannot say which cause it is. An episode has no decision if it runs out of 12 turns, or if replies are not valid
+  actions. In the tool protocol a reply with no tool call, or a `dispose` the tool rejects, still burns a turn. The `checklist` prompt pushes the
+  agent to keep asking, and held-out vignettes carry long lab lists inside an 8192-token context. Not yet checked: malformed tool-call
+  JSON from the hermes parser, whether the original (non-2507) Qwen3-30B-A3B in non-thinking mode handles tools worse, and whether any episodes hit the context limit.
+- **Tells us:** the cause is unknown, so "get a stronger teacher" is a guess. Added `end_reason` and `n_invalid` to every episode record so the next run shows it directly.
+- **Next:** one cheap teacher run on the 60 held-out (evaluation only) with transcripts saved. Needs Niall's go-ahead for roughly 1 GPU-hour. Then decide between prompt/parser fixes, `Qwen3-30B-A3B-Instruct-2507`, or keeping only episodes that end in a correct decision.

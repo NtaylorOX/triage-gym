@@ -5,7 +5,8 @@ No model calls here: everything is computed from the case, the agent's dispositi
 
 from __future__ import annotations
 
-from collections.abc import Collection
+from collections import defaultdict
+from collections.abc import Collection, Iterable
 from dataclasses import dataclass
 
 from triage_gym.cases import Case, Disposition
@@ -83,3 +84,17 @@ def score_episode(
         error=triage_error(case, predicted),
         has_red_flags=bool(case.red_flags),
     )
+
+
+def balanced_reward(rows: Iterable[tuple[Disposition, float]]) -> float:
+    """Mean of the per-gold-class mean rewards, so each class counts equally however many cases it has.
+
+    A constant answer cannot win this by matching the most common gold label: "always urgent" earns its
+    full score on urgent cases only and pays for every other class.
+    """
+    by_class: dict[Disposition, list[float]] = defaultdict(list)
+    for gold, reward in rows:
+        by_class[gold].append(reward)
+    if not by_class:
+        raise ValueError("no rewards to average")
+    return sum(sum(v) / len(v) for v in by_class.values()) / len(by_class)

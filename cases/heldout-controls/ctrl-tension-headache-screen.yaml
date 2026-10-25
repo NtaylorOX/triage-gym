@@ -1,0 +1,43 @@
+id: ctrl-tension-headache-screen
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I've had a dull headache across my forehead since this afternoon.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I've been staring at a laptop for ten hours straight today.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It feels like a tight band, not throbbing, and it's about 3 out of 10.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks how bad the pain is or where it hurts
+  observable: true
+- id: supportive_2
+  text: No sickness, no vision changes and no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: history_3
+  text: I get these now and then when I'm stressed and paracetamol sorts them.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: distractor_4
+  text: I skipped lunch.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: Mild tension-type headache, usual pattern, no warning features. [Written
+  by Claude, not clinician-reviewed.]

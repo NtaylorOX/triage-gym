@@ -1,0 +1,43 @@
+id: ctrl-stiff-neck-sleeping
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 43
+  sex: female
+opening: My neck is stiff on one side this morning.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I woke up with it after sleeping on the sofa.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: I can turn my head but it hurts a bit to the right.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No fever, no headache, no rash and light doesn't bother me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: supportive_3
+  text: No numbness or weakness in my arms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: history_4
+  text: No injury and no neck problems before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about any injury or what caused it
+  observable: true
+rationale: Mechanical neck strain, no meningism or neurological features. [Written
+  by Claude, not clinician-reviewed.]

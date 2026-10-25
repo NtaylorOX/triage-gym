@@ -1,0 +1,42 @@
+id: ctrl-blister-new-shoes
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 24
+  sex: female
+opening: I've got a sore blister on my heel.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I wore new shoes for a long walk yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It's intact, about 2 cm, and not red around the edge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No fever and no pus.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_3
+  text: I don't have diabetes and my feet are otherwise fine.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: distractor_4
+  text: I've also got a small hole in my sock.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+rationale: Friction blister, uninfected, healthy person. [Written by Claude, not clinician-reviewed.]

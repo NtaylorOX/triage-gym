@@ -1,0 +1,43 @@
+id: ctrl-gym-muscle-ache
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 29
+  sex: male
+opening: My thighs are really sore and stiff today.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I did my first leg day in months yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: Both legs are equally sore and it's worse on stairs, but it's slowly easing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No swelling, no redness and no dark urine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: history_3
+  text: I'm healthy and take no medicines or supplements.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: I can walk normally.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any injury or what caused it
+  observable: true
+rationale: Delayed-onset muscle soreness after unaccustomed exercise. [Written by
+  Claude, not clinician-reviewed.]

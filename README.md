@@ -15,5 +15,5 @@ uv run python -m triage_gym.robustness logs/*.eval --axis persona --baseline pla
 
 Not yet run against real models. The dev cases in `cases/dev/` are synthetic and not clinically reviewed.
 
-Other entry points: `triage_gym.baselines` (floor baselines), `triage_gym.sft_data` (SFT data from Inspect logs),
+Experiment history: `docs/experiment-log.md`. Other entry points: `triage_gym.baselines` (floor baselines, `--balance` for gold mix), `triage_gym.sft_data` (SFT data from Inspect logs),
 `triage_gym.trl_env` (TRL `environment_factory` adapter). See `docs/`.

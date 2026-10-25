@@ -1,0 +1,43 @@
+id: ctrl-heavy-periods-months
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 41
+  sex: female
+opening: My periods have been heavy for the last few months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: I go through a pad every two hours on the worst days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: No bleeding between periods and cycles are regular.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: I'm not dizzy and I haven't fainted.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about warning signs such as bleeding, fainting, vomiting or confusion
+  observable: true
+- id: supportive_3
+  text: Some tiredness, but no chest pain or breathlessness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about breathing, chest pain or wheeze
+  observable: true
+- id: history_4
+  text: No pregnancy possible and no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+rationale: 'Stable heavy menstrual bleeding without instability: routine GP. [Written
+  by Claude, not clinician-reviewed.]'

@@ -199,10 +199,16 @@ def main(argv: Sequence[str] | None = None) -> None:
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--style", choices=["text", "tool_calls"], default="text")
     parser.add_argument("--max-per-case", type=int, default=None, help="keep each case's best N episodes")
-    parser.add_argument("--heldout-dir", type=Path, default=Path("cases/heldout"))
+    parser.add_argument(
+        "--heldout-dir",
+        type=Path,
+        action="append",
+        help="sealed case directory the logs must not contain (default: heldout and heldout-controls)",
+    )
     args = parser.parse_args(argv)
 
-    heldout = {p.stem for p in args.heldout_dir.glob("*.yaml")} if args.heldout_dir.exists() else set()
+    sealed = args.heldout_dir or [Path("cases/heldout"), Path("cases/heldout-controls")]
+    heldout = {p.stem for d in sealed if d.exists() for p in d.glob("*.yaml")}
     episodes = episodes_from_logs(args.logs)
     leaked = heldout & {e.case_id for e in episodes}
     if leaked:

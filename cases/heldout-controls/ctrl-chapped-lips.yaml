@@ -1,0 +1,42 @@
+id: ctrl-chapped-lips
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 33
+  sex: female
+opening: My lips are dry and cracking.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: The weather's been windy and cold.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: No blisters and no sores that won't heal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: I haven't had a fever or cold sore before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: history_3
+  text: I take no medicines and have no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: distractor_4
+  text: I've started a new lipstick.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: Simple chapped lips. [Written by Claude, not clinician-reviewed.]

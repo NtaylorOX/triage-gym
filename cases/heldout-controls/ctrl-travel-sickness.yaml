@@ -1,0 +1,42 @@
+id: ctrl-travel-sickness
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 12
+  sex: female
+opening: I feel sick and dizzy in the car.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: We're on a long drive to my grandma's.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It only happens in the back seat and goes away when we stop.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No headache and no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_3
+  text: It has happened on long journeys before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: I haven't hit my head.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any injury or what caused it
+  observable: true
+rationale: Motion sickness with a clear pattern. [Written by Claude, not clinician-reviewed.]

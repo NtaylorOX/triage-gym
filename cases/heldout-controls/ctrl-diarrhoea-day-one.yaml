@@ -1,0 +1,43 @@
+id: ctrl-diarrhoea-day-one
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 31
+  sex: female
+opening: I've had loose stools since yesterday evening.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I think it was a takeaway.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: About four watery stools so far and I'm drinking plenty.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No blood in the stool and no black stools.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about warning signs such as bleeding, fainting, vomiting or confusion
+  observable: true
+- id: supportive_3
+  text: Mild cramps only, no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_4
+  text: I'm healthy and not on antibiotics.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+rationale: Short mild gastroenteritis, hydrated, no red flags. [Written by Claude,
+  not clinician-reviewed.]

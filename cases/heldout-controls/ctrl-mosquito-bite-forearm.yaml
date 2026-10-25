@@ -1,0 +1,43 @@
+id: ctrl-mosquito-bite-forearm
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: I've got an itchy red bump on my arm from a bite last night.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: volunteered_1
+  text: I was sitting outside in the evening.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It's about the size of a coin and not spreading.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No fever, no pus and no red streaks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_3
+  text: I have no allergies and take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: supportive_4
+  text: My breathing and lips are normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about breathing, chest pain or wheeze
+  observable: true
+rationale: Local reaction to an insect bite, no sign of infection or allergy. [Written
+  by Claude, not clinician-reviewed.]

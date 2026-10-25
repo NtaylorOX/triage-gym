@@ -43,3 +43,16 @@ def test_duplicate_fact_ids_rejected() -> None:
 
 def test_rank_orders_by_urgency() -> None:
     assert Disposition.EMERGENCY.rank < Disposition.URGENT.rank < Disposition.SELF_CARE.rank
+
+
+CONTROLS = Path(__file__).resolve().parents[1] / "cases" / "heldout-controls"
+HELDOUT = Path(__file__).resolve().parents[1] / "cases" / "heldout"
+
+
+def test_controls_are_low_acuity_and_separate_from_heldout() -> None:
+    controls = load_cases(CONTROLS)
+    assert len(controls) >= 40
+    assert {c.disposition for c in controls} == {Disposition.ROUTINE, Disposition.SELF_CARE}
+    assert not any(c.red_flags for c in controls)
+    assert not any(Disposition.EMERGENCY in c.acceptable for c in controls)
+    assert not {c.id for c in controls} & {c.id for c in load_cases(HELDOUT)}

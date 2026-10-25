@@ -47,6 +47,7 @@ def triage_episode(
         revealed = [f.id for f in case.volunteered]
         turns: list[dict[str, Any]] = []
         n_questions = 0
+        n_invalid = 0
         result: Dispose | None = None
 
         state.messages = [
@@ -67,6 +68,7 @@ def triage_episode(
                 break
 
             if isinstance(action, Invalid):
+                n_invalid += 1
                 answer, unlocked = FORMAT_REMINDER, []
             else:
                 assert isinstance(action, Ask)
@@ -97,6 +99,8 @@ def triage_episode(
             "advice": result.advice if result else "",
             "revealed": revealed,
             "n_questions": n_questions,
+            "n_invalid": n_invalid,
+            "end_reason": "disposed" if result else "ran_out_of_turns",
             "turns": turns,
         }
         return state

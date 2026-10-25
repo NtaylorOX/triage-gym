@@ -1,0 +1,43 @@
+id: ctrl-high-bp-pharmacy
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: The pharmacy said my blood pressure was high.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: volunteered_1
+  text: It was 158 over 96 when they checked it.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: No headaches, no chest pain, no blurred vision.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: supportive_2
+  text: I feel completely well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: history_3
+  text: My dad had a stroke at 70.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: life_4
+  text: I eat a lot of salty food.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: Asymptomatic raised BP reading needing confirmation by a GP. [Written by
+  Claude, not clinician-reviewed.]

@@ -1,0 +1,44 @@
+id: ctrl-wart-on-finger
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 15
+  sex: male
+opening: I've got a rough lump on my finger.
+disposition: routine
+acceptable:
+- self_care
+- routine
+facts:
+- id: volunteered_1
+  text: It's been there for a couple of months.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: It's skin-coloured, painless and bumpy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: It doesn't bleed or change colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about any other symptoms
+  observable: true
+- id: history_3
+  text: My brother had one on his hand.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: distractor_4
+  text: I bite my nails.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: 'Common wart: pharmacy treatment or routine review (more urgent level taken
+  as gold). [Written by Claude, not clinician-reviewed.]'

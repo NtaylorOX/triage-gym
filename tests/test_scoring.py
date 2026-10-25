@@ -1,7 +1,14 @@
 import pytest
 
 from triage_gym.cases import Case, Disposition
-from triage_gym.scoring import QUESTION_COST, disposition_score, red_flag_recall, score_episode, triage_error
+from triage_gym.scoring import (
+    QUESTION_COST,
+    balanced_reward,
+    disposition_score,
+    red_flag_recall,
+    score_episode,
+    triage_error,
+)
 
 E, U, R, S = Disposition.EMERGENCY, Disposition.URGENT, Disposition.ROUTINE, Disposition.SELF_CARE
 
@@ -59,3 +66,13 @@ def test_no_red_flag_bonus_without_red_flags(sore_throat: Case) -> None:
     s = score_episode(sore_throat, Disposition.SELF_CARE, [], n_questions=2)
     assert s.red_flag_recall == 1.0  # nothing to miss, recall stays 1.0
     assert s.reward == pytest.approx(1.0 - QUESTION_COST * 2)  # but no bonus is paid
+
+
+def test_balanced_reward_weights_classes_equally() -> None:
+    rows = [(Disposition.EMERGENCY, 1.0)] * 9 + [(Disposition.SELF_CARE, -1.0)]
+    assert balanced_reward(rows) == 0.0  # the plain mean would be 0.8
+
+
+def test_balanced_reward_rejects_empty() -> None:
+    with pytest.raises(ValueError):
+        balanced_reward([])

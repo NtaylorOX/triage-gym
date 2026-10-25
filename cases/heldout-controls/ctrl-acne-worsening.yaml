@@ -1,0 +1,44 @@
+id: ctrl-acne-worsening
+source: synthetic-control
+reviewed_by: null
+patient:
+  age: 18
+  sex: male
+opening: My acne has been getting worse.
+disposition: routine
+acceptable:
+- routine
+- self_care
+facts:
+- id: volunteered_1
+  text: It's mainly on my forehead and cheeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: supportive_1
+  text: Some spots are sore but none are huge or leaving scars.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about the symptoms in more detail or how long they have lasted
+  observable: true
+- id: supportive_2
+  text: No fever and I feel well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: asks about fever or temperature
+  observable: true
+- id: history_3
+  text: Over-the-counter creams haven't helped.
+  kind: history
+  reveal: on_ask
+  unlocked_by: asks about medical history or medicines
+  observable: true
+- id: distractor_4
+  text: I'm doing exams soon.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: asks about lifestyle, diet, alcohol or smoking
+  observable: true
+rationale: 'Mild to moderate acne not helped by self care: routine GP or pharmacist.
+  [Written by Claude, not clinician-reviewed.]'
