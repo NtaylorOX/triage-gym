@@ -123,3 +123,12 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Decision:** use **Qwen3.5-2B** as the main student, and Qwen3.5-4B as the bigger comparison. The SAEs are for the Base model, so how well they transfer to our fine-tune is a question to test.
 - **Not verified:** that TRL, PEFT and vLLM train and serve Qwen3.5 correctly on our setup, and training speed without the linear-attention kernels. That needs a tiny GPU smoke run.
 - **Next:** smoke-train the 2B on the gated data (needs a GPU go-ahead); then author episodes on new complaints for variety.
+
+## 13. Keep and browse every generated text (2026-10-25)
+- **Tried:** added `tracing.py` and `docs/tracing.md`: Inspect logs pushed to a private HF dataset, an end-reason diagnosis (`out_of_turns`,
+  `invalid_format`, `invalid_then_asking`, `error`), and an importer that turns each Inspect log into an MLflow run with one trace per
+  episode (a span per agent, patient and matcher call). TensorBoard stays for training curves; MLflow is optional in `train.py`.
+- **Result:** offline only. Tests pass, and three scripted episodes (decided, out of turns, invalid replies) showed up correctly in a local MLflow 3.17 UI
+  and in `diagnose`. Hub push/pull and the `train.py` switch are written but not run; no real model episodes were traced.
+- **Tells us:** from now on no run should happen without its logs being pushed, so questions like entry 9's can be answered from transcripts.
+- **Next:** push logs of future runs and use `diagnose` on them. The entry 9 logs were analysed locally and not pushed.
