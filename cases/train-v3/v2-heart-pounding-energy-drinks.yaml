@@ -1,0 +1,59 @@
+id: v2-heart-pounding-energy-drinks
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: male
+opening: My heart is pounding out of my chest and I feel like I am going to die.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: I have an exam this afternoon.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began an hour after I finished my fourth energy drink and it is slowly
+    settling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: I have no chest pain, breathlessness, or fainting; I just feel jittery and
+    shaky.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever and no pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s6
+  text: I am fit and I have never had heart trouble.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

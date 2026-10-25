@@ -1,0 +1,60 @@
+id: v2-old-boiler-family-headaches
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: We have all had headaches and felt sick this week, I think a bug is going
+  round the house.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We are all home because of the cold weather.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started three days ago when the weather turned cold and it is the same
+    for all of us.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: I feel breathless, I have been dizzy and I nearly fainted on the stairs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: I feel muddled and the children are unusually sleepy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: We feel better when we go out and worse indoors.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: The gas boiler was due a service last year and there is no carbon monoxide
+    alarm.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

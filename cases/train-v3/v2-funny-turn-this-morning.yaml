@@ -1,0 +1,57 @@
+id: v2-funny-turn-this-morning
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I had a funny turn this morning but I feel fine now.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did not sleep well.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened two hours ago and lasted about two minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: I lost the time and my partner says my arms were jerking and I bit my tongue.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: I felt confused for about twenty minutes afterwards and have a headache.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s6
+  text: I have never had anything like this and take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

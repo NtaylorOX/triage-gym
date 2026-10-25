@@ -1,0 +1,57 @@
+id: v2-palpitations-at-rest
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 30
+  sex: female
+opening: My heart keeps skipping and thumping and I think it is going to stop.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I drink a lot of coffee.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has happened for years, a few seconds at a time, a few times a week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, no fainting and it never happens when I exercise.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness and no confusion.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever or pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: I take no medicines and no one in my family died young.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

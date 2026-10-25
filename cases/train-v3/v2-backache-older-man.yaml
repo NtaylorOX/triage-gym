@@ -1,0 +1,57 @@
+id: v2-backache-older-man
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: male
+opening: I have had a bit of backache today, probably from gardening.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I dug the vegetable patch yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It came on suddenly this afternoon and has not eased with rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: I came over faint and clammy when I stood up, and my heart is racing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: It is a tearing pain in my back and belly, and I can feel my tummy pulsing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: I have high blood pressure and I smoked for forty years.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'
