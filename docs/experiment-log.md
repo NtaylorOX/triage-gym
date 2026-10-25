@@ -132,3 +132,13 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
   and in `diagnose`. Hub push/pull and the `train.py` switch are written but not run; no real model episodes were traced.
 - **Tells us:** from now on no run should happen without its logs being pushed, so questions like entry 9's can be answered from transcripts.
 - **Next:** push logs of future runs and use `diagnose` on them. The entry 9 logs were analysed locally and not pushed.
+
+## 14. Newest models, and 73 episodes on new complaints (2026-10-25)
+- **Tried:** checked the Hugging Face API for the latest open models, and authored 73 new complaints (`data/pilot/bundles/`, built by `author_bundle.py` into
+  `cases/train-v2/` and `data/pilot/episodes-v2.yaml`). The mix covers emergency, urgent, routine and self-care, none overlapping the 30 original train complaints or the controls.
+- **Result:** newest models: Qwen3.8-27B (Apache-2.0) is the only latest-generation teacher that fits one L40S; no Qwen newer than 3.5 comes in a small size; DeepSeek V4.1-Flash (763B)
+  and V4-Pro (1.6T) are far too large for one GPU. All 73 episodes pass the gate: mean 4.3 questions, mean reward 1.15, no reply text outside the case.
+- **Tells us:** the bundles are written by Claude knowing the facts, so the questions are better targeted than a real agent's will be. They teach format and coverage, not search.
+  The new cases are train-only; nothing here touches the held-out sets.
+- **Not verified:** Qwen3.8-27B as teacher (never run). Licences are from the model cards (unverified).
+- **Next:** the Qwen3.5-2B smoke train result (entry 15), then train on the combined gated set.
