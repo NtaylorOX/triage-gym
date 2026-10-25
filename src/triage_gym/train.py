@@ -118,12 +118,16 @@ def main(argv: list[str] | None = None) -> int:
     from transformers import AutoTokenizer
 
     rows = [json.loads(line) for line in Path(cfg.data).read_text().splitlines() if line.strip()]
-    examples = per_turn_examples(rows, AutoTokenizer.from_pretrained(cfg.base_model))
+    tokenizer = AutoTokenizer.from_pretrained(cfg.base_model)
+    examples = per_turn_examples(rows, tokenizer)
     print(f"{len(rows)} episodes -> {len(examples)} assistant-turn examples")
     print("--- example completion ---\n" + examples[0]["completion"])
 
     trainer = SFTTrainer(
         model=cfg.base_model,
+        # Text-only tokenizer: for multimodal checkpoints (Qwen3.5) TRL would otherwise load a full processor,
+        # which needs torchvision and is not used for text training.
+        processing_class=tokenizer,
         train_dataset=Dataset.from_list(examples),
         args=SFTConfig(
             output_dir=str(out),

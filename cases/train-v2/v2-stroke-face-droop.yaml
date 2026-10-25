@@ -1,0 +1,48 @@
+id: v2-stroke-face-droop
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 67
+  sex: male
+opening: My wife says my face looks lopsided and my words are coming out wrong.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: It started about forty minutes ago while we were having breakfast.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: face_droop
+  text: The right side of my mouth is drooping, and my wife says my smile is crooked.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone noticed a change in your face?
+  observable: true
+- id: arm_weakness
+  text: My right arm feels heavy and I dropped my cup.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any weakness or numbness in your arms or legs?
+  observable: true
+- id: speech
+  text: I know what I want to say but the words come out slurred.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your speech?
+  observable: true
+- id: headache_none
+  text: No headache and I have not hit my head.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a headache, or have you injured your head?
+  observable: true
+- id: afib
+  text: I have an irregular heartbeat and take a blood thinner, but I missed it yesterday.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any heart problems or take any medicines?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

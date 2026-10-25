@@ -1,0 +1,43 @@
+id: v2-nappy-rash
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 1
+  sex: male
+opening: My baby has a red sore bottom and cries when I change his nappy.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: It started two days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pattern
+  text: The skin is red in the nappy area but the folds are spared.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What does the rash look like and where is it?
+  observable: true
+- id: no_spots
+  text: No blisters, no spots outside the nappy area.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any blisters or spots elsewhere?
+  observable: true
+- id: well
+  text: He is feeding well and has no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he feeding well, and has he had a fever?
+  observable: true
+- id: cause
+  text: He had loose stools last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed, like diarrhoea or new wipes?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

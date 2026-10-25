@@ -1,0 +1,49 @@
+id: v2-scald-moderate-child
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 3
+  sex: male
+opening: My son pulled a cup of hot tea over his chest and arm a few minutes ago.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: vol_1
+  text: He is crying loudly and I have not done anything yet.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: area
+  text: The red area covers most of his chest and the whole front of his left arm.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How much of his skin is burned, and where?
+  observable: true
+- id: blisters
+  text: Large blisters are coming up on his arm.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any blisters or broken skin?
+  observable: true
+- id: clothing
+  text: He was wearing a cotton T-shirt, which I pulled off.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Was he wearing clothes where it happened?
+  observable: true
+- id: cooling
+  text: I have not cooled it yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you cooled the burn with water?
+  observable: true
+- id: breathing
+  text: He is breathing fine and alert.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is he otherwise, breathing and alertness?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

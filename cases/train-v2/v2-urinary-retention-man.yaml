@@ -1,0 +1,50 @@
+id: v2-urinary-retention-man
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 74
+  sex: male
+opening: I have not been able to pass water since yesterday and my bladder feels like
+  it will burst.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: vol_1
+  text: I have had a weak stream for months.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pain
+  text: I have a lot of pain low in my tummy and a swollen lump above my groin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Where does it hurt and is there swelling?
+  observable: true
+- id: dribble
+  text: A tiny dribble comes out but nothing like a proper flow.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you passing anything at all?
+  observable: true
+- id: confusion
+  text: I feel agitated and I have a temperature of 38.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever or feeling confused?
+  observable: true
+- id: meds
+  text: I started a cold remedy with a decongestant two days ago.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: Have you started any new medicines?
+  observable: true
+- id: back
+  text: No back pain, numbness or trouble with my bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any back pain, leg numbness or bowel problems?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

@@ -1,0 +1,135 @@
+- id: knee-oa-pain
+  p: [66, female]
+  gold: routine
+  acc: [routine]
+  open: "My knees have been aching for months and the stairs are getting hard."
+  vol: ["It is worse on the left and in the evening."]
+  f:
+    - [stiff, supportive, "They are stiff for about ten minutes in the morning and ease once I get moving.", "Are they stiff in the morning, and for how long?"]
+    - [no_swelling_heat, supportive, "No hot red swelling and no fever.", "Is either knee swollen, hot or red, and have you had a fever?"]
+    - [no_injury, supportive, "I have not fallen or twisted them.", "Have you injured either knee?"]
+    - [weight, history, "I am overweight and have walked less since winter.", "Have your weight or activity changed?"]
+    - [pain_relief, medication, "Paracetamol takes the edge off for a few hours.", "What do you take for the pain?"]
+  advice: "See your GP or a physio in the next few days or weeks. This sounds like knee osteoarthritis, which is helped by exercise, weight loss and simple pain relief. Be seen sooner if a knee becomes hot, swollen or red, or you get a fever or cannot put weight on it."
+- id: shoulder-overhead-pain
+  p: [45, male]
+  gold: routine
+  acc: [routine]
+  open: "My right shoulder hurts when I lift my arm above my head."
+  vol: ["It has been like this for about a month and I am a painter."]
+  f:
+    - [arc, supportive, "It hurts most between shoulder height and overhead, and at night when I lie on it.", "When does it hurt most?"]
+    - [no_injury, supportive, "No fall or injury that I remember.", "Did you injure it?"]
+    - [no_neck_arm, supportive, "No neck pain, no tingling down the arm, no chest pain.", "Any neck pain, arm tingling or chest pain?"]
+    - [weak, supportive, "I can lift my arm, it is just painful.", "Is the arm weak, or can you lift it?"]
+    - [no_fever, supportive, "No fever, and the joint is not swollen.", "Any swelling or fever?"]
+  advice: "See your GP or a physio in the next week or two. This pattern suggests a shoulder tendon problem from repeated overhead work. Rest from overhead tasks and use simple pain relief. Be seen urgently if you get chest pain, arm weakness, numbness or a hot swollen joint."
+- id: prostate-frequency
+  p: [68, male]
+  gold: routine
+  acc: [routine]
+  open: "I keep having to get up at night to pass water, and the stream is weak."
+  vol: ["It has crept up over about a year."]
+  f:
+    - [nocturia, supportive, "I am up three or four times a night.", "How many times do you get up at night?"]
+    - [dribble, supportive, "It is slow to start, and I dribble at the end.", "Is the stream weak or slow to start?"]
+    - [no_blood_pain, supportive, "No blood in the urine and no burning.", "Any blood in your urine or pain passing it?"]
+    - [no_retention, supportive, "I can still pass water, and I do not feel full all the time.", "Do you ever find you cannot pass water at all?"]
+    - [no_weight, supportive, "No weight loss and no back pain.", "Any weight loss, fever or back pain?"]
+  advice: "See your GP in the next week or two. An older man with a weak stream and getting up at night usually has an enlarged prostate, and the GP can check a urine sample and a blood test. Go to A&E if you suddenly cannot pass water, or develop fever or severe pain."
+- id: vaginal-thrush
+  p: [29, female]
+  gold: self_care
+  acc: [self_care, routine]
+  open: "I am very itchy and sore down below, and I have a thick white discharge."
+  vol: ["It started three days ago after a course of antibiotics."]
+  f:
+    - [discharge, supportive, "It looks like cottage cheese and does not smell.", "What does the discharge look and smell like?"]
+    - [no_pelvic_pain, supportive, "No tummy pain, no fever, no bleeding.", "Any pelvic pain, fever or unusual bleeding?"]
+    - [past, history, "I have had thrush before and cream from the pharmacy worked.", "Have you had this before?"]
+    - [pregnant, history, "I am not pregnant, and I have one steady partner.", "Could you be pregnant, and any new partners?"]
+  advice: "Ask a pharmacist for an antifungal pessary or cream and the one-dose tablet. This looks like thrush after antibiotics. See a GP if it does not clear in a week, keeps coming back, or you get a smelly discharge, tummy pain, fever or bleeding."
+- id: haemorrhoids-itch
+  p: [44, male]
+  gold: self_care
+  acc: [self_care, routine]
+  open: "I have a sore lump near my bottom and I saw a bit of bright blood on the toilet paper."
+  vol: ["It started after a few days of constipation."]
+  f:
+    - [blood, supportive, "Just streaks on the paper, nothing in the toilet bowl, and the stools are not black.", "How much blood is there, and is it mixed in the stool?"]
+    - [no_weightloss, supportive, "No weight loss and my bowel habit has been normal apart from this week.", "Any weight loss or a long-term change in bowel habit?"]
+    - [pain, supportive, "It is sore after I go, not severe.", "How painful is it?"]
+    - [family, history, "No family history of bowel cancer.", "Is there bowel cancer in your family?"]
+  advice: "Eat more fibre, drink water, avoid straining and ask a pharmacist for a haemorrhoid cream. See your GP if bleeding continues beyond a couple of weeks, you notice a change in bowel habit or weight loss, or the lump becomes very painful. Seek urgent help for heavy bleeding or dizziness."
+- id: cold-sore
+  p: [23, female]
+  gold: self_care
+  acc: [self_care]
+  open: "I have a tingling, sore spot on my lip that is starting to blister."
+  vol: ["I get these a couple of times a year when I am run down."]
+  f:
+    - [tingle_first, supportive, "It started with tingling two days ago, then a small blister.", "How did it start?"]
+    - [no_eye, supportive, "Nothing near my eyes and my vision is fine.", "Is it near your eyes, and is your vision OK?"]
+    - [immune, history, "I am well and take no medicines; no eczema.", "Any health conditions, eczema or medicines?"]
+    - [fever, supportive, "No fever or other sores.", "Any fever or sores elsewhere in the mouth?"]
+  advice: "Use an antiviral cold sore cream from the pharmacy at the first tingle, avoid kissing and sharing towels, and it should heal in about a week. See a GP if it lasts over two weeks, is near the eye, or you have eczema or a weak immune system."
+- id: head-lice
+  p: [7, female]
+  gold: self_care
+  acc: [self_care]
+  open: "The school sent a note about head lice and my daughter keeps scratching her head."
+  vol: ["There was an outbreak in her class."]
+  f:
+    - [seen, supportive, "I combed her hair with a fine comb and found two small brown bugs.", "Have you combed her hair and seen anything?"]
+    - [scalp, supportive, "No sores or crusts on her scalp, just red scratch marks.", "What does her scalp look like?"]
+    - [no_fever, supportive, "She is well, with no fever.", "Is she otherwise well?"]
+    - [treated, supportive, "We have not treated her yet.", "Have you tried any treatment?"]
+  advice: "Treat at home: wet-comb her hair with a fine-toothed comb every few days for two weeks, or use a lotion from the pharmacy, and check the family. Lice are harmless and not a sign of poor hygiene. See a GP or nurse if her scalp looks infected or treatment fails."
+- id: nappy-rash
+  p: [1, male]
+  gold: self_care
+  acc: [self_care, routine]
+  open: "My baby has a red sore bottom and cries when I change his nappy."
+  vol: ["It started two days ago."]
+  f:
+    - [pattern, supportive, "The skin is red in the nappy area but the folds are spared.", "What does the rash look like and where is it?"]
+    - [no_spots, supportive, "No blisters, no spots outside the nappy area.", "Any blisters or spots elsewhere?"]
+    - [well, supportive, "He is feeding well and has no fever.", "Is he feeding well, and has he had a fever?"]
+    - [cause, supportive, "He had loose stools last week.", "Has anything changed, like diarrhoea or new wipes?"]
+  advice: "Change his nappy often, clean with water, let the skin air dry and apply a barrier cream thickly at each change. It should settle in a few days. See your GP or health visitor if it spreads, blisters, has satellite spots, or he has a fever."
+- id: bee-sting-local
+  p: [35, male]
+  gold: self_care
+  acc: [self_care]
+  open: "A bee stung my forearm an hour ago and it is red and sore."
+  vol: ["I am at home and I scraped the sting out with a credit card."]
+  f:
+    - [local, supportive, "The red area is about the size of a coin and it is itchy.", "How big is the red area?"]
+    - [no_breathing, supportive, "No lip or face swelling, no wheeze, my breathing is fine.", "Any swelling of your lips or face, or trouble breathing?"]
+    - [no_prev, history, "I have been stung before and nothing bad happened.", "Have you had a bad reaction to a sting before?"]
+    - [no_rash, supportive, "No rash anywhere else and I do not feel dizzy.", "Any rash elsewhere or dizziness?"]
+  advice: "Cool the area, take an antihistamine if itchy, and avoid scratching. It should settle in a few days. Call 999 if you develop wheeze, swelling of the lips or face, or feel faint. See a GP if the redness spreads a lot after two days."
+- id: stye-eyelid
+  p: [31, male]
+  gold: self_care
+  acc: [self_care, routine]
+  open: "I have a red painful lump on my upper eyelid."
+  vol: ["It appeared two days ago."]
+  f:
+    - [lump, supportive, "It is at the edge of the lid, like a small pimple, and tender.", "Where is the lump and what does it look like?"]
+    - [vision, supportive, "My vision is normal and the eye itself is not red.", "Is your vision affected, and is the eye itself red?"]
+    - [no_swelling, supportive, "The whole eyelid is not swollen and I have no fever.", "Is the whole eyelid or cheek swollen, or have you a fever?"]
+    - [lenses, history, "I do not wear contact lenses.", "Do you wear contact lenses?"]
+  advice: "Use a warm compress for ten minutes a few times a day and keep the lid clean; it should burst and heal within a week or two. Do not squeeze it. See a GP if the whole lid or cheek swells, vision changes, or it has not improved in two weeks."
+- id: chickenpox-child-mild
+  p: [6, male]
+  gold: self_care
+  acc: [self_care, routine]
+  open: "My son has itchy spots all over his body and a mild temperature."
+  vol: ["A boy in his class had chickenpox last week."]
+  f:
+    - [spots, supportive, "They started as red spots and some have turned into small blisters, about twenty so far.", "What do the spots look like?"]
+    - [fever, supportive, "His temperature is 37.9 and he is still playing.", "How high is his temperature and how is he acting?"]
+    - [drinking, supportive, "He is eating and drinking normally.", "Is he drinking normally?"]
+    - [no_red, supportive, "None of the spots are red, hot or weeping, and he has no breathing trouble.", "Are any spots red, hot or weeping, or is he struggling to breathe?"]
+  advice: "Keep him home until the spots have crusted, give paracetamol for fever and calamine or cooling gel for itch, and keep his nails short. Avoid ibuprofen and contact with pregnant women. See a GP or call 111 if he gets a high fever, spots that look infected, breathing problems or becomes very drowsy."

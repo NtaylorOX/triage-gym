@@ -1,0 +1,43 @@
+id: v2-hypertensive-crisis
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: male
+opening: I checked my blood pressure at home and it is 230 over 130, and I have a
+  pounding headache.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I stopped my tablets a few weeks ago because I felt fine.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: chest
+  text: I have a tight pressure in my chest.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain or tightness?
+  observable: true
+- id: vision
+  text: My vision is blurry.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any change in your vision?
+  observable: true
+- id: confusion
+  text: I feel muddled and a bit sick.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you feel confused or sick?
+  observable: true
+- id: weakness
+  text: No weakness or speech problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness or speech problems?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

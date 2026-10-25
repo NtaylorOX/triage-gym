@@ -1,0 +1,42 @@
+id: v2-cold-pale-leg
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: female
+opening: My left leg suddenly went very painful and cold about two hours ago.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I was watching television when it started.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pale
+  text: The foot is white and cold, and my toes look waxy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What does the leg look and feel like?
+  observable: true
+- id: numb
+  text: I cannot feel my toes and I cannot move them properly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you feel and move your foot and toes?
+  observable: true
+- id: afib
+  text: I have an irregular heartbeat and I am not on any blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have a heart condition or take any medicines?
+  observable: true
+- id: pain_sudden
+  text: The pain started suddenly and is severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How did the pain start and how bad is it?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

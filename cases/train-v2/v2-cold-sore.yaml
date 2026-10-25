@@ -1,0 +1,42 @@
+id: v2-cold-sore
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 23
+  sex: female
+opening: I have a tingling, sore spot on my lip that is starting to blister.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: I get these a couple of times a year when I am run down.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tingle_first
+  text: It started with tingling two days ago, then a small blister.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How did it start?
+  observable: true
+- id: no_eye
+  text: Nothing near my eyes and my vision is fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is it near your eyes, and is your vision OK?
+  observable: true
+- id: immune
+  text: I am well and take no medicines; no eczema.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, eczema or medicines?
+  observable: true
+- id: fever
+  text: No fever or other sores.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sores elsewhere in the mouth?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

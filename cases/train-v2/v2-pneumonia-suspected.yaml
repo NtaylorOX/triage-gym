@@ -1,0 +1,49 @@
+id: v2-pneumonia-suspected
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 55
+  sex: male
+opening: I have had a fever and cough for five days and now it hurts to breathe in.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: vol_1
+  text: I am a smoker and the phlegm has turned rusty brown.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: pleuritic
+  text: There is a sharp pain on the right side that is worse on a deep breath.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Where is the pain and what makes it worse?
+  observable: true
+- id: breath
+  text: I get breathless walking to the bathroom and my breathing is fast.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your breathing, and how far can you walk?
+  observable: true
+- id: temp
+  text: My temperature has been 39 and I have had shivers.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How high has your temperature been?
+  observable: true
+- id: confused
+  text: I am thinking clearly and drinking fluids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you confused or struggling to drink?
+  observable: true
+- id: history
+  text: I have no lung disease, but I have diabetes.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

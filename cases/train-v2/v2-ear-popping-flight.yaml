@@ -1,0 +1,36 @@
+id: v2-ear-popping-flight
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 40
+  sex: male
+opening: My ears have felt blocked and muffled since I landed from a flight yesterday.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: I had a slight cold before the flight.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: mild
+  text: It feels like being underwater, with a little crackling when I swallow.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How does it feel?
+  observable: true
+- id: no_pain
+  text: No real pain, no discharge and no dizziness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain, discharge or dizziness?
+  observable: true
+- id: hearing
+  text: My hearing is a bit dull but not gone.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your hearing?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

@@ -1,0 +1,49 @@
+id: v2-shoulder-overhead-pain
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: male
+opening: My right shoulder hurts when I lift my arm above my head.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It has been like this for about a month and I am a painter.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: arc
+  text: It hurts most between shoulder height and overhead, and at night when I lie
+    on it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When does it hurt most?
+  observable: true
+- id: no_injury
+  text: No fall or injury that I remember.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you injure it?
+  observable: true
+- id: no_neck_arm
+  text: No neck pain, no tingling down the arm, no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any neck pain, arm tingling or chest pain?
+  observable: true
+- id: weak
+  text: I can lift my arm, it is just painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the arm weak, or can you lift it?
+  observable: true
+- id: no_fever
+  text: No fever, and the joint is not swollen.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any swelling or fever?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

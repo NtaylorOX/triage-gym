@@ -1,0 +1,36 @@
+id: v2-threadworms
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 6
+  sex: female
+opening: My daughter keeps scratching her bottom, especially at night.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: It has been going on for a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: seen
+  text: I saw tiny white threads in her stool and one near her bottom at night.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen anything near her bottom or in her stool?
+  observable: true
+- id: well
+  text: She is eating normally, with no tummy pain or weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is she otherwise well?
+  observable: true
+- id: others
+  text: Her brother has started scratching too.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is anyone else in the family itching?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

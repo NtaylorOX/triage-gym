@@ -1,0 +1,50 @@
+id: v2-severe-croup-stridor
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 2
+  sex: male
+opening: My toddler has a barking cough and now he is making a horrible noise every
+  time he breathes in.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: He has had a cold for two days and woke up from sleep like this.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: stridor
+  text: He makes a high squeaky noise when breathing in, even when he is calm and
+    resting.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the noise there when he is resting?
+  observable: true
+- id: indrawing
+  text: His chest sucks in under the ribs with each breath.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he working hard to breathe? What does his chest do?
+  observable: true
+- id: colour
+  text: He looks pale and a little blue around the lips.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What colour is he?
+  observable: true
+- id: drooling
+  text: He is not drooling and he can swallow a little water.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he drooling or struggling to swallow?
+  observable: true
+- id: vaccines
+  text: His vaccinations are up to date.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are his vaccines up to date?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

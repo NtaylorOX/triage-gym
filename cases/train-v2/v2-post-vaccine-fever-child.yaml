@@ -1,0 +1,43 @@
+id: v2-post-vaccine-fever-child
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 1
+  sex: female
+opening: My baby had her jabs this morning and now she is hot and grumpy.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: It is about six hours since the vaccines.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: temp
+  text: Her temperature is 38.1 and she is feeding less than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What is her temperature, and how is she feeding?
+  observable: true
+- id: site
+  text: Her thigh is a little red and sore where the injection went.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What does the injection site look like?
+  observable: true
+- id: alert
+  text: She is irritable but alert and smiling between cries.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How alert is she?
+  observable: true
+- id: no_rash
+  text: No rash, no floppiness, and she has wet nappies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any rash, floppiness, or fewer wet nappies?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

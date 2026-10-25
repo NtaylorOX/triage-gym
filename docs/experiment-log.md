@@ -132,3 +132,28 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
   and in `diagnose`. Hub push/pull and the `train.py` switch are written but not run; no real model episodes were traced.
 - **Tells us:** from now on no run should happen without its logs being pushed, so questions like entry 9's can be answered from transcripts.
 - **Next:** push logs of future runs and use `diagnose` on them. The entry 9 logs were analysed locally and not pushed.
+
+## 14. Newest models, and 73 episodes on new complaints (2026-10-25)
+- **Tried:** checked the Hugging Face API for the latest open models, and authored 73 new complaints (`data/pilot/bundles/`, built by `author_bundle.py` into
+  `cases/train-v2/` and `data/pilot/episodes-v2.yaml`). The mix covers emergency, urgent, routine and self-care, none overlapping the 30 original train complaints or the controls.
+- **Result:** newest models: Qwen3.8-27B (Apache-2.0) is the only latest-generation teacher that fits one L40S; no Qwen newer than 3.5 comes in a small size; DeepSeek V4.1-Flash (763B)
+  and V4-Pro (1.6T) are far too large for one GPU. All 73 episodes pass the gate: mean 4.3 questions, mean reward 1.15, no reply text outside the case.
+- **Tells us:** the bundles are written by Claude knowing the facts, so the questions are better targeted than a real agent's will be. They teach format and coverage, not search.
+  The new cases are train-only; nothing here touches the held-out sets.
+- **Not verified:** Qwen3.8-27B as teacher (never run). Licences are from the model cards (unverified).
+- **Next:** the Qwen3.5-2B smoke train result (entry 15), then train on the combined gated set.
+
+## 15. Qwen3.5-2B smoke train (2026-10-25)
+- **Tried:** 30 LoRA SFT steps (r16) of `Qwen/Qwen3.5-2B` on the 108 gated episodes (622 assistant-turn examples) on a Modal L4, about 13 minutes. The first attempt failed because TRL tried to
+  load a processor that needs torchvision; passing `processing_class=tokenizer` fixed it.
+- **Result:** it trains. Loss fell from 1.00 (step 2) to about 0.4 to 0.5 by step 10 and stayed there, token accuracy 0.78 to about 0.88. The checkpoint is on the Hub at `runs/sft-claude-qwen35-2b-smoke/checkpoint-30`.
+  Cost was roughly $0.25 by my estimate (L4 hourly rate not checked; recorded in the local ledger).
+- **Tells us:** TRL, PEFT and the Qwen3.5 chat template work together on our rows. It says nothing about triage quality; that needs held-out and control runs.
+- **Not verified:** vLLM serving of this model (the tool-call parser), and any held-out score.
+- **Next:** serve the checkpoint and score it on the held-out set and controls, then train on the larger gated set (108 + 73 episodes).
+
+## 16. Traces repo was empty: fixed (2026-10-25)
+- **Found:** `NTaylor/triage-gym-traces` returned 404. Entry 13 wrote the push code but nothing ever called it; pushing was a manual command nobody ran.
+- **Fixed:** `tracing run <run-id> -- <inspect eval args>` now runs the eval, uploads the logs every 60 s and once more at the end even if the eval fails. `mlflow` now finds `.eval` files in nested folders (it silently imported nothing when pointed at a pulled parent folder).
+- **Result:** the repo now exists (private) with the two teacher-diagnostic logs from today. Checked for real: push, pull, and MLflow import of the pulled log, plus a mock-model eval through `tracing run`. Not checked: a run on Modal.
+- **Next:** use `tracing run` for every eval, including the held-out scoring.

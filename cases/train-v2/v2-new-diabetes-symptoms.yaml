@@ -1,0 +1,49 @@
+id: v2-new-diabetes-symptoms
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: female
+opening: I am so thirsty all the time and I am passing water constantly. I have lost
+  weight without trying.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: It has been getting worse for about three weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: weight
+  text: I have lost about 6 kilos in a month and I feel very tired.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How much weight have you lost?
+  observable: true
+- id: nausea
+  text: I feel sick and my breath smells fruity.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you feel sick, or have you noticed a smell on your breath?
+  observable: true
+- id: vision
+  text: My vision has been blurry.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any blurred vision or infections?
+  observable: true
+- id: family
+  text: My mother has type 2 diabetes.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Is there diabetes in the family?
+  observable: true
+- id: no_vomiting
+  text: I am drinking well and not vomiting or breathing fast.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you vomiting, drowsy or breathing fast?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'
