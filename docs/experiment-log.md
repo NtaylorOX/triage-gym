@@ -75,3 +75,17 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
   JSON from the hermes parser, whether the original (non-2507) Qwen3-30B-A3B in non-thinking mode handles tools worse, and whether any episodes hit the context limit.
 - **Tells us:** the cause is unknown, so "get a stronger teacher" is a guess. Added `end_reason` and `n_invalid` to every episode record so the next run shows it directly.
 - **Next:** one cheap teacher run on the 60 held-out (evaluation only) with transcripts saved. Needs Niall's go-ahead for roughly 1 GPU-hour. Then decide between prompt/parser fixes, `Qwen3-30B-A3B-Instruct-2507`, or keeping only episodes that end in a correct decision.
+
+## 10. Hand-authored pilot episodes with a quality gate (2026-10-25)
+- **Tried:** 20 episodes on 20 train cases (5 per level, never held-out), written by Claude as both agent and patient, in `data/pilot/episodes.yaml`.
+  Patient replies are the unlocked facts' own text. `episode_gate.py` checks: a decision exists, label is acceptable, every red flag was
+  asked about, at most 11 questions, no repeated questions, no facts outside the case. Rows are in `data/sft-pilot.jsonl` (same tool format as the other SFT files).
+- **Result:** all 20 pass the gate: mean 4.5 questions, mean reward 1.11. For reference the kept 30B teacher episodes (`data/sft-v3.train.jsonl`, already
+  filtered) average 6.3 questions and reward 1.10. This is **not a like-for-like comparison**: the 30B rows were selected after the fact, while the
+  authored ones were written knowing each case's facts, which makes the questions better targeted than a real agent could manage. Two replies
+  (low-mood and hangover cases) are safety questions the case has no fact for, so they carry text we wrote; both are flagged `reply_extra`.
+- **Case data findings while reading 20 cases:** two gold labels look too low (bright red blood in vomit and severe asthma are marked urgent; emergency is
+  also acceptable, so those episodes pass). Several "red flags" are weak, e.g. "I had a cold last week" and "I'm worried it might be an infection".
+  Some `unlocked_by` hints do not match the fact they unlock. That is a data-quality blocker for any teacher, not just a weak one.
+- **Tells us:** a gate is cheap and works, and authored data can meet it. It does not yet show the data teaches a student better triage.
+- **Next:** audit and fix the train cases' labels and red flags; train a small student on pilot plus gated teacher data and test on held-out and controls (needs a GPU go-ahead).
