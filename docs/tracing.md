@@ -23,8 +23,10 @@ streaming feed. A hosted MLflow server would fix that; none is free and unverifi
 ## Workflow
 
 ```
-# during/after any run (also on Modal): keep the logs
-uv run python -m triage_gym.tracing push logs/teacher-1 --run-id teacher-1 --watch 60
+# run an eval so its logs are pushed every 60 s and again at the end, even on failure (also on Modal)
+uv run python -m triage_gym.tracing run teacher-1 -- src/triage_gym/task.py --model <agent> ...   # log dir is logs/teacher-1
+# or push logs you already have
+uv run python -m triage_gym.tracing push logs/teacher-1 --run-id teacher-1
 # anywhere: why did episodes end without a decision?
 uv run python -m triage_gym.tracing diagnose logs/teacher-1/*.eval
 # local machine: pull, then browse

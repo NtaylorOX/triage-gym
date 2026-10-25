@@ -90,3 +90,11 @@ def test_mlflow_import_makes_run_and_traces_and_is_idempotent(
     assert len(traces) == 1
     names = [s.name for s in traces[0].data.spans]
     assert names[0].startswith("episode ") and len(names) == 3  # root + two agent calls
+
+
+def test_logs_in_finds_eval_files_in_nested_pulled_folders(tmp_path: Path) -> None:
+    nested = tmp_path / "inspect" / "run1"
+    nested.mkdir(parents=True)
+    (nested / "a.eval").write_bytes(b"")
+    (tmp_path / "notes.txt").write_text("x")
+    assert tracing._logs_in(tmp_path) == [nested / "a.eval"]

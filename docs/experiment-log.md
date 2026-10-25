@@ -151,3 +151,9 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** TRL, PEFT and the Qwen3.5 chat template work together on our rows. It says nothing about triage quality; that needs held-out and control runs.
 - **Not verified:** vLLM serving of this model (the tool-call parser), and any held-out score.
 - **Next:** serve the checkpoint and score it on the held-out set and controls, then train on the larger gated set (108 + 73 episodes).
+
+## 16. Traces repo was empty: fixed (2026-10-25)
+- **Found:** `NTaylor/triage-gym-traces` returned 404. Entry 13 wrote the push code but nothing ever called it; pushing was a manual command nobody ran.
+- **Fixed:** `tracing run <run-id> -- <inspect eval args>` now runs the eval, uploads the logs every 60 s and once more at the end even if the eval fails. `mlflow` now finds `.eval` files in nested folders (it silently imported nothing when pointed at a pulled parent folder).
+- **Result:** the repo now exists (private) with the two teacher-diagnostic logs from today. Checked for real: push, pull, and MLflow import of the pulled log, plus a mock-model eval through `tracing run`. Not checked: a run on Modal.
+- **Next:** use `tracing run` for every eval, including the held-out scoring.

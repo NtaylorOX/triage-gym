@@ -236,7 +236,41 @@ def _trace_sample(mlflow: Any, sample: Any, run_id: str) -> None:
 
 
 def _logs_in(path: Path) -> list[Path]:
-    return sorted(path.glob("*.eval")) if path.is_dir() else [path]
+    return sorted(path.rglob("*.eval")) if path.is_dir() else [path]
+
+
+def run_with_push(run_id: str, repo: str, inspect_args: list[str], every: int) -> int:
+    """Run `inspect eval ... --log-dir logs/<run_id>` and keep the logs on the Hub, even if the eval fails."""
+    import subprocess
+    import threading
+
+    from huggingface_hub import HfApi
+
+    folder = Path("logs") / run_id
+    api = HfApi()
+    done = threading.Event()
+
+    def push() -> None:
+        if any(folder.glob("*.eval")):
+            push_logs(api, repo, run_id, folder)
+
+    def loop() -> None:
+        while not done.wait(every):
+            try:
+                push()
+            except Exception as err:  # a failed upload must not kill the eval
+                print(f"trace upload failed, will retry: {err}", flush=True)
+
+    thread = threading.Thread(target=loop, daemon=True)
+    thread.start()
+    try:
+        code = subprocess.call(["inspect", "eval", *inspect_args, "--log-dir", str(folder)])
+    finally:
+        done.set()
+        thread.join()
+        push()
+        print(f"logs pushed to {repo} inspect/{run_id}", flush=True)
+    return code
 
 
 def main(argv: Sequence[str] | None = None) -> int:
@@ -253,6 +287,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     q.add_argument("run_id")
     q.add_argument("--repo", default=os.environ.get("TRIAGE_TRACES_REPO", DEFAULT_TRACES_REPO))
     q.add_argument("--dest", type=Path, default=Path("logs/pulled"))
+    r = sub.add_parser("run", help="run `inspect eval`, pushing its logs to the Hub as it goes")
+    r.add_argument("run_id")
+    r.add_argument("--repo", default=os.environ.get("TRIAGE_TRACES_REPO", DEFAULT_TRACES_REPO))
+    r.add_argument("--every", type=int, default=60, help="seconds between uploads while the eval runs")
+    r.add_argument("inspect_args", nargs=argparse.REMAINDER, help="after `--`: arguments for `inspect eval`")
     m = sub.add_parser("mlflow", help="import logs into MLflow (MLFLOW_TRACKING_URI, default ./mlruns.db)")
     m.add_argument("logs", nargs="+", type=Path)
     m.add_argument("--experiment", default="triage-gym")
@@ -270,6 +309,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             if not args.watch:
                 break
             time.sleep(args.watch)
+    elif args.cmd == "run":
+        return run_with_push(args.run_id, args.repo, [a for a in args.inspect_args if a != "--"], args.every)
     elif args.cmd == "pull":
         for path in pull_logs(args.repo, args.run_id, args.dest):
             print(path)
