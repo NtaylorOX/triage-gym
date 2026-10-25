@@ -1,0 +1,49 @@
+id: v2-tension-pneumothorax-young
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: male
+opening: I got a sharp pain on the right side of my chest and now I cannot get a full
+  breath.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: It came on suddenly about an hour ago while I was sitting at my desk.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sob
+  text: I am getting more breathless and cannot take a deep breath.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your breathing?
+  observable: true
+- id: pain_char
+  text: It is a sharp stabbing pain that is worse when I breathe in.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you describe the pain?
+  observable: true
+- id: lips
+  text: My lips look a bit blue and my heart is racing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you feel your heart racing, or is there any colour change?
+  observable: true
+- id: smoker
+  text: I vape and smoke cannabis, and I am tall and thin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you smoke or vape?
+  observable: true
+- id: no_injury
+  text: I have not hurt myself or had any accident.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any injury to your chest?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

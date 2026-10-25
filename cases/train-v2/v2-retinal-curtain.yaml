@@ -1,0 +1,49 @@
+id: v2-retinal-curtain
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: male
+opening: I noticed lots of new floaters and flashes in my right eye, and now it feels
+  like a dark curtain is coming down.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: It started this morning and the shadow is getting bigger.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: curtain
+  text: A dark shadow is moving in from the top of my vision in that eye.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you describe the shadow in your vision?
+  observable: true
+- id: flashes
+  text: I keep seeing flashes of light in the corner of the eye.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you seeing flashes of light?
+  observable: true
+- id: painless
+  text: The eye is not painful or red.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the eye painful or red?
+  observable: true
+- id: short_sighted
+  text: I am very short-sighted and had cataract surgery last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any eye problems or past eye surgery?
+  observable: true
+- id: no_injury
+  text: I have not hit my eye or head.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you injured your eye or head?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

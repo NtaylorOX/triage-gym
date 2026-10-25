@@ -1,0 +1,44 @@
+id: v2-seizure-ongoing
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: male
+opening: My flatmate collapsed and is shaking all over on the floor. It has been going
+  on for ages.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I think it started about six minutes ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: duration
+  text: It has been continuous for at least six minutes and he has not woken up in
+    between.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How long has the shaking lasted, and has it stopped at all?
+  observable: true
+- id: breathing
+  text: His lips look blue and he is making gurgling noises.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is his breathing and what colour are his lips?
+  observable: true
+- id: epilepsy
+  text: He has epilepsy and takes tablets, but he has been drinking and missed doses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Does he have epilepsy or take any medicines?
+  observable: true
+- id: injury
+  text: He hit his head on the table edge as he fell.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did he hurt himself when he fell?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

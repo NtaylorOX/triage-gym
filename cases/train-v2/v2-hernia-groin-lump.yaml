@@ -1,0 +1,43 @@
+id: v2-hernia-groin-lump
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 47
+  sex: male
+opening: I have a lump in my groin that pops out when I cough.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: vol_1
+  text: I noticed it a month ago after moving furniture.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: reducible
+  text: It goes back in when I lie down and push it gently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the lump go away when you lie down?
+  observable: true
+- id: pain
+  text: It aches at the end of the day, not severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How painful is it?
+  observable: true
+- id: no_obstruction
+  text: No vomiting, bowels working normally, no redness over the lump.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, constipation or redness over the lump?
+  observable: true
+- id: lifting
+  text: I do a lot of heavy lifting at work.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you do heavy lifting or strain?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

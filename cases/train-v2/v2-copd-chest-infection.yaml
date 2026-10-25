@@ -1,0 +1,51 @@
+id: v2-copd-chest-infection
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: male
+opening: My chest is much worse than usual. I am more breathless and bringing up green
+  phlegm.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: vol_1
+  text: I have COPD and use inhalers every day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: sputum
+  text: The phlegm has gone from clear to thick green over three days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What colour is the phlegm and how has it changed?
+  observable: true
+- id: breath_walk
+  text: I can barely walk across the room without stopping for breath, usually I manage
+    the garden.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How far can you walk compared with normal?
+  observable: true
+- id: reliever
+  text: I am using my blue inhaler every few hours and it is helping less.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How often are you using your reliever inhaler?
+  observable: true
+- id: fever
+  text: I have felt hot and sweaty with a temperature of 37.9.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: confusion_none
+  text: I am thinking clearly, and no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any confusion, drowsiness or chest pain?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

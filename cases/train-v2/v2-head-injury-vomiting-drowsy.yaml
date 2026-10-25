@@ -1,0 +1,50 @@
+id: v2-head-injury-vomiting-drowsy
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 19
+  sex: male
+opening: My son fell off his bike and hit his head. He seems sleepy and keeps being
+  sick.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: He was not wearing a helmet and it happened two hours ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: lost
+  text: He was knocked out for a minute and cannot remember the fall.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Was he knocked out, and does he remember what happened?
+  observable: true
+- id: vomit
+  text: He has vomited three times since.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has he vomited?
+  observable: true
+- id: drowsy
+  text: He is very drowsy and hard to keep awake, and one pupil looks bigger than
+    the other.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How alert is he? Any change in his eyes?
+  observable: true
+- id: headache
+  text: He says he has a really bad headache.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does he have a headache?
+  observable: true
+- id: thinners
+  text: He takes no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Does he take any medicines, such as blood thinners?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

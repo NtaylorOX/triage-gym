@@ -1,0 +1,43 @@
+id: v2-early-pregnancy-spotting
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 30
+  sex: female
+opening: I am seven weeks pregnant and I have noticed some bleeding.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: vol_1
+  text: It started this morning and I am quite worried.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: amount
+  text: It is light pink and brown, less than a normal period, no clots.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How heavy is the bleeding and what colour?
+  observable: true
+- id: pain
+  text: I have a dull cramp on my left side, not too bad.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any pain, and where?
+  observable: true
+- id: shoulder
+  text: No shoulder pain and I do not feel faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any shoulder tip pain, dizziness or fainting?
+  observable: true
+- id: scan
+  text: I have not had a scan and I had a coil removed last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had a scan, and any history of coil use or tubal problems?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

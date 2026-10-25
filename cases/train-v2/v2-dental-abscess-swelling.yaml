@@ -1,0 +1,49 @@
+id: v2-dental-abscess-swelling
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: I have had toothache for days and now my face is swelling up.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: vol_1
+  text: It is the lower back tooth on the left, and I could not get a dentist appointment.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: swelling
+  text: The left side of my jaw and cheek is swollen and hot.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Where is the swelling and how big is it?
+  observable: true
+- id: trismus
+  text: I can only open my mouth about two fingers wide, and it hurts to swallow.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you open your mouth fully and swallow normally?
+  observable: true
+- id: fever
+  text: I have felt feverish since last night.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever?
+  observable: true
+- id: breathing
+  text: My breathing is fine and my voice is normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you having any trouble breathing or with your voice?
+  observable: true
+- id: painkillers
+  text: Ibuprofen helps for an hour or two.
+  kind: medication
+  reveal: on_ask
+  unlocked_by: What have you taken for the pain?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

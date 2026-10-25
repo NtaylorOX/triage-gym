@@ -1,0 +1,43 @@
+id: v2-head-lice
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 7
+  sex: female
+opening: The school sent a note about head lice and my daughter keeps scratching her
+  head.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: There was an outbreak in her class.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: seen
+  text: I combed her hair with a fine comb and found two small brown bugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you combed her hair and seen anything?
+  observable: true
+- id: scalp
+  text: No sores or crusts on her scalp, just red scratch marks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What does her scalp look like?
+  observable: true
+- id: no_fever
+  text: She is well, with no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is she otherwise well?
+  observable: true
+- id: treated
+  text: We have not treated her yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you tried any treatment?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

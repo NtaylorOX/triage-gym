@@ -1,0 +1,43 @@
+id: v2-viral-sore-throat-adult
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: I have a scratchy sore throat since yesterday and I feel a bit run down.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: My housemate has a cold.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: mild
+  text: It hurts to swallow a bit but I can eat and drink fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How painful is it and can you swallow normally?
+  observable: true
+- id: no_exudate
+  text: I looked and there are no white spots on my tonsils.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there white spots or pus on your tonsils?
+  observable: true
+- id: no_fever
+  text: My temperature is 37.2, with a runny nose and a tickly cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a fever, cough or runny nose?
+  observable: true
+- id: no_drool
+  text: No drooling, no muffled voice and no trouble breathing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooling, muffled voice or trouble breathing?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

@@ -1,0 +1,15 @@
+# Smoke run: Qwen3.5-2B LoRA on the 108 gated Claude-authored episodes (train cases only). Checks that the stack works
+# (TRL, PEFT, chat template, tool-call rows, loss on assistant turns), not that the model is good.
+base_model: Qwen/Qwen3.5-2B
+data: data/sft-claude.jsonl
+output_dir: out/sft-claude-qwen35-2b-smoke
+max_steps: 30
+save_steps: 30
+per_device_batch_size: 2
+grad_accum: 8
+learning_rate: 1.0e-4
+max_length: 4096
+lora_r: 16
+lora_alpha: 32
+seed: 0
+logging_steps: 2

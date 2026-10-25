@@ -1,0 +1,239 @@
+- id: postpartum-haemorrhage
+  p: [29, female]
+  gold: emergency
+  acc: [emergency]
+  open: "I had my baby at home yesterday and I am bleeding really heavily now."
+  vol: ["The baby is fine and feeding."]
+  f:
+    - [soaking, red_flag, "I have soaked through three pads in the last hour and passed clots like plums.", "How heavy is the bleeding?"]
+    - [faint, red_flag, "I feel dizzy, cold and clammy, and my heart is racing.", "Do you feel dizzy, faint or cold?"]
+    - [placenta, history, "The midwife said the afterbirth was complete.", "Was the afterbirth complete?"]
+    - [pain, supportive, "My tummy cramps but it is not sharp.", "Do you have tummy pain?"]
+  advice: "Call 999 now. Heavy bleeding with clots, dizziness and a racing heart after birth can be a postpartum haemorrhage and can become life-threatening quickly. Lie flat with your legs raised, rub the lower tummy firmly in circles if you can, and let the baby feed if possible."
+- id: perforated-abdomen-rigid
+  p: [61, male]
+  gold: emergency
+  acc: [emergency]
+  open: "I have had a sudden terrible pain in my stomach and I cannot move without it getting worse."
+  vol: ["It started two hours ago and I have been lying very still."]
+  f:
+    - [board, red_flag, "My belly feels rock hard and hurts even if someone touches it lightly.", "What does the tummy feel like to touch?"]
+    - [nsaid, history, "I take ibuprofen and diclofenac every day for my back and have had an ulcer before.", "Do you take any painkillers or have stomach problems?"]
+    - [vomit, red_flag, "I have vomited once and I feel clammy and light-headed.", "Have you vomited, or do you feel faint?"]
+    - [fever, supportive, "My temperature is 37.5 and my heart is going fast.", "Any fever or racing heart?"]
+  advice: "Call 999 now. Sudden severe pain with a rock-hard, tender abdomen after long-term anti-inflammatory use suggests a perforated ulcer, which is a surgical emergency. Do not eat, drink or take more painkillers, and lie in the position most comfortable."
+- id: hypertensive-crisis
+  p: [56, male]
+  gold: emergency
+  acc: [emergency]
+  open: "I checked my blood pressure at home and it is 230 over 130, and I have a pounding headache."
+  vol: ["I stopped my tablets a few weeks ago because I felt fine."]
+  f:
+    - [chest, red_flag, "I have a tight pressure in my chest.", "Do you have any chest pain or tightness?"]
+    - [vision, red_flag, "My vision is blurry.", "Any change in your vision?"]
+    - [confusion, red_flag, "I feel muddled and a bit sick.", "Do you feel confused or sick?"]
+    - [weakness, supportive, "No weakness or speech problems.", "Any weakness, numbness or speech problems?"]
+  advice: "Call 999 now. A blood pressure of 230/130 with chest tightness, blurred vision and confusion can damage the heart, brain and eyes. Sit down, stay calm and do not take extra tablets or drive."
+- id: teen-antidepressant-overdose
+  p: [16, female]
+  gold: emergency
+  acc: [emergency]
+  open: "My daughter told me she took a handful of her antidepressants about an hour ago."
+  vol: ["She is in her room and has been very low for weeks."]
+  f:
+    - [number, red_flag, "The packet had thirty and it is nearly empty.", "How many tablets are missing?"]
+    - [symptoms, red_flag, "She is drowsy and her heart is racing, and she looks sweaty.", "How is she now?"]
+    - [other, supportive, "I cannot find any other tablets, but she may have had a drink.", "Did she take anything else?"]
+    - [intent, red_flag, "She said she did not want to wake up.", "Did she say why she did it?"]
+  advice: "Call 999 now and tell them the name of the medicine and the number missing. Do not make her sick, and stay with her. Take the packet to hospital. She needs urgent medical care and support for how she has been feeling; she is not in trouble."
+- id: gout-big-toe
+  p: [55, male]
+  gold: routine
+  acc: [routine, urgent]
+  open: "My big toe woke me in the night, red, swollen and unbelievably painful."
+  vol: ["I could not bear the bedsheet touching it."]
+  f:
+    - [first, supportive, "I had a similar attack last year, and drank a lot of beer this weekend.", "Have you had this before, and any trigger like alcohol?"]
+    - [no_fever, supportive, "No fever and I feel well otherwise.", "Do you have a fever or feel unwell?"]
+    - [joint_only, supportive, "Only the one joint is affected and I did not injure it.", "Is it just one joint, and did you injure it?"]
+    - [meds, medication, "I take a water tablet for blood pressure and ibuprofen helps a little.", "What medicines do you take?"]
+  advice: "See your GP in the next day or two; this fits gout. Rest, raise the foot, use ice wrapped in cloth, and take an anti-inflammatory with food if you can. Be seen the same day if you have a fever, feel unwell, or the joint is hot and you cannot move it."
+- id: tick-bite-rash
+  p: [43, female]
+  gold: routine
+  acc: [routine, urgent]
+  open: "I found a tick on my leg after a hike, and now there is a red ring around the bite."
+  vol: ["I removed the tick with tweezers about two weeks ago."]
+  f:
+    - [ring, supportive, "The ring is about 8 cm wide and slowly growing, with a clear centre.", "How big is the rash and is it changing?"]
+    - [symptoms, supportive, "I have felt a bit achy and tired but no fever.", "Do you have a fever, joint pain or flu-like symptoms?"]
+    - [no_neuro, supportive, "No facial droop, no stiff neck, no palpitations.", "Any face weakness, neck stiffness or palpitations?"]
+    - [antibiotic, history, "I am not allergic to any antibiotics.", "Are you allergic to any antibiotics?"]
+  advice: "See your GP in the next day or two. A growing ring-shaped rash after a tick bite suggests early Lyme disease, which is treated with antibiotics. Be seen urgently if you develop facial weakness, a stiff neck, palpitations or swollen joints."
+- id: ankle-cannot-bear-weight
+  p: [24, male]
+  gold: urgent
+  acc: [urgent]
+  open: "I rolled my ankle playing football an hour ago and I cannot put any weight on it."
+  vol: ["I heard a crack when it happened."]
+  f:
+    - [bone, red_flag, "It hurts when I press the bone at the back of the outer ankle.", "Is the bone itself tender when you press it?"]
+    - [steps, red_flag, "I could not take four steps even after the pain eased a bit.", "Can you take four steps?"]
+    - [swelling, supportive, "It swelled up immediately, and there is a big bruise.", "Is there swelling or bruising?"]
+    - [numb, supportive, "My toes are warm and I can feel them.", "Is the foot numb, cold or pale?"]
+  advice: "Go to a minor injuries unit or A&E today for an X-ray. Bone tenderness and being unable to take four steps after a crack suggest a possible fracture. Rest, ice wrapped in cloth, raise the foot, and use crutches if you have them. Go to A&E at once if the foot becomes numb, cold or pale."
+- id: boil-abscess-spreading
+  p: [37, male]
+  gold: urgent
+  acc: [urgent]
+  open: "I have a painful lump in my armpit that is getting bigger and redder."
+  vol: ["It started four days ago like a spot."]
+  f:
+    - [size, supportive, "It is the size of a golf ball, hot and tender, with a yellow head.", "How big is the lump and what does it look like?"]
+    - [spread, red_flag, "The redness is spreading down my arm and there is a red streak.", "Is the redness spreading, or are there streaks?"]
+    - [fever, red_flag, "I have felt feverish and shivery since last night.", "Have you had a fever or shivers?"]
+    - [diabetes, history, "I have type 2 diabetes.", "Do you have any health conditions such as diabetes?"]
+  advice: "Be seen today, at urgent care or A&E if your GP cannot see you. A large, hot, painful abscess with spreading redness, streaks and fever needs drainage and antibiotics, and diabetes raises the risk. Do not squeeze it. Call 999 if you feel faint, confused or very unwell."
+- id: returning-traveller-fever
+  p: [35, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  open: "I got back from West Africa ten days ago and I have a fever and chills that come and go."
+  vol: ["I did not take malaria tablets for the whole trip."]
+  f:
+    - [pattern, red_flag, "I get high fevers with shaking every other day and then sweat.", "What is the pattern of the fever?"]
+    - [symptoms, supportive, "I have a headache, muscle aches and I feel sick.", "What other symptoms do you have?"]
+    - [confusion, red_flag, "I feel a bit confused and my eyes look yellow.", "Any confusion, yellow eyes or dark urine?"]
+    - [bites, supportive, "I was bitten by lots of mosquitoes and had no net some nights.", "Did you get mosquito bites or sleep under a net?"]
+    - [no_breathless, supportive, "No cough or breathlessness and no diarrhoea.", "Any cough, breathlessness or diarrhoea?"]
+  advice: "Go to A&E today and tell them you have travelled to West Africa. A fever after a malaria-risk trip must be treated as malaria until a blood test proves otherwise. Confusion and yellow eyes make it more serious; call 999 if you become drowsy or very unwell."
+- id: new-diabetes-symptoms
+  p: [41, female]
+  gold: urgent
+  acc: [urgent]
+  open: "I am so thirsty all the time and I am passing water constantly. I have lost weight without trying."
+  vol: ["It has been getting worse for about three weeks."]
+  f:
+    - [weight, red_flag, "I have lost about 6 kilos in a month and I feel very tired.", "How much weight have you lost?"]
+    - [nausea, red_flag, "I feel sick and my breath smells fruity.", "Do you feel sick, or have you noticed a smell on your breath?"]
+    - [vision, supportive, "My vision has been blurry.", "Any blurred vision or infections?"]
+    - [family, history, "My mother has type 2 diabetes.", "Is there diabetes in the family?"]
+    - [no_vomiting, supportive, "I am drinking well and not vomiting or breathing fast.", "Are you vomiting, drowsy or breathing fast?"]
+  advice: "Be seen today by your GP or urgent care for a finger-prick blood sugar test. Thirst, passing lots of water, weight loss and a fruity breath point to new diabetes. Call 999 if you start vomiting, breathe fast and deeply, or become drowsy; that can be diabetic ketoacidosis."
+- id: painless-blood-in-urine
+  p: [67, male]
+  gold: routine
+  acc: [routine, urgent]
+  open: "I saw blood in my urine this morning, but it did not hurt."
+  vol: ["I smoked for forty years."]
+  f:
+    - [once, supportive, "It happened twice this week; the urine was pink to red.", "How often has it happened and what colour was it?"]
+    - [no_uti, supportive, "No burning, no fever and no loin pain.", "Any burning, fever or pain in your side?"]
+    - [retention, supportive, "I can pass water normally and have no clots.", "Can you pass water normally? Any clots?"]
+    - [weight, supportive, "My weight is steady.", "Any weight loss?"]
+  advice: "Book an appointment with your GP this week, ideally within a day or two. Painless blood in the urine in a long-term smoker needs checking quickly, because it can be a sign of a bladder or kidney problem. Go to A&E if you cannot pass water, have clots, severe pain or a fever."
+- id: testicular-lump-painless
+  p: [28, male]
+  gold: routine
+  acc: [routine, urgent]
+  open: "I felt a small hard lump on my testicle in the shower. It does not hurt."
+  vol: ["I only noticed it this week."]
+  f:
+    - [lump, supportive, "It is pea-sized on the front of the left testicle and feels firm.", "Where is the lump and what does it feel like?"]
+    - [no_pain, supportive, "No pain, no swelling and no change in the size of the testicle.", "Any pain, heaviness or swelling?"]
+    - [no_infection, supportive, "No fever or urinary symptoms.", "Any fever or urinary symptoms?"]
+    - [history, history, "I had an undescended testicle as a child.", "Any history of undescended testicle or testicular problems?"]
+  advice: "See your GP in the next day or two for an examination and probably an ultrasound. A firm painless testicular lump needs checking quickly, because testicular cancer is very treatable when found early. Go to A&E at once if you get sudden severe pain or swelling."
+- id: hoarseness-4-weeks
+  p: [62, male]
+  gold: routine
+  acc: [routine, urgent]
+  open: "My voice has been hoarse for about a month and it is not going away."
+  vol: ["I smoke about fifteen a day."]
+  f:
+    - [no_cold, supportive, "I have not had a cold or cough that started it.", "Did it start with a cold or sore throat?"]
+    - [swallow, supportive, "No trouble swallowing and no ear pain.", "Any swallowing difficulty or ear pain?"]
+    - [lump, supportive, "I have not noticed any lump in my neck and my weight is steady.", "Any lump in your neck or weight loss?"]
+    - [voice_use, history, "I do not shout or sing for work.", "Do you use your voice a lot at work?"]
+  advice: "See your GP within the next few days. Hoarseness lasting more than three weeks in a smoker needs a throat check, and the GP can arrange an urgent referral if needed. Seek help the same day if you have noisy breathing, trouble swallowing or cough up blood."
+- id: bppv-vertigo
+  p: [58, female]
+  gold: routine
+  acc: [routine]
+  open: "The room spins for about half a minute whenever I roll over in bed."
+  vol: ["It started three days ago."]
+  f:
+    - [trigger, supportive, "It only happens with certain head movements, like looking up or turning over.", "What brings it on?"]
+    - [no_neuro, supportive, "No double vision, slurred speech, weakness or numbness.", "Any double vision, slurred speech, weakness or numbness?"]
+    - [no_hearing, supportive, "My hearing is normal and I have no ringing.", "Any hearing loss or ringing?"]
+    - [headache, supportive, "No headache and I have not hit my head.", "Any headache or head injury?"]
+  advice: "See your GP or a pharmacist in the next few days. Brief spinning triggered by head movements is usually benign positional vertigo, treated with simple head manoeuvres. Call 999 if you get double vision, slurred speech, face droop, weakness or a severe headache."
+- id: dandruff-flaky
+  p: [30, male]
+  gold: self_care
+  acc: [self_care]
+  open: "I have flaky white bits on my shoulders and my scalp itches."
+  vol: ["It is worse in winter."]
+  f:
+    - [scalp, supportive, "The scalp is a little dry and flaky with no sores or thick crusts.", "What does your scalp look like?"]
+    - [hair, supportive, "No hair loss and no rash on my face.", "Any hair loss or rash elsewhere?"]
+    - [shampoo, supportive, "I use a normal shampoo and have not tried anything else.", "What have you used so far?"]
+  advice: "Try an anti-dandruff shampoo from the pharmacy (for example one with ketoconazole or zinc pyrithione) twice a week for a month. See your GP if the scalp becomes red, sore or weepy, you lose patches of hair, or it has not improved after a month."
+- id: threadworms
+  p: [6, female]
+  gold: self_care
+  acc: [self_care]
+  open: "My daughter keeps scratching her bottom, especially at night."
+  vol: ["It has been going on for a week."]
+  f:
+    - [seen, supportive, "I saw tiny white threads in her stool and one near her bottom at night.", "Have you seen anything near her bottom or in her stool?"]
+    - [well, supportive, "She is eating normally, with no tummy pain or weight loss.", "Is she otherwise well?"]
+    - [others, supportive, "Her brother has started scratching too.", "Is anyone else in the family itching?"]
+  advice: "Treat the whole family with a single dose of mebendazole from the pharmacy (not for under-twos), repeated after two weeks, and wash all bedding, nails and hands well. See a GP if she is under two, symptoms persist, or she has tummy pain or weight loss."
+- id: teething-baby
+  p: [1, male]
+  gold: self_care
+  acc: [self_care]
+  open: "My baby is dribbling a lot, chewing everything and cranky at night."
+  vol: ["He is seven months old."]
+  f:
+    - [gums, supportive, "His gums are red and swollen at the front, and I can feel a hard edge.", "What do his gums look like?"]
+    - [no_fever, supportive, "His temperature is normal, he has no rash, and he is feeding.", "Does he have a fever, rash or poor feeding?"]
+    - [cheek, supportive, "One cheek is a bit red from dribble.", "Anything else you notice, like red cheeks?"]
+    - [development, supportive, "He is meeting all his milestones.", "Is he otherwise well and developing normally?"]
+  advice: "Offer a cool teething ring, rub his gums gently with a clean finger and wipe dribble often. Infant paracetamol can help at night as the label says. See a GP or call 111 if he has a high fever, is not feeding, has a rash that does not fade, or seems very unwell; these are not caused by teething."
+- id: viral-sore-throat-adult
+  p: [27, female]
+  gold: self_care
+  acc: [self_care, routine]
+  open: "I have a scratchy sore throat since yesterday and I feel a bit run down."
+  vol: ["My housemate has a cold."]
+  f:
+    - [mild, supportive, "It hurts to swallow a bit but I can eat and drink fine.", "How painful is it and can you swallow normally?"]
+    - [no_exudate, supportive, "I looked and there are no white spots on my tonsils.", "Are there white spots or pus on your tonsils?"]
+    - [no_fever, supportive, "My temperature is 37.2, with a runny nose and a tickly cough.", "Do you have a fever, cough or runny nose?"]
+    - [no_drool, supportive, "No drooling, no muffled voice and no trouble breathing.", "Any drooling, muffled voice or trouble breathing?"]
+  advice: "Rest, drink plenty of fluids, take paracetamol and try lozenges or salt-water gargles. Most sore throats are viral and clear in about a week. See a GP if you cannot swallow fluids, get a high fever, white patches, or it has not improved after a week. Call 999 if you struggle to breathe."
+- id: ear-popping-flight
+  p: [40, male]
+  gold: self_care
+  acc: [self_care]
+  open: "My ears have felt blocked and muffled since I landed from a flight yesterday."
+  vol: ["I had a slight cold before the flight."]
+  f:
+    - [mild, supportive, "It feels like being underwater, with a little crackling when I swallow.", "How does it feel?"]
+    - [no_pain, supportive, "No real pain, no discharge and no dizziness.", "Any pain, discharge or dizziness?"]
+    - [hearing, supportive, "My hearing is a bit dull but not gone.", "How is your hearing?"]
+  advice: "Try swallowing, yawning, chewing gum or gently blowing with your nose pinched; a steam inhalation can help. It usually clears in a few days. See a GP if there is severe pain, discharge, dizziness, or the blocked feeling lasts over two weeks."
+- id: minor-burn-kettle
+  p: [32, female]
+  gold: self_care
+  acc: [self_care, routine]
+  open: "I splashed boiling water on the back of my hand about ten minutes ago."
+  vol: ["I ran it under the cold tap straight away."]
+  f:
+    - [size, supportive, "The red patch is about the size of a 50p coin.", "How big is the burn?"]
+    - [blister, supportive, "There is no blister yet, just redness, and it stings.", "Is there a blister or broken skin?"]
+    - [movement, supportive, "I can move all my fingers normally.", "Can you move your fingers and wrist normally?"]
+    - [cooled, supportive, "I held it under cool water for about fifteen minutes.", "How long did you cool it?"]
+  advice: "Keep the burn cool for up to 20 minutes, then cover loosely with cling film or a non-stick dressing and take paracetamol for pain. Do not burst blisters or use butter or creams. See a GP or minor injuries unit if it blisters widely, is larger than your palm, or looks infected."

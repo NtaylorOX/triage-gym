@@ -1,0 +1,44 @@
+id: v2-chickenpox-child-mild
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 6
+  sex: male
+opening: My son has itchy spots all over his body and a mild temperature.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: A boy in his class had chickenpox last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: spots
+  text: They started as red spots and some have turned into small blisters, about
+    twenty so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do the spots look like?
+  observable: true
+- id: fever
+  text: His temperature is 37.9 and he is still playing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How high is his temperature and how is he acting?
+  observable: true
+- id: drinking
+  text: He is eating and drinking normally.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he drinking normally?
+  observable: true
+- id: no_red
+  text: None of the spots are red, hot or weeping, and he has no breathing trouble.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are any spots red, hot or weeping, or is he struggling to breathe?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

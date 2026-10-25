@@ -1,0 +1,44 @@
+id: v2-anxiety-worry-months
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: I feel constantly on edge and my mind will not stop worrying. It has been
+  months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It is affecting my sleep and I find it hard to concentrate at work.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: body
+  text: My heart races, my stomach churns and I get tight in my chest, especially
+    at night.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What physical symptoms do you notice?
+  observable: true
+- id: panic
+  text: I have had two panic attacks on the train.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had panic attacks?
+  observable: true
+- id: safety
+  text: I have no thoughts of harming myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself?
+  observable: true
+- id: substances
+  text: I drink about five coffees a day and a bottle of wine at weekends.
+  kind: history
+  reveal: on_ask
+  unlocked_by: How much caffeine and alcohol do you have?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

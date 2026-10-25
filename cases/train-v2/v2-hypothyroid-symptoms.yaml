@@ -1,0 +1,43 @@
+id: v2-hypothyroid-symptoms
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 48
+  sex: female
+opening: I feel exhausted, cold all the time and I have put on weight even though
+  I eat the same.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It has been creeping on for about six months.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: skin
+  text: My skin is dry, my hair is thinning and I am constipated.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any dry skin, hair thinning or constipation?
+  observable: true
+- id: mood
+  text: I feel a bit low, but nothing dark.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood?
+  observable: true
+- id: no_alarm
+  text: No palpitations, no neck swelling, no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any palpitations, a lump in your neck or chest pain?
+  observable: true
+- id: family
+  text: My mother has an underactive thyroid.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any family history of thyroid problems?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

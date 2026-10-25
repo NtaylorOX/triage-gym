@@ -1,0 +1,48 @@
+id: v2-ear-infection-child-high-fever
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 4
+  sex: female
+opening: My daughter is screaming with ear pain and has a high temperature.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: She has had a cold for three days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: temp
+  text: Her temperature was 39.5 and Calpol only helps for an hour.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How high is her temperature, and does medicine bring it down?
+  observable: true
+- id: behind_ear
+  text: There is a red swelling behind her ear and the ear sticks out.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any swelling or redness behind the ear?
+  observable: true
+- id: drowsy
+  text: She is grumpy but she will drink and talk.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is she in herself? Is she drinking?
+  observable: true
+- id: discharge
+  text: No fluid coming out of the ear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any discharge from the ear?
+  observable: true
+- id: neck
+  text: No stiff neck and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any stiff neck or rash?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

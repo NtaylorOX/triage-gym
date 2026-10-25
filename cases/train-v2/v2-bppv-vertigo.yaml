@@ -1,0 +1,42 @@
+id: v2-bppv-vertigo
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: female
+opening: The room spins for about half a minute whenever I roll over in bed.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It started three days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: trigger
+  text: It only happens with certain head movements, like looking up or turning over.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What brings it on?
+  observable: true
+- id: no_neuro
+  text: No double vision, slurred speech, weakness or numbness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any double vision, slurred speech, weakness or numbness?
+  observable: true
+- id: no_hearing
+  text: My hearing is normal and I have no ringing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any hearing loss or ringing?
+  observable: true
+- id: headache
+  text: No headache and I have not hit my head.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any headache or head injury?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

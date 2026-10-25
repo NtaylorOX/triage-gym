@@ -1,0 +1,42 @@
+id: v2-button-battery-swallowed
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 2
+  sex: female
+opening: I think my little girl swallowed a button battery from a remote control.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I saw the back cover off and one battery is missing.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: time
+  text: I think it was about an hour ago, I am not sure.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When do you think she swallowed it?
+  observable: true
+- id: symptoms
+  text: She has been drooling, coughing a bit and refusing food.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does she have any symptoms, like drooling, coughing or refusing food?
+  observable: true
+- id: size
+  text: It is a flat silver coin-sized lithium battery.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What size and type is the battery?
+  observable: true
+- id: breathing
+  text: She is breathing normally and playing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is she breathing normally and acting herself?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

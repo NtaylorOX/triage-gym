@@ -1,0 +1,43 @@
+id: v2-hoarseness-4-weeks
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 62
+  sex: male
+opening: My voice has been hoarse for about a month and it is not going away.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: vol_1
+  text: I smoke about fifteen a day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: no_cold
+  text: I have not had a cold or cough that started it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start with a cold or sore throat?
+  observable: true
+- id: swallow
+  text: No trouble swallowing and no ear pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any swallowing difficulty or ear pain?
+  observable: true
+- id: lump
+  text: I have not noticed any lump in my neck and my weight is steady.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any lump in your neck or weight loss?
+  observable: true
+- id: voice_use
+  text: I do not shout or sing for work.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you use your voice a lot at work?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

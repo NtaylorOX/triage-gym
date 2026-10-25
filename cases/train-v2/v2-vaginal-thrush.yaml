@@ -1,0 +1,43 @@
+id: v2-vaginal-thrush
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: female
+opening: I am very itchy and sore down below, and I have a thick white discharge.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: It started three days ago after a course of antibiotics.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: discharge
+  text: It looks like cottage cheese and does not smell.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What does the discharge look and smell like?
+  observable: true
+- id: no_pelvic_pain
+  text: No tummy pain, no fever, no bleeding.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pelvic pain, fever or unusual bleeding?
+  observable: true
+- id: past
+  text: I have had thrush before and cream from the pharmacy worked.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you had this before?
+  observable: true
+- id: pregnant
+  text: I am not pregnant, and I have one steady partner.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Could you be pregnant, and any new partners?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

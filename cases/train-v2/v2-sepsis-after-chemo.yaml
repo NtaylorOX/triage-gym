@@ -1,0 +1,44 @@
+id: v2-sepsis-after-chemo
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: I had chemotherapy last week and now I have a temperature and feel awful.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: vol_1
+  text: I am being treated for breast cancer and was given a card about what to do
+    if I get a fever.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: temp
+  text: My temperature is 38.4 and I have had shivers.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your temperature?
+  observable: true
+- id: unwell
+  text: I feel weak and light-headed and my heart is racing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How do you feel in yourself?
+  observable: true
+- id: source
+  text: No cough or urine symptoms, but my port site looks a little red.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any cough, urine symptoms or redness near your port?
+  observable: true
+- id: bloods
+  text: My white cell count was low in my last blood test.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Have you been told anything about your blood counts?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'
