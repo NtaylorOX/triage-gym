@@ -10,3 +10,4 @@ num_generations: 8
 prompts_per_step: 4
 max_completion_length: 1536
 learning_rate: 5.0e-6
+micro_batch: 8

@@ -33,6 +33,7 @@ class GrpoConfig(BaseModel):
     save_steps: int = 25
     num_generations: int = 8
     prompts_per_step: int = 4  # unique problems per optimiser step
+    micro_batch: int = 8  # sequences per forward pass; the rest of the step is gradient accumulation
     max_completion_length: int = 1024  # total tokens over the whole episode, tool results included
     learning_rate: float = 5e-6
     beta: float = 0.0  # KL weight; 0 follows recent GRPO practice (unverified for this setup)
@@ -103,7 +104,8 @@ def main(argv: list[str] | None = None) -> int:
             output_dir=str(out),
             max_steps=cfg.max_steps,
             save_steps=cfg.save_steps,
-            per_device_train_batch_size=cfg.num_generations * cfg.prompts_per_step,
+            per_device_train_batch_size=cfg.micro_batch,
+            gradient_accumulation_steps=cfg.num_generations * cfg.prompts_per_step // cfg.micro_batch,
             num_generations=cfg.num_generations,
             max_completion_length=cfg.max_completion_length,
             learning_rate=cfg.learning_rate,
