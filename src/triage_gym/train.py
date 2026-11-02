@@ -28,6 +28,7 @@ from triage_gym.gpu import checkpoint
 class TrainConfig(BaseModel):
     base_model: str
     data: str
+    eval_data: str | None = None  # dev episodes (other conditions); eval loss is logged at every save
     output_dir: str = "out/sft"
     max_steps: int = 500
     save_steps: int = 100
@@ -117,9 +118,13 @@ def main(argv: list[str] | None = None) -> int:
     from datasets import Dataset
     from transformers import AutoTokenizer
 
-    rows = [json.loads(line) for line in Path(cfg.data).read_text().splitlines() if line.strip()]
+    def load_rows(path: str) -> list[dict[str, Any]]:
+        return [json.loads(line) for line in Path(path).read_text().splitlines() if line.strip()]
+
+    rows = load_rows(cfg.data)
     tokenizer = AutoTokenizer.from_pretrained(cfg.base_model)
     examples = per_turn_examples(rows, tokenizer)
+    eval_examples = per_turn_examples(load_rows(cfg.eval_data), tokenizer) if cfg.eval_data else None
     print(f"{len(rows)} episodes -> {len(examples)} assistant-turn examples")
     print("--- example completion ---\n" + examples[0]["completion"])
 
@@ -129,11 +134,15 @@ def main(argv: list[str] | None = None) -> int:
         # which needs torchvision and is not used for text training.
         processing_class=tokenizer,
         train_dataset=Dataset.from_list(examples),
+        eval_dataset=Dataset.from_list(eval_examples) if eval_examples else None,
         args=SFTConfig(
             output_dir=str(out),
             max_steps=cfg.max_steps if cfg.epochs is None else -1,
             num_train_epochs=cfg.epochs if cfg.epochs is not None else 3.0,
             save_steps=cfg.save_steps,
+            eval_strategy="steps" if eval_examples else "no",
+            eval_steps=cfg.save_steps,
+            per_device_eval_batch_size=cfg.per_device_batch_size,
             per_device_train_batch_size=cfg.per_device_batch_size,
             gradient_accumulation_steps=cfg.grad_accum,
             learning_rate=cfg.learning_rate,
