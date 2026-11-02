@@ -2,10 +2,11 @@
 base_model: Qwen/Qwen3.5-2B
 init_adapter: sanity-sft
 output_dir: out/sanity-grpo
-n_problems: 2000
-max_steps: 100
-save_steps: 25
+n_problems: 1000
+problem_offset: 1500
+max_steps: 60
+save_steps: 20
 num_generations: 8
 prompts_per_step: 4
-max_completion_length: 1024
+max_completion_length: 1536
 learning_rate: 5.0e-6

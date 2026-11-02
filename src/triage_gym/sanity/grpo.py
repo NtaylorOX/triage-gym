@@ -3,8 +3,8 @@
     uv run --extra train python -m triage_gym.sanity.grpo configs/sanity-grpo-qwen35-2b.yaml
 
 Reads TRIAGE_RUN_ID, TRIAGE_HUB_REPO and HF_TOKEN as `train.py` does and reuses its Hub push callback.
-`init_adapter` (a checkpoint-repo run id, e.g. the SFT run) is merged into the base weights first, so GRPO
-trains a fresh LoRA on top of the SFT model. **Not run yet:** the GRPOConfig names below follow the TRL docs
+`init_adapter` (a checkpoint-repo run id, e.g. the SFT run) is loaded as the trainable LoRA, so GRPO
+continues from the SFT model. **Not run yet:** the GRPOConfig names below follow the TRL docs
 read in docs/trl-spike.md; expect fixes on the first GPU run.
 """
 
@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import os
 from pathlib import Path
+from typing import Any
 
 import yaml
 from pydantic import BaseModel
@@ -27,6 +28,7 @@ class GrpoConfig(BaseModel):
     output_dir: str = "out/sanity-grpo"
     n_problems: int = 2000  # training problems, from the GSM8K train split
     problem_seed: int = 0
+    problem_offset: int = 1500  # skip the 1500 train problems the SFT data was sampled on
     max_steps: int = 100
     save_steps: int = 25
     num_generations: int = 8
@@ -40,16 +42,20 @@ class GrpoConfig(BaseModel):
     seed: int = 0
 
 
-def merge_adapter(base: str, adapter_dir: Path, dest: Path) -> str:
-    import torch
-    from peft import PeftModel
-    from transformers import AutoModelForCausalLM, AutoTokenizer
+def load_with_adapter(base: str, adapter_dir: Path) -> Any:
+    """The base model with the SFT adapter loaded as the trainable LoRA, so GRPO continues from it.
 
-    model = AutoModelForCausalLM.from_pretrained(base, torch_dtype=torch.bfloat16)
-    merged = PeftModel.from_pretrained(model, str(adapter_dir)).merge_and_unload()
-    merged.save_pretrained(dest)
-    AutoTokenizer.from_pretrained(base).save_pretrained(dest)
-    return str(dest)
+    Merging first and saving gave a text-only config that vLLM's Qwen3.5 loader rejected. Loading with
+    AutoModelForCausalLM gave text-only parameter names that vLLM's weight sync rejected. So the model class
+    is the one named in the config's `architectures`, which is what TRL does when given a model name.
+    """
+    import torch
+    import transformers
+    from peft import PeftModel
+
+    architecture = transformers.AutoConfig.from_pretrained(base).architectures[0]
+    model = getattr(transformers, architecture).from_pretrained(base, torch_dtype=torch.bfloat16)
+    return PeftModel.from_pretrained(model, str(adapter_dir), is_trainable=True)
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -72,15 +78,18 @@ def main(argv: list[str] | None = None) -> int:
     resume_from = prepare_resume(hub, repo, run_id, out)
     callbacks = [make_push_callback(hub, repo, run_id, out / "logs")] if hub and repo and run_id else []
 
-    model = cfg.base_model
+    model: Any = cfg.base_model
+    peft_config: LoraConfig | None = LoraConfig(
+        r=cfg.lora_r, lora_alpha=cfg.lora_alpha, target_modules="all-linear", task_type="CAUSAL_LM"
+    )
     if cfg.init_adapter and hub and repo:
         adapter = checkpoint.resume(hub, repo, cfg.init_adapter, out / "init")
         if adapter is None:
             raise SystemExit(f"no checkpoint for init_adapter {cfg.init_adapter!r}")
-        model = merge_adapter(cfg.base_model, adapter, out / "merged")
+        model, peft_config = load_with_adapter(cfg.base_model, adapter), None
     tokenizer = AutoTokenizer.from_pretrained(cfg.base_model)
 
-    problems = load_problems("train", cfg.n_problems, cfg.problem_seed)
+    problems = load_problems("train", cfg.n_problems, cfg.problem_seed, cfg.problem_offset)
     dataset = Dataset.from_list(build_rows(problems))
     trainer = GRPOTrainer(
         model=model,
@@ -88,9 +97,7 @@ def main(argv: list[str] | None = None) -> int:
         reward_funcs=reward_func,
         train_dataset=dataset,
         environment_factory=make_env_class(),
-        peft_config=LoraConfig(
-            r=cfg.lora_r, lora_alpha=cfg.lora_alpha, target_modules="all-linear", task_type="CAUSAL_LM"
-        ),
+        peft_config=peft_config,
         callbacks=callbacks,
         args=GRPOConfig(
             output_dir=str(out),
