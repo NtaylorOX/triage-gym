@@ -4,7 +4,8 @@
         modal deploy src/triage_gym/gpu/vllm_agent.py
     modal app stop triage-agent-1p7b --yes            # when the batch is done
 
-`TRIAGE_AGENT_LORAS` is `name=run_id,...`: each run's newest checkpoint is fetched from the checkpoint repo
+`TRIAGE_AGENT_LORAS` is `name=run_id[@step],...`: each run's newest checkpoint (or the
+given step) is fetched from the checkpoint repo
 (`runs/<run_id>/checkpoint-<step>/`, see checkpoint.py) and served under `name`, next to the base, so one
 server answers for the baseline and the fine-tuned agent. Same no-thinking settings as
 vllm_serve.py; `TRIAGE_AGENT_PARSER` picks the tool-call parser
@@ -47,13 +48,14 @@ image = (
 hf_cache = modal.Volume.from_name("triage-hf-cache", create_if_missing=True)
 
 
-def fetch_adapter(run_id: str) -> str:
-    """Download the newest checkpoint of `run_id` and return the folder holding the adapter."""
+def fetch_adapter(run: str) -> str:
+    """Download the newest (or `run_id@step`) checkpoint and return the folder holding the adapter."""
     from huggingface_hub import HfApi, snapshot_download
 
     from triage_gym.gpu.checkpoint import latest_step
 
-    step = latest_step(list(HfApi().list_repo_files(HUB_REPO)), run_id)
+    run_id, _, pinned = run.partition("@")
+    step = int(pinned) if pinned else latest_step(list(HfApi().list_repo_files(HUB_REPO)), run_id)
     if step is None:
         raise RuntimeError(f"no checkpoint for run {run_id!r} in {HUB_REPO}")
     local = snapshot_download(
