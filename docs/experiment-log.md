@@ -178,3 +178,10 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** this is a data design problem, not a training bug. The authored questions are chosen knowing the hidden fact, so the model never has to discover one.
 - **Not verified:** that adding concealed-emergency training cases fixes it.
 - **Next:** author emergency/urgent cases whose opening sounds mild, with the red flag only revealed by a specific question (and matching low-acuity cases with an alarming-sounding but benign opening); write the questions as generic screening, not fact-targeted; then retrain and re-score.
+
+## 19. Sanity check on GSM8K with tools: SFT works, GRPO did not (2026-11-02)
+- **Tried:** the whole stack on a known task (`docs/sanity-gsm8k.md`): Qwen3.5-2B, calculator + submit tools, 500 test problems.
+- **Result:** base 34.8%, after SFT on 1,121 self-sampled correct episodes 45.6%, after 60 GRPO steps 35.2% (SE about 2.2). Train reward 0.49 to 0.56, flat.
+- **Tells us:** SFT, vLLM LoRA serving, Inspect eval and trace upload all work on Qwen3.5-2B. Our GRPO setup runs but does not yet learn; about half of training episodes were truncated.
+- **Not verified:** why. No training transcripts were kept. Learning rate, truncation and the evaluated checkpoint are the suspects.
+- **Next:** one more GRPO attempt only after saving rollouts and fixing truncation; do not start triage RL before RL improves on this task.
