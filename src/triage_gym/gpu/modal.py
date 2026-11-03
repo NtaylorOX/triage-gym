@@ -31,7 +31,7 @@ IGNORE = [".git", ".venv", "**/__pycache__", ".gpu-jobs", "*.pt", "*.safetensors
 app = modal.App({app_name!r})
 image = (
     {base_image}
-    .apt_install("git"){build_steps}
+    .apt_install("git", "build-essential"){build_steps}
     .add_local_file({job_path!r}, "/root/job.py")
     .add_local_dir({repo_dir!r}, "/root/repo", ignore=IGNORE)
 )
@@ -67,7 +67,7 @@ BASE_CUDA = 'modal.Image.from_registry("nvidia/cuda:13.0.0-devel-ubuntu22.04", a
 
 
 # The torch that vllm installs is built for CUDA 13.0, so nvcc must match; L4 and L40S are both sm_89.
-KERNEL_ENV = "TORCH_CUDA_ARCH_LIST=8.9 FLASH_ATTN_CUDA_ARCHS=89 MAX_JOBS=4"
+KERNEL_ENV = "CC=gcc CXX=g++ TORCH_CUDA_ARCH_LIST=8.9 FLASH_ATTN_CUDA_ARCHS=89 MAX_JOBS=4"
 
 
 def build_steps(spec: JobSpec) -> str:
