@@ -83,6 +83,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         ]
         served = "tuned"
     # The slim image has no nvcc, so FlashInfer's JIT sampler crashes at warmup (docs/vllm-modal.md).
+    versions = subprocess.run(
+        [sys.executable, "-m", "pip", "list", "--format=freeze"], capture_output=True, text=True
+    ).stdout.splitlines()
+    wanted = ("vllm==", "transformers==", "torch==", "flashinfer", "openai==", "inspect-ai==")
+    print("VERSIONS", [v for v in versions if v.lower().startswith(wanted)], flush=True)
     server = subprocess.Popen(cmd, env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"})
     try:
         wait_ready(server)
