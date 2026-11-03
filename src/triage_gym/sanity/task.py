@@ -60,7 +60,7 @@ def submit_tool(record: Callable[[str], None]) -> Tool:
 
 
 @solver
-def math_episode(max_turns: int = 10, force_tool: bool = True) -> Solver:
+def math_episode(max_turns: int = 10, force_tool: bool = False) -> Solver:
     async def solve(state: TaskState, generate: Generate) -> TaskState:
         answers: list[str] = []
         n_invalid = 0
@@ -110,7 +110,12 @@ def gsm8k_score() -> Scorer:
 
 @task
 def gsm8k_tools(
-    split: str = "test", n: int = 500, seed: int = 0, offset: int = 0, max_turns: int = 10
+    split: str = "test",
+    n: int = 500,
+    seed: int = 0,
+    offset: int = 0,
+    max_turns: int = 10,
+    force_tool: bool = False,
 ) -> Task:
     problems = load_problems(split, n, seed, offset)
     samples = [
@@ -119,6 +124,6 @@ def gsm8k_tools(
     ]
     return Task(
         dataset=MemoryDataset(samples, name=f"gsm8k-{split}"),
-        solver=math_episode(max_turns),
+        solver=math_episode(max_turns, force_tool),
         scorer=gsm8k_score(),
     )

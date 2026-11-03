@@ -52,6 +52,9 @@ def main(argv: Sequence[str] | None = None) -> int:
     ap.add_argument("--samples", type=int, default=1, help="episodes per problem (epochs)")
     ap.add_argument("--rft-out", type=Path)
     ap.add_argument("--logs", type=Path, default=Path("logs"))
+    ap.add_argument(
+        "--force-tool", action="store_true", help="tool_choice=any (newer vLLM may guide it as JSON)"
+    )
     a = ap.parse_args(argv)
 
     cmd = [
@@ -87,7 +90,10 @@ def main(argv: Sequence[str] | None = None) -> int:
         [sys.executable, "-m", "pip", "list", "--format=freeze"], capture_output=True, text=True
     ).stdout.splitlines()
     wanted = ("vllm==", "transformers==", "torch==", "flashinfer", "openai==", "inspect-ai==")
-    print("VERSIONS", [v for v in versions if v.lower().startswith(wanted)], flush=True)
+    found = [v for v in versions if v.lower().startswith(wanted)]
+    print("VERSIONS", found, flush=True)
+    (a.logs / a.tag).mkdir(parents=True, exist_ok=True)
+    (a.logs / a.tag / "versions.txt").write_text("\n".join(found) + "\n")
     server = subprocess.Popen(cmd, env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"})
     try:
         wait_ready(server)
@@ -99,7 +105,7 @@ def main(argv: Sequence[str] | None = None) -> int:
 
         log_dir = a.logs / a.tag
         logs = inspect_eval(
-            gsm8k_tools(split=a.split, n=a.n, offset=a.offset),
+            gsm8k_tools(split=a.split, n=a.n, offset=a.offset, force_tool=a.force_tool),
             model=f"openai-api/local/{served}",
             epochs=a.samples,
             log_dir=str(log_dir),
