@@ -32,3 +32,36 @@ Gen + SFT + eval in October about $2 to $3 on L4; November: three GRPO smoke att
 ## Fixes made on the way (Qwen3.5 + vLLM + TRL)
 Set `VLLM_USE_FLASHINFER_SAMPLER=0` (no nvcc in the image). Do not merge-and-save the SFT adapter (text-only config rejected by vLLM);
 load the model with the class named in the config's `architectures` so weight names match vLLM's sync. L40S needs micro-batch 8 at 1536 tokens.
+
+## Analysis of the GRPO failure (2026-11-03, from existing logs only; no new spend)
+Sources: Inspect logs `sanity-base/sft/grpo` and `sanity-train` (Hub traces dataset), `data/sanity-rft.jsonl`, GRPO TensorBoard scalars.
+
+**What the data say**
+1. **The SFT gain is real.** Paired on the same 500 problems: base wrong to SFT right 86, base right to SFT wrong 32 (clearly more than chance).
+   SFT episodes are short and clean: 110 output tokens on average (max 409), every model call ends in a tool call, none invalid.
+2. **No chain of thought anywhere.** Assistant text is empty in every turn of every log and in all 1,121 SFT rows; the model only calls tools
+   (the eval forces `tool_choice=any`). That caps what this task can show and is why base is only 35%.
+3. **Rollouts during GRPO do not look like eval episodes.** From step 1 about half the completions hit the cap (`clipped_ratio` 0.19 to 0.84, mean 0.52),
+   even the terminated ones average about 790 tokens against about 110 in eval, and about 30 tool calls per rollout against about 3.5 turns in eval.
+   The reward (mean 0.47) matches the SFT eval accuracy (0.456), so the policy answers as well as SFT and the vLLM weight sync works.
+   The extra length is therefore after the answer.
+4. **Cause (strong inference).** Every SFT row ends with the `submit` tool result; there is no final assistant turn. The Inspect solver stops there. TRL's loop does not:
+   it generates again after "Answer recorded." and only stops when the model emits no tool call. The SFT model never learned to stop, so it keeps calling tools until the cap.
+   The reward is set at the first submit, so none of this is penalised, yet all those tokens are trained on.
+5. **GRPO then made it worse.** The final adapter, served with the eval's solver, hit `max_tokens` (about 7.6k tokens, empty parsed output) on 172 of 1,332 model calls,
+   where SFT had none (131 of 500 episodes have an invalid turn; mean output 2,711 tokens, max 45,540). Accuracy 35.2%, no better than base.
+6. **Zero-variance groups.** `frac_reward_zero_std` averages 0.50 (4 problems x 8 samples), so on average only about 2 problems per step carry any gradient.
+7. **Contamination.** Test is disjoint from train. The GRPO run used train problems 1500 onward, disjoint from the SFT data. Only the smoke test (rewards up to 0.97) reused SFT problems.
+
+**Why the length cap exists.** `max_completion_length` bounds all tokens of an episode, tool results included. It is mostly memory: Qwen3.5's vocabulary is about 250k tokens (unverified),
+so fp32 logits cost roughly 1.5 GB per 1,536-token sequence; 32 sequences ran out of memory on the 44 GB L40S, hence micro-batch 8. Longer caps also cost time per step (70 s now).
+It is not the real constraint here: a correct episode needs 100 to 400 tokens, so 512 would do and be cheaper once the model stops after submitting.
+
+**Recommended fixes, in order**
+1. Teach the model to stop: add a final assistant turn (for example "Done.") after the `submit` result in the SFT data, regenerate, retrain (about $1 on L4).
+2. Set `mask_truncated_completions=True` in `GRPOConfig` (name unverified) and give a small negative reward when no answer was submitted, so runaway output is penalised.
+3. Save rollouts (`log_completions`, or write transcripts) so this does not need inference from scalars.
+4. Cut zero-variance groups: raise prompts per step (16 x 8), keep only train problems where the SFT model passes some but not all samples, and raise the LoRA learning rate (2e-5).
+5. Cap at 512 tokens after step 1, which also speeds steps up.
+6. Optional: let the model write reasoning text before calling tools, which lifts the ceiling.
+A second GRPO run is about $3 to $4 (L40S); the SFT redo about $1.
