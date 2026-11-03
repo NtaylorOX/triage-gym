@@ -64,6 +64,7 @@ _OPS: dict[type, Any] = {
     ast.UAdd: operator.pos,
 }
 MAX_POWER = 12
+STOP_REPLY = "Done."  # the closing turn after `submit`: no tool call, so the episode ends
 
 
 def safe_eval(expression: str) -> float:

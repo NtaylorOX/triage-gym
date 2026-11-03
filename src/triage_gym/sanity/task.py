@@ -81,7 +81,16 @@ def math_episode(max_turns: int = 10, force_tool: bool = True) -> Solver:
             state.messages.extend(result.messages)
             if answers:
                 break
-        state.metadata["episode"] = {"answer": answers[0] if answers else None, "n_invalid": n_invalid}
+        stopped = None
+        if answers:  # as TRL's loop does: generate once more and see whether the model stops by itself
+            state.tool_choice = "auto"
+            state = await generate(state, tool_calls="none")
+            stopped = not state.output.message.tool_calls
+        state.metadata["episode"] = {
+            "answer": answers[0] if answers else None,
+            "n_invalid": n_invalid,
+            "stopped_after_submit": stopped,
+        }
         return state
 
     return solve

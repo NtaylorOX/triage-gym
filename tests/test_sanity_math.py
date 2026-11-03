@@ -56,3 +56,15 @@ def test_reward_flow() -> None:
     env.reset(**{k: v for k, v in row.items() if k != "prompt"})
     env.submit("13")
     assert env.reward == 0.0
+
+
+def test_stop_turn_added_once() -> None:
+    from triage_gym.sanity.math_env import STOP_REPLY
+    from triage_gym.sanity.rft_data import with_stop_turn
+
+    row = {
+        "messages": [{"role": "user", "content": "q"}, {"role": "tool", "name": "submit", "content": "ok"}]
+    }
+    done = with_stop_turn(row)
+    assert done["messages"][-1] == {"role": "assistant", "content": STOP_REPLY}
+    assert with_stop_turn(done) == done

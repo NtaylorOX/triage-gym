@@ -15,7 +15,19 @@ from collections.abc import Iterable, Sequence
 from pathlib import Path
 from typing import Any
 
-from triage_gym.sanity.math_env import TOOLS
+from triage_gym.sanity.math_env import STOP_REPLY, TOOLS
+
+
+def with_stop_turn(row: dict[str, Any]) -> dict[str, Any]:
+    """Append the closing assistant turn that ends an episode: a reply with no tool call.
+
+    Without it the SFT model never learns to stop after `submit`, and TRL's rollout loop (which only ends when
+    the model stops calling tools) runs every episode to the length cap (docs/sanity-gsm8k.md).
+    """
+    msgs = row["messages"]
+    if msgs[-1]["role"] == "tool":
+        return {**row, "messages": [*msgs, {"role": "assistant", "content": STOP_REPLY}]}
+    return row
 
 
 def rows_from_logs(paths: Iterable[str], per_problem: int = 2) -> list[dict[str, Any]]:
@@ -36,17 +48,23 @@ def rows_from_logs(paths: Iterable[str], per_problem: int = 2) -> list[dict[str,
             if any(m["role"] == "assistant" and "tool_calls" not in m for m in msgs):
                 continue
             kept[str(s.id)] = kept.get(str(s.id), 0) + 1
-            rows.append({"case_id": str(s.id), "tools": TOOLS, "messages": msgs})
+            rows.append(with_stop_turn({"case_id": str(s.id), "tools": TOOLS, "messages": msgs}))
     return rows
 
 
 def main(argv: Sequence[str] | None = None) -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("logs", nargs="+")
+    ap.add_argument("logs", nargs="*")
+    ap.add_argument("--restop", type=Path, help="instead of logs: add stop turns to an existing rows file")
     ap.add_argument("--out", type=Path, required=True)
     ap.add_argument("--per-problem", type=int, default=2)
     args = ap.parse_args(argv)
-    rows = rows_from_logs(args.logs, args.per_problem)
+    if args.restop:
+        rows = [
+            with_stop_turn(json.loads(line)) for line in args.restop.read_text().splitlines() if line.strip()
+        ]
+    else:
+        rows = rows_from_logs(args.logs, args.per_problem)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text("".join(json.dumps(r) + "\n" for r in rows))
     print(f"{len(rows)} rows from {len({r['case_id'] for r in rows})} problems -> {args.out}")
