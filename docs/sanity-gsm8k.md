@@ -75,3 +75,20 @@ Decision: no compiled kernel wheels in our images.
 - **`causal-conv1d`:** needs a compiled wheel; only reported as a slow fallback by the check, not fatal.
 - **Why not flash-attn (Modal's `install_flash_attn` recipe):** it pins torch 2.6.0 and Python 3.13 to match one prebuilt wheel. vLLM and Qwen3.5 need a newer torch (CUDA 13 here), and GRPO colocates vLLM with training in one environment, so that pin cannot be used. Source builds failed twice (CUDA 12.4 nvcc vs CUDA 13 torch; no C++ compiler).
 - Each run prints a `KERNELS {...}` JSON line at start; copy it into the experiment log entry for the run. Runs before 2026-11-03 used the slow fallback for both fla and causal-conv1d.
+
+## Correction (2026-11-03): the 34.8% baseline was handicapped by forced tool calls
+Every eval and every data-sampling run above used `tool_choice=any`, which forces a tool call on every turn. The model then never writes reasoning text
+(0 assistant characters per episode), so base scored 34.8%. With `tool_choice=auto`, as in TRL's rollout loop, the same base model writes reasoning
+before calling the tools and scores far higher. Same 300 test problems, today's serving stack:
+
+| Model | tool_choice | Accuracy | Notes |
+|---|---|---|---|
+| Base | auto | **70.9%** (±2.7) | about 2,800 characters of reasoning per episode; 11 of 300 errored |
+| SFT v1 | auto | 43.7% (±2.9) | trained on tool-call-only rows; no reasoning; never stops after submit (1 of 292) |
+| SFT v2 (stop turn) | auto | 44.3% (±2.9) | stops after submit in 298 of 298 |
+| Base / SFT / GRPO | any | 34.8 / 45.6 / 35.2% | handicapped baseline; on today's stack `any` also produced runaway generations |
+
+So the earlier "SFT 34.8 to 45.6" was not an improvement: the rejection-sampled rows came from forced tool-call-only episodes, so SFT taught the model to skip reasoning.
+Against the fair baseline SFT lost about 27 points. What does hold: SFT, LoRA serving, GRPO training and the Inspect eval all run end to end, and the stop-turn fix works.
+The GRPO v1 comparison is also void (it started from SFT v1 and was scored with forced tool calls).
+Not isolated: whether the runaway generations under `tool_choice=any` come from a vLLM version change; versions were not logged before 2026-11-03 (they are now, in `versions.txt` next to each eval log).

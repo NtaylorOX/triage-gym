@@ -185,3 +185,9 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** SFT, vLLM LoRA serving, Inspect eval and trace upload all work on Qwen3.5-2B. Our GRPO setup runs but does not yet learn; about half of training episodes were truncated.
 - **Not verified:** why. No training transcripts were kept. Learning rate, truncation and the evaluated checkpoint are the suspects.
 - **Next:** one more GRPO attempt only after saving rollouts and fixing truncation; do not start triage RL before RL improves on this task.
+
+## 20. Correction to entry 19: forced tool calls had crippled the GSM8K baseline (2026-11-03)
+- **Tried:** re-scored base, SFT v1 and SFT v2 on 300 test problems with `tool_choice=auto` instead of `any`.
+- **Result:** base 70.9% (±2.7), SFT v1 43.7%, SFT v2 44.3% (stop turn works: 298 of 298). The 34.8% to 45.6% "gain" in entry 19 came from comparing against a no-reasoning baseline; the SFT data were tool-call-only, so SFT removed reasoning.
+- **Tells us:** the stack runs end to end, but nothing is yet shown to *improve* a model. The eval and the data must use the same decoding as the RL rollouts. Kernels used: SFT v2 ran with SDPA + flash-linear-attention + Liger on an A10 (3.9 s/step vs 8 s/step on L4 with the fallback path); the `KERNELS` line was not captured in the Modal log window.
+- **Next:** GRPO from the base model with `tool_choice=auto`, scored against 70.9%.
