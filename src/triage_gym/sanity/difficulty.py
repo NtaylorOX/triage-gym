@@ -3,7 +3,7 @@
     uv run python -m triage_gym.sanity.difficulty logs/train-auto/*.eval --out data/mixed.json
 
 All-right and all-wrong problems give GRPO groups with zero reward variance, so no gradient (half of all
-groups in the first GRPO run). The output is a JSON list of problem ids for `problems_file` in the GRPO config.
+groups in the first GRPO run). The output is a JSON list of ids for `problems_file` in the GRPO config.
 """
 
 from __future__ import annotations
