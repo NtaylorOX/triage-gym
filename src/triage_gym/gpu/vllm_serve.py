@@ -19,6 +19,7 @@ One-off setup: modal secret create triage-vllm VLLM_API_KEY=$(openssl rand -hex 
 
 from __future__ import annotations
 
+import os
 import subprocess
 
 import modal
@@ -26,6 +27,9 @@ import modal
 MODEL = "Qwen/Qwen3-30B-A3B-FP8"
 GPU = "L40S"
 PORT = 8000
+# 1 turns thinking on by default (teacher with reasoning); callers that want it off per request (simulator, matcher)
+# send chat_template_kwargs {"enable_thinking": false}. Default 0 keeps the old behaviour.
+THINK = os.environ.get("TRIAGE_SERVE_THINK", "0") == "1"
 MAX_HOURS = 2  # one serving session; the container is killed after this, whatever happens
 
 app = modal.App("triage-vllm")
@@ -33,7 +37,9 @@ app = modal.App("triage-vllm")
 image = (
     modal.Image.debian_slim(python_version="3.12")
     .pip_install("vllm", "huggingface_hub[hf_transfer]")
-    .env({"VLLM_USE_FLASHINFER_SAMPLER": "0"})
+    .env(
+        {"VLLM_USE_FLASHINFER_SAMPLER": "0", "TRIAGE_SERVE_THINK": os.environ.get("TRIAGE_SERVE_THINK", "0")}
+    )
 )
 hf_cache = modal.Volume.from_name("triage-hf-cache", create_if_missing=True)
 
@@ -54,10 +60,11 @@ def serve() -> None:
         "vllm", "serve", MODEL,
         "--served-model-name", MODEL,
         "--port", str(PORT),
-        "--max-model-len", "8192",
+        "--max-model-len", "16384",
         "--gpu-memory-utilization", "0.90",
         "--max-num-seqs", "64",
-        "--default-chat-template-kwargs", "'{\"enable_thinking\": false}'",  # Qwen3: no <think> block
+        "--default-chat-template-kwargs", f"'{{\"enable_thinking\": {str(THINK).lower()}}}'",
+        "--reasoning-parser", "qwen3",  # <think> text comes back as reasoning_content
         "--enable-auto-tool-choice", "--tool-call-parser", "hermes",  # Qwen3 tool calls
         "--api-key", "$VLLM_API_KEY",
     ]  # fmt: skip

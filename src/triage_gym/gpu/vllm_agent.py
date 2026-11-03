@@ -26,6 +26,7 @@ LORAS = os.environ.get("TRIAGE_AGENT_LORAS", "")  # "name=run_id,name2=run_id2"
 # Qwen3 uses hermes; Qwen3.5 writes XML tool calls and works with qwen3_coder (checked 2026-10-25).
 PARSER = os.environ.get("TRIAGE_AGENT_PARSER", "hermes")
 HUB_REPO = os.environ.get("TRIAGE_HUB_REPO", "NTaylor/triage-gym-checkpoints")
+THINK = os.environ.get("TRIAGE_AGENT_THINK", "0") == "1"  # default chat-template thinking
 GPU = "L4"
 PORT = 8000
 MAX_HOURS = 1.5
@@ -41,6 +42,7 @@ image = (
             "TRIAGE_AGENT_TAG": TAG,
             "TRIAGE_AGENT_LORAS": LORAS,
             "TRIAGE_AGENT_PARSER": PARSER,
+            "TRIAGE_AGENT_THINK": os.environ.get("TRIAGE_AGENT_THINK", "0"),
             "TRIAGE_HUB_REPO": HUB_REPO,
         }
     )
@@ -80,10 +82,11 @@ def serve() -> None:
         "vllm", "serve", MODEL,
         "--served-model-name", MODEL,
         "--port", str(PORT),
-        "--max-model-len", "8192",
+        "--max-model-len", "16384",
         "--gpu-memory-utilization", "0.90",
         "--max-num-seqs", "64",
-        "--default-chat-template-kwargs", "'{\"enable_thinking\": false}'",
+        "--default-chat-template-kwargs", f"'{{\"enable_thinking\": {str(THINK).lower()}}}'",
+        "--reasoning-parser", "qwen3",
         "--enable-auto-tool-choice", "--tool-call-parser", PARSER,
         "--api-key", "$VLLM_API_KEY",
     ]  # fmt: skip

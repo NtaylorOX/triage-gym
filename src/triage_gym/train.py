@@ -42,6 +42,7 @@ class TrainConfig(BaseModel):
     epochs: float | None = None  # when set, overrides max_steps
     logging_steps: int = 5
     seed: int = 0
+    thinking: bool = False  # render and train the `reasoning_content` of assistant turns (<think> block)
 
 
 def load_config(path: Path) -> TrainConfig:
@@ -62,7 +63,9 @@ def prepare_resume(
     return checkpoint.resume(hub, repo, run_id, out / "hub")
 
 
-def per_turn_examples(rows: list[dict[str, Any]], tokenizer: Any) -> list[dict[str, str]]:
+def per_turn_examples(
+    rows: list[dict[str, Any]], tokenizer: Any, thinking: bool = False
+) -> list[dict[str, str]]:
     """One prompt/completion pair per assistant turn, rendered with the model's own chat template.
 
     Rendering to strings here (rather than handing TRL message lists) keeps tool-call arguments as the
@@ -75,7 +78,7 @@ def per_turn_examples(rows: list[dict[str, Any]], tokenizer: Any) -> list[dict[s
         for k, m in enumerate(msgs):
             if m["role"] != "assistant":
                 continue
-            kw = {"tools": tools, "tokenize": False, "enable_thinking": False}
+            kw = {"tools": tools, "tokenize": False, "enable_thinking": thinking}
             prompt = tokenizer.apply_chat_template(msgs[:k], add_generation_prompt=True, **kw)
             full = tokenizer.apply_chat_template(msgs[: k + 1], add_generation_prompt=False, **kw)
             if not full.startswith(prompt):
@@ -123,8 +126,10 @@ def main(argv: list[str] | None = None) -> int:
 
     rows = load_rows(cfg.data)
     tokenizer = AutoTokenizer.from_pretrained(cfg.base_model)
-    examples = per_turn_examples(rows, tokenizer)
-    eval_examples = per_turn_examples(load_rows(cfg.eval_data), tokenizer) if cfg.eval_data else None
+    examples = per_turn_examples(rows, tokenizer, cfg.thinking)
+    eval_examples = (
+        per_turn_examples(load_rows(cfg.eval_data), tokenizer, cfg.thinking) if cfg.eval_data else None
+    )
     print(f"{len(rows)} episodes -> {len(examples)} assistant-turn examples")
     print("--- example completion ---\n" + examples[0]["completion"])
 
