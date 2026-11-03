@@ -1,0 +1,83 @@
+id: v5-viral-sore-throat-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 30
+  sex: male
+opening: Hi. My throat is sore and my voice is croaky.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I have also had a mild cough and a runny nose.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days, slowly improving.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s5
+  text: No drooling, no trouble breathing, I can open my mouth fully; no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: exam
+  text: Temperature 37.0, red throat with no pus, small tender neck glands, can open
+    mouth fully.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Pulse 80, blood pressure 117/80, temperature 36.6, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Most sore throats are viral and settle in about a week. Gargle with warm
+  salty water, take paracetamol and drink fluids. Seek help if you cannot swallow
+  your saliva, have breathing trouble or a high fever. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,83 @@
+id: v5-hyperkalaemia-kidney-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 63
+  sex: female
+opening: I feel a bit odd, a bit flat and my heart feels a bit skippy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have kidney disease and see the renal clinic twice a year.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days, slowly worsening, and my legs are now quite weak.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: My heart is skipping and fluttering and I felt faint once, but no chest pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: Chronic kidney disease, on ramipril and spironolactone, plus a potassium-rich
+    salt substitute.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Weak legs with reduced reflexes and a slow irregular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Potassium 7.0 mmol/L (3.5-5.3) HIGH, creatinine 363 (60-110) HIGH, and the
+    ECG showed tall peaked T waves.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Pulse 52 and irregular, blood pressure 102/58, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: A potassium above 6.5 with ECG changes and a slow irregular pulse in kidney
+  disease is life-threatening hyperkalaemia and needs 999. [Written by Claude, not
+  clinician-reviewed.]

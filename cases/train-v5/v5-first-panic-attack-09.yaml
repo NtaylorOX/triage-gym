@@ -1,0 +1,83 @@
+id: v5-first-panic-attack-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 40
+  sex: female
+opening: Sorry to bother you, I couldn't breathe and my hands went tingly, then it
+  passed.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: It happened while stuck in traffic.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started ten minutes into a stressful meeting, peaked and settled in 20
+    minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: The pain was a tightness, no radiation, no sweating, and I'm now back to normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 73, blood pressure 123/77, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: ECG and troponin normal, pulse back to normal, blood pressure normal, clear
+    chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: 'This looks like a panic attack: frightening but not dangerous. Slow breathing,
+  reduce caffeine, and book a GP appointment if it recurs. Seek urgent help if you
+  get exertional chest pain, sweating, or pain spreading to the arm or jaw. [Written
+  by Claude, not clinician-reviewed.]'

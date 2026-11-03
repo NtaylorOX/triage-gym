@@ -1,0 +1,84 @@
+id: v5-sepsis-urinary-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 67
+  sex: female
+opening: Sorry to bother you, my mum seems a bit off today, probably just tired. She
+  is not herself.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am on tablets for my blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started two days ago and has been getting worse each day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: I take blood pressure tablets and had a urine infection last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: tests
+  text: Urine dipstick at the pharmacy was positive for leucocytes and nitrites; lactate
+    4.4 mmol/L (0.5-2.0) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 125, blood pressure 87/55, temperature 39.0 C, oxygen 94%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Tender over the bladder and the right loin, confused about the date, and skin
+    cold and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: Low blood pressure, a fast pulse, fever and a high lactate with a urinary
+  infection mean urosepsis, which needs 999 and hospital treatment within the hour.
+  [Written by Claude, not clinician-reviewed.]

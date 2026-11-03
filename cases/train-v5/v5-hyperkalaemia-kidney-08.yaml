@@ -1,0 +1,88 @@
+id: v5-hyperkalaemia-kidney-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 84
+  sex: male
+opening: 'Quick question: I have been off my food and my muscles ache a bit.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have kidney disease and see the renal clinic twice a year.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I started a new tablet for my blood pressure last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days, slowly worsening, and my legs are now quite weak.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s2
+  text: My heart is skipping and fluttering and I felt faint once, but no chest pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: Chronic kidney disease, on ramipril and spironolactone, plus a potassium-rich
+    salt substitute.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: tests
+  text: Potassium 7.6 mmol/L (3.5-5.3) HIGH, creatinine 419 (60-110) HIGH, and the
+    ECG showed tall peaked T waves.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Weak legs with reduced reflexes and a slow irregular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Pulse 51 and irregular, blood pressure 106/61, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: A potassium above 6.5 with ECG changes and a slow irregular pulse in kidney
+  disease is life-threatening hyperkalaemia and needs 999. [Written by Claude, not
+  clinician-reviewed.]

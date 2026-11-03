@@ -1,0 +1,87 @@
+id: v5-neutropenic-sepsis-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: female
+opening: Hello, I have a bit of a temperature and I feel a bit tired.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: My last cycle was eight days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am on chemotherapy for breast cancer.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began this morning and I have been getting shivers every hour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: Chemotherapy eight days ago for cancer; I have a chest port.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: I have a temperature of 38.6, no rash, but I have a sore mouth and a red tender
+    port site.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: vitals
+  text: Temperature 39.2 C, pulse 121, blood pressure 101/63, oxygen 96%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Neutrophils 0.3 (1.5-7.5) LOW, white cells 0.8 LOW, CRP 129 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: The skin around the port is red and tender, the mouth has sores, and nothing
+    was heard in the chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: A fever during chemotherapy with a very low neutrophil count is neutropenic
+  sepsis and needs 999 and antibiotics within the hour. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,80 @@
+id: v5-recurrent-migraine-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: My head throbs on one side and I feel sick, it happens again and again.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I see flashing zigzag lights for about 20 minutes beforehand.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Years of these, but they are now twice a week and last up to a day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: vitals
+  text: Blood pressure 113/69, pulse 77.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Normal neurology and eye exam; blood pressure normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: s4
+  text: The zigzags last about 20 minutes then clear fully; no numbness or weakness
+    or slurred speech, same pattern as always.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever, no stiff neck, no rash; light and noise bother me during an attack.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: I take sumatriptan and ibuprofen; I am on the combined pill.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+rationale: Recurring headaches with the same aura pattern, sickness and light sensitivity
+  are migraines; a GP can review preventive treatment in the next few days. [Written
+  by Claude, not clinician-reviewed.]

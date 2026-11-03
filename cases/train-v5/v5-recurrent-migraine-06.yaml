@@ -1,0 +1,81 @@
+id: v5-recurrent-migraine-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 49
+  sex: male
+opening: Hello, I get terrible headaches a few times a month and I need to lie in
+  the dark.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I see flashing zigzag lights for about 20 minutes beforehand.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Years of these, but they are now twice a week and last up to a day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: hist
+  text: I take sumatriptan and ibuprofen; I am on the combined pill.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s5
+  text: No fever, no stiff neck, no rash; light and noise bother me during an attack.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: The zigzags last about 20 minutes then clear fully; no numbness or weakness
+    or slurred speech, same pattern as always.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: exam
+  text: Normal neurology and eye exam; blood pressure normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Blood pressure 122/71, pulse 69.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: Recurring headaches with the same aura pattern, sickness and light sensitivity
+  are migraines; a GP can review preventive treatment in the next few days. [Written
+  by Claude, not clinician-reviewed.]

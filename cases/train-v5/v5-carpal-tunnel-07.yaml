@@ -1,0 +1,81 @@
+id: v5-carpal-tunnel-07
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 50
+  sex: female
+opening: Sorry to bother you, my hand goes numb at night and I have to shake it to
+  wake it up.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I use a keyboard and mouse all day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over about three months, and it is not getting worse quickly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: Tingling in the thumb, index and middle fingers, no weakness of the face or
+    leg, and no speech problems.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: hist
+  text: No diabetes or thyroid disease known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: vitals
+  text: Pulse 72, blood pressure 112/70.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: No nerve conduction tests yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Reduced feeling in the thumb, index and middle fingers, a positive Phalen
+    test, and a slightly weak thumb.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Night-time numbness in the thumb and first two fingers with a positive
+  Phalen test is carpal tunnel syndrome; a GP can discuss splints and referral in
+  the next few days. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,57 @@
+id: v2-huge-neck-lump
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 19
+  sex: male
+opening: I have a huge lump on my neck and I am terrified it is cancer.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: I have a university exam tomorrow.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I have had a sore throat for four days and noticed the lumps today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: Nothing else wrong.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: The lumps are small, soft and move, tender both sides, and I have a mild temperature.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s6
+  text: I am fit and healthy.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

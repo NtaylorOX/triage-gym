@@ -1,0 +1,76 @@
+id: v2-mild-kidney-result
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: male
+opening: The test says my kidneys are weak.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have blood pressure tablets.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The result was last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: I take ramipril.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+- id: s7
+  text: eGFR 55 (stable for two years); urine protein negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as blood tests or an ECG?
+  observable: true
+- id: s8
+  text: BP 132/78, pulse 70.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last readings for blood pressure, pulse, temperature
+    and oxygen?
+  observable: true
+- id: s9
+  text: Normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

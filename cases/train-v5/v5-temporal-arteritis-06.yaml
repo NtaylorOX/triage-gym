@@ -1,0 +1,81 @@
+id: v5-temporal-arteritis-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 84
+  sex: male
+opening: Hello, my scalp is sore when I brush my hair, and I feel a bit tired.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have felt run down with no appetite and a low fever.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three weeks of headache that is worse than anything before, getting more severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: Polymyalgia rheumatica; I take no steroids at the moment.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: A brief blur in my right eye yesterday and I saw double for a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: Jaw pain after a few minutes of chewing and a tender lump over the right temple;
+    temperature 37.8.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: vitals
+  text: Blood pressure 140/80, pulse 80, temperature 37.9 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: A tender, thickened, non-pulsatile right temporal artery, and normal vision
+    at the moment.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: ESR 89 mm/h (below 30) HIGH and CRP 125 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Temple tenderness, jaw pain on chewing, brief visual symptoms and a very
+  high ESR suggest giant cell arteritis, which needs same-day steroids to prevent
+  permanent blindness. [Written by Claude, not clinician-reviewed.]

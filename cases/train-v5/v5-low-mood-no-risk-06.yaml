@@ -1,0 +1,83 @@
+id: v5-low-mood-no-risk-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I have not been feeling myself lately and I cannot be bothered with anything.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I am not eating much.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It crept in over two months, and it has been about the same for the past three
+    weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: tests
+  text: My GP checked bloods including thyroid and vitamin B12, which were normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: Looked tired and low but spoke clearly, with no thoughts of self-harm and
+    no psychosis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Pulse 78, blood pressure 121/73, weight stable.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: I feel low and tired, but no hallucinations, no hopelessness about staying
+    alive and no thoughts of harming myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No physical symptoms, no fever, no pain; just poor sleep and low energy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No past depression, no regular medicines; I drink a little at weekends.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+rationale: Two months of low mood without thoughts of self-harm is likely depression
+  and a GP can talk through talking therapy and treatment in the next few days; seek
+  urgent help if you ever feel unsafe. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,57 @@
+id: v2-floaters-grey-curtain
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: female
+opening: I have noticed some floaters in my eye over the last day.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I wear glasses for short sight.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began yesterday with a shower of dots and today there is a shadow.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: A grey curtain is coming across the side of my vision in that eye.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: I saw flashing lights before the shadow appeared, and there is no pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: I am very short-sighted and had cataract surgery last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

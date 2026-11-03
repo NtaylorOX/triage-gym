@@ -1,0 +1,88 @@
+id: v5-spontaneous-pneumothorax-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: male
+opening: I have been a bit short of breath and have a sharp stitch since this morning.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I vape most days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am tall and thin and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Suddenly while sitting at my desk about three hours ago, and getting a bit
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever, no cough; my heart feels like it is racing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: Sharp pain on the left that gets worse on breathing in, and I am breathless
+    on walking only a short way.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: exam
+  text: No breath sounds on the left side, the chest is hyper-resonant, and the windpipe
+    is pushed slightly to the right.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Oxygen 86% on air, pulse 125, blood pressure 104/67, breathing 28 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: The chest X-ray shows a large left pneumothorax with the lung collapsed and
+    the heart pushed to the right.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: A collapsed lung with low oxygen, a fast pulse and a deviated windpipe
+  is a tension pneumothorax and needs 999. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,83 @@
+id: v5-head-injury-anticoagulated-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 69
+  sex: female
+opening: My mother fell and hit her head, she says she is OK.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did not lose consciousness.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened four hours ago and I have a mild headache that is getting a little
+    worse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: hist
+  text: I take apixaban twice a day for atrial fibrillation.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: I felt sick once, but no vomiting and no bleeding from the ears or nose.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: vitals
+  text: Blood pressure 141/87, pulse 79, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: No tests yet; my last INR a week ago was 3.6.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: A 4 cm swelling on the forehead, alert and orientated, no neurological problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: A head injury while on a blood thinner with a growing headache can cause
+  a delayed bleed inside the head, so you need a same-day scan even if you feel well.
+  [Written by Claude, not clinician-reviewed.]

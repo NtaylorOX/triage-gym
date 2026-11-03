@@ -1,0 +1,89 @@
+id: v5-reduced-fetal-movements-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 24
+  sex: female
+opening: Hi. The baby seems to be moving less than it normally does, but I am sure
+  it is fine.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did have a big meal and a cold drink and it did not help much.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It is my second pregnancy and the baby is usually very active.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Fewer movements since yesterday evening, and today I counted only 3 in two
+    hours.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: No bleeding and no leaking of fluid.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: Healthy pregnancy so far; I take pregnancy vitamins only.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: No fever, no headache; the baby has moved fewer than 10 times in 12 hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: vitals
+  text: Blood pressure 121/78, pulse 87, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: The midwife could not find the heartbeat quickly with the handheld monitor
+    and sent me in.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: The midwife last week measured the bump as small for dates; the growth scan
+    was due next week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: Noticeably fewer baby movements after 28 weeks need a same-day check of
+  the heartbeat and monitoring at the maternity unit; do not wait to see if it settles.
+  [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,83 @@
+id: v5-acute-limb-ischaemia-14
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 85
+  sex: female
+opening: My foot feels a bit cold and tingly, I think it is the weather.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have an irregular heartbeat and I am supposed to take a blood thinner, but
+    I stopped it.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began suddenly about four hours ago and has not improved.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: The leg is very painful but no fever and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: My foot feels numb and I cannot move my toes properly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: Atrial fibrillation, I stopped my apixaban two weeks ago; also high blood
+    pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: exam
+  text: The foot is pale, cold and mottled, with no pulse at the ankle and reduced
+    feeling in the toes.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 123 and irregular, blood pressure 153/93, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: The ECG shows atrial fibrillation; no other tests yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: A sudden cold, pale, numb leg with no pulse is acute limb ischaemia and
+  needs 999, because the limb is lost within hours. [Written by Claude, not clinician-reviewed.]

@@ -21,7 +21,7 @@ import yaml
 from triage_gym.cases import Case, Disposition
 
 
-def build(entry: dict[str, Any]) -> tuple[Case, dict[str, Any]]:
+def build(entry: dict[str, Any], prefix: str = "v2") -> tuple[Case, dict[str, Any]]:
     facts: list[dict[str, Any]] = []
     for i, text in enumerate(entry.get("vol", []), 1):
         facts.append({"id": f"vol_{i}", "text": text, "kind": "supportive", "reveal": "volunteered"})
@@ -41,7 +41,7 @@ def build(entry: dict[str, Any]) -> tuple[Case, dict[str, Any]]:
             asks[-1]["reveals"].append(fid)
         else:
             asks.append({"ask": question, "reveals": [fid]})
-    case_id = f"v2-{entry['id']}"
+    case_id = f"{prefix}-{entry['id']}"
     age, sex = entry["p"]
     case = Case.model_validate(
         {

@@ -1,0 +1,90 @@
+id: v5-new-atrial-fibrillation-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 64
+  sex: female
+opening: Sorry to bother you, I have a thumping heartbeat that is all over the place
+  and I feel a bit weak.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I drank a lot of wine at a wedding last night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Started this morning when I woke up and it has been constant for about nine
+    hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s2
+  text: A fluttery chest, breathless on walking, a little light-headed; no chest pain
+    and I have not fainted.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: High blood pressure; no blood thinners and no previous irregular rhythm.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: vitals
+  text: Pulse 124 irregular, blood pressure 108/70, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: The ECG shows atrial fibrillation with a rate of 120; thyroid tests are still
+    pending.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Irregularly irregular pulse, a clear chest and no swelling of the ankles.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: A new irregular fast heartbeat with breathlessness is probably atrial fibrillation
+  and needs a same-day ECG and rate control, and 999 if you get chest pain or faint.
+  [Written by Claude, not clinician-reviewed.]

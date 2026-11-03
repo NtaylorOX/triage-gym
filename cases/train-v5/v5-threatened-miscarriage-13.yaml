@@ -1,0 +1,80 @@
+id: v5-threatened-miscarriage-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 40
+  sex: female
+opening: I have had some cramps low down and a little spotting, it is probably nothing.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have had one miscarriage before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began this morning with spotting, now it is like a light period.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: Cramps like period pain on both sides, no shoulder pain, no temperature.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: Bright red bleeding, about a pad every few hours, with no clots so far.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: Previous miscarriage; no coil and no known ectopic.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: tests
+  text: Home tests were positive; an early scan was booked, but nothing has been done
+    yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Not examined yet; mild tenderness low in the tummy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Pulse 84, blood pressure 123/69, not dizzy, temperature 36.9 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: Bleeding with cramps in early pregnancy needs a same-day early pregnancy
+  unit assessment to rule out an ectopic or miscarriage, and 999 if you feel faint
+  or the pain becomes severe. [Written by Claude, not clinician-reviewed.]

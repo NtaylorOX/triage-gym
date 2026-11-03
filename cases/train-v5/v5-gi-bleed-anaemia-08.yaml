@@ -1,0 +1,79 @@
+id: v5-gi-bleed-anaemia-08
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: male
+opening: 'Quick question: I seem to be getting breathless on the stairs, I think I
+  am just getting old.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a sore stomach on and off for months.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over about a week, worse in the last two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: I take warfarin for an irregular heartbeat.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: Yes, I have passed black tarry stools twice today and they smell terrible.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: vitals
+  text: Sitting pulse 104, lying blood pressure 106/60, standing 88/50, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Haemoglobin 65 g/L (130-170) LOW, urea 18 mmol/L HIGH, from my GP bloods yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Pale, tender in the upper tummy, and black stool on the rectal examination.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Black tarry stools, a haemoglobin around 60 and a fast pulse with a falling
+  blood pressure mean a significant upper gastrointestinal bleed, which needs 999.
+  [Written by Claude, not clinician-reviewed.]

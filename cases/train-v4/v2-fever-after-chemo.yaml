@@ -1,0 +1,76 @@
+id: v2-fever-after-chemo
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 55
+  sex: male
+opening: I have a bit of a temperature, I think I picked up a bug.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: My last chemotherapy was ten days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The temperature started this morning and is going up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: The thermometer says 38.5 and I have chills.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: I am on chemotherapy for bowel cancer.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+- id: s7
+  text: Neutrophils 0.2 (below 1.5) LOW on this week's blood test.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as blood tests or an ECG?
+  observable: true
+- id: s8
+  text: Pulse 118, BP 100/62, temperature 38.5 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last readings for blood pressure, pulse, temperature
+    and oxygen?
+  observable: true
+- id: s9
+  text: I look flushed and tired.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

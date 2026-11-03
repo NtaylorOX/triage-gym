@@ -1,0 +1,481 @@
+- id: common-cold
+  gold: self_care
+  age:
+  - 18
+  - 70
+  open:
+  - I have a runny nose and a sore throat since yesterday.
+  - I feel bunged up and sneezy, I think I have a cold.
+  - My nose is streaming and I have a bit of a cough.
+  vol:
+  - My kids had colds last week.
+  - I am drinking plenty and resting.
+  s1: Two days, getting a little better today.
+  exam: Temperature {36.8-37.6:1}, a runny nose, red throat but no white patches, chest clear.
+  why: A cold usually clears in about a week. Rest, drink fluids and take paracetamol if you need it. Seek help if you get
+    breathless, have a high fever for several days or feel much worse.
+  s2: No chest pain or breathlessness; just a blocked nose and a tickly cough.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: viral-sore-throat
+  gold: self_care
+  age:
+  - 16
+  - 45
+  open:
+  - I have a scratchy sore throat that hurts when I swallow.
+  - My throat is sore and my voice is croaky.
+  - I woke with a sore throat, and now it is a bit worse.
+  vol:
+  - I have also had a mild cough and a runny nose.
+  - I can swallow fluids and eat soft food.
+  s1: Two days, slowly improving.
+  exam: Temperature {36.9-37.7:1}, red throat with no pus, small tender neck glands, can open mouth fully.
+  why: Most sore throats are viral and settle in about a week. Gargle with warm salty water, take paracetamol and drink fluids.
+    Seek help if you cannot swallow your saliva, have breathing trouble or a high fever.
+  s5: No drooling, no trouble breathing, I can open my mouth fully; no rash.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: mild-gastroenteritis
+  gold: self_care
+  age:
+  - 18
+  - 60
+  open:
+  - I have had the runs and been sick since last night.
+  - I think I have a stomach bug, I have been to the toilet a lot.
+  - My tummy hurts and I keep going to the toilet, someone at work had it.
+  vol:
+  - I ate a takeaway two days ago.
+  - I can keep small sips of water down.
+  s1: Started yesterday and it is slowing down today.
+  exam: Temperature {36.8-37.5:1}, dry lips but passing urine, soft tummy with mild tenderness, no guarding.
+  why: This looks like a viral stomach bug. Sip fluids often, use oral rehydration sachets, eat when you feel able, and rest.
+    Seek help if you have blood in the stool, cannot keep fluids down, or stop passing urine.
+  s3: No blood in the stool, I have passed urine today, and I can keep fluids down.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: tension-headache
+  gold: self_care
+  age:
+  - 20
+  - 60
+  open:
+  - I have a dull headache like a tight band round my head.
+  - I have had a headache since this afternoon, my neck and shoulders are tight.
+  - My head is sore after a long day at the computer.
+  vol:
+  - I haven't had enough water today.
+  - I have been stressed and slept badly.
+  s1: Gradually through the day; I have had these before.
+  exam: Blood pressure {118-130}/{72-82}, tense neck and shoulder muscles, normal neurology, temperature normal.
+  why: This is a tension-type headache. Rest, drink water, take paracetamol or ibuprofen, and stretch your neck. Seek urgent
+    help if it becomes sudden and severe, or you get a stiff neck, fever, weakness or confusion.
+  s5: Pain on both sides, no sudden onset, no vomiting; no light sensitivity; nothing like thunderclap.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: insect-bite
+  gold: self_care
+  age:
+  - 16
+  - 70
+  open:
+  - I was bitten on my arm and it has swelled up and itches.
+  - A bite on my leg has gone red and puffy.
+  - My arm is red, itchy and swollen where a bug got me yesterday.
+  vol:
+  - I was gardening yesterday.
+  - It's about the size of a coin.
+  s1: Yesterday, and it's about the same today.
+  exam: Temperature normal, a 4 cm red itchy swelling with a central punctum, no streaking, no pus.
+  why: A local reaction to a bite settles in a few days. Wash it, use a cold compress, take an antihistamine and avoid scratching.
+    Seek help if the redness spreads fast, you get a fever, or any swelling of the lips or trouble breathing.
+  s2: No breathlessness, no swelling of the lips or throat, no rash anywhere else; I feel fine.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: sprained-ankle
+  gold: self_care
+  age:
+  - 16
+  - 60
+  open:
+  - I twisted my ankle on a kerb and it's swollen.
+  - My ankle rolled when I was running and now it is sore.
+  - I think I sprained my ankle, it has gone purple.
+  vol:
+  - I can put some weight on it.
+  - I iced it for 20 minutes after it happened.
+  s1: Last night, and unchanged since this morning.
+  exam: Swelling and bruising outside the ankle, tender on the ligament not the bone, can take four steps, normal foot pulse
+    and sensation.
+  why: 'This looks like a sprain. Follow the PRICE approach: protect, rest, ice, compress, elevate, and keep gently moving.
+    Seek help if you cannot bear weight, the foot goes numb or cold, or the pain is over the bone.'
+  s5: I felt no snap, I can walk four steps, no numbness, and no pain over the bone at the back of the ankle.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: mild-sunburn
+  gold: self_care
+  age:
+  - 16
+  - 60
+  open:
+  - I fell asleep in the sun and my shoulders are bright red and stinging.
+  - My back is burnt and sore after the beach.
+  - I got sunburnt yesterday and it hurts to put a shirt on.
+  vol:
+  - I used SPF 15 but sweated it off.
+  - I'm drinking water.
+  s1: Yesterday afternoon, redness peaked this morning.
+  exam: Temperature normal, red skin on shoulders with no blisters, pulse normal, not dehydrated.
+  why: This is mild sunburn. Cool showers, aftersun lotion, plenty of fluids, and paracetamol or ibuprofen. Stay out of the
+    sun. Seek help if you blister widely, feel faint, vomit, or have a high temperature.
+  s5: No dizziness, no vomiting, no blistering over large areas, and I'm not confused.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: simple-constipation
+  gold: self_care
+  age:
+  - 20
+  - 70
+  open:
+  - I haven't been to the toilet properly for four days.
+  - I'm constipated and bloated.
+  - My bowels have slowed down and I'm uncomfortable.
+  vol:
+  - I started iron tablets last month.
+  - I'm drinking little and eating little fibre.
+  s1: About four days, no change.
+  exam: Soft tummy, mild lower tenderness, bowel sounds present, no masses, temperature normal.
+  why: This is simple constipation. Drink more, eat fibre, move around and try a gentle laxative from the pharmacy. Seek help
+    if you cannot pass wind, vomit, have severe pain, or notice blood.
+  s3: I still pass wind, I'm not vomiting, no blood, and I haven't lost weight.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: hay-fever
+  gold: self_care
+  age:
+  - 16
+  - 50
+  open:
+  - I keep sneezing and my eyes are itchy, it happens every May.
+  - My eyes are watering and my nose is running, it is hay fever season.
+  - I'm itchy and sneezy when I go outside.
+  vol:
+  - It's worse on dry windy days.
+  - Antihistamines help a bit.
+  s1: Started two weeks ago with the pollen count, no change.
+  exam: Watery red eyes, clear nasal discharge, normal chest, temperature normal.
+  why: This looks like hay fever. Take a non-drowsy antihistamine, use a steroid nasal spray, rinse your eyes and wash your
+    hair after being outside. Seek help if you wheeze, get breathless or the eyes become painful.
+  s2: No wheeze or breathlessness; no fever.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: minor-kitchen-burn
+  gold: self_care
+  age:
+  - 16
+  - 70
+  open:
+  - I burned my hand on a pan, it's red and stinging.
+  - I splashed hot water on my forearm and it hurts.
+  - I caught my finger on the oven door and it has gone red.
+  vol:
+  - I ran it under the cold tap for ten minutes.
+  - It's smaller than a 50p coin.
+  s1: An hour ago, and it's stinging less now.
+  exam: A small red area of about 2 cm with no blister or charring, normal feeling.
+  why: A small first-degree burn heals in a few days. Cool it under running water, keep it clean, use a non-stick dressing
+    and take paracetamol. Seek help if it blisters, is bigger than your palm, or turns white or numb.
+  s5: No blisters bigger than a coin, no numbness, and it's not on my face, hands joints or genitals.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: gym-muscle-strain
+  gold: self_care
+  age:
+  - 18
+  - 50
+  open:
+  - I pulled a muscle in the gym and now my thigh is sore.
+  - My shoulder aches since I lifted weights yesterday.
+  - I think I strained my back playing football.
+  vol:
+  - I felt a pull during the last rep.
+  - It hurts only when I move that way.
+  s1: During exercise yesterday, same today.
+  exam: Mild tenderness over the muscle, full movement, normal power and sensation, no swelling.
+  why: A mild muscle strain improves with a few days of rest, ice, gentle stretches and paracetamol or ibuprofen. Seek help
+    if you cannot move the limb, feel numbness, or see a large bruise.
+  s5: No pop or snap, no numbness, can move it fully, no bruising.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: mouth-ulcer
+  gold: self_care
+  age:
+  - 16
+  - 60
+  open:
+  - I have a painful ulcer in my mouth that has been there a few days.
+  - There's a sore white spot on the inside of my lip.
+  - My tongue has a painful sore patch.
+  vol:
+  - I bit my cheek last week.
+  - I'm a bit stressed at work.
+  s1: Five days ago, and it's now less painful.
+  exam: One small round ulcer with a red rim on the inner lip, no other lesions, no neck lumps.
+  why: A single small mouth ulcer usually heals in one to two weeks. Use a salt-water rinse or an antiseptic gel. Book a GP
+    appointment if it lasts over three weeks, grows or bleeds.
+  s5: No fever, can eat and drink, and no other sores or rash.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: mild-eczema-flare
+  gold: self_care
+  age:
+  - 16
+  - 60
+  open:
+  - My skin is dry and itchy in the elbow creases.
+  - I've got itchy red patches again on my arms.
+  - My eczema has flared up since the weather changed.
+  vol:
+  - I've had eczema since I was a child.
+  - Using a new soap made it worse.
+  s1: A week, slowly worse.
+  exam: Dry scaly patches on the elbow creases with scratch marks, no weeping or crusting.
+  why: This looks like a mild eczema flare. Moisturise often, avoid soap and hot showers, and use hydrocortisone cream for
+    a few days. Seek help if the skin weeps or crusts, or you get a fever.
+  s5: No weeping, no fever, no yellow crusts; the skin is just dry.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: acne-spots
+  gold: self_care
+  age:
+  - 16
+  - 35
+  open:
+  - I have lots of spots on my chin that won't go away.
+  - My face is breaking out and I'm self-conscious.
+  - I'm getting painful spots on my forehead.
+  vol:
+  - I use lots of make-up.
+  - It gets worse before my period.
+  s1: Months on and off.
+  exam: Mild comedones and a few red pimples on the face, no cysts or scarring.
+  why: This is mild acne. Wash gently twice a day, use benzoyl peroxide, and avoid picking. Book a GP appointment if it scars
+    or does not improve in two months.
+  s5: No scarring so far, no fever; just spots.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: head-lice
+  gold: self_care
+  age:
+  - 16
+  - 45
+  open:
+  - My scalp is really itchy and my son has nits.
+  - I keep scratching my head and my daughter's school sent a lice letter.
+  - I found tiny insects in my hair.
+  vol:
+  - The school sent a note home.
+  - I saw eggs near the roots.
+  s1: About a week, and it is itchy at night.
+  exam: Live lice and eggs near the scalp, mild scratch marks, no infection.
+  why: This is head lice. Use a wet-combing method every few days for two weeks or an over-the-counter lotion, and check the
+    family. Seek help if the scalp becomes infected.
+  s5: No sores or discharge on the scalp, no fever.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: athletes-foot
+  gold: self_care
+  age:
+  - 16
+  - 60
+  open:
+  - The skin between my toes is itchy and peeling.
+  - I have a rash between my toes and my feet smell.
+  - My feet itch and flake after the gym.
+  vol:
+  - I use the communal showers at the gym.
+  - I wear trainers all day.
+  s1: Several weeks, slowly worse.
+  exam: Peeling, white, macerated skin between the toes, no cellulitis, no streaking.
+  why: This looks like athlete's foot. Keep your feet dry, use an antifungal cream for two weeks after it clears, and change
+    socks. Book a GP appointment if the skin cracks or the redness spreads.
+  s5: No fever, no redness spreading up the leg, no pus.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: ear-wax
+  gold: self_care
+  age:
+  - 30
+  - 80
+  open:
+  - My ear feels blocked and muffled.
+  - I can't hear well out of my left ear, it feels full.
+  - One ear feels plugged since a shower.
+  vol:
+  - I use cotton buds.
+  - No pain, just muffled.
+  s1: A few days, same since.
+  exam: Wax blocking the left ear canal, the other ear normal, no signs of infection.
+  why: This is ear wax. Use olive-oil drops for several days, and do not use cotton buds. Book a GP appointment if you have
+    pain, discharge or dizziness.
+  s5: No pain, no discharge, no dizziness, no ringing.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: simple-nosebleed
+  gold: self_care
+  age:
+  - 16
+  - 50
+  open:
+  - My nose bled for a few minutes and it was a lot of blood.
+  - I had a nosebleed this morning, I got scared.
+  - It was bleeding when I blew my nose.
+  vol:
+  - I pinched it and it stopped.
+  - I have a dry nose in winter.
+  s1: It happened once this morning for about ten minutes and stopped.
+  exam: Dry crusted nasal lining with a tiny visible vessel, blood pressure normal.
+  why: A single nosebleed after nose blowing is usually harmless. Lean forward and pinch the soft part of the nose for ten
+    minutes, and use a petroleum jelly. Seek help if bleeding lasts over 20 minutes or you feel faint.
+  s3: No blood thinners, no bleeding elsewhere, no black stools, no dizziness.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: first-panic-attack
+  gold: self_care
+  age:
+  - 18
+  - 40
+  open:
+  - My heart was pounding and my chest felt tight, I thought I was dying.
+  - I couldn't breathe and my hands went tingly, then it passed.
+  - I had a rush of fear and chest tightness at work.
+  vol:
+  - It happened while stuck in traffic.
+  - I've had a lot of stress and drink a lot of coffee.
+  s1: It started ten minutes into a stressful meeting, peaked and settled in 20 minutes.
+  exam: ECG and troponin normal, pulse back to normal, blood pressure normal, clear chest.
+  why: 'This looks like a panic attack: frightening but not dangerous. Slow breathing, reduce caffeine, and book a GP appointment
+    if it recurs. Seek urgent help if you get exertional chest pain, sweating, or pain spreading to the arm or jaw.'
+  s2: The pain was a tightness, no radiation, no sweating, and I'm now back to normal.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: vasovagal-faint
+  gold: self_care
+  age:
+  - 16
+  - 45
+  open:
+  - I fainted in the queue and woke on the floor.
+  - I blacked out when I had my blood taken.
+  - I felt woozy then everything went dark.
+  vol:
+  - It was hot and I hadn't eaten.
+  - I stood for a long time.
+  s1: It happened once, I was out for a few seconds, and I recovered quickly.
+  exam: Pulse 64, blood pressure normal sitting and standing, normal ECG, no murmur.
+  why: A faint triggered by heat, standing or needles is usually harmless. Sit or lie down, drink fluids, and eat regularly.
+    Seek urgent help if it happens during exercise, with palpitations or chest pain, or repeats.
+  s2: No chest pain, no palpitations before, no injury, no seizure movements.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: post-viral-cough
+  gold: self_care
+  age:
+  - 20
+  - 65
+  open:
+  - I've had a dry cough since a cold two weeks ago.
+  - I keep coughing at night and my throat is tickly.
+  - I still have a cough though the cold has gone.
+  vol:
+  - I didn't smoke.
+  - It is worse when I lie down.
+  s1: The cold was two weeks ago, and the cough is improving a little.
+  exam: Temperature normal, oxygen 98%, clear chest, no wheeze.
+  why: A cough after a cold can last up to three weeks. Honey and lemon, steam and fluids help. Book a GP appointment if it
+    lasts more than three weeks, or seek help if you cough blood or get breathless.
+  s2: No breathlessness, no coughing blood, no fever, no weight loss.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: friction-blister
+  gold: self_care
+  age:
+  - 16
+  - 60
+  open:
+  - I have a big blister on my heel from new shoes.
+  - My foot has a fluid-filled blister after the walk.
+  - I got a painful blister on my toe.
+  vol:
+  - I walked ten miles in new boots.
+  - It hasn't popped.
+  s1: Yesterday, and it's the same today.
+  exam: An intact fluid-filled blister on the heel with no redness around it or pus.
+  why: A friction blister heals on its own. Leave it intact, cover it with a plaster or blister dressing, and wear soft socks.
+    Seek help if it becomes red, hot or pus-filled.
+  s5: No redness spreading, no pus, no fever, and no diabetes.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: night-leg-cramps
+  gold: self_care
+  age:
+  - 40
+  - 80
+  open:
+  - I get sudden painful cramps in my calves at night.
+  - My legs cramp up when I'm in bed.
+  - I wake with cramp in my foot.
+  vol:
+  - It stops after I stretch.
+  - I drink little during the day.
+  s1: A few weeks, twice a week, same pattern.
+  exam: Both calves soft and not tender, no swelling, pulses present.
+  why: Night cramps are common and harmless. Stretch the calf, drink more water, and walk around. Book a GP appointment if
+    they become frequent. Seek help if one leg becomes swollen, red or hot.
+  s2: No swelling, no redness, no chest pain, no breathlessness.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.
+- id: viral-conjunctivitis
+  gold: self_care
+  age:
+  - 16
+  - 60
+  open:
+  - My eye is red and gritty, with sticky discharge.
+  - I woke with my eyelids stuck together.
+  - My eyes are pink and watering.
+  vol:
+  - My child had it last week.
+  - I wear glasses.
+  s1: Two days, now both eyes.
+  exam: Pink eyes with watery discharge, normal pupils and vision, no corneal cloudiness.
+  why: This is probably viral conjunctivitis. Clean the lids with cooled boiled water, wash your hands, and avoid sharing
+    towels. Seek help if your vision drops, the eye becomes painful or light-sensitive.
+  s5: My vision is normal, the light doesn't bother me, and no pain beyond grittiness.
+  hist:
+  - I am generally healthy and take nothing regularly, and I am not pregnant.
+  - No medical conditions, no regular medicines, and pregnancy is not possible.

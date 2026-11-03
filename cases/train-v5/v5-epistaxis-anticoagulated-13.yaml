@@ -1,0 +1,82 @@
+id: v5-epistaxis-anticoagulated-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 81
+  sex: female
+opening: My nose has been bleeding on and off since breakfast, I am a bit dizzy.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I blew my nose hard this morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started this morning, stopped for a bit, and restarted three times; now
+    continuous for 40 minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: Warfarin for a mechanical heart valve, and I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: Blood from the right nostril and running down the back of my throat, I have
+    swallowed a lot and felt sick.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: vitals
+  text: Pulse 104, blood pressure 121/72, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: The INR was 5.0 (target 2.5-3.5) at the anticoagulation clinic this week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Active bleeding from the right nostril that does not stop after 15 minutes
+    of firm pressure.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: A nosebleed that will not stop with a high INR on warfarin needs same-day
+  packing and reversal of the blood thinner, and 999 if you faint or bleeding is heavy.
+  [Written by Claude, not clinician-reviewed.]

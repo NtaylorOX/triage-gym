@@ -1,0 +1,87 @@
+id: v5-carpal-tunnel-14
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: female
+opening: Sorry to bother you, I get pins and needles in my right hand that wake me
+  at 3 am.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I use a keyboard and mouse all day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am 30 weeks pregnant.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over about three months, and it is not getting worse quickly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: Tingling in the thumb, index and middle fingers, no weakness of the face or
+    leg, and no speech problems.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: hist
+  text: No diabetes or thyroid disease known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Reduced feeling in the thumb, index and middle fingers, a positive Phalen
+    test, and a slightly weak thumb.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 75, blood pressure 126/77.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: No nerve conduction tests yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Night-time numbness in the thumb and first two fingers with a positive
+  Phalen test is carpal tunnel syndrome; a GP can discuss splints and referral in
+  the next few days. [Written by Claude, not clinician-reviewed.]

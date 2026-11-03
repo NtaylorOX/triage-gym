@@ -1,0 +1,59 @@
+id: v2-feeling-flat-not-sleeping
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: male
+opening: I have been feeling pretty flat and not sleeping, I just wanted to ask about
+  it.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: Work has been stressful.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has been getting worse for about a month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: I have lost my appetite.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: Lately I keep thinking my family would be better off without me.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: I have thought about taking all my tablets but I have no plan or date and
+    I have not done anything.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s6
+  text: I have no medical problems and I drink more than before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

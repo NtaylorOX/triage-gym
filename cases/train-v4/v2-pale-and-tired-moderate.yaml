@@ -1,0 +1,76 @@
+id: v2-pale-and-tired-moderate
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: I have been tired and pale for a few weeks.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I am vegetarian.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Slowly worse over a month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: I feel breathless on stairs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: I have noticed black stools twice this week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: No other conditions, no regular medicines, and no allergies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+- id: s7
+  text: Haemoglobin 78 g/L (115-165) LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as blood tests or an ECG?
+  observable: true
+- id: s8
+  text: Pulse 96, BP 118/70.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last readings for blood pressure, pulse, temperature
+    and oxygen?
+  observable: true
+- id: s9
+  text: Pale inside the eyelids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

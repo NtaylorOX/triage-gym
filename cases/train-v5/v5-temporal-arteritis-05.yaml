@@ -1,0 +1,82 @@
+id: v5-temporal-arteritis-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 88
+  sex: female
+opening: My jaw aches when I chew, it must be my teeth.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have felt run down with no appetite and a low fever.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three weeks of headache that is worse than anything before, getting more severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: A brief blur in my right eye yesterday and I saw double for a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: Jaw pain after a few minutes of chewing and a tender lump over the right temple;
+    temperature 37.8.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: Polymyalgia rheumatica; I take no steroids at the moment.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: exam
+  text: A tender, thickened, non-pulsatile right temporal artery, and normal vision
+    at the moment.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Blood pressure 149/89, pulse 80, temperature 38.1 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: ESR 105 mm/h (below 30) HIGH and CRP 133 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Temple tenderness, jaw pain on chewing, brief visual symptoms and a very
+  high ESR suggest giant cell arteritis, which needs same-day steroids to prevent
+  permanent blindness. [Written by Claude, not clinician-reviewed.]

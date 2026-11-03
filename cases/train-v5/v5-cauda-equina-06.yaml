@@ -1,0 +1,81 @@
+id: v5-cauda-equina-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 49
+  sex: male
+opening: Sorry to bother you, my back and leg are sore, and I have been a bit constipated.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I did some heavy lifting a week ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A week of sciatica down both legs, but in the last day it has got much worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s3
+  text: I am having trouble passing water, I cannot feel when I need to go, and I
+    have leaked a little.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: Numb in the saddle area, between my legs, and both legs feel weak.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: tests
+  text: A bladder scan found 721 ml retained after passing water.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Pulse 76, blood pressure 130/86, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Reduced sensation in the saddle area, weak ankles, reduced reflexes, and a
+    loose anal tone.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Back pain with numbness between the legs, trouble passing water and weak
+  legs is cauda equina syndrome and needs 999 for an urgent MRI and surgery. [Written
+  by Claude, not clinician-reviewed.]

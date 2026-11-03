@@ -1,0 +1,83 @@
+id: v5-adrenal-crisis-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 31
+  sex: female
+opening: I feel dizzy and washed out, I have not been able to eat for two days.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take steroid tablets every day for a long-term condition.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days of sickness and diarrhoea, and the dizziness is much worse today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: exam
+  text: Very drowsy, cold hands, dry mouth, tender abdomen, and the skin looks darker
+    than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Blood pressure 70/41, pulse 122, temperature 37.8 C, oxygen 97%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: Sodium 116 mmol/L (135-145) LOW, potassium 6.0 HIGH, glucose 3.0 mmol/L LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: Long-term prednisolone for polymyalgia, I stopped it suddenly last week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s5
+  text: No rash, but my belly aches and my muscles are painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+rationale: Missing steroid doses with vomiting, low blood pressure, low sodium and
+  low glucose is an adrenal crisis and needs 999 and an injection of hydrocortisone.
+  [Written by Claude, not clinician-reviewed.]

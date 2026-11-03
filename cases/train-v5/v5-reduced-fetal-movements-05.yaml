@@ -1,0 +1,85 @@
+id: v5-reduced-fetal-movements-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 37
+  sex: female
+opening: Sorry to bother you, I have not noticed much kicking since this morning,
+  maybe it is just sleepy.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did have a big meal and a cold drink and it did not help much.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Fewer movements since yesterday evening, and today I counted only 3 in two
+    hours.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, no headache; the baby has moved fewer than 10 times in 12 hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: No bleeding and no leaking of fluid.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: Healthy pregnancy so far; I take pregnancy vitamins only.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: vitals
+  text: Blood pressure 127/82, pulse 87, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: The midwife last week measured the bump as small for dates; the growth scan
+    was due next week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: The midwife could not find the heartbeat quickly with the handheld monitor
+    and sent me in.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: Noticeably fewer baby movements after 28 weeks need a same-day check of
+  the heartbeat and monitoring at the maternity unit; do not wait to see if it settles.
+  [Written by Claude, not clinician-reviewed.]

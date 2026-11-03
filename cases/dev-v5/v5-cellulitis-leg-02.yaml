@@ -1,0 +1,86 @@
+id: v5-cellulitis-leg-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: male
+opening: Hello, I have a sore calf and a red mark that is bigger than yesterday.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a scratch from the garden last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I get athlete's foot between my toes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began two days ago as a small patch and has doubled in size since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: I have type 2 diabetes; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: I felt feverish last night with a temperature of 38.3, and the red area is
+    spreading up the leg.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: vitals
+  text: Temperature 38.0 C, pulse 105, blood pressure 118/73, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: White cells 13 (4-11) HIGH and CRP 91 HIGH at the walk-in centre.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: A hot, red, swollen area of about 15 cm on the shin with a clear edge, spreading
+    since the pen mark was drawn.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: A hot, red, spreading area with fever and a raised white cell count is
+  cellulitis that needs antibiotics today. [Written by Claude, not clinician-reviewed.]

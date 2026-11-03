@@ -1,0 +1,78 @@
+id: v5-asthma-moderate-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: female
+opening: Hi. I am a bit wheezy and my inhaler helps for only an hour or so.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I am using the blue inhaler every 3 hours.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A cold started the asthma flare four days ago and it is slowly worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: Wheeze and tight chest, breathless when I climb the stairs, but I can talk
+    in full sentences.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: Asthma on a brown inhaler that I have not used regularly; no steroid tablets
+    this year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Oxygen 93% on air, pulse 107, breathing 24 a minute, peak flow 62% of my best.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: Peak flow 277 when my best is 480.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Widespread wheeze, speaking in sentences, no use of accessory muscles.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: An asthma flare with peak flow around 60% of best, wheeze and heavy use
+  of the reliever needs same-day review for steroids and nebulisers, and 999 if it
+  worsens. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,89 @@
+id: v5-severe-pre-eclampsia-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: 'Quick question: I have a pain at the top of my tummy under my ribs and I
+  feel a bit sick.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: This is my first pregnancy and it has been uneventful so far.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: The midwife mentioned my blood pressure was a little high last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The headache began yesterday and is worse today; the flashing lights started
+    this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: tests
+  text: Urine protein 3+ on the dipstick; platelets 83 (150-400) LOW and ALT 266 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: Swollen face and hands, brisk reflexes with clonus, and tenderness under the
+    right ribs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Blood pressure 181/108, pulse 100, oxygen 97%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: No chest pain, but I am a bit short of breath lying flat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: I keep seeing flashing lights, the vision is blurred, and I feel a bit muddled.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+rationale: A severe headache with flashing lights, a blood pressure of 170/110 and
+  protein in the urine at 35 weeks is severe pre-eclampsia and needs 999 to prevent
+  a seizure. [Written by Claude, not clinician-reviewed.]

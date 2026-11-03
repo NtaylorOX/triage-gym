@@ -1,0 +1,88 @@
+id: v5-mechanical-low-back-pain-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: male
+opening: Hi. My back goes into spasm when I get out of the car.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I lifted a heavy pot a week ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I sit all day at a desk.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A sudden twinge during lifting ten days ago, slowly improving but still sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: No cancer, no steroids, no previous back surgery.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s4
+  text: No numbness, no leg weakness, and no tingling in the saddle area.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: No trouble passing water or opening my bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: vitals
+  text: Pulse 76, blood pressure 132/73, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Tender muscles on both sides of the lower back, normal leg strength and reflexes,
+    and a straight leg raise is negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: No scans; none needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: Back pain after lifting with normal strength, normal bladder and bowel
+  function and no numbness is a mechanical strain; keep moving, use painkillers and
+  book a GP review if it is not better in a few days. [Written by Claude, not clinician-reviewed.]

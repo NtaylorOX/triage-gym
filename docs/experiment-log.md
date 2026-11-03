@@ -179,20 +179,52 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Not verified:** that adding concealed-emergency training cases fixes it.
 - **Next:** author emergency/urgent cases whose opening sounds mild, with the red flag only revealed by a specific question (and matching low-acuity cases with an alarming-sounding but benign opening); write the questions as generic screening, not fact-targeted; then retrain and re-score.
 
-## 19. Sanity check on GSM8K with tools: SFT works, GRPO did not (2026-11-02)
+## 19. The matcher was too strict, so held-out scores were understated (2026-10-25)
+- **Found:** in the `sinai-e16` trace, "Do you take any medicines?" unlocked nothing although the case keys a red flag to exactly that. Probing the matcher with canonical questions for each fact topic, with all facts available as in a real episode,
+  unlocked 19% (symptoms in more detail), 96% (tests), 51% (medicines) and 86% (examination) of the facts allowed by the 2-fact answer cap.
+- **Fixed:** loosened the matcher prompt (topic-level match, with an example). Probe recall is now 99 to 100% in all four topics; 19 of 240 irrelevant questions (8%) unlock something, not inspected (I suspect "Do you smoke or drink?" opening the history fact). Not checked: a clinician's view of those.
+- **Result:** red-flag recall went from about 0.45 to 0.85 for all agents. Reward moved: base 0.03 to 0.29 (always-urgent floor 0.28), full v2 -0.57 to -0.15. Under-triage stayed at 0.40 to 0.48 for the fine-tuned agents (`results/qwen35-2b-sft.md`, runs `-m2`).
+- **Tells us:** the earlier "SFT makes it worse" was partly measurement. The remaining gap is a decision problem: the agents reveal the red flags but still under-triage, and the held-out emergencies are mostly decided by labs, vitals and exam findings, which our agents never ask for.
+- **Next:** author lab-, vitals- and exam-driven cases (different conditions from the held-out set) and add test-result, vitals and exam questions to the screening battery; retrain; re-score.
+
+## 20. Concealed-emergency cases (v3) did not help (2026-10-25)
+- **Tried:** 60 cases (19 emergency, 18 urgent, 12 routine, 11 self-care) with mild openings and red flags only revealed by six standard screening questions, plus benign cases with alarming openings (`data/pilot/bundles/b05.yaml`, `cases/train-v3/`);
+  trained Qwen3.5-2B on 301 episodes for 348 steps (loss falls; cost about $1.4 by my estimate).
+- **Result:** held-out reward -0.35 (v2 -0.15), under-triage 0.48, no emergency answers at all. Controls 0.85 correct.
+- **Tells us:** hiding the red flag in the opening was not the main issue. The cases are decided by explicit alarm statements; the held-out ones by lab values and findings. The checklist-style screening also locked the agent into six fixed symptom questions.
+- **Not verified:** whether more diverse screening or lab-driven cases fix it.
+
+## 21. Cases decided by labs, vitals and exam, written and gated; not trained yet (2026-10-25)
+- **Tried:** 46 cases (18 emergency, 12 urgent, 8 routine, 8 self-care; `data/pilot/bundles/b06.yaml`, `cases/train-v4/`) whose label depends on a lab value, vital signs or an exam finding, with a vague or mild opening.
+  Every case is screened with nine standard questions: the six symptom questions of entry 20 plus recent tests, vital signs and examination. Conditions and numbers are my own, chosen to differ from the sealed held-out set (which I read only for the audit in entry 18, so overlap in topic is possible; unchecked).
+- **Result:** 46 of 46 pass the gate (mean 9 questions, mean reward 1.06). The gate's reward floor for authored episodes dropped from 0.8 to 0.7, because nine questions cost 0.27 on their own. `data/sft-claude-v4.jsonl` (333 episodes) and `configs/sft-claude-v4-qwen35-2b.yaml` are ready.
+- **Not verified:** that training on this fixes under-triage. The retrain (about $2) is held until the Modal budget is split with the other thread.
+
+## 22. A much larger authored training set: 1,148 episodes from 82 conditions (2026-10-25)
+- **Tried:** wrote a library of 98 clinical conditions (`data/conditions/`, 24 to 25 per acuity) and a generator (`casebank.py`) that draws many patients from each: age, sex, one of three openings, one wording per hidden fact, lab and vital numbers inside ranges,
+  and the nine screening questions (six symptom questions plus tests, vitals and exam) in varied wording and order. Emergencies and urgent cases open mild or neutral (a test enforces no alarm words); benign cases include alarming-sounding openings (chest pain, palpitations, faint, panic).
+  Many decisions rest on labs, vitals or exam. Conditions are my own and I did not read `cases/heldout`, so topic overlap with it is possible by chance and unchecked.
+- **Split:** by condition, every 6th per acuity is dev. Train: 1,148 cases from 82 conditions (`cases/train-v5/`, `data/sft-claude-v5.jsonl`). Dev: 160 cases from 16 conditions (`cases/dev-v5/`, `data/sft-claude-v5-dev.jsonl`).
+- **Result:** all 1,308 episodes pass the gate (no under-triage label, all red flags asked, mean 9 questions, mean reward 0.98). Acuity mix 26 / 24 / 26 / 24% (emergency / urgent / routine / self-care), 2.3 red-flag facts per emergency or urgent case,
+  695 distinct opening messages, age 12 to 91. Stats in `results/casebank-v5-stats.md`.
+- **Tells us:** the set has 82 genuinely different conditions (was 30 complaints), but each is expanded about 14 times by rewording and number changes, so the real diversity is the 82, not the 1,148. Not clinician-reviewed.
+- **Not verified:** that training on it helps held-out; no run yet (Modal budget is held). Whether the fixed nine-question pattern still limits the agent is untested: question order and wording vary, the topics do not.
+- **Next:** retrain Qwen3.5-2B on `data/sft-claude-v5.jsonl` (config to be added with the run), validate on the dev split, then score on held-out.
+
+## 23. Sanity check on GSM8K with tools: SFT works, GRPO did not (2026-11-02)
 - **Tried:** the whole stack on a known task (`docs/sanity-gsm8k.md`): Qwen3.5-2B, calculator + submit tools, 500 test problems.
 - **Result:** base 34.8%, after SFT on 1,121 self-sampled correct episodes 45.6%, after 60 GRPO steps 35.2% (SE about 2.2). Train reward 0.49 to 0.56, flat.
 - **Tells us:** SFT, vLLM LoRA serving, Inspect eval and trace upload all work on Qwen3.5-2B. Our GRPO setup runs but does not yet learn; about half of training episodes were truncated.
 - **Not verified:** why. No training transcripts were kept. Learning rate, truncation and the evaluated checkpoint are the suspects.
 - **Next:** one more GRPO attempt only after saving rollouts and fixing truncation; do not start triage RL before RL improves on this task.
 
-## 20. Correction to entry 19: forced tool calls had crippled the GSM8K baseline (2026-11-03)
+## 24. Correction to entry 23: forced tool calls had crippled the GSM8K baseline (2026-11-03)
 - **Tried:** re-scored base, SFT v1 and SFT v2 on 300 test problems with `tool_choice=auto` instead of `any`.
-- **Result:** base 70.9% (±2.7), SFT v1 43.7%, SFT v2 44.3% (stop turn works: 298 of 298). The 34.8% to 45.6% "gain" in entry 19 came from comparing against a no-reasoning baseline; the SFT data were tool-call-only, so SFT removed reasoning.
+- **Result:** base 70.9% (±2.7), SFT v1 43.7%, SFT v2 44.3% (stop turn works: 298 of 298). The 34.8% to 45.6% "gain" in entry 23 came from comparing against a no-reasoning baseline; the SFT data were tool-call-only, so SFT removed reasoning.
 - **Tells us:** the stack runs end to end, but nothing is yet shown to *improve* a model. The eval and the data must use the same decoding as the RL rollouts. Kernels used: SFT v2 ran with SDPA + flash-linear-attention + Liger on an A10 (3.9 s/step vs 8 s/step on L4 with the fallback path); the `KERNELS` line was not captured in the Modal log window.
 - **Next:** GRPO from the base model with `tool_choice=auto`, scored against 70.9%.
 
-## 21. GRPO from base improves GSM8K 70.9% to 80.0% (2026-11-03)
+## 25. GRPO from base improves GSM8K 70.9% to 80.0% (2026-11-03)
 - **Tried:** GRPO from the base model, `tool_choice=auto`, mixed-pass-rate problem filter, 50 steps planned (see `docs/sanity-gsm8k.md`).
 - **Result:** checkpoint-40 scores 80.0% (±2.4, 285 scored, 15 errored) vs base 70.9% (±2.7) on the same 300 test problems. Train reward about 0.5 to about 0.55 to 0.83.
 - **Tells us:** the stack (TRL GRPO + vLLM colocate + LoRA + Inspect eval) can improve a small model on a known task, so RL on the triage environment is worth trying. One seed, not the final checkpoint.

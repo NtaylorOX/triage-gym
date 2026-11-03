@@ -1,0 +1,84 @@
+id: v5-stemi-atypical-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 78
+  sex: female
+opening: Hello, there is an odd ache in my jaw and my left arm feels a bit tired,
+  nothing dramatic.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have diabetes and high cholesterol.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began an hour and a half ago and has not eased with antacids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: A heavy pressure in the middle of my chest spreading to my jaw, with a cold
+    sweat and some breathlessness.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: Type 2 diabetes, high blood pressure, ex-smoker, taking metformin and a statin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: exam
+  text: Pale and sweaty, clammy skin, and a normal chest sound.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Pulse 54, blood pressure 97/56, oxygen 95%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: The ECG shows ST elevation in the inferior leads and the troponin is 2252
+    ng/L (below 14) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: Jaw and arm discomfort with a cold sweat, ST elevation on the ECG and a
+  raised troponin is a heart attack and needs 999 now. [Written by Claude, not clinician-reviewed.]

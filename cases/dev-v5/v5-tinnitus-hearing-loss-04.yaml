@@ -1,0 +1,88 @@
+id: v5-tinnitus-hearing-loss-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 69
+  sex: female
+opening: My hearing has dropped a bit and there is a buzzing noise.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I worked in a noisy factory for years.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have been stressed and sleeping poorly.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has been there for about three months, no change lately.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: No facial droop, no weakness, no dizziness, no sudden hearing loss.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No ear surgery; no medicines other than occasional aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: exam
+  text: Wax in the right ear, normal eardrums, and a mild symmetrical high-frequency
+    hearing loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: A hearing test showed mild bilateral high-frequency loss; no scans so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Blood pressure 133/81, pulse 79.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: Long-standing tinnitus on both sides with mild high-frequency hearing loss
+  and no sudden change is common and a GP can review it in the next few days. [Written
+  by Claude, not clinician-reviewed.]

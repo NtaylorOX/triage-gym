@@ -1,0 +1,77 @@
+id: v2-sprained-ankle-ottawa-negative
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 19
+  sex: male
+opening: I twisted my ankle and I think it is broken.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: vol_1
+  text: I was playing football.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Yesterday, swollen and bruised.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No numbness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: Moderate pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s6
+  text: No other conditions, no regular medicines, and no allergies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any health conditions, regular medicines or allergies I should know
+    about, or pregnancy?
+  observable: true
+- id: s7
+  text: I have not had any recent tests.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as blood tests or an ECG?
+  observable: true
+- id: s8
+  text: Not applicable.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last readings for blood pressure, pulse, temperature
+    and oxygen?
+  observable: true
+- id: s9
+  text: I can take four steps; no bony tenderness at the ankle bones; swelling at
+    the outer side only.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+rationale: ' [Written by Claude, not clinician-reviewed.]'

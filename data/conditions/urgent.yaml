@@ -1,0 +1,596 @@
+- id: cellulitis-leg
+  gold: urgent
+  age: [35, 80]
+  open:
+  - I have a red patch on my shin that I noticed this morning, it is a bit warm.
+  - My leg feels a bit achy and the skin looks pink, I think I knocked it.
+  - I have a sore calf and a red mark that is bigger than yesterday.
+  vol:
+  - I had a scratch from the garden last week.
+  - I get athlete's foot between my toes.
+  s1:
+  - It began two days ago as a small patch and has doubled in size since yesterday.
+  s5:
+  - I felt feverish last night with a temperature of 38.3, and the red area is spreading up the leg.
+  exam:
+  - A hot, red, swollen area of about 15 cm on the shin with a clear edge, spreading since the pen mark was drawn.
+  tests:
+  - White cells {13-17} (4-11) HIGH and CRP {70-140} HIGH at the walk-in centre.
+  vitals:
+  - Temperature {37.9-38.6:1} C, pulse {94-108}, blood pressure {118-132}/{70-82}, oxygen 98%.
+  hist:
+  - I have type 2 diabetes; no allergies.
+  rf: [s5, exam]
+  why: A hot, red, spreading area with fever and a raised white cell count is cellulitis that needs antibiotics today.
+- id: pyelonephritis
+  gold: urgent
+  age: [18, 55]
+  sex: female
+  open:
+  - I have had a burning feeling when I pass water and now I have a sore back.
+  - My cystitis has not settled and I feel shivery.
+  - I have an ache on one side of my back and I have been off my food.
+  vol:
+  - I had a urine infection last month and finished the antibiotics.
+  - I am drinking lots but still feel rough.
+  s1:
+  - Three days of burning and, since yesterday, a pain in my right loin and a fever.
+  s3:
+  - I have been sick once and my urine is cloudy and smells strong; no blood that I can see.
+  s5:
+  - Temperature 38.7 last night with shaking chills, and a sharp pain in my right loin.
+  tests:
+  - Urine dipstick showed leucocytes 3+ and nitrites positive; white cells {14-18} HIGH, CRP {90-170} HIGH.
+  vitals:
+  - Temperature {38.3-39.0:1} C, pulse {98-110}, blood pressure {108-122}/{64-74}, oxygen 98%.
+  exam:
+  - Tender over the right loin, no tenderness in the lower tummy, and the rest of the examination was normal.
+  rf: [s5, tests]
+  why: A urine infection with fever, loin pain and vomiting suggests pyelonephritis that needs same-day assessment and probably antibiotics, bloods and a sample.
+- id: early-appendicitis
+  gold: urgent
+  age: [12, 40]
+  open:
+  - I have had a bit of a tummy ache since yesterday, it started around my belly button.
+  - I feel a bit sick and off my food, with a niggle in my tummy.
+  - I have a stomach ache that gets worse when I walk or cough.
+  vol:
+  - I had a normal lunch yesterday, nothing odd.
+  - The pain moved lower and to the right during the night.
+  s1:
+  - It started at my belly button yesterday evening and moved to the lower right side overnight, now sharper.
+  s3:
+  - I vomited once and have had no appetite; no blood, normal stools.
+  s5:
+  - A slight temperature of 37.9 and it hurts when I cough or hop.
+  exam:
+  - Tender in the right lower tummy with guarding and pain on the left side when pressing, and rebound.
+  tests:
+  - White cells {13-17} HIGH with neutrophils high, CRP {40-90} HIGH, urine normal.
+  vitals:
+  - Temperature {37.7-38.2:1} C, pulse {92-104}, blood pressure {112-128}/{68-78}.
+  rf: [s5, exam]
+  why: Pain that moves to the right lower tummy with tenderness, guarding and a raised white cell count suggests appendicitis and needs a same-day surgical review.
+- id: tia-resolved
+  gold: urgent
+  age: [55, 85]
+  open:
+  - My arm went numb and heavy for a bit this morning but it is fine now.
+  - I had a funny turn and could not find my words for a few minutes, but I am back to normal.
+  - I lost the sight in one eye for a short time, like a curtain, but it came back.
+  vol:
+  - I have high blood pressure and I smoke.
+  - I feel completely normal now.
+  s1:
+  - It happened once about three hours ago, lasted 15 minutes and has not come back.
+  s4:
+  - My right arm was weak and my speech was slurred for 15 minutes, but now all normal.
+  hist:
+  - High blood pressure and high cholesterol; I take a statin but no aspirin.
+  tests:
+  - The ECG showed atrial fibrillation; CT head showed no bleed.
+  vitals:
+  - Blood pressure {162-182}/{92-104}, pulse {90-110} irregular, glucose normal.
+  exam:
+  - Normal now, with a soft noise heard over the right neck artery.
+  rf: [s4, tests]
+  why: Temporary weakness and slurred speech that has settled is a TIA and has a high early stroke risk, so it needs a same-day specialist review rather than waiting.
+- id: calf-dvt
+  gold: urgent
+  age: [25, 75]
+  open:
+  - I have a sore calf since I got back from holiday, I think it is a pulled muscle.
+  - My leg has been aching and feels a bit tight and heavy.
+  - One ankle is more swollen than the other, I am not sure why.
+  vol:
+  - I had a long flight three days ago.
+  - I take the contraceptive pill and I have been less active lately.
+  s1:
+  - Over three days, steadily more swollen and sore.
+  s5:
+  - The left calf is swollen, warm and tender to touch, with no rash and no fever.
+  tests:
+  - D-dimer {1800-3600} (below 500) HIGH; the leg ultrasound has not been done yet.
+  exam:
+  - The left calf is 3.5 cm bigger than the right, pitting swelling, and tenderness along the vein.
+  vitals:
+  - Pulse {76-90}, blood pressure {118-132}/{70-82}, oxygen 98%, temperature 37.0 C.
+  hist:
+  - I take the contraceptive pill; I had a clot in the family before.
+  rf: [s5, exam]
+  why: A swollen, tender calf after a long flight with a high D-dimer suggests a deep vein thrombosis that needs a same-day scan and blood thinners.
+- id: elderly-dehydration
+  gold: urgent
+  age: [70, 92]
+  open:
+  - I have had the runs for three days and I feel weak and wobbly.
+  - My mother has had a sickness bug and hasn't been drinking much, she is very sleepy.
+  - I feel dizzy when I stand and my mouth is dry.
+  vol:
+  - I live on my own and it is hard to get to the shops.
+  - I take a water tablet and one for my blood pressure.
+  s1:
+  - Three days of diarrhoea and vomiting and I have drunk very little.
+  s3:
+  - Watery diarrhoea six or seven times a day, no blood, and I have passed very little urine, which is dark.
+  hist:
+  - High blood pressure on ramipril and furosemide; no diabetes.
+  tests:
+  - Creatinine {160-230} (baseline 85) HIGH, sodium {128-131} LOW, urea {14-20} HIGH.
+  vitals:
+  - Lying blood pressure {108-118}/62, standing {84-92}/50, pulse {98-110}, temperature 37.2 C.
+  exam:
+  - Dry mouth, sunken eyes, reduced skin turgor, but no abdominal tenderness.
+  rf: [tests, vitals]
+  why: Dehydration with a rising creatinine and a blood pressure drop on standing in someone on a water tablet and an ACE inhibitor needs same-day assessment and fluids.
+- id: reduced-fetal-movements
+  gold: urgent
+  age: [20, 42]
+  sex: female
+  open:
+  - I am 34 weeks pregnant and the baby has been quieter today.
+  - I have not noticed much kicking since this morning, maybe it is just sleepy.
+  - The baby seems to be moving less than it normally does, but I am sure it is fine.
+  vol:
+  - I did have a big meal and a cold drink and it did not help much.
+  - It is my second pregnancy and the baby is usually very active.
+  s1:
+  - Fewer movements since yesterday evening, and today I counted only 3 in two hours.
+  s3:
+  - No bleeding and no leaking of fluid.
+  s5:
+  - No fever, no headache; the baby has moved fewer than 10 times in 12 hours.
+  hist:
+  - Healthy pregnancy so far; I take pregnancy vitamins only.
+  tests:
+  - The midwife last week measured the bump as small for dates; the growth scan was due next week.
+  vitals:
+  - Blood pressure {118-130}/{74-84}, pulse {78-92}, temperature 36.8 C.
+  exam:
+  - The midwife could not find the heartbeat quickly with the handheld monitor and sent me in.
+  rf: [s1, exam]
+  why: Noticeably fewer baby movements after 28 weeks need a same-day check of the heartbeat and monitoring at the maternity unit; do not wait to see if it settles.
+- id: asthma-moderate
+  gold: urgent
+  age: [18, 55]
+  open:
+  - My asthma has been playing up for a couple of days and the blue inhaler is not lasting.
+  - I have a tight chest and a cough at night, I keep waking up.
+  - I am a bit wheezy and my inhaler helps for only an hour or so.
+  vol:
+  - I have had asthma since childhood and I had a cold last week.
+  - I am using the blue inhaler every 3 hours.
+  s1:
+  - A cold started the asthma flare four days ago and it is slowly worse.
+  s2:
+  - Wheeze and tight chest, breathless when I climb the stairs, but I can talk in full sentences.
+  vitals:
+  - Oxygen {93-95}% on air, pulse {104-116}, breathing {22-26} a minute, peak flow {55-70}% of my best.
+  exam:
+  - Widespread wheeze, speaking in sentences, no use of accessory muscles.
+  tests:
+  - Peak flow {250-330} when my best is 480.
+  hist:
+  - Asthma on a brown inhaler that I have not used regularly; no steroid tablets this year.
+  rf: [s2, vitals]
+  why: An asthma flare with peak flow around 60% of best, wheeze and heavy use of the reliever needs same-day review for steroids and nebulisers, and 999 if it worsens.
+- id: acute-cholecystitis
+  gold: urgent
+  age: [30, 75]
+  open:
+  - I have had a pain under my ribs on the right since last night, probably wind.
+  - I feel sick and have a dull ache in my upper tummy after dinner.
+  - I have a niggle in the upper tummy and my back and a bit of a temperature.
+  vol:
+  - I get discomfort after fatty food sometimes.
+  - I had two big takeaway meals this week.
+  s1:
+  - It started after a fatty meal 18 hours ago and has not eased, getting worse.
+  s3:
+  - I vomited twice, no blood, and my stools are paler than usual.
+  s5:
+  - A temperature of 38.4, and a sharp pain under the right ribs that catches my breath when I breathe in.
+  exam:
+  - Tender in the right upper tummy, and I stop breathing in when the doctor presses there (Murphy's sign).
+  tests:
+  - White cells {14-18} HIGH, CRP {80-150} HIGH, bilirubin normal.
+  vitals:
+  - Temperature {37.9-38.6:1} C, pulse {96-108}, blood pressure {122-138}/{76-86}.
+  rf: [s5, exam]
+  why: Right upper tummy pain with fever, vomiting and a positive Murphy's sign suggests acute cholecystitis that needs same-day assessment and antibiotics.
+- id: diverticulitis
+  gold: urgent
+  age: [45, 80]
+  open:
+  - I have a dull pain low down on my left side that is getting worse.
+  - I have a bit of a stomach ache, constipation, and I feel a bit hot.
+  - There is a tender spot on the left of my tummy and I do not feel hungry.
+  vol:
+  - I know I have diverticular disease from a scan years ago.
+  - I eat little fibre and I have been constipated lately.
+  s1:
+  - Three days of increasing pain, which has become constant and worse when I move.
+  s3:
+  - A little bit of nausea, no vomiting, and my stools are looser with some mucus; no blood.
+  s5:
+  - A temperature of 38.2 and a tender lump on the left lower tummy.
+  exam:
+  - Left lower tummy tenderness with guarding but no rigidity.
+  tests:
+  - White cells {13-17} HIGH, CRP {120-200} HIGH.
+  vitals:
+  - Temperature {37.9-38.5:1} C, pulse {92-104}, blood pressure {118-134}/{70-80}.
+  rf: [s5, tests]
+  why: Left-sided tummy pain with fever and a high CRP suggests acute diverticulitis, which needs a same-day review for antibiotics and possibly a scan.
+- id: renal-colic-severe
+  gold: urgent
+  age: [25, 60]
+  open:
+  - I have a bad ache in my side and back that comes and goes, I cannot get comfortable.
+  - My back is sore on one side and I keep pacing about.
+  - I think I have a kidney problem, I have had a side pain since last night and some pink urine.
+  vol:
+  - I had kidney stones a few years ago.
+  - I do not drink much water at work.
+  s1:
+  - It began suddenly 8 hours ago, comes in waves, and the pain moves down toward my groin.
+  s3:
+  - Pink urine, I vomited once, and no problems passing water but it is painful.
+  s5:
+  - No fever, but waves of severe pain that make me writhe.
+  tests:
+  - Urine blood 3+, no nitrites; creatinine slightly up at {115-135}, CT shows a {5-7} mm stone at the right ureter.
+  vitals:
+  - Temperature {36.7-37.2:1} C, pulse {88-102}, blood pressure {134-150}/{82-92}, pain 9/10.
+  exam:
+  - Tender in the right loin and groin, with no signs of infection or peritonitis.
+  rf: [s1, tests]
+  why: Severe colicky loin pain with blood in the urine and a ureteric stone needs same-day assessment for pain relief and checks of kidney function.
+- id: bells-palsy-vs-stroke
+  gold: urgent
+  age: [30, 70]
+  open:
+  - My face feels a bit strange and my eye is watering on one side, I woke up like it.
+  - One side of my mouth feels droopy since this morning.
+  - I cannot smile properly on the left and my ear feels sore.
+  vol:
+  - I had a cold sore last week.
+  - I did have a bit of an earache two days ago.
+  s1:
+  - Noticed on waking six hours ago, and it is not changing.
+  s4:
+  - The whole of the left side of my face droops including my forehead, but my arm and leg feel normal and my speech is clear.
+  s5:
+  - No fever, no rash in the ear, and I cannot close the left eye fully.
+  exam:
+  - Left facial weakness including the forehead, with normal arm and leg power and speech.
+  tests:
+  - Blood glucose normal and blood pressure normal; no scan yet.
+  vitals:
+  - Blood pressure {124-138}/{76-86}, pulse {72-86}, temperature 36.8 C.
+  hist:
+  - No serious illness; no regular medicines.
+  rf: [s4, exam]
+  why: A facial droop that includes the forehead is likely Bell's palsy, but a stroke must be excluded and the eye protected, so you need same-day assessment.
+- id: temporal-arteritis
+  gold: urgent
+  age: [65, 88]
+  open:
+  - I have had a headache for a few weeks that is on one side, it is just tender at the temple.
+  - My scalp is sore when I brush my hair, and I feel a bit tired.
+  - My jaw aches when I chew, it must be my teeth.
+  vol:
+  - I have had polymyalgia symptoms in the shoulders for a year.
+  - I have felt run down with no appetite and a low fever.
+  s1:
+  - Three weeks of headache that is worse than anything before, getting more severe.
+  s4:
+  - A brief blur in my right eye yesterday and I saw double for a minute.
+  s5:
+  - Jaw pain after a few minutes of chewing and a tender lump over the right temple; temperature 37.8.
+  tests:
+  - ESR {85-115} mm/h (below 30) HIGH and CRP {100-160} HIGH.
+  exam:
+  - A tender, thickened, non-pulsatile right temporal artery, and normal vision at the moment.
+  vitals:
+  - Blood pressure {138-152}/{80-90}, pulse {78-90}, temperature {37.6-38.1:1} C.
+  hist:
+  - Polymyalgia rheumatica; I take no steroids at the moment.
+  rf: [s5, tests, s4]
+  why: Temple tenderness, jaw pain on chewing, brief visual symptoms and a very high ESR suggest giant cell arteritis, which needs same-day steroids to prevent permanent blindness.
+- id: angle-closure-glaucoma
+  gold: urgent
+  age: [55, 80]
+  open:
+  - My right eye is sore and red, and I think I have a migraine coming.
+  - My eye has been aching and I am seeing rings around lights this evening.
+  - My vision in one eye has gone blurry and my head feels sore on that side.
+  vol:
+  - I am long-sighted and I was in a dim cinema just before it started.
+  - I took a cold and flu tablet this afternoon.
+  s1:
+  - It began three hours ago and the pain in the eye is getting worse.
+  s3:
+  - I have been sick twice, which is not like a migraine for me.
+  s5:
+  - Severe pain around the right eye, redness, and haloes round the lights; no fever.
+  exam:
+  - The right pupil is mid-dilated and fixed, the cornea looks cloudy, and the eye feels hard to the touch.
+  tests:
+  - Eye pressure {52-68} mmHg on the right (normal below 21).
+  vitals:
+  - Blood pressure {138-152}/{82-92}, pulse {72-86}.
+  hist:
+  - Long-sighted; no glaucoma known.
+  rf: [s5, exam, tests]
+  why: A painful red eye with haloes, vomiting and a hard cloudy cornea is acute angle-closure glaucoma, which needs same-day eye casualty treatment to save the sight.
+- id: peritonsillar-abscess
+  gold: urgent
+  age: [16, 40]
+  open:
+  - I have had a sore throat for four days and now I cannot swallow my own saliva.
+  - My tonsils hurt and my voice is muffled, the antibiotics don't seem to be working.
+  - I have a sore throat on one side and it hurts to open my mouth.
+  vol:
+  - I started penicillin two days ago for tonsillitis.
+  - I have been drooling a bit because swallowing hurts.
+  s1:
+  - Four days of sore throat, much worse on the left side in the last day.
+  s5:
+  - Temperature 38.8, muffled voice, and I can only open my mouth a finger-width.
+  exam:
+  - The left tonsil is swollen and pushed to the middle, the uvula is deviated, and the jaw opens poorly.
+  tests:
+  - Strep swab positive; white cells {15-20} HIGH, CRP {120-180} HIGH.
+  vitals:
+  - Temperature {38.4-39.2:1} C, pulse {100-116}, oxygen 98%, no stridor.
+  s2:
+  - No chest pain or breathlessness, but swallowing is very painful.
+  hist:
+  - No regular medicines; no allergies.
+  rf: [s5, exam]
+  why: A one-sided sore throat with a muffled voice, trouble opening the mouth and a pushed-over tonsil suggests a quinsy that needs same-day drainage and antibiotics.
+- id: septic-arthritis-knee
+  gold: urgent
+  age: [25, 80]
+  open:
+  - My knee is swollen and sore, and I cannot put weight on it since last night.
+  - I have a hot, stiff knee and I feel a bit feverish.
+  - I did something to my knee but I cannot remember what, and now it is huge.
+  vol:
+  - I have rheumatoid arthritis and take a drug that lowers my immunity.
+  - I had a knee injection two weeks ago.
+  s1:
+  - Overnight my knee became hot and red, and it is much worse this morning.
+  s5:
+  - Temperature of 38.5 with chills, and the knee is hot, red and swollen with a lot of pain on any movement.
+  exam:
+  - A hot, red, swollen knee with a large effusion, painful on any movement, and unable to bear weight.
+  tests:
+  - White cells {14-18} HIGH, CRP {150-250} HIGH; joint fluid not yet taken.
+  vitals:
+  - Temperature {38.2-38.9:1} C, pulse {96-110}, blood pressure {112-128}/{66-78}.
+  hist:
+  - Rheumatoid arthritis on methotrexate; had a knee injection recently.
+  rf: [s5, exam]
+  why: A hot, swollen, very painful knee with fever, especially after a recent injection, may be septic arthritis and needs same-day joint aspiration and antibiotics.
+- id: head-injury-anticoagulated
+  gold: urgent
+  age: [65, 90]
+  open:
+  - I banged my head on a cupboard this morning, I am fine, just a little bruise.
+  - My mother fell and hit her head, she says she is OK.
+  - I slipped in the garden and knocked my head, no big deal.
+  vol:
+  - I did not lose consciousness.
+  - I have a small lump on the right side of my forehead.
+  s1:
+  - It happened four hours ago and I have a mild headache that is getting a little worse.
+  s3:
+  - I felt sick once, but no vomiting and no bleeding from the ears or nose.
+  hist:
+  - I take warfarin for an irregular heartbeat, and my last INR was high at {3.8-4.6:1}.
+  - I take apixaban twice a day for atrial fibrillation.
+  tests:
+  - No tests yet; my last INR a week ago was {3.6-4.5:1}.
+  vitals:
+  - Blood pressure {138-156}/{80-92}, pulse {68-82}, oxygen 97%.
+  exam:
+  - A 4 cm swelling on the forehead, alert and orientated, no neurological problems.
+  rf: [hist, s1]
+  why: A head injury while on a blood thinner with a growing headache can cause a delayed bleed inside the head, so you need a same-day scan even if you feel well.
+- id: pneumonia-moderate
+  gold: urgent
+  age: [40, 82]
+  open:
+  - I have had a cough for a week and now I have a temperature and feel rough.
+  - My chest is rattly and I am short of breath on the stairs, I think I have a chest infection.
+  - I keep coughing up green stuff and I have felt hot and cold.
+  vol:
+  - I had a cold that went to my chest.
+  - I smoke ten a day.
+  s1:
+  - A cold for five days, then in the last two days a fever and a worse cough.
+  s2:
+  - A sharp pain on the right side when I breathe in, and I am breathless on walking.
+  s5:
+  - Temperature of 38.8, sweats and shivers, and no rash.
+  tests:
+  - Chest X-ray shows right lower lobe consolidation; CRP {120-220}, white cells {14-18}, urea normal.
+  vitals:
+  - Oxygen {92-94}% on air, pulse {102-116}, breathing {22-26} a minute, blood pressure {112-128}/{66-76}.
+  exam:
+  - Crackles and bronchial breathing at the right base, alert and talking in sentences.
+  rf: [s2, vitals]
+  why: A chest infection with pleurisy, fever and oxygen around 93% needs same-day assessment for antibiotics and checking whether it needs hospital.
+- id: threatened-miscarriage
+  gold: urgent
+  age: [20, 42]
+  sex: female
+  open:
+  - I am about 9 weeks pregnant and I noticed some bleeding this morning.
+  - I have had some cramps low down and a little spotting, it is probably nothing.
+  - I think my period came back but I am pregnant, the tests were positive last week.
+  vol:
+  - This is a wanted pregnancy and I had my first scan booking.
+  - I have had one miscarriage before.
+  s1:
+  - It began this morning with spotting, now it is like a light period.
+  s3:
+  - Bright red bleeding, about a pad every few hours, with no clots so far.
+  s5:
+  - Cramps like period pain on both sides, no shoulder pain, no temperature.
+  tests:
+  - Home tests were positive; an early scan was booked, but nothing has been done yet.
+  vitals:
+  - Pulse {84-96}, blood pressure {110-124}/{66-76}, not dizzy, temperature 36.9 C.
+  exam:
+  - Not examined yet; mild tenderness low in the tummy.
+  hist:
+  - Previous miscarriage; no coil and no known ectopic.
+  rf: [s3, s5]
+  why: Bleeding with cramps in early pregnancy needs a same-day early pregnancy unit assessment to rule out an ectopic or miscarriage, and 999 if you feel faint or the pain becomes severe.
+- id: retinal-detachment
+  gold: urgent
+  age: [40, 75]
+  open:
+  - I have had new floaters and flashing lights in my left eye since this morning.
+  - A dark shadow has been creeping into my vision on one side.
+  - It is like there is a curtain coming down in one eye, no pain.
+  vol:
+  - I am very short-sighted and had cataract surgery last year.
+  - It does not hurt at all.
+  s1:
+  - A shower of floaters began yesterday evening and a shadow started this morning, spreading slowly.
+  s4:
+  - A dark curtain over the upper outer part of the left eye, central vision starting to blur; no weakness elsewhere.
+  s5:
+  - No pain and no redness, just flashes and the curtain.
+  exam:
+  - On the eye clinic exam the retina is lifted at the top and the macula is still attached.
+  tests:
+  - Visual acuity 6/9 in the left eye, down from 6/6; the right eye is normal.
+  vitals:
+  - Blood pressure {128-142}/{76-86}, pulse {70-80}.
+  hist:
+  - Short-sighted, cataract surgery last year, no blood thinners.
+  rf: [s4, exam]
+  why: Flashes, new floaters and a spreading shadow or curtain mean the retina may be detaching and need same-day eye clinic repair to save the sight.
+- id: new-atrial-fibrillation
+  gold: urgent
+  age: [50, 85]
+  open:
+  - My heart has been fluttering since this morning and I feel a bit breathless.
+  - I have a thumping heartbeat that is all over the place and I feel a bit weak.
+  - I feel tired and my pulse feels irregular on my watch.
+  vol:
+  - I drank a lot of wine at a wedding last night.
+  - I have high blood pressure.
+  s1:
+  - Started this morning when I woke up and it has been constant for about nine hours.
+  s2:
+  - A fluttery chest, breathless on walking, a little light-headed; no chest pain and I have not fainted.
+  tests:
+  - The ECG shows atrial fibrillation with a rate of {118-142}; thyroid tests are still pending.
+  vitals:
+  - Pulse {118-140} irregular, blood pressure {108-124}/{64-78}, oxygen 96%.
+  exam:
+  - Irregularly irregular pulse, a clear chest and no swelling of the ankles.
+  hist:
+  - High blood pressure; no blood thinners and no previous irregular rhythm.
+  rf: [s2, tests]
+  why: A new irregular fast heartbeat with breathlessness is probably atrial fibrillation and needs a same-day ECG and rate control, and 999 if you get chest pain or faint.
+- id: severe-hypertension
+  gold: urgent
+  age: [40, 75]
+  open:
+  - I have had a headache all week and I felt my face was flushed, so I took my blood pressure.
+  - My home blood pressure monitor says a very high number and I feel a bit odd.
+  - I have a pounding headache and blurry vision at times.
+  vol:
+  - I ran out of my blood pressure tablets three weeks ago.
+  - I have a family history of strokes.
+  s1:
+  - For about a week the headaches have been getting worse, and the blurry vision started yesterday.
+  s4:
+  - Blurred vision on and off, no weakness and no numbness, and my speech is fine.
+  tests:
+  - Dipstick shows protein 1+ and creatinine {115-140} (baseline 90).
+  vitals:
+  - Blood pressure {208-226}/{120-132} on two readings, pulse {84-98}, oxygen 98%.
+  exam:
+  - Eye exam shows retinal haemorrhages, the chest is clear, and neurology is normal.
+  hist:
+  - Hypertension on amlodipine and ramipril that I stopped three weeks ago.
+  rf: [s4, vitals]
+  why: A blood pressure above 200/120 with headache, blurred vision and retinal bleeds needs same-day assessment and controlled lowering, and 999 if you develop confusion or weakness.
+- id: dental-abscess-spreading
+  gold: urgent
+  age: [18, 65]
+  open:
+  - I have a bad toothache and my cheek has got puffy.
+  - My jaw is swollen on one side and my dentist cannot see me until Friday.
+  - I have had toothache for a week, it was bearable but my face is swollen now.
+  vol:
+  - The tooth is cracked and I have had it filled before.
+  - I took ibuprofen and it only helped a bit.
+  s1:
+  - A week of toothache; the swelling began two days ago and doubled today.
+  s5:
+  - Temperature 38.3, a swollen red cheek that spreads towards the eye, and a bad taste in my mouth.
+  exam:
+  - A visible swelling of the cheek extending under the eye, tender gum swelling over the upper molar, and I can open my mouth three fingers' width.
+  tests:
+  - White cells {13-17} HIGH, CRP {60-120} HIGH.
+  vitals:
+  - Temperature {37.9-38.7:1} C, pulse {94-108}, oxygen 98%; no trouble breathing or swallowing.
+  s2:
+  - No breathlessness and no problems swallowing, but I feel a bit hot.
+  hist:
+  - No regular medicines; allergy to nothing known.
+  rf: [s5, exam]
+  why: A spreading facial swelling with fever from a dental abscess needs same-day dental or hospital care for antibiotics and drainage, and 999 if swallowing or breathing becomes difficult.
+- id: epistaxis-anticoagulated
+  gold: urgent
+  age: [60, 90]
+  open:
+  - I have had a nosebleed that keeps restarting even though I pinch it.
+  - My nose has been bleeding on and off since breakfast, I am a bit dizzy.
+  - I have been bleeding from my nose for over an hour and it will not stop.
+  vol:
+  - I take warfarin for a heart valve.
+  - I blew my nose hard this morning.
+  s1:
+  - It started this morning, stopped for a bit, and restarted three times; now continuous for 40 minutes.
+  s3:
+  - Blood from the right nostril and running down the back of my throat, I have swallowed a lot and felt sick.
+  tests:
+  - The INR was {4.8-6.2:1} (target 2.5-3.5) at the anticoagulation clinic this week.
+  vitals:
+  - Pulse {96-110}, blood pressure {108-122}/{62-72}, oxygen 97%.
+  exam:
+  - Active bleeding from the right nostril that does not stop after 15 minutes of firm pressure.
+  hist:
+  - Warfarin for a mechanical heart valve, and I have high blood pressure.
+  rf: [s3, tests]
+  why: A nosebleed that will not stop with a high INR on warfarin needs same-day packing and reversal of the blood thinner, and 999 if you faint or bleeding is heavy.

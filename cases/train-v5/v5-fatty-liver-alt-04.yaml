@@ -1,0 +1,85 @@
+id: v5-fatty-liver-alt-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: male
+opening: A letter said my liver tests were high and I should see someone.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I take no regular medicines.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I drink about 10 units a week and I am overweight.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has been about a day and it has stayed much the same.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: tests
+  text: ALT 95 (below 40) mildly raised, bilirubin and albumin normal, ultrasound
+    shows a bright fatty liver.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Pulse 83, blood pressure 139/86, weight 98 kg, BMI 32.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Slightly overweight with a soft tummy, no jaundice, no tenderness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever and no pain; my urine and stools are normal colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: Gained weight over the past years; no hepatitis in the family.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+rationale: A mildly raised ALT with a fatty liver on ultrasound is common and needs
+  routine follow-up of alcohol, weight and repeat tests. [Written by Claude, not clinician-reviewed.]

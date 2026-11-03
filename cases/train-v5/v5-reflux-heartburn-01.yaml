@@ -1,0 +1,83 @@
+id: v5-reflux-heartburn-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: I get a burning pain in my chest after meals and it keeps waking me at night.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I take antacids a few times a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over two months, worse in the last two weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s2
+  text: A burning in the middle of my chest after meals, not with exertion, no sweating,
+    and no breathlessness.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: A sour taste in my mouth; no vomiting, no black stools, no difficulty swallowing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: hist
+  text: Overweight; I drink two glasses of wine most nights; no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: exam
+  text: Mild tenderness in the upper tummy, otherwise a normal examination.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 79, blood pressure 129/78, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: The ECG was normal two weeks ago, and my bloods, including haemoglobin, were
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: Burning after meals that is not linked to exertion, with a normal ECG and
+  bloods, is reflux. A GP can review it in a few days; seek urgent help if it comes
+  with exertion, sweating or spreads to your arm. [Written by Claude, not clinician-reviewed.]

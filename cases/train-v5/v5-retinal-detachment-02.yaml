@@ -1,0 +1,86 @@
+id: v5-retinal-detachment-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 69
+  sex: female
+opening: Hi. I have had new floaters and flashing lights in my left eye since this
+  morning.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: It does not hurt at all.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A shower of floaters began yesterday evening and a shadow started this morning,
+    spreading slowly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: hist
+  text: Short-sighted, cataract surgery last year, no blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: A dark curtain over the upper outer part of the left eye, central vision starting
+    to blur; no weakness elsewhere.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: No pain and no redness, just flashes and the curtain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: exam
+  text: On the eye clinic exam the retina is lifted at the top and the macula is still
+    attached.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Visual acuity 6/9 in the left eye, down from 6/6; the right eye is normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Blood pressure 136/79, pulse 73.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Flashes, new floaters and a spreading shadow or curtain mean the retina
+  may be detaching and need same-day eye clinic repair to save the sight. [Written
+  by Claude, not clinician-reviewed.]

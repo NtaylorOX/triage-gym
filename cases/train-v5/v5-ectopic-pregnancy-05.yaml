@@ -1,0 +1,93 @@
+id: v5-ectopic-pregnancy-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 23
+  sex: female
+opening: I feel a bit dizzy and I have a dull ache down below, nothing major.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: My last period was seven weeks ago, which is a bit late for me.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had a coil fitted before and I had a chlamydia infection two years
+    ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The ache began yesterday and became sharper this afternoon, mostly on the
+    left.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: tests
+  text: A home pregnancy test was positive and the clinic blood hCG was 4010, with
+    no pregnancy seen in the womb on the scan.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Tender on the left of the lower tummy with guarding, and pale and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 123, blood pressure 96/51, oxygen 99%, temperature 36.9 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: hist
+  text: No regular medicines; I had a coil removed last month and I am not sure if
+    I am pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: Some dark spotting for two days; the pain is now sharp and my shoulder tip
+    hurts.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+rationale: A positive pregnancy test, one-sided pain, shoulder-tip pain and a low
+  blood pressure with a fast pulse suggest a ruptured ectopic pregnancy and need 999.
+  [Written by Claude, not clinician-reviewed.]

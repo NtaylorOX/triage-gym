@@ -1,0 +1,83 @@
+id: v5-neutropenic-sepsis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 77
+  sex: male
+opening: I have a bit of a temperature and I feel a bit tired.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am on chemotherapy for breast cancer.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began this morning and I have been getting shivers every hour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s5
+  text: I have a temperature of 38.6, no rash, but I have a sore mouth and a red tender
+    port site.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: Chemotherapy eight days ago for cancer; I have a chest port.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: tests
+  text: Neutrophils 0.3 (1.5-7.5) LOW, white cells 0.9 LOW, CRP 110 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: The skin around the port is red and tender, the mouth has sores, and nothing
+    was heard in the chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Temperature 38.7 C, pulse 114, blood pressure 94/58, oxygen 96%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: A fever during chemotherapy with a very low neutrophil count is neutropenic
+  sepsis and needs 999 and antibiotics within the hour. [Written by Claude, not clinician-reviewed.]

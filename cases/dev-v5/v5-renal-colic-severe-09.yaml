@@ -1,0 +1,88 @@
+id: v5-renal-colic-severe-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: male
+opening: I think I have a kidney problem, I have had a side pain since last night
+  and some pink urine.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had kidney stones a few years ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I do not drink much water at work.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began suddenly 8 hours ago, comes in waves, and the pain moves down toward
+    my groin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: Pink urine, I vomited once, and no problems passing water but it is painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: No fever, but waves of severe pain that make me writhe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: Urine blood 3+, no nitrites; creatinine slightly up at 121, CT shows a 6 mm
+    stone at the right ureter.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Tender in the right loin and groin, with no signs of infection or peritonitis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Temperature 37.0 C, pulse 98, blood pressure 138/86, pain 9/10.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: Severe colicky loin pain with blood in the urine and a ureteric stone needs
+  same-day assessment for pain relief and checks of kidney function. [Written by Claude,
+  not clinician-reviewed.]

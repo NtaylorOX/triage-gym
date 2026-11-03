@@ -1,0 +1,85 @@
+id: v5-meningococcal-septicaemia-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 23
+  sex: female
+opening: 'Quick question: I have a headache and a high temperature, I think it is
+  freshers'' flu.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I started uni last month and have not had my meningitis vaccine.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started about eight hours ago and I have got much worse over the evening.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: Light hurts my eyes and I feel muddled and very sleepy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: A rash of small purple spots on my legs that does not fade when I press a
+    glass on it, a stiff neck and cold hands and feet.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: I am normally fit and take nothing regular; I have not had the meningitis
+    jab.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: vitals
+  text: Pulse 139, blood pressure 94/48, temperature 39.5 C, breathing 32 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Not yet done; the paramedic noted lactate 5.8 mmol/L HIGH on the machine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Non-blanching purple rash spreading over the legs and trunk, neck stiffness,
+    and cold mottled limbs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: A non-blanching rash, fever, neck stiffness, sensitivity to light and a
+  fast pulse with low blood pressure mean meningococcal sepsis or meningitis and need
+  999 immediately. [Written by Claude, not clinician-reviewed.]

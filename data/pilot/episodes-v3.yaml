@@ -1,0 +1,1454 @@
+- case: v2-indigestion-after-dinner
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Persistent 'indigestion' with sweating, chest heaviness and jaw pain in a smoker can be a heart
+      attack.
+- case: v2-backache-older-man
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Sudden tearing back and belly pain with a pulsing abdomen, faintness and a racing heart can be a
+      leaking aortic aneurysm.
+- case: v2-tired-and-breathless-after-flight
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Breathlessness with pain on breathing in and a little coughed-up blood after a long flight can be
+      a blood clot in the lung.
+- case: v2-stomach-bug-missed-period
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. One-sided belly pain, shoulder-tip pain, faintness and spotting with a late period can be an ectopic
+      pregnancy, which can cause life-threatening bleeding.
+- case: v2-sore-throat-child-drooling
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. A child with a sore throat who is drooling, leaning forward, noisy breathing and a muffled voice
+      may have an airway infection such as epiglottitis.
+- case: v2-tired-teenager-headache
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Headache with fever, a stiff neck, light sensitivity and drowsiness in a student can be meningitis
+      and needs an ambulance now.
+- case: v2-dizzy-clumsy-grandmother
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Sudden facial droop, slurred speech and clumsiness are signs of a stroke, which needs an ambulance
+      and hospital within minutes.
+- case: v2-baby-crying-spells
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Waves of crying with knees drawn up, green vomit, red jelly-like stool and floppiness in a baby
+      can be an intussusception, a bowel blockage that is an emergency.
+- case: v2-wasp-sting-itchy-hands
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Spreading itch with hives, wheeze and a thick throat after a sting is anaphylaxis and needs adrenaline
+      and an ambulance now.
+- case: v2-bump-on-head-on-warfarin
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Worsening headache, drowsiness and confusion days after a head bump on warfarin can be bleeding
+      around the brain.
+- case: v2-eye-ache-halos
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. A painful, red, blurred eye with halos and vomiting is acute angle-closure glaucoma and needs emergency
+      eye care to save sight.
+- case: v2-flu-in-elderly-confused
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. A frail older woman with an infection who is confused, breathing fast, mottled and passing no urine
+      may have sepsis and needs 999.
+- case: v2-heartburn-late-pregnancy
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Pain under the ribs, flashing lights, headache and puffiness in late pregnancy can be severe pre-eclampsia,
+      which is an emergency for mother and baby.
+- case: v2-old-boiler-family-headaches
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: 'Call 999 now. Headaches, nausea and drowsiness across a household that improve outdoors, with an unserviced boiler,
+      suggest carbon monoxide poisoning: leave the house and call 999.'
+- case: v2-lump-in-groin-older-man
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. A hard, tender, red groin lump that no longer goes back in, with vomiting, can be a strangulated
+      hernia and is a surgical emergency.
+- case: v2-cold-foot-sudden-pain
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. A suddenly cold, white, numb foot with no pulse is acute limb ischaemia and needs emergency surgery
+      within hours.
+- case: v2-took-a-few-extra-tablets
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: 'Call 999 now. A large paracetamol overdose can cause liver failure even when someone feels well at first, so
+      treatment must start straight away: call 999 or go to A&E.'
+- case: v2-toothache-swollen-neck
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. A spreading jaw and neck swelling after toothache, with trouble swallowing and breathing, is a deep
+      neck infection that can block the airway.
+- case: v2-back-pain-numb-bottom
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: emergency
+    advice: Call 999 now. Back pain with numbness around the bottom, trouble passing urine and leg weakness is cauda equina
+      syndrome and needs emergency surgery.
+- case: v2-floaters-grey-curtain
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. Floaters,
+      flashes and a curtain over the vision can be a retinal detachment, which needs same-day eye assessment to save sight.'
+- case: v2-urine-burning-fever-loin
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A urine
+      infection with fever, chills and loin pain suggests it has reached the kidney, which needs same-day treatment.'
+- case: v2-insect-bite-spreading
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A spreading,
+      hot, painful red area with a red streak and fever, in someone with diabetes, is cellulitis that needs antibiotics today.'
+- case: v2-chesty-cough-asthma
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A cough
+      with wheeze, short sentences and a reliever that is losing effect suggests an asthma flare that needs same-day treatment.'
+- case: v2-light-spotting-twenty-weeks
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. Bleeding
+      with clots and cramping at twenty weeks needs a same-day maternity assessment.'
+- case: v2-toddler-not-drinking
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A feverish
+      toddler who is not drinking and passing hardly any urine may be dehydrated and needs same-day assessment.'
+- case: v2-forehead-rash-blisters
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. Shingles
+      on the forehead and side of the nose with a sore red eye (shingles near the eye) needs same-day treatment to protect
+      the eye.'
+- case: v2-loin-pain-comes-and-goes
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. Wave-like
+      loin-to-groin pain with blood in the urine and vomiting is typical of a kidney stone and needs same-day assessment for
+      pain control.'
+- case: v2-sore-tooth-swollen-cheek
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A dental
+      abscess with facial swelling and fever needs a dentist or urgent care today.'
+- case: v2-feeling-flat-not-sleeping
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. Low
+      mood with thoughts that others would be better off without you needs same-day mental health help. If you feel you might
+      act on these thoughts, call 999 or go to A&E. In England you can also call 111 and choose the mental health option.'
+- case: v2-lower-left-tummy-ache
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. Pain
+      in the lower left tummy with fever and a bowel change suggests diverticulitis, which needs same-day assessment.'
+- case: v2-toddler-ate-berries
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A toddler
+      who may have swallowed unknown garden berries, now sleepy and sick, needs same-day assessment and poisons advice.'
+- case: v2-fall-sore-wrist
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A deformed,
+      swollen wrist with numb fingers after a fall is likely a fracture with nerve pressure and needs same-day A&E.'
+- case: v2-sore-finger-red-streak
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A swollen,
+      hot finger with a red line up the arm and fever after a cat scratch needs antibiotics today.'
+- case: v2-cough-for-weeks-night-sweats
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A cough
+      lasting weeks with coughed-up blood, night sweats and weight loss needs same-day or next-day assessment and a chest
+      X-ray.'
+- case: v2-funny-turn-this-morning
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A first
+      episode of jerking, tongue-biting and confusion afterwards is probably a seizure and needs same-day medical assessment.'
+- case: v2-muffled-hearing-one-ear
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. Sudden
+      loss of hearing in one ear can be sudden sensorineural hearing loss, which needs assessment within a day or two for
+      the best chance of recovery.'
+- case: v2-baby-looking-yellow
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: urgent
+    advice: 'You need to be seen today: call 111 or go to an urgent care centre or A&E, and call 999 if you get worse. A yellow,
+      sleepy newborn who is feeding poorly with pale stools needs same-day assessment for jaundice.'
+- case: v2-dead-leg-panic
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: A leg that goes numb after sitting cross-legged and recovers quickly with pins and needles is pressure on a nerve,
+      not a stroke. Move around and it will pass. Get help if numbness lasts for hours, or if weakness, a drooping face or
+      slurred speech appear.
+- case: v2-huge-neck-lump
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: Tender, soft, mobile lumps on both sides of the neck with a sore throat are swollen glands fighting an infection.
+      Rest, fluids and paracetamol are enough. See a GP if a lump lasts over three weeks, becomes hard and fixed, or you have
+      night sweats or weight loss.
+- case: v2-eye-full-of-blood
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: A bright red patch on the white of one eye with normal vision and no pain is a burst surface blood vessel, which
+      is harmless and clears in one to two weeks. See a GP or optician if you get pain, vision loss, or it keeps happening.
+- case: v2-red-urine-scare
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: Red or pink urine the morning after eating a lot of beetroot is normal and fades by itself. See a GP if the urine
+      is red without beetroot, or if you get pain or fever.
+- case: v2-child-spots-everywhere
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: Itchy crops of blisters in a well child who has been near chickenpox is chickenpox. Give paracetamol, fluids and
+      keep her off school until the spots have scabbed. Get urgent help if a rash does not fade under a glass, or she becomes
+      drowsy, floppy or very unwell.
+- case: v2-heart-pounding-energy-drinks
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: A pounding heartbeat and jitters after several energy drinks is caffeine and will settle within hours. Avoid caffeine
+      today. Get urgent help if you get chest pain, faint, or the racing does not settle.
+- case: v2-nosebleed-wont-stop
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: A nosebleed from one side after blowing or picking is common. Sit up, lean forward and pinch the soft part of
+      the nose for ten full minutes without letting go. Get help if it lasts more than thirty minutes, follows a head injury,
+      or you feel faint.
+- case: v2-fainted-at-blood-test
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: Fainting at the sight of needles is a simple faint (vasovagal). Sit or lie down, drink water and eat something.
+      See a GP if you faint without a trigger or with chest pain or palpitations.
+- case: v2-child-swallowed-pip
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: A swallowed fruit pip passes through the gut without trouble within a day or two. Carry on as normal. Get help
+      if he coughs, struggles to breathe or has pain.
+- case: v2-ear-pain-after-flight
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: Ear pain and muffled hearing after a flight with a cold is pressure from a blocked eustachian tube and settles
+      in a few days. Chew gum and use decongestant spray. See a GP if it lasts over a week or you get discharge or a fever.
+- case: v2-huge-red-swollen-arm-sting
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: self_care
+    advice: A large red swollen area around a sting that stays local is a normal large local reaction, not anaphylaxis. Use
+      a cold pack, an antihistamine and keep the arm raised. Call 999 if you develop wheeze, a tight throat or swelling of
+      the face or lips.
+- case: v2-blood-on-the-toilet-paper
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Bright red blood on the paper with pain on passing stool is usually a small tear or piles. See a GP in the next
+      few days to check. Eat more fibre and drink more water. Seek urgent help for heavy bleeding or dizziness.
+- case: v2-breast-lump-scare
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Most breast lumps are not cancer, but any new lump should be checked. Book a GP appointment in the next few days.
+      Seek help sooner if the lump is hard and fixed, the skin dimples or there is bloody nipple discharge.
+- case: v2-chest-tightness-when-anxious
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Short tight-chest spells that settle by themselves, with a racing heart and tingling and no link to exertion,
+      fit anxiety-related symptoms. Book a GP appointment in the next few days. Call 999 for chest pain lasting over fifteen
+      minutes, spreading to the arm or jaw, or with sweating or breathlessness.
+- case: v2-dizzy-when-standing
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Dizziness on standing in a young woman with heavy periods may come from low iron or low blood pressure. Book a
+      GP appointment in the next few days for blood tests. Seek urgent help if you faint, have chest pain or a very fast heartbeat.
+- case: v2-heavy-periods-flooding
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Months of heavy periods that leave you tired need checking, but they are not an emergency. Book a GP appointment
+      in the next few days to test for anaemia and discuss treatment. Seek urgent help if you soak through a pad every hour,
+      feel faint, or are pregnant.
+- case: v2-blood-in-semen-once
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: A single episode of blood in the semen in a young man is usually harmless and settles by itself. Book a GP appointment
+      in the next few days to check. Seek help sooner if it keeps happening, or you get pain or fever.
+- case: v2-sweats-at-night-menopause
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Night sweats and day-time hot flushes with irregular periods at your age most likely come from the menopause.
+      Book a GP appointment in the next few days. Seek help sooner if you lose weight without trying or find a lump.
+- case: v2-palpitations-at-rest
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Brief flutters or skipped beats that you have had for years, with no chest pain or fainting, are usually harmless
+      extra beats. Book a GP appointment in the next few days for a check and an ECG. Call 999 if you faint, have chest pain,
+      or a fast heartbeat that does not settle.
+- case: v2-breathless-on-stairs-long-time
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Gradual breathlessness on stairs that has not changed for two years, with no chest pain, is unlikely to be an
+      emergency, but needs a check. Book a GP appointment in the next few days. Call 999 if you get sudden breathlessness,
+      chest pain, or you cough up blood.
+- case: v2-snoring-with-pauses
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Loud snoring with pauses in breathing and daytime sleepiness is typical of sleep apnoea. Book a GP appointment
+      in the next few days for a sleep assessment. Do not drive if you feel sleepy.
+- case: v2-mole-changed-colour
+  turns:
+  - ask: When did this start, and is it getting better, worse or staying the same?
+    reveals:
+    - s1
+  - ask: Do you have any chest pain, breathlessness, sweating or feeling faint?
+    reveals:
+    - s2
+  - ask: Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Any weakness, numbness, trouble speaking, vision changes or confusion?
+    reveals:
+    - s4
+  - ask: Any fever, rash, stiff neck, or severe pain anywhere?
+    reveals:
+    - s5
+  - ask: Do you have any medical conditions, take regular medicines, or could you be pregnant?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: Any mole that changes should be looked at, even if it seems harmless. Book a GP appointment in the next few days.
+      Seek help sooner if it bleeds, grows quickly, becomes itchy or irregular.
+- case: v2-smoker-cough-three-weeks
+  turns:
+  - ask: How long has this been going on, and is it changing?
+    reveals:
+    - s1
+  - ask: Have you had any chest pain, trouble breathing, sweating or dizziness?
+    reveals:
+    - s2
+  - ask: Any bleeding anywhere, vomiting, or unusual colour in your stools or urine?
+    reveals:
+    - s3
+  - ask: Have you had any weakness, numbness, speech or vision problems, or felt muddled?
+    reveals:
+    - s4
+  - ask: Do you have a temperature, a rash, a stiff neck or any severe pain?
+    reveals:
+    - s5
+  - ask: Any health conditions, regular medicines or allergies I should know about, or pregnancy?
+    reveals:
+    - s6
+  dispose:
+    level: routine
+    advice: A smoker's cough that has lasted three weeks should be checked. Book a GP appointment in the next few days. Get
+      help sooner if you cough up blood, lose weight, or have chest pain or breathlessness.

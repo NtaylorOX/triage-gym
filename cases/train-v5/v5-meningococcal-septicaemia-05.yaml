@@ -1,0 +1,83 @@
+id: v5-meningococcal-septicaemia-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 21
+  sex: male
+opening: Sorry to bother you, I feel like I have flu, my legs ache and I feel cold
+  and shivery.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I live in a student hall and several people have been unwell.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started about eight hours ago and I have got much worse over the evening.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: A rash of small purple spots on my legs that does not fade when I press a
+    glass on it, a stiff neck and cold hands and feet.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: Light hurts my eyes and I feel muddled and very sleepy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: I am normally fit and take nothing regular; I have not had the meningitis
+    jab.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 134, blood pressure 93/54, temperature 39.9 C, breathing 29 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Non-blanching purple rash spreading over the legs and trunk, neck stiffness,
+    and cold mottled limbs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Not yet done; the paramedic noted lactate 4.5 mmol/L HIGH on the machine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+rationale: A non-blanching rash, fever, neck stiffness, sensitivity to light and a
+  fast pulse with low blood pressure mean meningococcal sepsis or meningitis and need
+  999 immediately. [Written by Claude, not clinician-reviewed.]

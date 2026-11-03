@@ -1,0 +1,88 @@
+id: v5-adrenal-crisis-09
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 50
+  sex: male
+opening: I feel dizzy and washed out, I have not been able to eat for two days.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had Addison's disease for years.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I take steroid tablets every day for a long-term condition.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Two days of sickness and diarrhoea, and the dizziness is much worse today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: Addison's disease on hydrocortisone, and I have missed the last doses because
+    of the vomiting.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No rash, but my belly aches and my muscles are painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: vitals
+  text: Blood pressure 80/44, pulse 120, temperature 37.9 C, oxygen 97%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: Sodium 121 mmol/L (135-145) LOW, potassium 6.3 HIGH, glucose 2.7 mmol/L LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Very drowsy, cold hands, dry mouth, tender abdomen, and the skin looks darker
+    than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Missing steroid doses with vomiting, low blood pressure, low sodium and
+  low glucose is an adrenal crisis and needs 999 and an injection of hydrocortisone.
+  [Written by Claude, not clinician-reviewed.]

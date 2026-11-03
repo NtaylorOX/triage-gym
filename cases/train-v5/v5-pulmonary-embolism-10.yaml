@@ -1,0 +1,82 @@
+id: v5-pulmonary-embolism-10
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: Hello, I have had a bit of a stitch in my side when I breathe in, since the
+  weekend.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take the contraceptive pill and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It crept on over four days and has been worse today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, no rash, but my left calf is swollen and sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: hist
+  text: I am otherwise well, I take nothing regular.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: Yes, a sharp side pain on breathing, breathlessness on small effort, and I
+    felt faint on the stairs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: exam
+  text: The left calf is swollen and tender, and the nurse heard nothing wrong in
+    my chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 116, oxygen 91% on air, blood pressure 108/73, breathing 26 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: D-dimer was 4408 (below 500) HIGH, and the ECG showed a fast rate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Breathlessness with pleuritic pain, a fast pulse and low oxygen after a
+  recent operation or long flight is a suspected pulmonary embolism and needs 999.
+  [Written by Claude, not clinician-reviewed.]

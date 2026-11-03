@@ -1,0 +1,83 @@
+id: v5-asthma-moderate-05
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 18
+  sex: female
+opening: 'Quick question: My asthma has been playing up for a couple of days and the
+  blue inhaler is not lasting.'
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I am using the blue inhaler every 3 hours.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A cold started the asthma flare four days ago and it is slowly worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: Asthma on a brown inhaler that I have not used regularly; no steroid tablets
+    this year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: Wheeze and tight chest, breathless when I climb the stairs, but I can talk
+    in full sentences.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: exam
+  text: Widespread wheeze, speaking in sentences, no use of accessory muscles.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Oxygen 94% on air, pulse 116, breathing 24 a minute, peak flow 67% of my best.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Peak flow 309 when my best is 480.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: An asthma flare with peak flow around 60% of best, wheeze and heavy use
+  of the reliever needs same-day review for steroids and nebulisers, and 999 if it
+  worsens. [Written by Claude, not clinician-reviewed.]

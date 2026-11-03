@@ -1,0 +1,83 @@
+id: v5-bells-palsy-vs-stroke-11
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I cannot smile properly on the left and my ear feels sore.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did have a bit of an earache two days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Noticed on waking six hours ago, and it is not changing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: hist
+  text: No serious illness; no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever, no rash in the ear, and I cannot close the left eye fully.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s4
+  text: The whole of the left side of my face droops including my forehead, but my
+    arm and leg feel normal and my speech is clear.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: exam
+  text: Left facial weakness including the forehead, with normal arm and leg power
+    and speech.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Blood glucose normal and blood pressure normal; no scan yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Blood pressure 135/77, pulse 76, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: A facial droop that includes the forehead is likely Bell's palsy, but a
+  stroke must be excluded and the eye protected, so you need same-day assessment.
+  [Written by Claude, not clinician-reviewed.]

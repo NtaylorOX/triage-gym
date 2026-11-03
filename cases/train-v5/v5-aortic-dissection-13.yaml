@@ -1,0 +1,90 @@
+id: v5-aortic-dissection-13
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 65
+  sex: male
+opening: I have a bit of an ache between my shoulder blades, I think I slept awkwardly.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am a long-term smoker.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have high blood pressure that I do not always manage well.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It came on suddenly two hours ago, and it has spread down my back since.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s2
+  text: The pain is sharp and ripping, moves from my chest to my back, and I feel
+    sweaty and faint.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol, on amlodipine; my father died suddenly
+    at 52.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: My left arm feels a bit heavy and my vision went blurry for a minute.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: exam
+  text: Different blood pressure and pulse in the two arms, and a soft murmur the
+    doctor had not heard before.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: Chest X-ray showed a widened mediastinum; the ECG was not a heart attack.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Blood pressure 193/114 in the right arm and 124/70 in the left arm, pulse
+    97.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Sudden tearing chest and back pain with different blood pressure in each
+  arm is an aortic dissection until proven otherwise and needs 999. [Written by Claude,
+  not clinician-reviewed.]

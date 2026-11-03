@@ -1,0 +1,89 @@
+id: v5-early-appendicitis-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: female
+opening: I have had a bit of a tummy ache since yesterday, it started around my belly
+  button.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: The pain moved lower and to the right during the night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a normal lunch yesterday, nothing odd.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started at my belly button yesterday evening and moved to the lower right
+    side overnight, now sharper.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: A slight temperature of 37.9 and it hurts when I cough or hop.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: I vomited once and have had no appetite; no blood, normal stools.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: tests
+  text: White cells 16 HIGH with neutrophils high, CRP 53 HIGH, urine normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Temperature 38.2 C, pulse 92, blood pressure 114/68.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Tender in the right lower tummy with guarding and pain on the left side when
+    pressing, and rebound.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Pain that moves to the right lower tummy with tenderness, guarding and
+  a raised white cell count suggests appendicitis and needs a same-day surgical review.
+  [Written by Claude, not clinician-reviewed.]

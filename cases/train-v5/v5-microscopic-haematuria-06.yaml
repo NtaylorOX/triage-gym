@@ -1,0 +1,83 @@
+id: v5-microscopic-haematuria-06
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 59
+  sex: male
+opening: I had a routine health check and they found blood in my urine.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have no pain and no burning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I had no symptoms at all, only the dipstick result this week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: I cannot see any blood, my urine is the usual colour, and I have passed no
+    clots.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever, no loin pain and no weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: Ex-smoker; no medicines; no kidney stones.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: The urine dipstick showed blood 1+ with no protein or nitrites; kidney function
+    and the blood count are normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: A soft, non-tender tummy and no lumps in the loins.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Pulse 74, blood pressure 118/71, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: Blood found only on a dipstick with normal kidney tests needs a GP review
+  and repeat urine in the next few days to decide on further checks. [Written by Claude,
+  not clinician-reviewed.]

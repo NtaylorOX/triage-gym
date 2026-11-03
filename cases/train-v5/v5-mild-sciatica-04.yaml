@@ -1,0 +1,85 @@
+id: v5-mild-sciatica-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 54
+  sex: male
+opening: My leg tingles and aches from the buttock down to the calf.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It is worse when I sit for a long time.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It started after I lifted a heavy box.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: About a week ago, a bit better in the past two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No cancer or steroids; no fevers.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s4
+  text: Tingling down the outside of the calf, no weakness in the foot, and no numbness
+    around my bottom.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No trouble with my waterworks or bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: exam
+  text: Positive straight leg raise at 50 degrees, normal strength and reflexes, normal
+    sensation in the saddle area.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 79, blood pressure 120/71.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: No scans or blood tests needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: Pain down one leg after lifting with normal strength, bladder and bowel
+  function is mild sciatica; keep active, take painkillers and see a GP in the next
+  few days if it is not improving. [Written by Claude, not clinician-reviewed.]

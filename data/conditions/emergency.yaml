@@ -1,0 +1,625 @@
+- id: sepsis-urinary
+  gold: emergency
+  age: [62, 88]
+  open:
+  - My mum seems a bit off today, probably just tired. She is not herself.
+  - I feel a bit shivery and washed out since yesterday, I think I have caught something.
+  - I have been more sleepy than usual and my waterworks have been funny.
+  vol:
+  - I have had a bit of burning when I pass water for a couple of days.
+  - I am on tablets for my blood pressure.
+  s1:
+  - It started two days ago and has been getting worse each day.
+  - Slowly worse over three days, but much worse since this morning.
+  tests:
+  - Urine dipstick at the pharmacy was positive for leucocytes and nitrites; lactate {3.4-5.2:1} mmol/L (0.5-2.0) HIGH.
+  - Blood tests show white cells {19-27} (4-11) HIGH and CRP {210-320} (<5) HIGH.
+  vitals:
+  - Blood pressure {78-88}/{42-54}, pulse {116-134}, temperature {38.6-39.6:1} C, breathing {26-32} a minute.
+  - Pulse {120-138}, blood pressure {82-90}/{46-56}, temperature {38.4-39.2:1} C, oxygen {92-95}%.
+  hist:
+  - I have type 2 diabetes and I take metformin; no pregnancy possible.
+  - I take blood pressure tablets and had a urine infection last year.
+  exam:
+  - Tender over the bladder and the right loin, confused about the date, and skin cold and clammy.
+  rf: [tests, vitals]
+  why: Low blood pressure, a fast pulse, fever and a high lactate with a urinary infection mean urosepsis, which needs 999 and hospital treatment within the hour.
+- id: dka-new-diabetes
+  gold: emergency
+  age: [17, 45]
+  open:
+  - I have been so thirsty and keep going to the toilet, and I feel sick today.
+  - I think I have a stomach bug, I have been vomiting since last night and feel really tired.
+  - I have lost some weight lately and now I feel unwell with tummy ache.
+  vol:
+  - I have been drinking litres of water for weeks.
+  - I have lost about 6 kilos without trying.
+  s1:
+  - The thirst has been going on for about three weeks, the sickness started yesterday and is getting worse.
+  - Weeks of feeling run down, then the vomiting began yesterday and is getting worse.
+  s3:
+  - I have been sick several times but there is no blood in it, and my urine is pale and plentiful.
+  hist:
+  - Nothing known and no regular medicines; my aunt has type 1 diabetes.
+  - I am fit and well usually and take no medicines.
+  tests:
+  - Finger-prick glucose {26-33:1} mmol/L, blood ketones {4.1-6.2:1} mmol/L (normal below 0.6), venous pH {6.98-7.20:2}.
+  - Glucose {24-34:1} mmol/L on the pharmacy meter, ketones {3.8-5.9:1}, bicarbonate {6-12} (22-29) LOW.
+  vitals:
+  - Pulse {108-128}, breathing {24-30} a minute and deep, blood pressure {98-108}/{58-68}, oxygen 98%.
+  exam:
+  - Breath smells of pear drops, dry mouth, deep sighing breathing, and the tummy is mildly tender all over.
+  rf: [tests, exam]
+  why: A very high glucose with high ketones, acidic blood and deep fast breathing is diabetic ketoacidosis and needs 999 and hospital treatment today.
+- id: gi-bleed-anaemia
+  gold: emergency
+  age: [55, 85]
+  open:
+  - I have felt tired and a bit dizzy when I stand up for the last few days.
+  - I seem to be getting breathless on the stairs, I think I am just getting old.
+  - I have had some indigestion and I feel washed out.
+  vol:
+  - I take ibuprofen most days for my knees.
+  - I have had a sore stomach on and off for months.
+  s1:
+  - Over about a week, worse in the last two days.
+  s3:
+  - My stools have been black and sticky like tar for three days, and I vomited some dark brown stuff this morning.
+  - Yes, I have passed black tarry stools twice today and they smell terrible.
+  hist:
+  - I take ibuprofen for arthritis and low-dose aspirin for my heart.
+  - I take warfarin for an irregular heartbeat.
+  tests:
+  - Haemoglobin {58-72} g/L (130-170) LOW, urea {14-20} mmol/L HIGH, from my GP bloods yesterday.
+  vitals:
+  - Sitting pulse {104-120}, lying blood pressure {104-112}/60, standing {78-88}/50, oxygen 96%.
+  exam:
+  - Pale, tender in the upper tummy, and black stool on the rectal examination.
+  rf: [s3, tests]
+  why: Black tarry stools, a haemoglobin around 60 and a fast pulse with a falling blood pressure mean a significant upper gastrointestinal bleed, which needs 999.
+- id: pulmonary-embolism
+  gold: emergency
+  age: [28, 72]
+  open:
+  - I have had a bit of a stitch in my side when I breathe in, since the weekend.
+  - My calf has been a bit sore after the long drive, and I feel a bit short of puff.
+  - I have been a bit breathless since my operation, probably just out of condition.
+  vol:
+  - I had a hip operation three weeks ago.
+  - I flew back from Australia four days ago.
+  - I take the contraceptive pill and I smoke.
+  s1:
+  - It crept on over four days and has been worse today.
+  s2:
+  - Sharp pain on the right when I breathe in, I get breathless walking across the room, and my heart is racing.
+  - Yes, a sharp side pain on breathing, breathlessness on small effort, and I felt faint on the stairs.
+  s5:
+  - No fever, no rash, but my left calf is swollen and sore.
+  hist:
+  - I had an operation recently and I take the pill; no blood thinners.
+  - I am otherwise well, I take nothing regular.
+  tests:
+  - D-dimer was {2400-4800} (below 500) HIGH, and the ECG showed a fast rate.
+  vitals:
+  - Pulse {112-128}, oxygen {87-91}% on air, blood pressure {104-116}/{64-74}, breathing {24-28} a minute.
+  exam:
+  - The left calf is swollen and tender, and the nurse heard nothing wrong in my chest.
+  rf: [s2, vitals]
+  why: Breathlessness with pleuritic pain, a fast pulse and low oxygen after a recent operation or long flight is a suspected pulmonary embolism and needs 999.
+- id: aortic-dissection
+  gold: emergency
+  age: [48, 76]
+  sex: male
+  open:
+  - I have a bit of an ache between my shoulder blades, I think I slept awkwardly.
+  - Something in my back went while I was at the gym and now it is a bit sore.
+  - I feel a bit sweaty and sore in my upper back, I put it down to a pulled muscle.
+  vol:
+  - I have high blood pressure that I do not always manage well.
+  - I am a long-term smoker.
+  s1:
+  - It came on suddenly two hours ago, and it has spread down my back since.
+  s2:
+  - The pain is sharp and ripping, moves from my chest to my back, and I feel sweaty and faint.
+  s4:
+  - My left arm feels a bit heavy and my vision went blurry for a minute.
+  hist:
+  - High blood pressure and high cholesterol, on amlodipine; my father died suddenly at 52.
+  tests:
+  - Chest X-ray showed a widened mediastinum; the ECG was not a heart attack.
+  vitals:
+  - Blood pressure {188-205}/{104-116} in the right arm and {120-132}/{70-80} in the left arm, pulse {96-112}.
+  exam:
+  - Different blood pressure and pulse in the two arms, and a soft murmur the doctor had not heard before.
+  rf: [s2, vitals, exam]
+  why: Sudden tearing chest and back pain with different blood pressure in each arm is an aortic dissection until proven otherwise and needs 999.
+- id: ectopic-pregnancy
+  gold: emergency
+  age: [19, 40]
+  sex: female
+  open:
+  - I have had some low tummy discomfort on one side since yesterday, probably my period starting.
+  - I feel a bit dizzy and I have a dull ache down below, nothing major.
+  - I have had a bit of spotting and a niggle on the left side, I am a few days late.
+  vol:
+  - My last period was seven weeks ago, which is a bit late for me.
+  - I have had a coil fitted before and I had a chlamydia infection two years ago.
+  s1:
+  - The ache began yesterday and became sharper this afternoon, mostly on the left.
+  s3:
+  - Some dark spotting for two days; the pain is now sharp and my shoulder tip hurts.
+  hist:
+  - No regular medicines; I had a coil removed last month and I am not sure if I am pregnant.
+  tests:
+  - A home pregnancy test was positive and the clinic blood hCG was {1400-4200}, with no pregnancy seen in the womb on the scan.
+  vitals:
+  - Pulse {110-124}, blood pressure {86-96}/{50-60}, oxygen 99%, temperature 36.9 C.
+  exam:
+  - Tender on the left of the lower tummy with guarding, and pale and clammy.
+  rf: [s3, tests, vitals]
+  why: A positive pregnancy test, one-sided pain, shoulder-tip pain and a low blood pressure with a fast pulse suggest a ruptured ectopic pregnancy and need 999.
+- id: hyperkalaemia-kidney
+  gold: emergency
+  age: [58, 84]
+  open:
+  - My legs feel weak and heavy today, I think I overdid the gardening.
+  - I feel a bit odd, a bit flat and my heart feels a bit skippy.
+  - I have been off my food and my muscles ache a bit.
+  vol:
+  - I have kidney disease and see the renal clinic twice a year.
+  - I started a new tablet for my blood pressure last week.
+  s1:
+  - Two days, slowly worsening, and my legs are now quite weak.
+  s2:
+  - My heart is skipping and fluttering and I felt faint once, but no chest pain.
+  hist:
+  - Chronic kidney disease, on ramipril and spironolactone, plus a potassium-rich salt substitute.
+  tests:
+  - Potassium {6.9-7.6:1} mmol/L (3.5-5.3) HIGH, creatinine {310-420} (60-110) HIGH, and the ECG showed tall peaked T waves.
+  vitals:
+  - Pulse {42-52} and irregular, blood pressure {96-108}/{54-62}, oxygen 97%.
+  exam:
+  - Weak legs with reduced reflexes and a slow irregular pulse.
+  rf: [tests, s2]
+  why: A potassium above 6.5 with ECG changes and a slow irregular pulse in kidney disease is life-threatening hyperkalaemia and needs 999.
+- id: adrenal-crisis
+  gold: emergency
+  age: [30, 70]
+  open:
+  - I have had a vomiting bug and I cannot keep my tablets down, I feel very weak.
+  - I feel dizzy and washed out, I have not been able to eat for two days.
+  - I have a tummy upset and I am feeling a bit light-headed today.
+  vol:
+  - I take steroid tablets every day for a long-term condition.
+  - I have had Addison's disease for years.
+  s1:
+  - Two days of sickness and diarrhoea, and the dizziness is much worse today.
+  hist:
+  - Addison's disease on hydrocortisone, and I have missed the last doses because of the vomiting.
+  - Long-term prednisolone for polymyalgia, I stopped it suddenly last week.
+  s5:
+  - No rash, but my belly aches and my muscles are painful.
+  tests:
+  - Sodium {116-124} mmol/L (135-145) LOW, potassium {5.9-6.6:1} HIGH, glucose {2.4-3.2:1} mmol/L LOW.
+  vitals:
+  - Blood pressure {70-82}/{40-52}, pulse {118-132}, temperature {37.8-38.5:1} C, oxygen 97%.
+  exam:
+  - Very drowsy, cold hands, dry mouth, tender abdomen, and the skin looks darker than usual.
+  rf: [tests, vitals, hist]
+  why: Missing steroid doses with vomiting, low blood pressure, low sodium and low glucose is an adrenal crisis and needs 999 and an injection of hydrocortisone.
+- id: subarachnoid-haemorrhage
+  gold: emergency
+  age: [30, 62]
+  open:
+  - I have a headache that started this morning, it is a bit worse than usual.
+  - I had a headache come on while I was out running, I have taken paracetamol.
+  - My neck is a bit stiff and I have a sore head, I think I slept wrong.
+  vol:
+  - I rarely get headaches.
+  - I am a smoker and my mother had a brain aneurysm.
+  s1:
+  - It hit me within a second, like being struck on the back of the head, about three hours ago.
+  - It came on instantly during exercise and reached its worst in seconds.
+  s4:
+  - I felt sick, I was briefly confused, and light hurts my eyes.
+  s5:
+  - My neck is stiff and I vomited twice, but no rash and no temperature.
+  tests:
+  - The CT head scan done within six hours showed blood around the brain.
+  vitals:
+  - Blood pressure {168-186}/{96-108}, pulse {58-66}, temperature 37.0 C.
+  exam:
+  - Neck stiffness and the pupils were not quite equal.
+  rf: [s1, s5, exam]
+  why: A sudden worst-ever headache that peaks within seconds, with vomiting, neck stiffness and light sensitivity, may be a subarachnoid haemorrhage and needs 999.
+- id: meningococcal-septicaemia
+  gold: emergency
+  age: [16, 30]
+  open:
+  - I feel like I have flu, my legs ache and I feel cold and shivery.
+  - I have a headache and a high temperature, I think it is freshers' flu.
+  - I am feeling rough since this morning and I have some spots on my legs.
+  vol:
+  - I live in a student hall and several people have been unwell.
+  - I started uni last month and have not had my meningitis vaccine.
+  s1:
+  - It started about eight hours ago and I have got much worse over the evening.
+  s4:
+  - Light hurts my eyes and I feel muddled and very sleepy.
+  s5:
+  - A rash of small purple spots on my legs that does not fade when I press a glass on it, a stiff neck and cold hands and feet.
+  hist:
+  - I am normally fit and take nothing regular; I have not had the meningitis jab.
+  vitals:
+  - Pulse {124-142}, blood pressure {88-96}/{48-58}, temperature {39.2-40.1:1} C, breathing {26-32} a minute.
+  exam:
+  - Non-blanching purple rash spreading over the legs and trunk, neck stiffness, and cold mottled limbs.
+  tests:
+  - Not yet done; the paramedic noted lactate {4.0-6.0:1} mmol/L HIGH on the machine.
+  rf: [s5, vitals, exam]
+  why: A non-blanching rash, fever, neck stiffness, sensitivity to light and a fast pulse with low blood pressure mean meningococcal sepsis or meningitis and need 999 immediately.
+- id: stemi-atypical
+  gold: emergency
+  age: [50, 82]
+  open:
+  - I have had indigestion since breakfast that will not go away, it is a bit uncomfortable.
+  - There is an odd ache in my jaw and my left arm feels a bit tired, nothing dramatic.
+  - I feel a bit sweaty and nauseous, I think it was something I ate.
+  vol:
+  - I have diabetes and high cholesterol.
+  - My father had a heart attack at 58.
+  s1:
+  - It began an hour and a half ago and has not eased with antacids.
+  s2:
+  - A heavy pressure in the middle of my chest spreading to my jaw, with a cold sweat and some breathlessness.
+  hist:
+  - Type 2 diabetes, high blood pressure, ex-smoker, taking metformin and a statin.
+  tests:
+  - The ECG shows ST elevation in the inferior leads and the troponin is {320-2400} ng/L (below 14) HIGH.
+  vitals:
+  - Pulse {48-58}, blood pressure {92-104}/{56-64}, oxygen 95%.
+  exam:
+  - Pale and sweaty, clammy skin, and a normal chest sound.
+  rf: [s2, tests]
+  why: Jaw and arm discomfort with a cold sweat, ST elevation on the ECG and a raised troponin is a heart attack and needs 999 now.
+- id: testicular-torsion
+  gold: emergency
+  age: [12, 30]
+  sex: male
+  open:
+  - I have a bit of an ache in my groin and lower tummy, it came on when I woke up.
+  - My balls feel a bit sore, probably from cycling.
+  - I have had a stomach ache and felt sick since last night.
+  vol:
+  - I have not had any injury.
+  - I did not mention it earlier because I was embarrassed.
+  s1:
+  - It started suddenly about five hours ago, and the pain is much worse now.
+  s3:
+  - I have vomited twice, no blood and no problems passing water.
+  s5:
+  - No fever; the pain is severe and the left testicle is swollen and very tender.
+  exam:
+  - The left testicle is high, swollen, red and extremely tender, with no cremasteric reflex.
+  - The left testicle lies higher and horizontally compared with the right and any touch causes severe pain.
+  tests:
+  - Urine dipstick was negative.
+  rf: [s1, exam]
+  why: Sudden severe testicular pain in a young male with a high, tender testicle is torsion until proven otherwise, and needs 999 because surgery within hours saves the testicle.
+- id: allergic-reaction-airway
+  gold: emergency
+  age: [18, 60]
+  open:
+  - I have come out in a few itchy hives after dinner and my lips feel a bit tingly.
+  - I think I am having a mild allergic reaction to something I ate, I feel a bit strange.
+  - My face feels a bit puffy and I have a cough since the meal.
+  vol:
+  - I had a prawn curry about 20 minutes ago.
+  - I am allergic to nuts but I thought the sauce was safe.
+  s1:
+  - It started 20 minutes after eating and is getting worse every few minutes.
+  s2:
+  - My throat feels tight, my voice is hoarse, I am wheezing and I feel faint.
+  hist:
+  - Hay fever and asthma; I carry an adrenaline pen that I have not used yet.
+  vitals:
+  - Pulse {118-134}, blood pressure {82-92}/{44-54}, oxygen {89-93}%.
+  exam:
+  - Swollen lips and tongue, widespread hives, and a wheeze on breathing out.
+  tests:
+  - No tests; the paramedic noted oxygen {89-93}%.
+  rf: [s2, vitals, exam]
+  why: Hives with lip and tongue swelling, a tight throat, wheeze and low blood pressure after food is anaphylaxis and needs adrenaline and 999 now.
+- id: hypoglycaemia-insulin
+  gold: emergency
+  age: [22, 78]
+  open:
+  - My husband says I am being odd and snappy, but I feel fine, just a bit hungry.
+  - I feel a bit shaky and sweaty and I cannot concentrate.
+  - My dad is acting drunk but he has not had a drink, he seems a bit vague.
+  vol:
+  - I take insulin for diabetes.
+  - I skipped lunch after the injection.
+  s1:
+  - It started about an hour ago and the confusion is getting worse.
+  s4:
+  - Yes, I am confused, my speech is slurred and I cannot do simple things.
+  hist:
+  - Type 1 diabetes on insulin, and I took my usual dose and then did not eat.
+  tests:
+  - Finger-prick glucose {1.2-2.0:1} mmol/L and the glucose gel did not help.
+  vitals:
+  - Pulse {104-122}, blood pressure {128-146}/{78-90}, sweaty, oxygen 98%.
+  exam:
+  - Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
+  rf: [s4, tests]
+  why: A glucose below 2 with confusion and slurred speech on insulin is severe hypoglycaemia and needs 999 because they cannot safely swallow sugar.
+- id: spontaneous-pneumothorax
+  gold: emergency
+  age: [17, 40]
+  sex: male
+  open:
+  - I have a sharp pain at the top of my chest on one side, I think I pulled something.
+  - I have been a bit short of breath and have a sharp stitch since this morning.
+  - I think I have a muscle strain from sleeping badly, it hurts when I take a deep breath.
+  vol:
+  - I am tall and thin and I smoke.
+  - I vape most days.
+  s1:
+  - Suddenly while sitting at my desk about three hours ago, and getting a bit worse.
+  s2:
+  - Sharp pain on the left that gets worse on breathing in, and I am breathless on walking only a short way.
+  s5:
+  - No fever, no cough; my heart feels like it is racing.
+  tests:
+  - The chest X-ray shows a large left pneumothorax with the lung collapsed and the heart pushed to the right.
+  vitals:
+  - Oxygen {86-90}% on air, pulse {118-132}, blood pressure {96-106}/{58-68}, breathing {26-32} a minute.
+  exam:
+  - No breath sounds on the left side, the chest is hyper-resonant, and the windpipe is pushed slightly to the right.
+  rf: [vitals, exam]
+  why: A collapsed lung with low oxygen, a fast pulse and a deviated windpipe is a tension pneumothorax and needs 999.
+- id: acute-limb-ischaemia
+  gold: emergency
+  age: [60, 88]
+  open:
+  - My foot feels a bit cold and tingly, I think it is the weather.
+  - I have a funny feeling in my leg and my toes look a bit pale.
+  - My calf has been a bit crampy since this morning and it will not go away.
+  vol:
+  - I have an irregular heartbeat and I am supposed to take a blood thinner, but I stopped it.
+  - I smoke and I have poor circulation in my legs.
+  s1:
+  - It began suddenly about four hours ago and has not improved.
+  s4:
+  - My foot feels numb and I cannot move my toes properly.
+  s5:
+  - The leg is very painful but no fever and no rash.
+  hist:
+  - Atrial fibrillation, I stopped my apixaban two weeks ago; also high blood pressure.
+  exam:
+  - The foot is pale, cold and mottled, with no pulse at the ankle and reduced feeling in the toes.
+  vitals:
+  - Pulse {104-130} and irregular, blood pressure {146-170}/{84-96}, oxygen 96%.
+  tests:
+  - The ECG shows atrial fibrillation; no other tests yet.
+  rf: [s4, exam]
+  why: A sudden cold, pale, numb leg with no pulse is acute limb ischaemia and needs 999, because the limb is lost within hours.
+- id: strangulated-hernia
+  gold: emergency
+  age: [50, 85]
+  open:
+  - I have a lump in my groin that has been there a while, but today it is more uncomfortable.
+  - I have been a bit sick and constipated, and a bit of a lump in my groin is sore.
+  - I have a bit of a stomach ache and I have not opened my bowels for a day.
+  vol:
+  - The lump has been there for about a year and usually goes away when I lie down.
+  - I have had a hernia on the right for years.
+  s1:
+  - The lump became painful 12 hours ago and does not go back in, and the pain is getting worse.
+  s3:
+  - I have been vomiting green fluid, and I have not passed wind or stool since yesterday.
+  s5:
+  - No rash, but the area over the lump is red and the pain is severe.
+  exam:
+  - A firm, tender, red lump in the right groin that cannot be pushed back, and a swollen tummy.
+  vitals:
+  - Pulse {104-118}, temperature {37.8-38.4:1} C, blood pressure {108-122}/{64-76}.
+  tests:
+  - Lactate {3.0-4.6:1} mmol/L HIGH and white cells {15-20} HIGH on arrival.
+  rf: [s3, exam]
+  why: A painful, red hernia that will not go back in with green vomiting and a swollen tummy is a strangulated hernia with bowel obstruction and needs 999 for emergency surgery.
+- id: cauda-equina
+  gold: emergency
+  age: [28, 62]
+  open:
+  - I have had a bad back for a week and now it is a bit worse, with some numbness.
+  - My back and leg are sore, and I have been a bit constipated.
+  - My sciatica has been bad, and I have had trouble getting started when I pass water.
+  vol:
+  - I did some heavy lifting a week ago.
+  - I have had a slipped disc before.
+  s1:
+  - A week of sciatica down both legs, but in the last day it has got much worse.
+  s3:
+  - I am having trouble passing water, I cannot feel when I need to go, and I have leaked a little.
+  s4:
+  - Numb in the saddle area, between my legs, and both legs feel weak.
+  exam:
+  - Reduced sensation in the saddle area, weak ankles, reduced reflexes, and a loose anal tone.
+  vitals:
+  - Pulse {70-84}, blood pressure {122-138}/{76-86}, temperature 36.8 C.
+  tests:
+  - A bladder scan found {620-900} ml retained after passing water.
+  rf: [s3, s4, tests]
+  why: Back pain with numbness between the legs, trouble passing water and weak legs is cauda equina syndrome and needs 999 for an urgent MRI and surgery.
+- id: severe-pre-eclampsia
+  gold: emergency
+  age: [20, 40]
+  sex: female
+  open:
+  - I am 35 weeks pregnant and have a headache that paracetamol is not shifting.
+  - My feet and hands are very swollen and I am seeing little flashing lights.
+  - I have a pain at the top of my tummy under my ribs and I feel a bit sick.
+  vol:
+  - This is my first pregnancy and it has been uneventful so far.
+  - The midwife mentioned my blood pressure was a little high last week.
+  s1:
+  - The headache began yesterday and is worse today; the flashing lights started this morning.
+  s2:
+  - No chest pain, but I am a bit short of breath lying flat.
+  s4:
+  - I keep seeing flashing lights, the vision is blurred, and I feel a bit muddled.
+  vitals:
+  - Blood pressure {168-184}/{108-118}, pulse {92-106}, oxygen 97%.
+  tests:
+  - Urine protein 3+ on the dipstick; platelets {70-95} (150-400) LOW and ALT {180-320} HIGH.
+  exam:
+  - Swollen face and hands, brisk reflexes with clonus, and tenderness under the right ribs.
+  rf: [s4, vitals, tests]
+  why: A severe headache with flashing lights, a blood pressure of 170/110 and protein in the urine at 35 weeks is severe pre-eclampsia and needs 999 to prevent a seizure.
+- id: carbon-monoxide
+  gold: emergency
+  age: [22, 60]
+  open:
+  - My head has ached on and off for days and I have felt sick, probably a bug going round the house.
+  - We have all been tired and headachy this week, I cannot work out why.
+  - I keep feeling dizzy and muddled when I am at home but better when I go out.
+  vol:
+  - The whole family has had similar symptoms, and the dog has been lethargic.
+  - We had the gas boiler on a lot this week during the cold snap.
+  s1:
+  - It has built up over a week and it gets better when I am away from the house.
+  s2:
+  - I have chest tightness, and my heart is racing even when I rest.
+  s4:
+  - I feel muddled and have vision problems, and I nearly fainted this morning.
+  hist:
+  - No medical problems; my boiler has not been serviced for three years.
+  tests:
+  - The fire service meter showed carbon monoxide at {80-140} ppm in the kitchen; the COHb on my blood gas was {24-34:1}% (below 3 normally).
+  vitals:
+  - Pulse {104-116}, blood pressure {132-146}/{80-90}; oxygen 100% on the finger probe, which can be falsely normal.
+  exam:
+  - Cherry-pink flushed skin, unsteady walking, and slow thinking.
+  rf: [tests, s4]
+  why: Headaches, dizziness and confusion in several people at home that improve away from it, with a high carboxyhaemoglobin, is carbon monoxide poisoning; leave the house and call 999.
+- id: paracetamol-overdose
+  gold: emergency
+  age: [16, 50]
+  open:
+  - I have a bit of a stomach ache and I feel sick, I am sure it is nothing.
+  - I did something silly last night but I feel fine now, just a bit queasy.
+  - I have had an upset stomach and I just wanted to check that I am OK.
+  vol:
+  - I have been very low in mood recently.
+  - We had a bad argument yesterday.
+  s1:
+  - It started last night and I have been sick a few times since this morning.
+  hist:
+  - I took about 30 paracetamol tablets last night after an argument, and I did not tell anyone.
+  - I took a whole packet of paracetamol and ibuprofen about 14 hours ago because I was upset.
+  tests:
+  - Paracetamol level {210-340} mg/L at 14 hours, well above the treatment line; ALT {60-180} (rising) and INR {1.3-1.8:1}.
+  vitals:
+  - Pulse {96-108}, blood pressure {112-126}/{68-78}, temperature 37.2 C, oxygen 99%.
+  exam:
+  - Tender in the upper right tummy but otherwise well.
+  rf: [hist, tests]
+  why: Taking a large amount of paracetamol can cause fatal liver failure even when you feel well at first; this needs 999 and treatment with acetylcysteine today, and a mental health assessment.
+- id: neutropenic-sepsis
+  gold: emergency
+  age: [35, 78]
+  open:
+  - I feel a bit warm and shivery, but I had my chemo last week so I thought it was normal.
+  - I have a sore mouth and I feel a bit off, no big problems.
+  - I have a bit of a temperature and I feel a bit tired.
+  vol:
+  - I am on chemotherapy for breast cancer.
+  - My last cycle was eight days ago.
+  s1:
+  - It began this morning and I have been getting shivers every hour.
+  s5:
+  - I have a temperature of 38.6, no rash, but I have a sore mouth and a red tender port site.
+  hist:
+  - Chemotherapy eight days ago for cancer; I have a chest port.
+  tests:
+  - Neutrophils {0.1-0.4:1} (1.5-7.5) LOW, white cells {0.5-1.1:1} LOW, CRP {80-160} HIGH.
+  vitals:
+  - Temperature {38.4-39.3:1} C, pulse {112-126}, blood pressure {92-104}/{54-64}, oxygen 96%.
+  exam:
+  - The skin around the port is red and tender, the mouth has sores, and nothing was heard in the chest.
+  rf: [hist, tests, vitals]
+  why: A fever during chemotherapy with a very low neutrophil count is neutropenic sepsis and needs 999 and antibiotics within the hour.
+- id: svt-hypotension
+  gold: emergency
+  age: [25, 75]
+  open:
+  - My heart has been racing for the last couple of hours and I feel a bit light-headed.
+  - I feel a bit odd, my pulse feels fast and my vision keeps going grey at the edges.
+  - I felt a flutter after coffee and it has not settled, I am a bit clammy.
+  vol:
+  - I have had short episodes of fast heartbeat before that settled by themselves.
+  - I have an overactive thyroid.
+  s1:
+  - It started suddenly three hours ago and has not stopped, unlike my usual episodes.
+  s2:
+  - Chest pressure with the racing heart, breathless and I nearly fainted twice.
+  tests:
+  - The ECG shows a regular narrow-complex tachycardia at {180-215} per minute.
+  vitals:
+  - Pulse {180-215}, blood pressure {78-88}/{46-56}, oxygen 94%, clammy.
+  exam:
+  - Pale, cold hands, and a very fast regular pulse.
+  hist:
+  - No regular medicines apart from carbimazole; I have been ill recently.
+  rf: [s2, vitals]
+  why: A very fast heart rate with chest pressure, near-fainting and low blood pressure means the rhythm is not tolerated and needs 999 and urgent treatment.
+- id: acute-stroke-wakeup
+  gold: emergency
+  age: [55, 85]
+  open:
+  - My wife says my face looks a bit different this morning, I think I slept on it.
+  - I woke up a bit clumsy on my right side and my mouth feels odd.
+  - I have been a bit slurry when I talk since I woke, probably just tired.
+  vol:
+  - I have atrial fibrillation and high blood pressure.
+  - I woke up at 7 and was fine at 11 the night before.
+  s1:
+  - I found it when I woke up three hours ago; it has not changed.
+  s4:
+  - The right side of my face droops, my right arm drifts down and my speech is slurred.
+  s5:
+  - No fever and no rash, no headache, but I dropped my cup.
+  hist:
+  - Atrial fibrillation and high blood pressure; I take apixaban but I missed a few doses.
+  vitals:
+  - Blood pressure {176-198}/{98-110}, pulse {88-108} irregular, glucose {5.2-7.6:1} mmol/L.
+  exam:
+  - Right facial droop, right arm drift, slurred speech, and reduced power in the right hand.
+  rf: [s4, exam]
+  why: Facial droop, arm weakness and slurred speech are the signs of a stroke, and 999 is needed now because clot-busting treatment works only in the first hours.
+- id: perforated-viscus
+  gold: emergency
+  age: [45, 85]
+  open:
+  - I have had a bit of a tummy ache since lunch, it is sore when I move.
+  - My stomach is a bit sore and I would rather lie still, it is probably indigestion.
+  - I feel a bit bloated and the pain has spread across my tummy.
+  vol:
+  - I have had stomach ulcers before.
+  - I take diclofenac for arthritis and I have had a bit of indigestion lately.
+  s1:
+  - It began suddenly three hours ago in the upper tummy and it is spread all over now.
+  s3:
+  - I have vomited once; no blood, but I have not passed wind.
+  s5:
+  - Fever of 38.2 and the pain is severe; every bump in the car made it worse.
+  exam:
+  - The tummy is rigid and board-like, with tenderness all over and no bowel sounds.
+  vitals:
+  - Pulse {112-128}, blood pressure {92-104}/{54-64}, temperature {37.9-38.6:1} C.
+  tests:
+  - Air under the diaphragm on the chest X-ray and white cells {17-24} HIGH.
+  rf: [exam, tests]
+  why: Sudden severe tummy pain with a rigid abdomen and free air under the diaphragm is a perforation with peritonitis and needs 999 for emergency surgery.
