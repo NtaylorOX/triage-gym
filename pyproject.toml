@@ -54,5 +54,5 @@ markers = ["gpu: needs a GPU", "slow: slow test", "api: calls a paid or remote m
 addopts = "-m 'not gpu and not api'"
 
 [[tool.mypy.overrides]]
-module = ["transformers", "datasets", "peft", "trl", "mlflow", "torch"]
+module = ["transformers", "datasets", "peft", "trl", "trl.*", "transformers.*", "peft.*", "mlflow", "torch"]
 ignore_missing_imports = true  # optional `train` extra, not installed for local checks

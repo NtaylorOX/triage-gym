@@ -43,7 +43,7 @@ hf_cache = modal.Volume.from_name("triage-hf-cache", create_if_missing=True)
     gpu={gpu!r},
     timeout={timeout},
     max_containers=1,
-    secrets=[modal.Secret.from_name({secret!r})],
+    secrets=[modal.Secret.from_name(n) for n in {secrets!r}],
     volumes={{"/root/.cache/huggingface": hf_cache}},
 )
 def train() -> int:
@@ -105,7 +105,7 @@ class ModalLauncher:
             repo_dir=str(REPO_ROOT),
             gpu=spec.gpu,
             timeout=timeout,
-            secret=spec.modal_secret,
+            secrets=[spec.modal_secret, *spec.extra_secrets],
             base_image=BASE_CUDA if spec.cuda_devel else BASE_SLIM,
             build_steps=build_steps(spec),
         )
