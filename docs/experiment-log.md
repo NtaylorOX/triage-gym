@@ -191,3 +191,10 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Result:** base 70.9% (±2.7), SFT v1 43.7%, SFT v2 44.3% (stop turn works: 298 of 298). The 34.8% to 45.6% "gain" in entry 19 came from comparing against a no-reasoning baseline; the SFT data were tool-call-only, so SFT removed reasoning.
 - **Tells us:** the stack runs end to end, but nothing is yet shown to *improve* a model. The eval and the data must use the same decoding as the RL rollouts. Kernels used: SFT v2 ran with SDPA + flash-linear-attention + Liger on an A10 (3.9 s/step vs 8 s/step on L4 with the fallback path); the `KERNELS` line was not captured in the Modal log window.
 - **Next:** GRPO from the base model with `tool_choice=auto`, scored against 70.9%.
+
+## 21. GRPO from base improves GSM8K 70.9% to 80.0% (2026-11-03)
+- **Tried:** GRPO from the base model, `tool_choice=auto`, mixed-pass-rate problem filter, 50 steps planned (see `docs/sanity-gsm8k.md`).
+- **Result:** checkpoint-40 scores 80.0% (±2.4, 285 scored, 15 errored) vs base 70.9% (±2.7) on the same 300 test problems. Train reward about 0.5 to about 0.55 to 0.83.
+- **Tells us:** the stack (TRL GRPO + vLLM colocate + LoRA + Inspect eval) can improve a small model on a known task, so RL on the triage environment is worth trying. One seed, not the final checkpoint.
+- **Not verified:** the same gain with thinking on; seed variance; why 15 episodes errored.
+- **Live tracking:** Trackio needs a Gradio Space, which needs HF PRO (402 on free). The `TRACKIO_SPACE_ID` hook is in `triage_gym.live` for when a server exists.

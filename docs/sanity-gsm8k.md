@@ -86,9 +86,16 @@ before calling the tools and scores far higher. Same 300 test problems, today's 
 | Base | auto | **70.9%** (±2.7) | about 2,800 characters of reasoning per episode; 11 of 300 errored |
 | SFT v1 | auto | 43.7% (±2.9) | trained on tool-call-only rows; no reasoning; never stops after submit (1 of 292) |
 | SFT v2 (stop turn) | auto | 44.3% (±2.9) | stops after submit in 298 of 298 |
+| GRPO from base (checkpoint-40 of 50) | auto | **80.0%** (±2.4) | 285 scored, 15 of 300 errored (generation errors; base had 11); 76.0% vs 68.3% if errors count as wrong |
 | Base / SFT / GRPO | any | 34.8 / 45.6 / 35.2% | handicapped baseline; on today's stack `any` also produced runaway generations |
 
 So the earlier "SFT 34.8 to 45.6" was not an improvement: the rejection-sampled rows came from forced tool-call-only episodes, so SFT taught the model to skip reasoning.
 Against the fair baseline SFT lost about 27 points. What does hold: SFT, LoRA serving, GRPO training and the Inspect eval all run end to end, and the stop-turn fix works.
 The GRPO v1 comparison is also void (it started from SFT v1 and was scored with forced tool calls).
 Not isolated: whether the runaway generations under `tool_choice=any` come from a vLLM version change; versions were not logged before 2026-11-03 (they are now, in `versions.txt` next to each eval log).
+
+## GRPO from base, tool_choice auto (2026-11-03)
+GRPO straight from Qwen3.5-2B (no SFT), LoRA, 8 prompts x 8 samples per step, lr 1e-5, cap 3072 tokens, problems filtered to mixed pass rate (0.2 to 0.8 over 4 samples) from 1,000 train problems, SDPA + flash-linear-attention, on an L40S.
+Train reward rose from about 0.5 (steps 1 to 10) to about 0.55 to 0.83 (steps 35 to 49), noisy. The job reached step 49 and hit its 2 h timeout before the final eval, so checkpoint-40 was scored in a separate A10 job (same 300 test problems, auto tool choice): **80.0% vs 70.9% base**, +9 points (about 2.5 SE of the difference). One run, one seed.
+Caveats: not the last checkpoint; TRL ends an episode on the first text-only reply while the eval gives a reminder turn; thinking mode is off in both training and eval; causal-conv1d unavailable (slow fallback); package versions are logged, not pinned.
+Logs: `NTaylor/triage-gym-traces`, run id `sanity-grpo-base`; checkpoints `runs/sanity-grpo-base/`.
