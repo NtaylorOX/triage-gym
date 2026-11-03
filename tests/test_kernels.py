@@ -42,5 +42,9 @@ def test_build_steps() -> None:
         run_id="abc", command="x", hub_repo="r", build_pip=["trl", "vllm"], build_kernels=["flash-attn"]
     )
     out = build_steps(spec)
-    assert ".pip_install(*['trl', 'vllm'])" in out and "--no-build-isolation flash-attn" in out
+    assert (
+        ".pip_install(*['trl', 'vllm'])" in out
+        and "--no-build-isolation flash-attn" in out
+        and "FLASH_ATTN_CUDA_ARCHS=89" in out
+    )
     assert build_steps(JobSpec(run_id="abc", command="x", hub_repo="r")) == ""

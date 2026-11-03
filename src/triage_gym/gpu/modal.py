@@ -63,7 +63,11 @@ REPO_ROOT = Path(__file__).resolve().parents[3]
 
 
 BASE_SLIM = 'modal.Image.debian_slim(python_version="3.12")'
-BASE_CUDA = 'modal.Image.from_registry("nvidia/cuda:12.4.1-devel-ubuntu22.04", add_python="3.12")'
+BASE_CUDA = 'modal.Image.from_registry("nvidia/cuda:13.0.0-devel-ubuntu22.04", add_python="3.12")'
+
+
+# The torch that vllm installs is built for CUDA 13.0, so nvcc must match; L4 and L40S are both sm_89.
+KERNEL_ENV = "TORCH_CUDA_ARCH_LIST=8.9 FLASH_ATTN_CUDA_ARCHS=89 MAX_JOBS=4"
 
 
 def build_steps(spec: JobSpec) -> str:
@@ -76,7 +80,8 @@ def build_steps(spec: JobSpec) -> str:
     if spec.build_pip:
         steps += f"\n    .pip_install(*{spec.build_pip!r})"
     if spec.build_kernels:
-        steps += f'\n    .run_commands("pip install --no-build-isolation {" ".join(spec.build_kernels)}")'
+        names = " ".join(spec.build_kernels)
+        steps += f'\n    .run_commands("{KERNEL_ENV} pip install --no-build-isolation {names}")'
     return steps
 
 
