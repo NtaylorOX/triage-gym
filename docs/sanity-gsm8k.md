@@ -65,3 +65,13 @@ It is not the real constraint here: a correct episode needs 100 to 400 tokens, s
 5. Cap at 512 tokens after step 1, which also speeds steps up.
 6. Optional: let the model write reasoning text before calling tools, which lifts the ceiling.
 A second GRPO run is about $3 to $4 (L40S); the SFT redo about $1.
+
+## Kernels (2026-11-03)
+Decision: no compiled kernel wheels in our images.
+- **Full attention layers:** `attn_implementation="sdpa"`. PyTorch's scaled-dot-product attention already dispatches to a FlashAttention-2-based kernel on sm80+ GPUs (L4, L40S); the startup check reads `torch.backends.cuda.flash_sdp_enabled()`.
+  Qwen3.5 has only a quarter of its layers as full attention, so a separate `flash-attn` build would add little.
+- **Gated delta-net layers:** `flash-linear-attention` (Triton, no compile), required by `gpu/kernels.py`; the run fails at start without it.
+- **Liger kernels:** `liger-kernel` (Triton) for SFT via `use_liger_kernel`. GRPO already uses TRL's fused chunked LM head, so Liger is off there.
+- **`causal-conv1d`:** needs a compiled wheel; only reported as a slow fallback by the check, not fatal.
+- **Why not flash-attn (Modal's `install_flash_attn` recipe):** it pins torch 2.6.0 and Python 3.13 to match one prebuilt wheel. vLLM and Qwen3.5 need a newer torch (CUDA 13 here), and GRPO colocates vLLM with training in one environment, so that pin cannot be used. Source builds failed twice (CUDA 12.4 nvcc vs CUDA 13 torch; no C++ compiler).
+- Each run prints a `KERNELS {...}` JSON line at start; copy it into the experiment log entry for the run. Runs before 2026-11-03 used the slow fallback for both fla and causal-conv1d.

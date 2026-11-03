@@ -1,7 +1,7 @@
 """Startup check of the fast kernels, so a run never silently trains on a slow fallback path.
 
     from triage_gym.gpu.kernels import check_kernels
-    report = check_kernels("flash_attention_2", liger=True)  # raises if a required one is missing
+    report = check_kernels("sdpa", liger=True)  # raises if a required one is missing
 
 Qwen3.5 mixes full attention with gated delta-net (linear attention) layers. Without `flash-linear-attention`
 and `causal_conv1d`, transformers runs those layers on a reference PyTorch path: correct, but much slower and
@@ -16,7 +16,8 @@ import json
 import os
 from typing import Any
 
-REQUIRED = ("flash_linear_attention", "causal_conv1d")  # the two the transformers fallback warnings name
+REQUIRED = ("flash_linear_attention",)  # pure Triton, no compile; the gated delta-net layers need it
+RECOMMENDED = ("causal_conv1d",)  # needs a compiled wheel; only the small causal conv falls back without it
 OPTIONAL_ENV = "TRIAGE_KERNELS_OPTIONAL"  # comma list of kernel names to downgrade from error to warning
 
 
@@ -62,11 +63,12 @@ def problems(info: dict[str, Any]) -> list[str]:
     return missing
 
 
-def check_kernels(attn_implementation: str = "flash_attention_2", liger: bool = False) -> dict[str, Any]:
+def check_kernels(attn_implementation: str = "sdpa", liger: bool = False) -> dict[str, Any]:
     info = probe(attn_implementation, liger)
     optional = {n for n in os.environ.get(OPTIONAL_ENV, "").split(",") if n}
     missing = problems(info)
     info["missing"] = missing
+    info["slow_fallbacks"] = [n for n in RECOMMENDED if not info[n]]
     info["tolerated"] = [m for m in missing if m in optional]
     print("KERNELS " + json.dumps(info), flush=True)
     fatal = [m for m in missing if m not in optional]

@@ -41,7 +41,7 @@ class GrpoConfig(BaseModel):
     lora_alpha: int = 32
     vllm_gpu_memory: float = 0.35
     seed: int = 0
-    attn_implementation: str = "flash_attention_2"
+    attn_implementation: str = "sdpa"
     check_kernels: bool = True
 
 

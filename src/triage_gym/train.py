@@ -41,9 +41,11 @@ class TrainConfig(BaseModel):
     epochs: float | None = None  # when set, overrides max_steps
     logging_steps: int = 5
     seed: int = 0
-    attn_implementation: str = "flash_attention_2"  # "sdpa" where flash-attn is not installed
-    liger: bool = True  # Liger fused kernels (RMSNorm, RoPE, SwiGLU, fused cross-entropy)
-    check_kernels: bool = True  # fail at start if a slow fallback path would be used
+    attn_implementation: str = "sdpa"  # PyTorch SDPA, which has a FlashAttention-2 backend built in
+    liger: bool = (
+        False  # Liger fused kernels (RMSNorm, RoPE, SwiGLU, fused cross-entropy); needs liger-kernel
+    )
+    check_kernels: bool = False  # fail at start if a required kernel is missing (see gpu/kernels.py)
 
 
 def load_config(path: Path) -> TrainConfig:

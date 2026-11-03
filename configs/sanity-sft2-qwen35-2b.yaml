@@ -12,3 +12,6 @@ lora_r: 16
 lora_alpha: 32
 seed: 0
 logging_steps: 5
+attn_implementation: sdpa
+liger: true
+check_kernels: true
