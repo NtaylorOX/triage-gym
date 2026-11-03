@@ -41,6 +41,9 @@ class TrainConfig(BaseModel):
     epochs: float | None = None  # when set, overrides max_steps
     logging_steps: int = 5
     seed: int = 0
+    attn_implementation: str = "flash_attention_2"  # "sdpa" where flash-attn is not installed
+    liger: bool = True  # Liger fused kernels (RMSNorm, RoPE, SwiGLU, fused cross-entropy)
+    check_kernels: bool = True  # fail at start if a slow fallback path would be used
 
 
 def load_config(path: Path) -> TrainConfig:
@@ -107,6 +110,11 @@ def main(argv: list[str] | None = None) -> int:
     from peft import LoraConfig
     from trl import SFTConfig, SFTTrainer
 
+    from triage_gym.gpu.kernels import check_kernels
+
+    if cfg.check_kernels:
+        check_kernels(cfg.attn_implementation, cfg.liger)
+
     out = Path(cfg.output_dir)
     # Newer transformers dropped the `logging_dir` argument; TensorBoard reads this variable instead.
     os.environ.setdefault("TENSORBOARD_LOGGING_DIR", str(out / "logs"))
@@ -143,6 +151,8 @@ def main(argv: list[str] | None = None) -> int:
             report_to=["tensorboard", "mlflow"] if os.environ.get("MLFLOW_TRACKING_URI") else "tensorboard",
             logging_steps=cfg.logging_steps,
             bf16=True,
+            use_liger_kernel=cfg.liger,
+            model_init_kwargs={"attn_implementation": cfg.attn_implementation},
         ),
         peft_config=LoraConfig(
             r=cfg.lora_r, lora_alpha=cfg.lora_alpha, target_modules=cfg.lora_target, task_type="CAUSAL_LM"

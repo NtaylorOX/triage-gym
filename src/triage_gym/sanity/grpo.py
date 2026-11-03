@@ -41,9 +41,11 @@ class GrpoConfig(BaseModel):
     lora_alpha: int = 32
     vllm_gpu_memory: float = 0.35
     seed: int = 0
+    attn_implementation: str = "flash_attention_2"
+    check_kernels: bool = True
 
 
-def load_with_adapter(base: str, adapter_dir: Path) -> Any:
+def load_with_adapter(base: str, adapter_dir: Path, attn_implementation: str) -> Any:
     """The base model with the SFT adapter loaded as the trainable LoRA, so GRPO continues from it.
 
     Merging first and saving gave a text-only config that vLLM's Qwen3.5 loader rejected. Loading with
@@ -55,7 +57,9 @@ def load_with_adapter(base: str, adapter_dir: Path) -> Any:
     from peft import PeftModel
 
     architecture = transformers.AutoConfig.from_pretrained(base).architectures[0]
-    model = getattr(transformers, architecture).from_pretrained(base, torch_dtype=torch.bfloat16)
+    model = getattr(transformers, architecture).from_pretrained(
+        base, torch_dtype=torch.bfloat16, attn_implementation=attn_implementation
+    )
     return PeftModel.from_pretrained(model, str(adapter_dir), is_trainable=True)
 
 
@@ -70,9 +74,12 @@ def main(argv: list[str] | None = None) -> int:
     from transformers import AutoTokenizer
     from trl import GRPOConfig, GRPOTrainer
 
+    from triage_gym.gpu.kernels import check_kernels
     from triage_gym.sanity.data import load_problems
     from triage_gym.train import make_push_callback, prepare_resume
 
+    if cfg.check_kernels:
+        check_kernels(cfg.attn_implementation, liger=False)  # TRL's fused LM head replaces Liger's here
     out = Path(cfg.output_dir)
     os.environ.setdefault("TENSORBOARD_LOGGING_DIR", str(out / "logs"))
     hub = checkpoint.RealHub() if run_id and repo else None
@@ -87,7 +94,7 @@ def main(argv: list[str] | None = None) -> int:
         adapter = checkpoint.resume(hub, repo, cfg.init_adapter, out / "init")
         if adapter is None:
             raise SystemExit(f"no checkpoint for init_adapter {cfg.init_adapter!r}")
-        model, peft_config = load_with_adapter(cfg.base_model, adapter), None
+        model, peft_config = load_with_adapter(cfg.base_model, adapter, cfg.attn_implementation), None
     tokenizer = AutoTokenizer.from_pretrained(cfg.base_model)
 
     problems = load_problems("train", cfg.n_problems, cfg.problem_seed, cfg.problem_offset)
@@ -119,6 +126,7 @@ def main(argv: list[str] | None = None) -> int:
             vllm_gpu_memory_utilization=cfg.vllm_gpu_memory,
             chat_template_kwargs={"enable_thinking": False},
             seed=cfg.seed,
+            model_init_kwargs={"attn_implementation": cfg.attn_implementation},
             logging_steps=1,
             bf16=True,
             report_to=["tensorboard", "mlflow"] if os.environ.get("MLFLOW_TRACKING_URI") else "tensorboard",

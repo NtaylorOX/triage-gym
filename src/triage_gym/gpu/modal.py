@@ -30,8 +30,8 @@ IGNORE = [".git", ".venv", "**/__pycache__", ".gpu-jobs", "*.pt", "*.safetensors
 
 app = modal.App({app_name!r})
 image = (
-    modal.Image.debian_slim(python_version="3.12")
-    .apt_install("git")
+    {base_image}
+    .apt_install("git"){build_steps}
     .add_local_file({job_path!r}, "/root/job.py")
     .add_local_dir({repo_dir!r}, "/root/repo", ignore=IGNORE)
 )
@@ -62,6 +62,24 @@ def main() -> None:
 REPO_ROOT = Path(__file__).resolve().parents[3]
 
 
+BASE_SLIM = 'modal.Image.debian_slim(python_version="3.12")'
+BASE_CUDA = 'modal.Image.from_registry("nvidia/cuda:12.4.1-devel-ubuntu22.04", add_python="3.12")'
+
+
+def build_steps(spec: JobSpec) -> str:
+    """Image-build layers for heavy dependencies, so they are not installed on the billed GPU at run time.
+
+    Kernel packages (flash-attn, causal-conv1d) go last, with --no-build-isolation, so they see the torch the
+    earlier packages brought in. Image builds are not GPU time; their CPU cost is unchecked.
+    """
+    steps = ""
+    if spec.build_pip:
+        steps += f"\n    .pip_install(*{spec.build_pip!r})"
+    if spec.build_kernels:
+        steps += f'\n    .run_commands("pip install --no-build-isolation {" ".join(spec.build_kernels)}")'
+    return steps
+
+
 def app_name(spec: JobSpec) -> str:
     return f"triage-{spec.run_id}"
 
@@ -83,6 +101,8 @@ class ModalLauncher:
             gpu=spec.gpu,
             timeout=timeout,
             secret=spec.modal_secret,
+            base_image=BASE_CUDA if spec.cuda_devel else BASE_SLIM,
+            build_steps=build_steps(spec),
         )
         (folder / "job.py").write_text(local_tail(spec))
         (folder / "modal_app.py").write_text(app)
