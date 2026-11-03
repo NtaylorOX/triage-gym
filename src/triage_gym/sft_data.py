@@ -182,6 +182,12 @@ def episodes_from_logs(paths: Iterable[str]) -> list[Episode]:
     return episodes
 
 
+def with_system_prompt(messages: Sequence[dict[str, Any]], system: str) -> list[dict[str, Any]]:
+    """Replace the system prompt (prompt distillation: keep what the guided teacher did,
+    under the plain prompt)."""
+    return [{**m, "content": system} if m["role"] == "system" else dict(m) for m in messages]
+
+
 def split_by_case(case_ids: Iterable[str], val_fraction: float = 0.2) -> tuple[set[str], set[str]]:
     """Deterministic train/val split over cases. The last `val_fraction` of sorted ids go to val."""
     ids = sorted(set(case_ids))

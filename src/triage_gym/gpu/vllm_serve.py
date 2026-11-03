@@ -27,8 +27,8 @@ import modal
 MODEL = "Qwen/Qwen3-30B-A3B-FP8"
 GPU = "L40S"
 PORT = 8000
-# 1 turns thinking on by default (teacher with reasoning); callers that want it off per request (simulator, matcher)
-# send chat_template_kwargs {"enable_thinking": false}. Default 0 keeps the old behaviour.
+# 1 turns thinking on by default (teacher with reasoning); callers that want it off per request
+# (simulator, matcher) send chat_template_kwargs {"enable_thinking": false}. Default 0 = off.
 THINK = os.environ.get("TRIAGE_SERVE_THINK", "0") == "1"
 MAX_HOURS = 2  # one serving session; the container is killed after this, whatever happens
 
