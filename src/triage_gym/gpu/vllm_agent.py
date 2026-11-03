@@ -27,7 +27,7 @@ LORAS = os.environ.get("TRIAGE_AGENT_LORAS", "")  # "name=run_id,name2=run_id2"
 PARSER = os.environ.get("TRIAGE_AGENT_PARSER", "hermes")
 HUB_REPO = os.environ.get("TRIAGE_HUB_REPO", "NTaylor/triage-gym-checkpoints")
 THINK = os.environ.get("TRIAGE_AGENT_THINK", "0") == "1"  # default chat-template thinking
-GPU = "L4"
+GPU = os.environ.get("TRIAGE_AGENT_GPU", "L4")
 PORT = 8000
 MAX_HOURS = 1.5
 
