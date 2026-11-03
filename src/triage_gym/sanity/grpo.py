@@ -20,6 +20,7 @@ import yaml
 from pydantic import BaseModel
 
 from triage_gym.gpu import checkpoint
+from triage_gym.live import report_to
 from triage_gym.sanity.math_env import build_rows, make_env_class, reward_func
 
 
@@ -136,7 +137,7 @@ def main(argv: list[str] | None = None) -> int:
             model_init_kwargs={"attn_implementation": cfg.attn_implementation},
             logging_steps=1,
             bf16=True,
-            report_to=["tensorboard", "mlflow"] if os.environ.get("MLFLOW_TRACKING_URI") else "tensorboard",
+            report_to=report_to(),
         ),
     )
     trainer.train(resume_from_checkpoint=str(resume_from) if resume_from else None)

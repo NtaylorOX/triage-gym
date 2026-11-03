@@ -14,7 +14,7 @@ dependencies = [
 
 [project.optional-dependencies]
 gpu = ["modal[api-proxy-support]"]
-train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard"]
+train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard", "trackio"]
 sanity = ["vllm", "datasets", "flash-linear-attention", "liger-kernel"]
 tracking = [
     "mlflow>=3.1",

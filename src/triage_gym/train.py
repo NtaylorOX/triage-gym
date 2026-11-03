@@ -23,6 +23,7 @@ import yaml
 from pydantic import BaseModel
 
 from triage_gym.gpu import checkpoint
+from triage_gym.live import report_to
 
 
 class TrainConfig(BaseModel):
@@ -150,7 +151,7 @@ def main(argv: list[str] | None = None) -> int:
             max_length=cfg.max_length,
             seed=cfg.seed,
             # MLflow only when a tracking server or store is configured (docs/tracing.md); never required.
-            report_to=["tensorboard", "mlflow"] if os.environ.get("MLFLOW_TRACKING_URI") else "tensorboard",
+            report_to=report_to(),
             logging_steps=cfg.logging_steps,
             bf16=True,
             use_liger_kernel=cfg.liger,
