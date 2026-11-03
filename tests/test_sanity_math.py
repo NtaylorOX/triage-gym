@@ -55,7 +55,7 @@ def test_reward_flow() -> None:
     assert env.reward == 1.0
     env.reset(**{k: v for k, v in row.items() if k != "prompt"})
     env.submit("13")
-    assert env.reward == 0.0
+    assert env.reward == 0.1  # wrong but submitted: format reward only
 
 
 def test_stop_turn_added_once() -> None:

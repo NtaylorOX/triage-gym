@@ -64,6 +64,7 @@ _OPS: dict[type, Any] = {
     ast.UAdd: operator.pos,
 }
 MAX_POWER = 12
+FORMAT_REWARD = 0.1  # a wrong answer that was submitted properly still beats never submitting (0)
 STOP_REPLY = "Done."  # the closing turn after `submit`: no tool call, so the episode ends
 
 
@@ -185,7 +186,7 @@ def make_env_class(max_calls: int = 8) -> type:
             """
             if not self.submitted:  # the first submission counts
                 self.submitted = True
-                self.reward = 1.0 if is_correct(answer, self._gold) else 0.0
+                self.reward = 1.0 if is_correct(answer, self._gold) else FORMAT_REWARD
             return "Answer recorded."
 
     return MathToolEnv

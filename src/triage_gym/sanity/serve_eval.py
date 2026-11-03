@@ -92,8 +92,6 @@ def main(argv: Sequence[str] | None = None) -> int:
     wanted = ("vllm==", "transformers==", "torch==", "flashinfer", "openai==", "inspect-ai==")
     found = [v for v in versions if v.lower().startswith(wanted)]
     print("VERSIONS", found, flush=True)
-    (a.logs / a.tag).mkdir(parents=True, exist_ok=True)
-    (a.logs / a.tag / "versions.txt").write_text("\n".join(found) + "\n")
     server = subprocess.Popen(cmd, env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"})
     try:
         wait_ready(server)

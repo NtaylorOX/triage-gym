@@ -63,6 +63,27 @@ def problems(info: dict[str, Any]) -> list[str]:
     return missing
 
 
+def log_versions(run_id: str | None = None) -> list[str]:
+    """Print the full `pip freeze` and, if a Hub repo is configured, store it as runs/<id>/versions.txt."""
+    import subprocess
+    import sys
+
+    frozen = subprocess.run(
+        [sys.executable, "-m", "pip", "freeze"], capture_output=True, text=True, check=False
+    ).stdout.splitlines()
+    print("VERSIONS " + ";".join(frozen), flush=True)
+    repo = os.environ.get("TRIAGE_HUB_REPO")
+    if repo and run_id:
+        from huggingface_hub import HfApi
+
+        HfApi().upload_file(
+            path_or_fileobj="\n".join(frozen).encode(),
+            path_in_repo=f"runs/{run_id}/versions.txt",
+            repo_id=repo,
+        )
+    return frozen
+
+
 def check_kernels(attn_implementation: str = "sdpa", liger: bool = False) -> dict[str, Any]:
     info = probe(attn_implementation, liger)
     optional = {n for n in os.environ.get(OPTIONAL_ENV, "").split(",") if n}

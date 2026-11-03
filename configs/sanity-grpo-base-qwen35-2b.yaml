@@ -1,14 +1,16 @@
 # Sanity check v3: GRPO straight from the base model, tool_choice auto (reasoning text allowed), scored against base 70.9%.
+# Training problems are the mixed-pass-rate ones from data/mixed.json (4 samples each by the base model).
 base_model: Qwen/Qwen3.5-2B
 output_dir: out/sanity-grpo-base
 n_problems: 1000
 problem_offset: 0
+problems_file: data/mixed.json
 max_steps: 50
 save_steps: 10
 num_generations: 8
 prompts_per_step: 8
 micro_batch: 4
-max_completion_length: 2048
-learning_rate: 2.0e-5
+max_completion_length: 3072
+learning_rate: 1.0e-5
 attn_implementation: sdpa
 check_kernels: true

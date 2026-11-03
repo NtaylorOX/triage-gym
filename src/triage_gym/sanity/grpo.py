@@ -11,6 +11,7 @@ read in docs/trl-spike.md; expect fixes on the first GPU run.
 from __future__ import annotations
 
 import argparse
+import json
 import os
 from pathlib import Path
 from typing import Any
@@ -29,6 +30,7 @@ class GrpoConfig(BaseModel):
     n_problems: int = 2000  # training problems, from the GSM8K train split
     problem_seed: int = 0
     problem_offset: int = 1500  # skip the 1500 train problems the SFT data was sampled on
+    problems_file: str | None = None  # JSON list of problem ids to keep (see sanity/difficulty.py)
     max_steps: int = 100
     save_steps: int = 25
     num_generations: int = 8
@@ -74,10 +76,11 @@ def main(argv: list[str] | None = None) -> int:
     from transformers import AutoTokenizer
     from trl import GRPOConfig, GRPOTrainer
 
-    from triage_gym.gpu.kernels import check_kernels
+    from triage_gym.gpu.kernels import check_kernels, log_versions
     from triage_gym.sanity.data import load_problems
     from triage_gym.train import make_push_callback, prepare_resume
 
+    log_versions(run_id)
     if cfg.check_kernels:
         check_kernels(cfg.attn_implementation, liger=False)  # TRL's fused LM head replaces Liger's here
     out = Path(cfg.output_dir)
@@ -98,6 +101,10 @@ def main(argv: list[str] | None = None) -> int:
     tokenizer = AutoTokenizer.from_pretrained(cfg.base_model)
 
     problems = load_problems("train", cfg.n_problems, cfg.problem_seed, cfg.problem_offset)
+    if cfg.problems_file:
+        keep = set(json.loads(Path(cfg.problems_file).read_text()))
+        problems = [p for p in problems if p["id"] in keep]
+        print(f"{len(problems)} problems kept by {cfg.problems_file}")
     dataset = Dataset.from_list(build_rows(problems))
     trainer = GRPOTrainer(
         model=model,
