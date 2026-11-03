@@ -7,7 +7,7 @@ max_steps: 24
 save_steps: 4
 max_minutes: 60
 num_generations: 8
-prompts_per_step: 8
+prompts_per_step: 6
 micro_batch: 4
 max_completion_length: 4096
 learning_rate: 1.0e-5
