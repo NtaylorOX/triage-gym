@@ -230,3 +230,10 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** the stack (TRL GRPO + vLLM colocate + LoRA + Inspect eval) can improve a small model on a known task, so RL on the triage environment is worth trying. One seed, not the final checkpoint.
 - **Not verified:** the same gain with thinking on; seed variance; why 15 episodes errored.
 - **Live tracking:** Trackio needs a Gradio Space, which needs HF PRO (402 on free). The `TRACKIO_SPACE_ID` hook is in `triage_gym.live` for when a server exists.
+
+## 26. Triage GRPO built; base Qwen3.5-2B re-scored with auto tool choice (2026-11-03)
+- **Built:** `triage_gym.rl` (GRPO from base, LoRA, simulator and matcher on a remote Qwen3-30B-A3B vLLM), `rl_tools.py` (TRL 1.17.1 runs tool calls one episode at a time; our `ask` makes two network LLM calls, so the loop is patched to run a round in a thread pool, asserting the exact TRL source), `gpu/triage_eval.py` (held-out eval, `tool_choice=auto`).
+- **Smoke:** 2 GRPO steps on 16 cases ran end to end (simulator reached, tool calls made after step 1, checkpoint saved). Step times 77 s and 211 s for 8 episodes, so the real step time is unmeasured.
+- **Result:** base on the 60 held-out cases, auto tool choice, zero-shot prompt, plain persona, one episode each (59 scored): reward -0.14 (SE 0.17), correct 47.5%, under 17%, over 25%, red-flag recall 0.81, 6.1 questions, 10% no decision. Logs: run `triage-base-auto`.
+  Not comparable with entry 17's base (0.03 reward, 62% correct): that used forced tool calls, the checklist prompt and the older matcher.
+- **Not run:** the full GRPO. Modal metered spend was $23.19 of the $25 cap, so it waits for a budget decision.
