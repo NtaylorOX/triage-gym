@@ -29,13 +29,15 @@ learn the simulator's quirks (swap the simulator or matcher model for one eval).
 ### Where the hardware goes
 - Local RTX 5080 (16 GB), then the 5090 (32 GB) when it arrives: evals, vLLM serving, SFT, small GRPO runs. The 5090 should let vLLM and
   the trainer share one card for a 2B model, which the 5080 could not do comfortably (to measure, not assume).
-- Modal: GRPO runs on an L40S or A100, with the $25 launcher guard and the real total checked with `modal billing summary`.
-- GCP (below): the CV-oriented path, using the same container images and the same job spec, so it is a launcher change and not a rewrite.
+- Modal: fast iteration, with the $25 launcher guard and the real total checked with `modal billing summary`.
+- GCP (below): every training stage (SFT, DPO, GRPO) is also run there, on purpose, even where it duplicates a Modal or local run. The
+  point is hands-on cloud experience. It uses the same container images and job spec, so it is a launcher change and not a rewrite.
+  Modal and local runs stay the quick way to try an idea; GCP runs are the repeat of what already worked, so debugging happens cheaply first.
 
 ## Part 2. GCP track (a few hundred CHF, aimed at a cloud AI/ML engineer CV)
 
 Goal: show that the same project can be trained, served, wired into an agent and operated on a major cloud, with costs under control.
-Not a goal: to move the main training off Modal and the local card. GCP gets the pieces that make a good story, in small, cheap steps.
+All training stages are repeated on GCP for the experience, so the budget is split between training, serving and the MLOps pieces.
 
 ### Budget and safety first (do this before anything else)
 - New billing account or project dedicated to this, with a **budget alert** at 25%, 50%, 90% and 100% of, say, CHF 250. Alerts only warn;
@@ -44,7 +46,13 @@ Not a goal: to move the main training off Modal and the local card. GCP gets the
   and is itself a good CV item. Disabling billing stops services, so test it on a throwaway project.
 - Quotas: leave GPU quotas at the default (often zero) and request only what each step needs. Low quotas are a free safety net.
 - Labels on every resource (`project=triage-gym`, `stage=...`) so the billing export to BigQuery can show spend per step.
-- Check whether the new-account free trial credit applies and how long it lasts **(unverified)**; use it for the first steps.
+- **Free credit (decided: use a fresh Google account, one time).** Google's free trial gives new Cloud customers a credit for a limited
+  period **(unverified: amount, length, and eligibility, check at cloud.google.com/free)**. Use a new account that has never started a
+  trial, and do it only when step 1 is ready, since the clock starts at sign-up. Two cautions, both unverified: the trial normally needs a
+  payment card, and trial accounts have historically been restricted from GPUs until upgraded to a paid account, which ends the free
+  credit's protection of the budget. Do not plan on creating further accounts to get more credit, which Google's terms may not allow. Treat
+  the credit as a bonus and the CHF 250 cap as the real plan.
+- Keep the repo's code and images account-agnostic (project id as a variable) so moving between projects or accounts is a config change.
 - Region: pick `europe-west4` or `europe-west1` for latency from Switzerland, but check GPU availability and price there first, since
   `us-central1` is often cheaper **(unverified)**. Data is synthetic, so location is not a compliance issue. No patient data ever.
 
@@ -55,13 +63,15 @@ Not a goal: to move the main training off Modal and the local card. GCP gets the
 | 0 | Project, billing export to BigQuery, budgets, kill switch, `gcloud` and Terraform skeleton | Cloud setup, IAM, cost control | ~0 |
 | 1 | Artifact Registry: push the training and vLLM images; Cloud Build builds them. Model weights in a Cloud Storage bucket (or pulled from the Hub) | Containers, registries, service accounts | CHF 1 to 5 |
 | 2 | **Vertex AI custom training job**: run the existing SFT config as a containerised job on one L4 or A100, with a Spot (preemptible) GPU and checkpoints written to Storage so a preemption can resume | Custom jobs, spot GPUs, checkpoint and resume | SFT on a 2B model: ~CHF 2 to 15 |
-| 3 | A short GRPO run as the same kind of job (A100 or L40S-class if offered). Optional: Vertex Experiments or MLflow for tracking | Longer jobs, tracking on a cloud | CHF 20 to 60 for one 2 to 4 h run |
-| 4 | **Hosting**, two ways, compared on cost and latency (see below) | Serving trade-offs, the part interviewers ask about | CHF 10 to 40 |
-| 5 | **Agent integration**: the triage agent as a tool or sub-agent inside an Agent Development Kit (ADK) app, with Gemini as the front-door agent | Agent frameworks, tool calling, A2A/MCP-style interop | CHF 5 to 20 (Gemini tokens) |
-| 6 | **MLOps**: a Vertex AI pipeline (data check, train, eval, register, deploy), model registry, monitoring | Pipelines and the production loop | CHF 10 to 30 |
-| 7 | Write-up: architecture diagram, cost table with real numbers, what went wrong | The portfolio artefact | 0 |
+| 3 | **DPO** (stage B) as the same kind of job, then a sweep of a few settings with Vertex's hyperparameter tuning | Parameterised jobs, tuning | CHF 10 to 25 |
+| 4 | **GRPO** (stage C) on an A100 or similar, repeating a recipe that already worked on Modal. Keep vLLM rollouts and the trainer on one machine first. Tracking with Vertex Experiments or MLflow | Longer jobs, GPU memory planning, tracking | CHF 40 to 90 for two to three 2 to 4 h runs |
+| 5 | **Hosting**, two ways, compared on cost and latency (see below) | Serving trade-offs, the part interviewers ask about | CHF 10 to 40 |
+| 6 | **Agent integration**: the triage agent as a tool or sub-agent inside an Agent Development Kit (ADK) app, with Gemini as the front-door agent | Agent frameworks, tool calling, A2A/MCP-style interop | CHF 5 to 20 (Gemini tokens) |
+| 7 | **MLOps**: a Vertex AI pipeline (data check, train, eval, register, deploy), model registry, monitoring | Pipelines and the production loop | CHF 10 to 30 |
+| 8 | Write-up: architecture diagram, cost table with real numbers, what went wrong | The portfolio artefact | 0 |
 
-Total if run carefully: roughly CHF 80 to 200, leaving room for mistakes within a CHF 250 to 300 envelope. These are my estimates from
+Total if run carefully: roughly CHF 130 to 250, so the CHF 250 cap is tight once training is fully duplicated. If it gets tight, in order:
+shorten the GRPO runs, use L4 or smaller cards for SFT and DPO, and skip the Vertex endpoint comparison. These are my estimates from
 listed prices, not measurements; replace them with real bills in the write-up.
 
 ### Training on Vertex AI
@@ -69,7 +79,7 @@ listed prices, not measurements; replace them with real bills in the write-up.
   existing `triage_gym.train` entry point, so the container is the main work.
 - **Spot** GPUs are spare capacity at a large discount that Google can take back at short notice. Vertex bills Spot at Compute Engine Spot
   rates plus a Vertex management fee **(unverified)**. Our trainers must save checkpoints often and resume, which we already do for Modal and Kaggle.
-- Start with the smallest card that fits (L4 24 GB for LoRA SFT of a 2B model); only use A100 or H100 for GRPO. Listed on-demand prices
+- Start with the smallest card that fits (L4 24 GB for LoRA SFT and DPO of a 2B model); only use A100 or H100 for GRPO. Each training stage is a Vertex custom job from the same container, with the stage chosen by the config. Listed on-demand prices
   seen in third-party guides: L4 about $0.64/h, A100 40 GB about $2.9/h plus about $0.44/h fee, H100 about $10 to 12/h all in **(unverified,
   sources disagree)**. Compare with Modal before choosing; Modal is likely simpler and cheaper for pure training, so this step is for the skill, not the saving.
 - Also worth knowing: Dynamic Workload Scheduler Flex-Start, a cheaper queue-based way to get high-end GPUs for a bounded run **(unverified)**.
@@ -95,7 +105,7 @@ Serving stays vLLM in both. Keep an authentication layer on the endpoint, since 
 - Design: a Gemini agent talks to the user and calls our fine-tuned triage model as a tool (the model is the specialist that decides which
   questions to ask and what level to give). This answers the "how does a small fine-tuned model sit inside a larger agent" question and
   shows Gemini interop without making Gemini the triage brain.
-- Expose the triage agent over **MCP** (Model Context Protocol, a standard way for agents to call tools) so the same agent works from
+- **MCP is in scope.** Expose the triage agent over **MCP** (Model Context Protocol, a standard way for agents to call tools) so the same agent works from
   ADK, Claude and anything else; this also fits the robustness benchmark, since another system's agent can be scored through the same interface.
 - Guardrails to include: a fixed disclaimer, a hard rule that high-risk answers say to seek urgent care, and every run traced.
 - Cost control: use a small Gemini tier for the front agent and log tokens per conversation.
@@ -114,17 +124,17 @@ a pipeline with an evaluation gate, budget kill switch, Terraform. Write only wh
 Cloud Professional ML Engineer exam material as a reading list **(unverified)**, and decide separately whether to sit it.
 
 ## Proposed order and parallelism
-1. Now: finish stage A (data rebuild and SFT) on Modal and locally. GCP step 0 can start in parallel since it costs nothing.
-2. GCP steps 1 to 2 as soon as one SFT config is stable, so the container is the real one.
-3. Stage C (GRPO) on Modal first; repeat on GCP (step 3) only if the run is stable and the budget allows.
-4. Stage D, E, F as models land; GCP steps 4 to 6 use the best model so far.
+1. Now: finish stage A (data rebuild and SFT) on Modal and locally. GCP step 0 (budget, kill switch, Terraform) can start in parallel since it costs nothing, using your existing account. Do not sign up for the free trial yet.
+2. When one SFT config is stable: sign up the fresh account, then GCP steps 1 to 2 so the container is the real one.
+3. Each later stage (DPO, GRPO) runs on Modal or local first to find a working recipe, then on GCP (steps 3 and 4).
+4. Stage D, E, F as models land; GCP steps 5 to 7 use the best model so far.
 5. Gate before any larger-model plan (ROADMAP stage 5): evidence from C and D, and the real GCP spend so far.
 
-## Decisions for Niall
-1. GCP budget cap: CHF 250 as proposed, or a different number? And is the new-account free credit available to you?
-2. Region: European (closer, possibly dearer) or `us-central1` (cheaper, further)?
-3. Keep the full GRPO run on Modal and use GCP for SFT plus serving (recommended), or also try GRPO on Vertex?
-4. Do you want the MCP-exposed triage tool in scope, or just ADK?
+## Decisions (made 2026-11-16)
+1. Cap CHF 250, with a fresh Google account for the free trial when the time comes (caveats above). Reconsider the cap after steps 2 and 3 show real costs.
+2. Region: a European one (`europe-west4` or `europe-west1`), after checking GPU availability and price.
+3. All training stages (SFT, DPO, GRPO) also run on GCP, even where this duplicates Modal or local runs.
+4. MCP-exposed triage tool is in scope.
 
 ## Sources (unverified, re-check)
 - Vertex AI pricing page: https://cloud.google.com/vertex-ai/pricing
