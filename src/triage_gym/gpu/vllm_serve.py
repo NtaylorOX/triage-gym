@@ -30,7 +30,9 @@ PORT = 8000
 # 1 turns thinking on by default (teacher with reasoning); callers that want it off per request
 # (simulator, matcher) send chat_template_kwargs {"enable_thinking": false}. Default 0 = off.
 THINK = os.environ.get("TRIAGE_SERVE_THINK", "0") == "1"
-MAX_HOURS = 2  # one serving session; the container is killed after this, whatever happens
+MAX_HOURS = float(
+    os.environ.get("TRIAGE_SERVE_HOURS", "2")
+)  # one serving session; the container is killed after this, whatever happens
 
 app = modal.App("triage-vllm")
 # No nvcc in the slim image, so FlashInfer's JIT sampler fails at warmup; use vLLM's own sampler.
@@ -47,7 +49,7 @@ hf_cache = modal.Volume.from_name("triage-hf-cache", create_if_missing=True)
 @app.function(
     image=image,
     gpu=GPU,
-    timeout=MAX_HOURS * 3600,
+    timeout=int(MAX_HOURS * 3600),
     scaledown_window=120,
     max_containers=1,
     secrets=[modal.Secret.from_name("triage-vllm")],

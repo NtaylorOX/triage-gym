@@ -29,7 +29,7 @@ HUB_REPO = os.environ.get("TRIAGE_HUB_REPO", "NTaylor/triage-gym-checkpoints")
 THINK = os.environ.get("TRIAGE_AGENT_THINK", "0") == "1"  # default chat-template thinking
 GPU = os.environ.get("TRIAGE_AGENT_GPU", "L4")
 PORT = 8000
-MAX_HOURS = 1.5
+MAX_HOURS = float(os.environ.get("TRIAGE_AGENT_HOURS", "1.5"))
 
 app = modal.App(f"triage-agent-{TAG}")
 image = (
