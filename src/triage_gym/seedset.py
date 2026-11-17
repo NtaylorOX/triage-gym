@@ -10,8 +10,8 @@ built by a policy, not sampled from a model, so nothing is filtered out for bein
 - **Stopping rule.** Emergency and urgent cases: screen until the first red-flag answer, then always check
   vitals if not yet asked, then decide (2 to 8 questions, by where the red flag sits). Routine and
   self-care cases: never decide before every screening question and the vitals are asked (7 to 9).
-- **No peeking.** The question order is random within that rule, so the policy never asks the one right question
-  first. Reasoning and advice use only the opening and the replies seen so far, never the hidden facts.
+- **No peeking.** The order is random within that rule, so the policy never asks the one right question first.
+  Reasoning and advice use only the opening and the replies seen so far, never the hidden facts.
 - **Short reasoning**, one to three sentences per turn, so the action carries a large share of the loss.
 - **Gate** (`check`): correct level, the stopping rule respected, no repeats, no fact the case does not have. No
   reward floor and no per-question cost in the selection.
