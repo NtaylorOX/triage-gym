@@ -4,7 +4,7 @@ reviewed_by: null
 patient:
   age: 70
   sex: male
-opening: I have been off my food and my muscles ache a bit.
+opening: I feel a bit odd, a bit flat and my heart feels a bit skippy.
 disposition: emergency
 acceptable:
 - emergency
@@ -15,12 +15,48 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Two days, slowly worsening, and my legs are now quite weak.
+- id: s2
+  text: My heart is skipping and fluttering and I felt faint once, but no chest pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: hist
+  text: Chronic kidney disease, on ramipril and spironolactone, plus a potassium-rich
+    salt substitute.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: tests
+  text: Potassium 7.0 mmol/L (3.5-5.3) HIGH, creatinine 400 (60-110) HIGH, and the
+    ECG showed tall peaked T waves.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
   observable: true
 - id: exam
   text: Weak legs with reduced reflexes and a slow irregular pulse.
@@ -28,53 +64,17 @@ facts:
   reveal: on_ask
   unlocked_by: What did the examination find when you were last checked over?
   observable: true
+- id: s1
+  text: Two days, slowly worsening, and my legs are now quite weak.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
 - id: vitals
-  text: Pulse 51 and irregular, blood pressure 96/62, oxygen 97%.
+  text: Pulse 44 and irregular, blood pressure 100/57, oxygen 97%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
-  observable: true
-- id: tests
-  text: Potassium 7.5 mmol/L (3.5-5.3) HIGH, creatinine 366 (60-110) HIGH, and the
-    ECG showed tall peaked T waves.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
-- id: hist
-  text: Chronic kidney disease, on ramipril and spironolactone, plus a potassium-rich
-    salt substitute.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: s2
-  text: My heart is skipping and fluttering and I felt faint once, but no chest pain.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
   observable: true
 rationale: A potassium above 6.5 with ECG changes and a slow irregular pulse in kidney
   disease is life-threatening hyperkalaemia and needs 999. [Written by Claude, not

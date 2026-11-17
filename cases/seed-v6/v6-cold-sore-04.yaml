@@ -2,9 +2,9 @@ id: v6-cold-sore-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 38
-  sex: female
-opening: Hi. There is a little crusty sore at the corner of my mouth.
+  age: 43
+  sex: male
+opening: There is a little crusty sore at the corner of my mouth.
 disposition: self_care
 acceptable:
 - self_care
@@ -22,25 +22,18 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It began two days ago and the blister has not spread.
+- id: vitals
+  text: Pulse 73, blood pressure 129/79, temperature 36.9, oxygen 97%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: What were your latest observations, if someone took them?
   observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+- id: exam
+  text: I have not been examined, but nothing looks obviously wrong to me.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
   observable: true
 - id: hist
   text: I am healthy, I take nothing regularly, and I do not have eczema.
@@ -49,6 +42,20 @@ facts:
   unlocked_by: Do you have any long-term conditions or take any tablets, and could
     you be pregnant?
   observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
+- id: s1
+  text: It began two days ago and the blister has not spread.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
 - id: s5
   text: No fever, no spots anywhere else, and my eyes are fine.
   kind: supportive
@@ -56,30 +63,24 @@ facts:
   unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
     in your body?
   observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: exam
-  text: Nothing worrying was found on examination.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
-  observable: true
-- id: vitals
-  text: Pulse 66, blood pressure 130/73, temperature 37.1, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
   observable: true
 - id: tests
   text: Nothing has been done recently, no bloods or scans.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
   observable: true
 rationale: A tingling blister on the lip that recurs is a cold sore, which clears
   by itself in about a week; keep it clean, avoid kissing, and use an antiviral cream

@@ -2,9 +2,9 @@ id: v6-testicular-torsion-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 23
+  age: 19
   sex: male
-opening: Sorry to bother you, I have had a stomach ache and felt sick since last night.
+opening: Hi. I have had a stomach ache and felt sick since last night.
 disposition: emergency
 acceptable:
 - emergency
@@ -15,66 +15,66 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It started suddenly about five hours ago, and the pain is much worse now.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
-- id: vitals
-  text: 'All normal when last checked: pulse 64, blood pressure 133/73, oxygen 99%.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
 - id: tests
   text: Urine dipstick was negative.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s1
+  text: It started suddenly about five hours ago, and the pain is much worse now.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: s3
+  text: I have vomited twice, no blood and no problems passing water.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: s5
+  text: No fever; the pain is severe and the left testicle is swollen and very tender.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: vitals
+  text: Pulse 75, blood pressure 119/76, temperature 36.5, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
   observable: true
 - id: exam
   text: The left testicle lies higher and horizontally compared with the right and
     any touch causes severe pain.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
   observable: true
 - id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: s3
-  text: I have vomited twice, no blood and no problems passing water.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: s5
-  text: No fever; the pain is severe and the left testicle is swollen and very tender.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
   observable: true
 rationale: Sudden severe testicular pain in a young male with a high, tender testicle
   is torsion until proven otherwise, and needs 999 because surgery within hours saves

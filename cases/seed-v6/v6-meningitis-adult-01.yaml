@@ -2,9 +2,10 @@ id: v6-meningitis-adult-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 28
+  age: 37
   sex: male
-opening: I have a headache and I feel a bit achy, I think I am coming down with flu.
+opening: Hello, I have been feeling rough since last night and the light is bothering
+  my eyes.
 disposition: emergency
 acceptable:
 - emergency
@@ -25,62 +26,63 @@ facts:
   text: It began last night and the headache is much worse this morning.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
-- id: tests
-  text: CRP 256 (<5) HIGH, white cells 23 (4-11) HIGH.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: vitals
-  text: Temperature 39.2 C, pulse 122, blood pressure 102/63.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
   observable: true
 - id: exam
   text: Neck stiffness on examination and the spots do not fade when a glass is pressed
     on them.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
-  observable: true
-- id: s4
-  text: I feel muddled and sleepy, and I cannot stand the light.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
+  unlocked_by: Were there any findings when you were examined?
   observable: true
 - id: s5
   text: My neck feels stiff and it hurts to put my chin on my chest, and I have a
     few small purple spots on my legs.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
   observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
+- id: s4
+  text: I feel muddled and sleepy, and I cannot stand the light.
+  kind: red_flag
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Have you felt muddled or sleepy, or noticed trouble speaking, seeing
+    or moving a limb?
   observable: true
 - id: hist
   text: I am fit and healthy, no medicines, and I live in student halls.
   kind: history
   reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: vitals
+  text: Temperature 39.7 C, pulse 122, blood pressure 102/58.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: tests
+  text: CRP 257 (<5) HIGH, white cells 19 (4-11) HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
   observable: true
 rationale: Fever, headache, a stiff neck, light sensitivity, confusion and non-blanching
   spots point to meningitis or meningococcal infection, which needs 999 and antibiotics

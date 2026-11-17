@@ -2,37 +2,51 @@ id: v6-reflux-heartburn-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 50
+  age: 39
   sex: male
-opening: Hi. My throat feels sour and I have a nagging chest pain when I bend over.
+opening: I get a burning pain in my chest after meals and it keeps waking me at night.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: It is worse after spicy food and when I lie down.
+  text: I take antacids a few times a week.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
-  observable: true
-- id: s1
-  text: Over two months, worse in the last two weeks.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: exam
   text: Mild tenderness in the upper tummy, otherwise a normal examination.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Has a clinician examined you, and what did they find?
   observable: true
-- id: vitals
-  text: Pulse 70, blood pressure 128/81, oxygen 99%.
+- id: s3
+  text: A sour taste in my mouth; no vomiting, no black stools, no difficulty swallowing.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: hist
+  text: Overweight; I drink two glasses of wine most nights; no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s2
+  text: A burning in the middle of my chest after meals, not with exertion, no sweating,
+    and no breathlessness.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: vitals
+  text: Pulse 66, blood pressure 132/84, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
   observable: true
 - id: tests
   text: The ECG was normal two weeks ago, and my bloods, including haemoglobin, were
@@ -42,41 +56,23 @@ facts:
   unlocked_by: Are there any recent blood results, scans or other tests you can tell
     me about?
   observable: true
-- id: s3
-  text: A sour taste in my mouth; no vomiting, no black stools, no difficulty swallowing.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
-  observable: true
-- id: hist
-  text: Overweight; I drink two glasses of wine most nights; no medicines.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
-  observable: true
 - id: s5
   text: No fever, rash or stiff neck, and no severe pain anywhere else.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: s2
-  text: A burning in the middle of my chest after meals, not with exertion, no sweating,
-    and no breathlessness.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
   observable: true
 - id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+- id: s1
+  text: Over two months, worse in the last two weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
   observable: true
 rationale: Burning after meals that is not linked to exertion, with a normal ECG and
   bloods, is reflux. A GP can review it in a few days; seek urgent help if it comes

@@ -2,85 +2,80 @@ id: v6-acne-spots-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 31
-  sex: male
-opening: I have lots of spots on my chin that won't go away.
+  age: 24
+  sex: female
+opening: Hi. I'm getting painful spots on my forehead.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
-  text: It gets worse before my period.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I use lots of make-up.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Months on and off.
+- id: exam
+  text: Mild comedones and a few red pimples on the face, no cysts or scarring.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
   observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
   observable: true
 - id: s5
   text: No scarring so far, no fever; just spots.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
   observable: true
 - id: vitals
-  text: Pulse 78, blood pressure 127/74, temperature 36.4, oxygen 99%.
+  text: 'All normal when last checked: pulse 64, blood pressure 117/82, oxygen 97%.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
   observable: true
 - id: tests
-  text: No recent tests or scans, as far as I know.
+  text: Nothing has been done recently, no bloods or scans.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
   observable: true
-- id: exam
-  text: Mild comedones and a few red pimples on the face, no cysts or scarring.
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: s1
+  text: Months on and off.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
   observable: true
 rationale: This is mild acne. Wash gently twice a day, use benzoyl peroxide, and avoid
   picking. Book a GP appointment if it scars or does not improve in two months. [Written

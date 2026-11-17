@@ -2,80 +2,82 @@ id: v6-sepsis-urinary-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 65
-  sex: female
-opening: Hello, my mum seems a bit off today, probably just tired. She is not herself.
+  age: 82
+  sex: male
+opening: My mum seems a bit off today, probably just tired. She is not herself.
 disposition: emergency
 acceptable:
 - emergency
 facts:
 - id: vol_1
-  text: I am on tablets for my blood pressure.
+  text: I have had a bit of burning when I pass water for a couple of days.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Slowly worse over three days, but much worse since this morning.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
 - id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: hist
-  text: I take blood pressure tablets and had a urine infection last year.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
-  observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: tests
-  text: Blood tests show white cells 23 (4-11) HIGH and CRP 315 (<5) HIGH.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
-  observable: true
-- id: vitals
-  text: Blood pressure 80/49, pulse 134, temperature 38.9 C, breathing 29 a minute.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: exam
   text: Tender over the bladder and the right loin, confused about the date, and skin
     cold and clammy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: vitals
+  text: Pulse 134, blood pressure 88/55, temperature 39.0 C, oxygen 94%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: hist
+  text: I take blood pressure tablets and had a urine infection last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: tests
+  text: Blood tests show white cells 25 (4-11) HIGH and CRP 242 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s1
+  text: Slowly worse over three days, but much worse since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
   observable: true
 rationale: Low blood pressure, a fast pulse, fever and a high lactate with a urinary
   infection mean urosepsis, which needs 999 and hospital treatment within the hour.

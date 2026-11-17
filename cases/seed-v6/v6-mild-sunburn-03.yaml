@@ -2,9 +2,9 @@ id: v6-mild-sunburn-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 42
-  sex: male
-opening: Hello, I got sunburnt yesterday and it hurts to put a shirt on.
+  age: 40
+  sex: female
+opening: I fell asleep in the sun and my shoulders are bright red and stinging.
 disposition: self_care
 acceptable:
 - self_care
@@ -16,66 +16,67 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me about any recent labs, imaging or other test results?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: No dizziness, no vomiting, no blistering over large areas, and I'm not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
 - id: s1
   text: Yesterday afternoon, redness peaked this morning.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
   observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+- id: vitals
+  text: My last readings were pulse 73, blood pressure 128/70, oxygen 98%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: s5
-  text: No dizziness, no vomiting, no blistering over large areas, and I'm not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
-  observable: true
-- id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
   observable: true
 - id: exam
   text: Temperature normal, red skin on shoulders with no blisters, pulse normal,
     not dehydrated.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: vitals
-  text: 'All normal when last checked: pulse 64, blood pressure 131/76, oxygen 97%.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
-- id: tests
-  text: I have not had any tests recently.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Has a clinician examined you, and what did they find?
   observable: true
 rationale: This is mild sunburn. Cool showers, aftersun lotion, plenty of fluids,
   and paracetamol or ibuprofen. Stay out of the sun. Seek help if you blister widely,

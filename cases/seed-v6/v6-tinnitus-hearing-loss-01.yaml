@@ -2,62 +2,41 @@ id: v6-tinnitus-hearing-loss-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 45
+  age: 46
   sex: male
-opening: There is a constant whistling in my left ear and it is worse at night.
+opening: Sorry to bother you, my hearing has dropped a bit and there is a buzzing
+  noise.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: I worked in a noisy factory for years.
+  text: I have been stressed and sleeping poorly.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: hist
+  text: No ear surgery; no medicines other than occasional aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
   observable: true
 - id: s1
   text: It has been there for about three months, no change lately.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
-  observable: true
-- id: hist
-  text: No ear surgery; no medicines other than occasional aspirin.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s4
-  text: No facial droop, no weakness, no dizziness, no sudden hearing loss.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
   observable: true
 - id: vitals
-  text: Blood pressure 134/82, pulse 79.
+  text: Blood pressure 139/78, pulse 77.
   kind: supportive
   reveal: on_ask
   unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
@@ -68,13 +47,34 @@ facts:
     hearing loss.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Were there any findings when you were examined?
   observable: true
 - id: tests
   text: A hearing test showed mild bilateral high-frequency loss; no scans so far.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: No facial droop, no weakness, no dizziness, no sudden hearing loss.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
   observable: true
 rationale: Long-standing tinnitus on both sides with mild high-frequency hearing loss
   and no sudden change is common and a GP can review it in the next few days. [Written

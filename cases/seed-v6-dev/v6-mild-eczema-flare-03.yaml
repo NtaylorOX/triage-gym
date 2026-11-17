@@ -1,0 +1,82 @@
+id: v6-mild-eczema-flare-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 23
+  sex: male
+opening: My skin is dry and itchy in the elbow creases.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I've had eczema since I was a child.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s5
+  text: No weeping, no fever, no yellow crusts; the skin is just dry.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
+  observable: true
+- id: s1
+  text: A week, slowly worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Dry scaly patches on the elbow creases with scratch marks, no weeping or crusting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 74, blood pressure 131/76, oxygen 98%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+rationale: This looks like a mild eczema flare. Moisturise often, avoid soap and hot
+  showers, and use hydrocortisone cream for a few days. Seek help if the skin weeps
+  or crusts, or you get a fever. [Written by Claude, not clinician-reviewed.]

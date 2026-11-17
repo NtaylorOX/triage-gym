@@ -2,10 +2,9 @@ id: v6-tennis-elbow-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 46
+  age: 53
   sex: female
-opening: 'Quick question: My elbow has been sore for a few weeks, especially gripping
-  things.'
+opening: My elbow has been sore for a few weeks, especially gripping things.
 disposition: routine
 acceptable:
 - routine
@@ -16,71 +15,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: Resting it eases it but it comes back.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: s1
-  text: It started about six weeks ago and has been slowly staying the same.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: s5
-  text: No swelling, redness, fever or locking of the joint.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s4
-  text: No numbness or tingling in my hand and my grip is only sore, not weak.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
-  observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
-- id: vitals
-  text: My last readings were pulse 71, blood pressure 117/81, oxygen 97%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
 - id: exam
   text: Tender on the outer bony point of the elbow, worse when the wrist is lifted
     against resistance, full movement.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed bleeding, sickness, or a change in the colour of your
+    stools or urine?
+  observable: true
+- id: s1
+  text: It started about six weeks ago and has been slowly staying the same.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s4
+  text: No numbness or tingling in my hand and my grip is only sore, not weak.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: s5
+  text: No swelling, redness, fever or locking of the joint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 66, blood pressure 120/78, oxygen 97%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a reading for your pulse, blood pressure, oxygen or temperature?
   observable: true
 rationale: Pain on the outside of the elbow with gripping is tennis elbow, which is
   not dangerous; rest, simple pain relief and a GP review in the next few days or

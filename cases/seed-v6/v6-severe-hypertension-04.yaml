@@ -2,9 +2,10 @@ id: v6-severe-hypertension-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 55
+  age: 54
   sex: male
-opening: I have a pounding headache and blurry vision at times.
+opening: I have had a headache all week and I felt my face was flushed, so I took
+  my blood pressure.
 disposition: urgent
 acceptable:
 - urgent
@@ -15,64 +16,68 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: For about a week the headaches have been getting worse, and the blurry vision
-    started yesterday.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
 - id: hist
   text: Hypertension on amlodipine and ramipril that I stopped three weeks ago.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+  unlocked_by: What health conditions and regular medicines do you have, and could
     you be pregnant?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
   observable: true
 - id: s5
   text: No fever, rash or stiff neck, and no severe pain anywhere else.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
   observable: true
 - id: s3
   text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: vitals
+  text: Blood pressure 211/121 on two readings, pulse 97, oxygen 98%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
   observable: true
 - id: s4
   text: Blurred vision on and off, no weakness and no numbness, and my speech is fine.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
   observable: true
-- id: tests
-  text: Dipstick shows protein 1+ and creatinine 135 (baseline 90).
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
   observable: true
-- id: vitals
-  text: Blood pressure 208/127 on two readings, pulse 96, oxygen 98%.
-  kind: red_flag
+- id: tests
+  text: Dipstick shows protein 1+ and creatinine 133 (baseline 90).
+  kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
   observable: true
 - id: exam
   text: Eye exam shows retinal haemorrhages, the chest is clear, and neurology is
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s1
+  text: For about a week the headaches have been getting worse, and the blurry vision
+    started yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
   observable: true
 rationale: A blood pressure above 200/120 with headache, blurred vision and retinal
   bleeds needs same-day assessment and controlled lowering, and 999 if you develop

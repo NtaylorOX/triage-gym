@@ -2,10 +2,10 @@ id: v6-iron-deficiency-periods-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 44
+  age: 43
   sex: female
-opening: 'Quick question: I feel dizzy when I stand up quickly, and my nails have
-  gone brittle.'
+opening: Sorry to bother you, I have been so tired for months and I get breathless
+  on the stairs.
 disposition: routine
 acceptable:
 - routine
@@ -16,11 +16,11 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It has crept up over four months and has not changed in the last month.
+- id: vol_2
+  text: I eat very little red meat.
   kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
+  reveal: volunteered
+  unlocked_by: ''
   observable: true
 - id: s3
   text: No bleeding, no vomiting, and my stools and urine are the usual colour.
@@ -33,39 +33,17 @@ facts:
   text: Heavy periods, no medicines, I am not pregnant.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: s2
-  text: A bit breathless with effort and my heart thumps on stairs, but no chest pain
-    or fainting.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
   observable: true
 - id: s4
   text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: vitals
-  text: Pulse 91, blood pressure 108/74, oxygen 98%, temperature normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
   observable: true
 - id: tests
-  text: Haemoglobin 107 g/L (120-150) LOW, ferritin 5 LOW from my GP bloods; no other
+  text: Haemoglobin 102 g/L (120-150) LOW, ferritin 7 LOW from my GP bloods; no other
     results.
   kind: supportive
   reveal: on_ask
@@ -77,6 +55,33 @@ facts:
   kind: supportive
   reveal: on_ask
   unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+- id: s1
+  text: It has crept up over four months and has not changed in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: vitals
+  text: Pulse 79, blood pressure 113/70, oxygen 98%, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s2
+  text: A bit breathless with effort and my heart thumps on stairs, but no chest pain
+    or fainting.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
   observable: true
 rationale: A mildly low haemoglobin with low iron stores is common with heavy periods
   and is not an emergency. [Written by Claude, not clinician-reviewed.]

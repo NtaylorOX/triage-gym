@@ -2,40 +2,39 @@ id: v6-insect-bite-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 63
-  sex: female
-opening: 'Quick question: I was bitten on my arm and it has swelled up and itches.'
+  age: 18
+  sex: male
+opening: Hello, A bite on my leg has gone red and puffy.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
+  text: It's about the size of a coin.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
   text: I was gardening yesterday.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Yesterday, and it's about the same today.
+- id: vitals
+  text: My last readings were pulse 63, blood pressure 113/76, oxygen 98%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
   observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+- id: tests
+  text: No recent tests or scans, as far as I know.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
   observable: true
 - id: s2
   text: No breathlessness, no swelling of the lips or throat, no rash anywhere else;
@@ -44,39 +43,46 @@ facts:
   reveal: on_ask
   unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
   observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s1
+  text: Yesterday, and it's about the same today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
   observable: true
 - id: s5
-  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: vitals
-  text: Pulse 64, blood pressure 129/78, temperature 36.9, oxygen 98%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
-  observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
   observable: true
 - id: exam
   text: Temperature normal, a 4 cm red itchy swelling with a central punctum, no streaking,
     no pus.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
   observable: true
 rationale: A local reaction to a bite settles in a few days. Wash it, use a cold compress,
   take an antihistamine and avoid scratching. Seek help if the redness spreads fast,

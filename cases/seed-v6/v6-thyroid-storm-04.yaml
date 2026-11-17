@@ -1,0 +1,88 @@
+id: v6-thyroid-storm-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 46
+  sex: female
+opening: Sorry to bother you, I cannot settle, I have lost weight and I feel hot all
+  the time.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have been told I have an overactive thyroid but I ran out of tablets weeks
+    ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a bad chest infection last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 152 irregular, temperature 39.0 C, blood pressure 139/60, breathing
+    28 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Tremor, warm moist skin, a goitre and a very fast irregular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s4
+  text: I feel agitated and a bit confused, and my hands are shaking badly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
+  observable: true
+- id: tests
+  text: TSH <0.01 (0.4-4.0) LOW and free T4 63 pmol/L (10-22) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: s5
+  text: I have a high temperature and I am drenched in sweat, and I have had diarrhoea.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: hist
+  text: Graves disease, on carbimazole until my tablets ran out, no other conditions.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
+  observable: true
+- id: s1
+  text: It has crept up over a few weeks and became much worse over the last two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: s2
+  text: My heart is pounding, I am short of breath at rest and I feel faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+rationale: A very fast pulse, high fever, agitation and confusion with untreated overactive
+  thyroid disease is thyroid storm, which needs 999 and intensive treatment. [Written
+  by Claude, not clinician-reviewed.]

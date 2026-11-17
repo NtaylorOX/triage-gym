@@ -2,84 +2,76 @@ id: v6-carpal-tunnel-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 57
+  age: 30
   sex: male
-opening: My fingers tingle and I drop things.
+opening: I get pins and needles in my right hand that wake me at 3 am.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: I am 30 weeks pregnant.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I use a keyboard and mouse all day.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Over about three months, and it is not getting worse quickly.
+- id: tests
+  text: No nerve conduction tests yet.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
   observable: true
 - id: s2
   text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: vitals
+  text: Pulse 69, blood pressure 117/66.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: hist
+  text: No diabetes or thyroid disease known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: s1
+  text: Over about three months, and it is not getting worse quickly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
   observable: true
 - id: s4
   text: Tingling in the thumb, index and middle fingers, no weakness of the face or
     leg, and no speech problems.
   kind: distractor
   reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: hist
-  text: No diabetes or thyroid disease known.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: vitals
-  text: Pulse 77, blood pressure 113/74.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
   observable: true
 - id: exam
   text: Reduced feeling in the thumb, index and middle fingers, a positive Phalen
     test, and a slightly weak thumb.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: What did the examination show when someone last checked you?
   observable: true
-- id: tests
-  text: No nerve conduction tests yet.
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
   observable: true
 rationale: Night-time numbness in the thumb and first two fingers with a positive
   Phalen test is carpal tunnel syndrome; a GP can discuss splints and referral in

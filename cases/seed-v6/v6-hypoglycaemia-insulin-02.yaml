@@ -2,9 +2,10 @@ id: v6-hypoglycaemia-insulin-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 64
+  age: 25
   sex: male
-opening: Hi. I feel a bit shaky and sweaty and I cannot concentrate.
+opening: Hi. My husband says I am being odd and snappy, but I feel fine, just a bit
+  hungry.
 disposition: emergency
 acceptable:
 - emergency
@@ -15,65 +16,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
+- id: tests
+  text: Finger-prick glucose 1.2 mmol/L and the glucose gel did not help.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
 - id: s1
   text: It started about an hour ago and the confusion is getting worse.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
   observable: true
-- id: vitals
-  text: Pulse 122, blood pressure 146/86, sweaty, oxygen 98%.
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
-  observable: true
-- id: exam
-  text: Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
-  observable: true
-- id: tests
-  text: Finger-prick glucose 1.7 mmol/L and the glucose gel did not help.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: hist
-  text: Type 1 diabetes on insulin, and I took my usual dose and then did not eat.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
   observable: true
 - id: s4
   text: Yes, I am confused, my speech is slurred and I cannot do simple things.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: Type 1 diabetes on insulin, and I took my usual dose and then did not eat.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 113, blood pressure 131/86, sweaty, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: exam
+  text: Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
   observable: true
 - id: s5
   text: No fever, rash or stiff neck, and no severe pain anywhere else.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
   observable: true
 rationale: A glucose below 2 with confusion and slurred speech on insulin is severe
   hypoglycaemia and needs 999 because they cannot safely swallow sugar. [Written by

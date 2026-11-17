@@ -2,7 +2,7 @@ id: v6-mouth-ulcer-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 44
+  age: 20
   sex: male
 opening: My tongue has a painful sore patch.
 disposition: self_care
@@ -11,23 +11,44 @@ acceptable:
 - routine
 facts:
 - id: vol_1
-  text: I'm a bit stressed at work.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I bit my cheek last week.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Five days ago, and it's now less painful.
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s5
+  text: No fever, can eat and drink, and no other sores or rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 81, blood pressure 126/74, oxygen 99%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
   observable: true
 - id: exam
   text: One small round ulcer with a red rim on the inner lip, no other lesions, no
@@ -36,53 +57,25 @@ facts:
   reveal: on_ask
   unlocked_by: Has anyone examined you, and what did they find?
   observable: true
-- id: tests
-  text: I have not had any tests recently.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
-  observable: true
-- id: vitals
-  text: Pulse 82, blood pressure 123/80, temperature 36.9, oxygen 97%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
-  observable: true
 - id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
   kind: history
   reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
   observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+- id: s1
+  text: Five days ago, and it's now less painful.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
+  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: s2
   text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: s5
-  text: No fever, can eat and drink, and no other sores or rash.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
   observable: true
 rationale: A single small mouth ulcer usually heals in one to two weeks. Use a salt-water
   rinse or an antiseptic gel. Book a GP appointment if it lasts over three weeks,

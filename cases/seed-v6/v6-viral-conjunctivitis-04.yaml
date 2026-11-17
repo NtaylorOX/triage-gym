@@ -2,9 +2,9 @@ id: v6-viral-conjunctivitis-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 28
-  sex: female
-opening: My eye is red and gritty, with sticky discharge.
+  age: 29
+  sex: male
+opening: My eyes are pink and watering.
 disposition: self_care
 acceptable:
 - self_care
@@ -16,64 +16,71 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Two days, now both eyes.
+- id: vol_2
+  text: I wear glasses.
   kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  reveal: volunteered
+  unlocked_by: ''
   observable: true
 - id: s5
   text: My vision is normal, the light doesn't bother me, and no pain beyond grittiness.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
   observable: true
-- id: tests
-  text: I have not had any tests recently.
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: vitals
+  text: Pulse 68, blood pressure 125/75, temperature 36.6, oxygen 98%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s1
+  text: Two days, now both eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
   observable: true
 - id: exam
   text: Pink eyes with watery discharge, normal pupils and vision, no corneal cloudiness.
   kind: supportive
   reveal: on_ask
   unlocked_by: Did anyone examine you, and were any abnormal findings noted?
-  observable: true
-- id: vitals
-  text: 'All normal when last checked: pulse 81, blood pressure 129/70, oxygen 98%.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
   observable: true
 rationale: This is probably viral conjunctivitis. Clean the lids with cooled boiled
   water, wash your hands, and avoid sharing towels. Seek help if your vision drops,

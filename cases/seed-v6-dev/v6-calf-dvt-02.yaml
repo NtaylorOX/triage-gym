@@ -2,9 +2,10 @@ id: v6-calf-dvt-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 37
+  age: 55
   sex: male
-opening: One ankle is more swollen than the other, I am not sure why.
+opening: Hi. I have a sore calf since I got back from holiday, I think it is a pulled
+  muscle.
 disposition: urgent
 acceptable:
 - urgent
@@ -25,61 +26,61 @@ facts:
   text: Over three days, steadily more swollen and sore.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
-  observable: true
-- id: s5
-  text: The left calf is swollen, warm and tender to touch, with no rash and no fever.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Did it start gradually or all at once, and is it settling?
   observable: true
 - id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
   observable: true
 - id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: hist
-  text: I take the contraceptive pill; I had a clot in the family before.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
-  observable: true
-- id: vitals
-  text: Pulse 85, blood pressure 121/77, oxygen 98%, temperature 37.0 C.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
   observable: true
 - id: exam
   text: The left calf is 3.5 cm bigger than the right, pitting swelling, and tenderness
     along the vein.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: What did the examination find when you were last checked over?
   observable: true
-- id: tests
-  text: D-dimer 2764 (below 500) HIGH; the leg ultrasound has not been done yet.
+- id: hist
+  text: I take the contraceptive pill; I had a clot in the family before.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: vitals
+  text: Pulse 89, blood pressure 119/80, oxygen 98%, temperature 37.0 C.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: tests
+  text: D-dimer 2243 (below 500) HIGH; the leg ultrasound has not been done yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: The left calf is swollen, warm and tender to touch, with no rash and no fever.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
   observable: true
 rationale: A swollen, tender calf after a long flight with a high D-dimer suggests
   a deep vein thrombosis that needs a same-day scan and blood thinners. [Written by

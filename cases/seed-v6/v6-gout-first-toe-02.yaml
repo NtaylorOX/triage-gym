@@ -2,9 +2,9 @@ id: v6-gout-first-toe-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 58
+  age: 43
   sex: male
-opening: I woke in the night with a hot painful toe, I can't put a sock on.
+opening: My foot is very sore around the base of the big toe, I think I stubbed it.
 disposition: routine
 acceptable:
 - routine
@@ -15,11 +15,26 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I take a water tablet for my blood pressure.
+- id: hist
+  text: High blood pressure on bendroflumethiazide; I drink beer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
   observable: true
 - id: s1
   text: It started in the night two days ago and peaked yesterday, a little better
@@ -29,45 +44,18 @@ facts:
   unlocked_by: When did this start, and is it getting better, worse or staying the
     same?
   observable: true
-- id: hist
-  text: High blood pressure on bendroflumethiazide; I drink beer.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
 - id: s5
   text: No fever and no chills; the joint is hot and red but I feel well.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
   observable: true
-- id: vitals
-  text: Temperature 36.9 C, pulse 75, blood pressure 142/80.
+- id: tests
+  text: Uric acid 0.52 mmol/L HIGH, white cells and CRP normal or mildly raised.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
   observable: true
 - id: exam
   text: A red, hot, swollen first toe joint, very tender, with no wound or skin break
@@ -76,12 +64,19 @@ facts:
   reveal: on_ask
   unlocked_by: Did anyone examine you, and were any abnormal findings noted?
   observable: true
-- id: tests
-  text: Uric acid 0.59 mmol/L HIGH, white cells and CRP normal or mildly raised.
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: vitals
+  text: Temperature 36.9 C, pulse 74, blood pressure 138/90.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a reading for your pulse, blood pressure, oxygen or temperature?
   observable: true
 rationale: A hot, red, very painful big toe joint without fever or a wound after alcohol
   and rich food is typical of gout; see a GP in the next few days for treatment. [Written

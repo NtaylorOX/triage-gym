@@ -2,77 +2,85 @@ id: v6-contact-dermatitis-hands-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 55
+  age: 54
   sex: female
-opening: Hi. I have an itchy rash on my fingers that has not gone for a month.
+opening: Sorry to bother you, the skin on my hands is red, dry and cracking and it
+  stings.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
+  text: It improves on holiday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
   text: I wash my hands a lot at work and I wear latex gloves.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It started about five weeks ago and gets worse after shifts.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
 - id: s3
   text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
+  unlocked_by: Have you noticed bleeding, sickness, or a change in the colour of your
+    stools or urine?
   observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
   observable: true
 - id: s5
   text: No fever, no spreading redness and no pus; it just itches and cracks.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 60, blood pressure 114/78, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s1
+  text: It started about five weeks ago and gets worse after shifts.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
   observable: true
 - id: hist
   text: I had mild eczema as a child and I take no medicines.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
   observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
-- id: vitals
-  text: Pulse 71, blood pressure 130/75, temperature 37.2, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
   observable: true
 - id: exam
   text: Dry red scaly skin on the backs of the fingers with a few cracks and no sign
     of infection.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: What did the doctor or nurse find when they examined you?
   observable: true
 rationale: A dry cracked itchy rash linked to washing and gloves is contact dermatitis;
   use a thick moisturiser and see your GP in the next few days for a stronger cream

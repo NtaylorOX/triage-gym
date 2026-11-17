@@ -2,72 +2,78 @@ id: v6-diverticulitis-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 71
+  age: 51
   sex: male
-opening: 'Quick question: There is a tender spot on the left of my tummy and I do
-  not feel hungry.'
+opening: There is a tender spot on the left of my tummy and I do not feel hungry.
 disposition: urgent
 acceptable:
 - urgent
 facts:
 - id: vol_1
+  text: I eat little fibre and I have been constipated lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
   text: I know I have diverticular disease from a scan years ago.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: exam
+  text: Left lower tummy tenderness with guarding but no rigidity.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: tests
+  text: White cells 15 HIGH, CRP 174 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: vitals
+  text: Temperature 38.3 C, pulse 99, blood pressure 134/70.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: s5
+  text: A temperature of 38.2 and a tender lump on the left lower tummy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
   observable: true
 - id: s1
   text: Three days of increasing pain, which has become constant and worse when I
     move.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
-- id: tests
-  text: White cells 13 HIGH, CRP 194 HIGH.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: vitals
-  text: Temperature 37.9 C, pulse 102, blood pressure 123/80.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
-  observable: true
-- id: exam
-  text: Left lower tummy tenderness with guarding but no rigidity.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
-  observable: true
-- id: s5
-  text: A temperature of 38.2 and a tender lump on the left lower tummy.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
   observable: true
 - id: s3
   text: A little bit of nausea, no vomiting, and my stools are looser with some mucus;

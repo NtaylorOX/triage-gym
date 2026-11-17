@@ -2,9 +2,9 @@ id: v6-new-type2-diabetes-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 67
-  sex: female
-opening: I have been thirsty and passing water a lot for a few weeks.
+  age: 54
+  sex: male
+opening: Hi. I have been thirsty and passing water a lot for a few weeks.
 disposition: routine
 acceptable:
 - routine
@@ -15,64 +15,66 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: About a month, slowly worse, and no change in the last few days.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
 - id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
   kind: supportive
   reveal: on_ask
   unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
     felt muddled?
   observable: true
-- id: s3
-  text: No vomiting; no blood; I pass a lot of pale urine.
+- id: exam
+  text: Overweight, otherwise well, breathing normally and not dehydrated.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Were there any findings when you were examined?
   observable: true
-- id: hist
-  text: High cholesterol only; no steroid tablets.
-  kind: history
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
   observable: true
 - id: s5
   text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
   observable: true
 - id: vitals
-  text: Pulse 88, blood pressure 147/88, oxygen 98%, BMI 33.
+  text: Pulse 76, blood pressure 140/91, oxygen 98%, BMI 33.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: hist
+  text: High cholesterol only; no steroid tablets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s3
+  text: No vomiting; no blood; I pass a lot of pale urine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: tests
-  text: Random glucose 15.6 mmol/L and HbA1c 79 mmol/mol, ketones negative on the
+  text: Random glucose 16.2 mmol/L and HbA1c 82 mmol/mol, ketones negative on the
     dipstick.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
   observable: true
-- id: exam
-  text: Overweight, otherwise well, breathing normally and not dehydrated.
+- id: s1
+  text: About a month, slowly worse, and no change in the last few days.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
   observable: true
 rationale: A high glucose with a high HbA1c and no ketones in someone who is otherwise
   well is probably type 2 diabetes and needs a GP appointment this week. [Written

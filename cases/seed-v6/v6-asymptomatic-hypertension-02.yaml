@@ -2,22 +2,21 @@ id: v6-asymptomatic-hypertension-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 68
-  sex: male
-opening: 'Quick question: I took my blood pressure at home and the numbers are high,
-  but I feel fine.'
+  age: 41
+  sex: female
+opening: I took my blood pressure at home and the numbers are high, but I feel fine.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: My father had high blood pressure.
+  text: I eat a lot of salty food and do little exercise.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
 - id: vol_2
-  text: I eat a lot of salty food and do little exercise.
+  text: My father had high blood pressure.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
@@ -26,62 +25,59 @@ facts:
   text: I only noticed it this week; I have had no symptoms.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
-  observable: true
-- id: s4
-  text: No headache, no vision changes, no weakness and no confusion.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
-  observable: true
-- id: s2
-  text: No chest pain, no breathlessness, no sweating and no faintness.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
+  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: hist
   text: No regular medicines; I smoke occasionally.
   kind: history
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
   observable: true
-- id: tests
-  text: The kidney tests and urine dipstick were normal and the ECG was normal.
+- id: s2
+  text: No chest pain, no breathlessness, no sweating and no faintness.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
   observable: true
 - id: vitals
-  text: Blood pressure 159/99 on three readings, pulse 71, oxygen 99%.
+  text: Blood pressure 168/99 on three readings, pulse 79, oxygen 99%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s4
+  text: No headache, no vision changes, no weakness and no confusion.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
   observable: true
 - id: exam
   text: Normal heart sounds, a clear chest, and no swelling of the ankles; the eyes
     were healthy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: The kidney tests and urine dipstick were normal and the ECG was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
   observable: true
 rationale: A blood pressure of about 165/100 without symptoms, with a normal ECG and
   kidney tests, needs a GP review in the next few days and not an emergency. [Written

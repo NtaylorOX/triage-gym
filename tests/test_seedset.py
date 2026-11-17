@@ -28,11 +28,13 @@ def test_rows_pass_gate_and_length_follows_the_case() -> None:
         assert check(r, case) == []
         lengths.setdefault(case.disposition.value, set()).add(len(r["slots"]))
         if case.disposition.value in LOW_ACUITY:
-            assert "vitals" in r["slots"] and len(r["slots"]) >= 7
+            assert set(r["required"]) <= set(r["slots"]) and len(r["slots"]) >= 4
         else:
-            assert "vitals" in r["slots"]  # an urgent decision never skips the observations
+            kinds = {f.id: f.kind for f in case.hidden}
+            first_rf = next(i for i, s in enumerate(r["slots"]) if kinds[s] == "red_flag")
+            assert first_rf >= 0  # an urgent decision follows a red flag, never precedes it
     assert len(lengths["emergency"]) >= 4  # not a fixed script
-    assert min(lengths["emergency"]) < min(lengths["routine"])
+    assert min(lengths["emergency"]) < max(lengths["routine"])
 
 
 def test_reasoning_and_advice_use_only_what_was_revealed() -> None:

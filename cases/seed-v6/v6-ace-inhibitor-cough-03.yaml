@@ -2,77 +2,77 @@ id: v6-ace-inhibitor-cough-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 53
-  sex: female
-opening: Hello, I keep coughing and clearing my throat and it is driving me mad.
+  age: 73
+  sex: male
+opening: I have had a dry tickly cough for weeks that is worst at night.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: I have not been ill otherwise.
+  text: I started a new blood pressure tablet about two months ago.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: s1
   text: It began a few weeks after the new tablet and has not changed since.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: tests
-  text: I have not had any tests recently.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
-  observable: true
-- id: exam
-  text: The chest is clear and the throat looks normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
-  observable: true
-- id: vitals
-  text: Pulse 65, blood pressure 136/83, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
   observable: true
 - id: hist
   text: High blood pressure, on ramipril, and I do not smoke.
   kind: history
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 65, blood pressure 138/82, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
   observable: true
 - id: s2
   text: No chest pain, no wheeze, no breathlessness and no sweating.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
   observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+- id: exam
+  text: The chest is clear and the throat looks normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: What did the examination find when you were last checked over?
   observable: true
 - id: s5
   text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
   observable: true
 rationale: A dry cough that began after starting an ACE inhibitor with a clear chest
   is a common side effect; ask your GP to review the tablet in the next few days.

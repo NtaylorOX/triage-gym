@@ -2,55 +2,67 @@ id: v6-dry-eye-irritation-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 33
-  sex: female
-opening: My eyes feel gritty and tired by the evening, especially after screen time.
+  age: 43
+  sex: male
+opening: Hi. My eyes feel gritty and tired by the evening, especially after screen
+  time.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
-  text: It is better in the morning.
+  text: I work at a computer all day.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It has been like this for a few weeks and it is no worse.
+- id: vitals
+  text: Pulse 75, blood pressure 113/74, temperature 36.7, oxygen 98%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: s4
   text: My vision is clear, no double vision, and no light sensitivity.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
   observable: true
 - id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
   observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
+- id: s1
+  text: It has been like this for a few weeks and it is no worse.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
   observable: true
 - id: s5
   text: No pain, no discharge and no redness that is worse in one eye.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
   observable: true
 - id: hist
   text: I am generally healthy and take nothing regularly, and I am not pregnant.
@@ -59,24 +71,11 @@ facts:
   unlocked_by: Do you have any long-term conditions or take any tablets, and could
     you be pregnant?
   observable: true
-- id: vitals
-  text: Pulse 75, blood pressure 121/80, temperature 37.1, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
-  observable: true
-- id: tests
-  text: Nothing has been done recently, no bloods or scans.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
 - id: exam
-  text: I have not been examined, but nothing looks obviously wrong to me.
+  text: Nothing worrying was found on examination.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: What did the doctor or nurse find when they examined you?
   observable: true
 rationale: Gritty tired eyes after screen use are usually dry eyes; take regular screen
   breaks, blink often and use lubricating drops from a pharmacy. [Written by Claude,

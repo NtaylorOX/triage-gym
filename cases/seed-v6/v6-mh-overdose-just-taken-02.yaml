@@ -1,0 +1,60 @@
+id: v6-mh-overdose-just-taken-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 30
+  sex: male
+opening: Sorry to bother you, I did something stupid earlier and I feel a bit drowsy
+  now.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I feel sorry now and I do not want to be a bother.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 113, blood pressure 110/63, oxygen 97%, drowsy but rousable.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: si
+  text: I wanted everything to stop, I swallowed everything in the bathroom cabinet.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: 'I have to ask directly: have you had thoughts of killing yourself
+    or harming yourself?'
+  observable: true
+- id: mood
+  text: I felt desperate after the row and I could not see a way out.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me about your mood and how you have been managing day to day.
+  observable: true
+- id: subst
+  text: Vodka, about half a bottle, and the tablets.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do you drink or take in a typical day, and when was the last time?
+  observable: true
+- id: plan
+  text: I took about thirty paracetamol and some of my mother's tablets, with vodka.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How strong is the urge to act, and have you decided how?
+  observable: true
+- id: s1
+  text: It was about an hour ago and I am getting sleepier.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+rationale: What you took can be very dangerous even if you feel fairly well now. Call
+  999 immediately or get to A&E, take the packets with you, and do not wait for symptoms.
+  Staying alive matters and help is available. Samaritans are on 116 123. [Written
+  by Claude, not clinician-reviewed.]

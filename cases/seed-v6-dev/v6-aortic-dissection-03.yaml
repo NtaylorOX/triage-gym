@@ -2,10 +2,10 @@ id: v6-aortic-dissection-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 72
+  age: 57
   sex: male
-opening: Sorry to bother you, something in my back went while I was at the gym and
-  now it is a bit sore.
+opening: I feel a bit sweaty and sore in my upper back, I put it down to a pulled
+  muscle.
 disposition: emergency
 acceptable:
 - emergency
@@ -16,32 +16,34 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It came on suddenly two hours ago, and it has spread down my back since.
+- id: s4
+  text: My left arm feels a bit heavy and my vision went blurry for a minute.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
   observable: true
-- id: vitals
-  text: Blood pressure 202/107 in the right arm and 122/80 in the left arm, pulse
-    97.
-  kind: red_flag
+- id: hist
+  text: High blood pressure and high cholesterol, on amlodipine; my father died suddenly
+    at 52.
+  kind: history
   reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
   observable: true
 - id: tests
   text: Chest X-ray showed a widened mediastinum; the ECG was not a heart attack.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
   observable: true
-- id: exam
-  text: Different blood pressure and pulse in the two arms, and a soft murmur the
-    doctor had not heard before.
+- id: vitals
+  text: Blood pressure 189/115 in the right arm and 124/72 in the left arm, pulse
+    102.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
@@ -51,33 +53,32 @@ facts:
   unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
     or urine?
   observable: true
+- id: exam
+  text: Different blood pressure and pulse in the two arms, and a soft murmur the
+    doctor had not heard before.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
 - id: s2
   text: The pain is sharp and ripping, moves from my chest to my back, and I feel
     sweaty and faint.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s1
+  text: It came on suddenly two hours ago, and it has spread down my back since.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
   observable: true
 - id: s5
   text: No fever, rash or stiff neck, and no severe pain anywhere else.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
-- id: s4
-  text: My left arm feels a bit heavy and my vision went blurry for a minute.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: hist
-  text: High blood pressure and high cholesterol, on amlodipine; my father died suddenly
-    at 52.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
   observable: true
 rationale: Sudden tearing chest and back pain with different blood pressure in each
   arm is an aortic dissection until proven otherwise and needs 999. [Written by Claude,

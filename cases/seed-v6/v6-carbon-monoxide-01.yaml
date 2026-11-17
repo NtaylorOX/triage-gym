@@ -2,10 +2,9 @@ id: v6-carbon-monoxide-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 59
+  age: 58
   sex: female
-opening: Hi. I keep feeling dizzy and muddled when I am at home but better when I
-  go out.
+opening: We have all been tired and headachy this week, I cannot work out why.
 disposition: emergency
 acceptable:
 - emergency
@@ -16,32 +15,39 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It has built up over a week and it gets better when I am away from the house.
+- id: exam
+  text: Cherry-pink flushed skin, unsteady walking, and slow thinking.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
   observable: true
 - id: hist
   text: No medical problems; my boiler has not been serviced for three years.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
   observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
     or urine?
   observable: true
-- id: s4
-  text: I feel muddled and have vision problems, and I nearly fainted this morning.
-  kind: red_flag
+- id: vitals
+  text: Pulse 104, blood pressure 132/83; oxygen 100% on the finger probe, which can
+    be falsely normal.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
   observable: true
 - id: s2
   text: I have chest tightness, and my heart is racing even when I rest.
@@ -49,31 +55,25 @@ facts:
   reveal: on_ask
   unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
   observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+- id: s1
+  text: It has built up over a week and it gets better when I am away from the house.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: tests
-  text: The fire service meter showed carbon monoxide at 95 ppm in the kitchen; the
-    COHb on my blood gas was 31.0% (below 3 normally).
+  text: The fire service meter showed carbon monoxide at 92 ppm in the kitchen; the
+    COHb on my blood gas was 29.1% (below 3 normally).
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
   observable: true
-- id: exam
-  text: Cherry-pink flushed skin, unsteady walking, and slow thinking.
-  kind: supportive
+- id: s4
+  text: I feel muddled and have vision problems, and I nearly fainted this morning.
+  kind: red_flag
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
-  observable: true
-- id: vitals
-  text: Pulse 106, blood pressure 136/83; oxygen 100% on the finger probe, which can
-    be falsely normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
   observable: true
 rationale: Headaches, dizziness and confusion in several people at home that improve
   away from it, with a high carboxyhaemoglobin, is carbon monoxide poisoning; leave

@@ -1,0 +1,86 @@
+id: v6-night-leg-cramps-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: male
+opening: Hello, I get sudden painful cramps in my calves at night.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I drink little during the day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It stops after I stretch.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s1
+  text: A few weeks, twice a week, same pattern.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s2
+  text: No swelling, no redness, no chest pain, no breathlessness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: vitals
+  text: Pulse 80, blood pressure 134/74, temperature 37.0, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: exam
+  text: Both calves soft and not tender, no swelling, pulses present.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Night cramps are common and harmless. Stretch the calf, drink more water,
+  and walk around. Book a GP appointment if they become frequent. Seek help if one
+  leg becomes swollen, red or hot. [Written by Claude, not clinician-reviewed.]

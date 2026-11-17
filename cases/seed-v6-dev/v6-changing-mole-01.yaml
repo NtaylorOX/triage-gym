@@ -2,62 +2,52 @@ id: v6-changing-mole-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 69
+  age: 49
   sex: male
-opening: Hi. I have a freckle that is itchy sometimes, I just want it looked at.
+opening: There is a mole on my back that my partner says has changed.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: The mole is about 4 mm across.
+  text: I had a lot of sunburn as a child.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: I only noticed it recently; it might have grown a little over several months.
+- id: vitals
+  text: Pulse 78, blood pressure 120/71.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
   observable: true
 - id: s5
   text: It does not bleed, is not painful, and I have no other new skin lesions or
     lumps.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
   observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+- id: s1
+  text: I only noticed it recently; it might have grown a little over several months.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: hist
-  text: Fair skin; no history of skin cancer in the family.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
   observable: true
 - id: exam
   text: A symmetrical, evenly brown, 4 mm mole with a regular border and no ulceration.
@@ -65,18 +55,25 @@ facts:
   reveal: on_ask
   unlocked_by: Did anyone examine you, and were any abnormal findings noted?
   observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
 - id: tests
   text: Not been photographed or tested yet.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
   observable: true
-- id: vitals
-  text: Pulse 75, blood pressure 122/67.
-  kind: supportive
+- id: hist
+  text: Fair skin; no history of skin cancer in the family.
+  kind: history
   reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
   observable: true
 rationale: A small, evenly coloured mole with a regular border and no bleeding is
   unlikely to be serious, but a GP should look at it in the next few days. [Written

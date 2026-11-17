@@ -4,7 +4,7 @@ reviewed_by: null
 patient:
   age: 70
   sex: male
-opening: I have a funny feeling in my leg and my toes look a bit pale.
+opening: My foot feels a bit cold and tingly, I think it is the weather.
 disposition: emergency
 acceptable:
 - emergency
@@ -16,6 +16,12 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
+- id: s5
+  text: The leg is very painful but no fever and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
 - id: s1
   text: It began suddenly about four hours ago and has not improved.
   kind: supportive
@@ -23,11 +29,12 @@ facts:
   unlocked_by: Can you tell me how this began and whether it is improving or getting
     worse?
   observable: true
-- id: s5
-  text: The leg is very painful but no fever and no rash.
+- id: vitals
+  text: Pulse 115 and irregular, blood pressure 167/88, oxygen 96%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
   observable: true
 - id: s2
   text: My chest feels fine, my breathing is normal and I have not been sweaty or
@@ -38,46 +45,39 @@ facts:
     fainting?
   observable: true
 - id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: hist
   text: Atrial fibrillation, I stopped my apixaban two weeks ago; also high blood
     pressure.
   kind: history
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
   observable: true
 - id: s4
   text: My foot feels numb and I cannot move my toes properly.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: tests
+  text: The ECG shows atrial fibrillation; no other tests yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
   observable: true
 - id: exam
   text: The foot is pale, cold and mottled, with no pulse at the ankle and reduced
     feeling in the toes.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
-  observable: true
-- id: tests
-  text: The ECG shows atrial fibrillation; no other tests yet.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: vitals
-  text: Pulse 108 and irregular, blood pressure 155/85, oxygen 96%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: What did the doctor or nurse find when they examined you?
   observable: true
 rationale: A sudden cold, pale, numb leg with no pulse is acute limb ischaemia and
   needs 999, because the limb is lost within hours. [Written by Claude, not clinician-reviewed.]

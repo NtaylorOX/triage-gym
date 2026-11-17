@@ -1,0 +1,83 @@
+id: v6-mh-panic-known-resolved-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: female
+opening: Hi. My heart raced and I felt dizzy and shaky, but I feel better.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I have had panic attacks a couple of times a year since university.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a cup of strong coffee and skipped lunch.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started about twenty minutes before I got off the train, peaked in about
+    ten minutes and is now easing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: hist
+  text: Panic attacks diagnosed years ago, otherwise healthy, no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: subst
+  text: Coffee and no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do you drink or take in a typical day, and when was the last time?
+  observable: true
+- id: s2
+  text: A tight chest and a racing heart at the peak and tingling in my fingers, but
+    no pain spreading anywhere and my breathing is back to normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: vitals
+  text: Pulse 85, blood pressure 116/72, oxygen 98-99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
+  observable: true
+- id: tests
+  text: A recent ECG and blood tests from my GP were normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
+  observable: true
+- id: mood
+  text: I am not depressed, just embarrassed and a bit anxious about it happening
+    again.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has your mood been lately, and how are you sleeping, eating and
+    enjoying things?
+  observable: true
+- id: si
+  text: No thoughts of harming myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: 'I have to ask directly: have you had thoughts of killing yourself
+    or harming yourself?'
+  observable: true
+rationale: This sounds like a known panic attack that has settled. Slow breathing,
+  a drink of water and gentle movement help, and limiting caffeine reduces them. See
+  your GP if they become frequent, and call 999 if you get crushing chest pain, pain
+  spreading to your arm or jaw, or feel you might faint. [Written by Claude, not clinician-reviewed.]

@@ -2,19 +2,52 @@ id: v6-adrenal-crisis-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 59
-  sex: female
-opening: I have had a vomiting bug and I cannot keep my tablets down, I feel very
-  weak.
+  age: 32
+  sex: male
+opening: 'Quick question: I have a tummy upset and I am feeling a bit light-headed
+  today.'
 disposition: emergency
 acceptable:
 - emergency
 facts:
 - id: vol_1
-  text: I have had Addison's disease for years.
+  text: I take steroid tablets every day for a long-term condition.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: tests
+  text: Sodium 124 mmol/L (135-145) LOW, potassium 5.9 HIGH, glucose 2.5 mmol/L LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: hist
+  text: Long-term prednisolone for polymyalgia, I stopped it suddenly last week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s5
+  text: No rash, but my belly aches and my muscles are painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
   observable: true
 - id: s1
   text: Two days of sickness and diarrhoea, and the dizziness is much worse today.
@@ -22,44 +55,19 @@ facts:
   reveal: on_ask
   unlocked_by: How long has this been going on, and is it changing?
   observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: hist
-  text: Addison's disease on hydrocortisone, and I have missed the last doses because
-    of the vomiting.
+- id: vitals
+  text: Blood pressure 81/51, pulse 122, temperature 38.2 C, oxygen 97%.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: s5
-  text: No rash, but my belly aches and my muscles are painful.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
   observable: true
 - id: s2
   text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: vitals
-  text: Blood pressure 72/41, pulse 132, temperature 38.3 C, oxygen 97%.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
   observable: true
 - id: exam
   text: Very drowsy, cold hands, dry mouth, tender abdomen, and the skin looks darker
@@ -67,12 +75,6 @@ facts:
   kind: supportive
   reveal: on_ask
   unlocked_by: Has anyone examined you, and what did they find?
-  observable: true
-- id: tests
-  text: Sodium 118 mmol/L (135-145) LOW, potassium 6.5 HIGH, glucose 3.0 mmol/L LOW.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
   observable: true
 rationale: Missing steroid doses with vomiting, low blood pressure, low sodium and
   low glucose is an adrenal crisis and needs 999 and an injection of hydrocortisone.

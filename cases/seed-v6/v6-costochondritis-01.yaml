@@ -2,10 +2,10 @@ id: v6-costochondritis-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 35
+  age: 25
   sex: female
-opening: I have chest pain when I take a deep breath and it hurts when I press on
-  it.
+opening: Hello, I have a sharp pain in the left side of my chest that has been there
+  since yesterday.
 disposition: routine
 acceptable:
 - routine
@@ -16,73 +16,69 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I have had a nasty cough for a week.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: s1
-  text: Two days ago after the gym, a bit better today, and unchanged since an hour
-    ago.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
-- id: s5
-  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
 - id: hist
   text: Fit and well; I do not smoke and I take no medicines.
   kind: history
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
   observable: true
-- id: s2
-  text: The pain is sharp and local, worse on moving my arm or breathing in, not spreading,
-    and I am not short of breath or sweaty.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: vitals
-  text: Pulse 70, blood pressure 120/72, oxygen 99%, temperature 36.8 C.
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: tests
   text: The ECG and troponin were normal at the walk-in centre, and the chest X-ray
     was clear.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s2
+  text: The pain is sharp and local, worse on moving my arm or breathing in, not spreading,
+    and I am not short of breath or sweaty.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
+  observable: true
+- id: vitals
+  text: Pulse 74, blood pressure 126/71, oxygen 99%, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
   observable: true
 - id: exam
   text: Tender over the left costochondral joint, and pressing on it reproduces the
     pain exactly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: s1
+  text: Two days ago after the gym, a bit better today, and unchanged since an hour
+    ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
   observable: true
 rationale: Sharp, local chest pain reproduced by pressing the ribs, with a normal
   ECG and troponin, is costochondritis. Rest and painkillers help; seek help if it

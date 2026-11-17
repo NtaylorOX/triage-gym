@@ -2,10 +2,9 @@ id: v6-septic-arthritis-knee-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 34
+  age: 61
   sex: male
-opening: Hi. My knee is swollen and sore, and I cannot put weight on it since last
-  night.
+opening: Hello, I have a hot, stiff knee and I feel a bit feverish.
 disposition: urgent
 acceptable:
 - urgent
@@ -15,6 +14,47 @@ facts:
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Temperature 38.5 C, pulse 110, blood pressure 117/71.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: Rheumatoid arthritis on methotrexate; had a knee injection recently.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: White cells 15 HIGH, CRP 242 HIGH; joint fluid not yet taken.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
   observable: true
 - id: s1
   text: Overnight my knee became hot and red, and it is much worse this morning.
@@ -28,35 +68,7 @@ facts:
     unable to bear weight.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: vitals
-  text: Temperature 38.9 C, pulse 102, blood pressure 114/70.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
-  observable: true
-- id: tests
-  text: White cells 14 HIGH, CRP 240 HIGH; joint fluid not yet taken.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
-  observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
+  unlocked_by: Has a clinician examined you, and what did they find?
   observable: true
 - id: s5
   text: Temperature of 38.5 with chills, and the knee is hot, red and swollen with
@@ -64,21 +76,6 @@ facts:
   kind: red_flag
   reveal: on_ask
   unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: hist
-  text: Rheumatoid arthritis on methotrexate; had a knee injection recently.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
   observable: true
 rationale: A hot, swollen, very painful knee with fever, especially after a recent
   injection, may be septic arthritis and needs same-day joint aspiration and antibiotics.

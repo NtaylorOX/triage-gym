@@ -2,87 +2,81 @@ id: v6-insect-bite-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 19
+  age: 29
   sex: female
-opening: A bite on my leg has gone red and puffy.
+opening: My arm is red, itchy and swollen where a bug got me yesterday.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
-  text: It's about the size of a coin.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I was gardening yesterday.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
-  observable: true
-- id: s1
-  text: Yesterday, and it's about the same today.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
-  observable: true
-- id: s2
-  text: No breathlessness, no swelling of the lips or throat, no rash anywhere else;
-    I feel fine.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: tests
-  text: Nothing has been done recently, no bloods or scans.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
-- id: vitals
-  text: Pulse 74, blood pressure 131/71, temperature 36.9, oxygen 97%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
   observable: true
 - id: exam
   text: Temperature normal, a 4 cm red itchy swelling with a central punctum, no streaking,
     no pus.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: s1
+  text: Yesterday, and it's about the same today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 80, blood pressure 117/77, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: No breathlessness, no swelling of the lips or throat, no rash anywhere else;
+    I feel fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
   observable: true
 rationale: A local reaction to a bite settles in a few days. Wash it, use a cold compress,
   take an antihistamine and avoid scratching. Seek help if the redness spreads fast,

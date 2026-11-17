@@ -2,9 +2,9 @@ id: v6-angle-closure-glaucoma-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 66
+  age: 62
   sex: male
-opening: Hi. My vision in one eye has gone blurry and my head feels sore on that side.
+opening: My eye has been aching and I am seeing rings around lights this evening.
 disposition: urgent
 acceptable:
 - urgent
@@ -15,72 +15,66 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I am long-sighted and I was in a dim cinema just before it started.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
+- id: hist
+  text: Long-sighted; no glaucoma known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
   observable: true
-- id: s1
-  text: It began three hours ago and the pain in the eye is getting worse.
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
   observable: true
 - id: s3
   text: I have been sick twice, which is not like a migraine for me.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: hist
-  text: Long-sighted; no glaucoma known.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
   observable: true
 - id: s5
   text: Severe pain around the right eye, redness, and haloes round the lights; no
     fever.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
   observable: true
 - id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: vitals
-  text: Blood pressure 144/83, pulse 72.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
   observable: true
 - id: exam
   text: The right pupil is mid-dilated and fixed, the cornea looks cloudy, and the
     eye feels hard to the touch.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Has a clinician examined you, and what did they find?
   observable: true
 - id: tests
-  text: Eye pressure 55 mmHg on the right (normal below 21).
+  text: Eye pressure 57 mmHg on the right (normal below 21).
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: vitals
+  text: Blood pressure 142/89, pulse 81.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s1
+  text: It began three hours ago and the pain in the eye is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
   observable: true
 rationale: A painful red eye with haloes, vomiting and a hard cloudy cornea is acute
   angle-closure glaucoma, which needs same-day eye casualty treatment to save the

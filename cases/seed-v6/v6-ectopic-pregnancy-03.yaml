@@ -2,14 +2,22 @@ id: v6-ectopic-pregnancy-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 39
+  age: 19
   sex: female
-opening: Hi. I feel a bit dizzy and I have a dull ache down below, nothing major.
+opening: I have had some low tummy discomfort on one side since yesterday, probably
+  my period starting.
 disposition: emergency
 acceptable:
 - emergency
 facts:
 - id: vol_1
+  text: I have had a coil fitted before and I had a chlamydia infection two years
+    ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
   text: My last period was seven weeks ago, which is a bit late for me.
   kind: supportive
   reveal: volunteered
@@ -20,65 +28,64 @@ facts:
     left.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
-  observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
-  observable: true
-- id: hist
-  text: No regular medicines; I had a coil removed last month and I am not sure if
-    I am pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: How long have you had this, and has anything made it better or worse?
   observable: true
 - id: s3
   text: Some dark spotting for two days; the pain is now sharp and my shoulder tip
     hurts.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
   observable: true
 - id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: vitals
-  text: Pulse 115, blood pressure 87/52, oxygen 99%, temperature 36.9 C.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
   observable: true
 - id: tests
-  text: A home pregnancy test was positive and the clinic blood hCG was 1627, with
+  text: A home pregnancy test was positive and the clinic blood hCG was 3844, with
     no pregnancy seen in the womb on the scan.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
   observable: true
 - id: exam
   text: Tender on the left of the lower tummy with guarding, and pale and clammy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: vitals
+  text: Pulse 123, blood pressure 92/56, oxygen 99%, temperature 36.9 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a reading for your pulse, blood pressure, oxygen or temperature?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: hist
+  text: No regular medicines; I had a coil removed last month and I am not sure if
+    I am pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
   observable: true
 rationale: A positive pregnancy test, one-sided pain, shoulder-tip pain and a low
   blood pressure with a fast pulse suggest a ruptured ectopic pregnancy and need 999.

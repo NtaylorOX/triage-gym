@@ -2,38 +2,73 @@ id: v6-acute-cholecystitis-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 67
+  age: 64
   sex: male
-opening: Sorry to bother you, I feel sick and have a dull ache in my upper tummy after
-  dinner.
+opening: Hi. I have had a pain under my ribs on the right since last night, probably
+  wind.
 disposition: urgent
 acceptable:
 - urgent
 facts:
 - id: vol_1
-  text: I get discomfort after fatty food sometimes.
+  text: I had two big takeaway meals this week.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: tests
+  text: White cells 14 HIGH, CRP 103 HIGH, bilirubin normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
   observable: true
 - id: s1
   text: It started after a fatty meal 18 hours ago and has not eased, getting worse.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: vitals
+  text: Temperature 38.1 C, pulse 96, blood pressure 131/86.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
   observable: true
 - id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
   observable: true
 - id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
+  observable: true
+- id: exam
+  text: Tender in the right upper tummy, and I stop breathing in when the doctor presses
+    there (Murphy's sign).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: s3
+  text: I vomited twice, no blood, and my stools are paler than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: s5
   text: A temperature of 38.4, and a sharp pain under the right ribs that catches
@@ -42,40 +77,6 @@ facts:
   reveal: on_ask
   unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
     anywhere else?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
-  observable: true
-- id: s3
-  text: I vomited twice, no blood, and my stools are paler than usual.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: vitals
-  text: Temperature 38.2 C, pulse 102, blood pressure 125/85.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
-- id: tests
-  text: White cells 15 HIGH, CRP 140 HIGH, bilirubin normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
-- id: exam
-  text: Tender in the right upper tummy, and I stop breathing in when the doctor presses
-    there (Murphy's sign).
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
   observable: true
 rationale: Right upper tummy pain with fever, vomiting and a positive Murphy's sign
   suggests acute cholecystitis that needs same-day assessment and antibiotics. [Written

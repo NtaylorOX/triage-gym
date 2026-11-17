@@ -1,0 +1,87 @@
+id: v6-plantar-fasciitis-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: female
+opening: Sorry to bother you, I have a stabbing pain under my heel when I get out
+  of bed.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I walk a lot at work on hard floors.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I started running again two months ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: No scans or blood tests.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s1
+  text: For six weeks, steadily the same, worse after sitting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: exam
+  text: Tenderness at the inner heel on the sole of the foot and tight calf muscles,
+    no swelling or redness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s5
+  text: No fever, no swelling, no redness, and no injury.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: hist
+  text: No medicines; I wear worn trainers.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: vitals
+  text: Pulse 78, blood pressure 124/82.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+rationale: Heel pain that is worst on the first steps in the morning with tenderness
+  at the heel is plantar fasciitis and a GP or physio can help in the next few days.
+  [Written by Claude, not clinician-reviewed.]

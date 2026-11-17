@@ -2,38 +2,53 @@ id: v6-carpal-tunnel-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 51
-  sex: female
-opening: I get pins and needles in my right hand that wake me at 3 am.
+  age: 37
+  sex: male
+opening: My hand goes numb at night and I have to shake it to wake it up.
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: I use a keyboard and mouse all day.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I am 30 weeks pregnant.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Over about three months, and it is not getting worse quickly.
+- id: vol_2
+  text: I use a keyboard and mouse all day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
   observable: true
 - id: s4
   text: Tingling in the thumb, index and middle fingers, no weakness of the face or
     leg, and no speech problems.
   kind: distractor
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: vitals
+  text: Pulse 80, blood pressure 119/70.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
   observable: true
 - id: hist
   text: No diabetes or thyroid disease known.
@@ -42,46 +57,34 @@ facts:
   unlocked_by: Tell me about any health conditions and regular medicines, and whether
     you might be pregnant?
   observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+- id: s1
+  text: Over about three months, and it is not getting worse quickly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: s5
-  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: exam
-  text: Reduced feeling in the thumb, index and middle fingers, a positive Phalen
-    test, and a slightly weak thumb.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
-  observable: true
-- id: vitals
-  text: Pulse 73, blood pressure 115/74.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
   observable: true
 - id: tests
   text: No nerve conduction tests yet.
   kind: supportive
   reveal: on_ask
   unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: Reduced feeling in the thumb, index and middle fingers, a positive Phalen
+    test, and a slightly weak thumb.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
   observable: true
 rationale: Night-time numbness in the thumb and first two fingers with a positive
   Phalen test is carpal tunnel syndrome; a GP can discuss splints and referral in

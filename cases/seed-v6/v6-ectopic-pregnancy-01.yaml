@@ -4,60 +4,54 @@ reviewed_by: null
 patient:
   age: 24
   sex: female
-opening: I have had a bit of spotting and a niggle on the left side, I am a few days
-  late.
+opening: Sorry to bother you, I have had a bit of spotting and a niggle on the left
+  side, I am a few days late.
 disposition: emergency
 acceptable:
 - emergency
 facts:
 - id: vol_1
+  text: My last period was seven weeks ago, which is a bit late for me.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
   text: I have had a coil fitted before and I had a chlamydia infection two years
     ago.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: The ache began yesterday and became sharper this afternoon, mostly on the
-    left.
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
-- id: vitals
-  text: Pulse 121, blood pressure 96/50, oxygen 99%, temperature 36.9 C.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
-  observable: true
-- id: exam
-  text: Tender on the left of the lower tummy with guarding, and pale and clammy.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: tests
-  text: A home pregnancy test was positive and the clinic blood hCG was 1938, with
-    no pregnancy seen in the womb on the scan.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
   observable: true
 - id: hist
   text: No regular medicines; I had a coil removed last month and I am not sure if
     I am pregnant.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: s3
+  text: Some dark spotting for two days; the pain is now sharp and my shoulder tip
+    hurts.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
   observable: true
 - id: s2
   text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
@@ -66,21 +60,32 @@ facts:
   unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
     fainting?
   observable: true
-- id: s3
-  text: Some dark spotting for two days; the pain is now sharp and my shoulder tip
-    hurts.
+- id: vitals
+  text: Pulse 117, blood pressure 91/60, oxygen 99%, temperature 36.9 C.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: What were your latest observations, if someone took them?
   observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
+- id: s1
+  text: The ache began yesterday and became sharper this afternoon, mostly on the
+    left.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: exam
+  text: Tender on the left of the lower tummy with guarding, and pale and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: tests
+  text: A home pregnancy test was positive and the clinic blood hCG was 2477, with
+    no pregnancy seen in the womb on the scan.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
   observable: true
 rationale: A positive pregnancy test, one-sided pain, shoulder-tip pain and a low
   blood pressure with a fast pulse suggest a ruptured ectopic pregnancy and need 999.

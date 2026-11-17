@@ -2,9 +2,9 @@ id: v6-mouth-ulcer-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 51
-  sex: male
-opening: Hi. I have a painful ulcer in my mouth that has been there a few days.
+  age: 17
+  sex: female
+opening: I have a painful ulcer in my mouth that has been there a few days.
 disposition: self_care
 acceptable:
 - self_care
@@ -22,18 +22,31 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: exam
+  text: One small round ulcer with a red rim on the inner lip, no other lesions, no
+    neck lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: vitals
+  text: Pulse 70, blood pressure 119/81, temperature 37.0, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
 - id: s1
   text: Five days ago, and it's now less painful.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
   observable: true
 - id: s4
   text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
@@ -46,41 +59,27 @@ facts:
   text: No fever, can eat and drink, and no other sores or rash.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
   observable: true
 - id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
   observable: true
 - id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
   kind: history
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
-  observable: true
-- id: vitals
-  text: Pulse 82, blood pressure 118/71, temperature 37.1, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: exam
-  text: One small round ulcer with a red rim on the inner lip, no other lesions, no
-    neck lumps.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
   observable: true
 rationale: A single small mouth ulcer usually heals in one to two weeks. Use a salt-water
   rinse or an antiseptic gel. Book a GP appointment if it lasts over three weeks,

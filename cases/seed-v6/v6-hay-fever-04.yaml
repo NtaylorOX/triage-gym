@@ -2,40 +2,49 @@ id: v6-hay-fever-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 50
+  age: 27
   sex: male
-opening: My eyes are watering and my nose is running, it is hay fever season.
+opening: Hi. My eyes are watering and my nose is running, it is hay fever season.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
+  text: Antihistamines help a bit.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
   text: It's worse on dry windy days.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Started two weeks ago with the pollen count, no change.
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
   observable: true
 - id: s2
   text: No wheeze or breathlessness; no fever.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
   observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
+- id: s1
+  text: Started two weeks ago with the pollen count, no change.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
+  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: hist
   text: I am generally healthy and take nothing regularly, and I am not pregnant.
@@ -44,37 +53,30 @@ facts:
   unlocked_by: Tell me about any health conditions and regular medicines, and whether
     you might be pregnant?
   observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
 - id: s5
-  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
   observable: true
 - id: exam
   text: Watery red eyes, clear nasal discharge, normal chest, temperature normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
   observable: true
 - id: vitals
-  text: 'All normal when last checked: pulse 76, blood pressure 128/76, oxygen 99%.'
+  text: 'All normal when last checked: pulse 76, blood pressure 136/81, oxygen 98%.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
-  observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
   observable: true
 rationale: This looks like hay fever. Take a non-drowsy antihistamine, use a steroid
   nasal spray, rinse your eyes and wash your hair after being outside. Seek help if

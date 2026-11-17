@@ -2,10 +2,10 @@ id: v6-tia-resolved-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 67
-  sex: male
-opening: Sorry to bother you, I had a funny turn and could not find my words for a
-  few minutes, but I am back to normal.
+  age: 66
+  sex: female
+opening: I had a funny turn and could not find my words for a few minutes, but I am
+  back to normal.
 disposition: urgent
 acceptable:
 - urgent
@@ -16,11 +16,59 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I feel completely normal now.
+- id: tests
+  text: The ECG showed atrial fibrillation; CT head showed no bleed.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: vitals
+  text: Blood pressure 180/102, pulse 106 irregular, glucose normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Normal now, with a soft noise heard over the right neck artery.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol; I take a statin but no aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: My right arm was weak and my speech was slurred for 15 minutes, but now all
+    normal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
   observable: true
 - id: s1
   text: It happened once about three hours ago, lasted 15 minutes and has not come
@@ -29,60 +77,6 @@ facts:
   reveal: on_ask
   unlocked_by: Can you tell me how this began and whether it is improving or getting
     worse?
-  observable: true
-- id: exam
-  text: Normal now, with a soft noise heard over the right neck artery.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
-  observable: true
-- id: tests
-  text: The ECG showed atrial fibrillation; CT head showed no bleed.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: vitals
-  text: Blood pressure 169/99, pulse 95 irregular, glucose normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
-  observable: true
-- id: s4
-  text: My right arm was weak and my speech was slurred for 15 minutes, but now all
-    normal.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
-  observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
-  observable: true
-- id: hist
-  text: High blood pressure and high cholesterol; I take a statin but no aspirin.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
   observable: true
 rationale: Temporary weakness and slurred speech that has settled is a TIA and has
   a high early stroke risk, so it needs a same-day specialist review rather than waiting.

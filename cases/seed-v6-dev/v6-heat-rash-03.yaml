@@ -2,9 +2,10 @@ id: v6-heat-rash-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 45
-  sex: male
-opening: Sorry to bother you, tiny red spots came up where my clothes rub in the sun.
+  age: 18
+  sex: female
+opening: Sorry to bother you, I have a prickly itchy red rash on my chest and back
+  after the hot weather.
 disposition: self_care
 acceptable:
 - self_care
@@ -16,64 +17,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It came on yesterday and is already settling since I cooled down.
-  kind: supportive
+- id: hist
+  text: I am healthy, I take no medicines, and I have no allergies.
+  kind: history
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
   observable: true
 - id: s2
   text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
   observable: true
-- id: hist
-  text: I am healthy, I take no medicines, and I have no allergies.
-  kind: history
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: s1
+  text: It came on yesterday and is already settling since I cooled down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: s5
   text: No fever, no blisters with pus and I feel well in myself.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
   observable: true
-- id: tests
-  text: I have not had any tests recently.
+- id: vitals
+  text: My last readings were pulse 61, blood pressure 119/82, oxygen 99%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
 - id: exam
   text: Nothing worrying was found on examination.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
-  observable: true
-- id: vitals
-  text: My last readings were pulse 81, blood pressure 110/73, oxygen 98%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: What did the examination show when someone last checked you?
   observable: true
 rationale: A prickly itchy rash after sweating in hot weather is heat rash, which
   settles when you keep cool and wear loose cotton clothes. [Written by Claude, not

@@ -4,7 +4,7 @@ reviewed_by: null
 patient:
   age: 49
   sex: female
-opening: Hello, I look pale and my hair is falling out, I feel exhausted.
+opening: I feel dizzy when I stand up quickly, and my nails have gone brittle.
 disposition: routine
 acceptable:
 - routine
@@ -19,63 +19,62 @@ facts:
   text: It has crept up over four months and has not changed in the last month.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: tests
+  text: Haemoglobin 101 g/L (120-150) LOW, ferritin 6 LOW from my GP bloods; no other
+    results.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
   observable: true
 - id: s3
   text: No bleeding, no vomiting, and my stools and urine are the usual colour.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
   observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+- id: hist
+  text: Heavy periods, no medicines, I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 81, blood pressure 115/66, oxygen 98%, temperature normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
   observable: true
 - id: s2
   text: A bit breathless with effort and my heart thumps on stairs, but no chest pain
     or fainting.
   kind: distractor
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: hist
-  text: Heavy periods, no medicines, I am not pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: vitals
-  text: Pulse 84, blood pressure 114/68, oxygen 98%, temperature normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
-  observable: true
-- id: tests
-  text: Haemoglobin 106 g/L (120-150) LOW, ferritin 9 LOW from my GP bloods; no other
-    results.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
   observable: true
 - id: exam
   text: Pale inside the lower eyelids, otherwise normal, with a soft tummy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
   observable: true
 rationale: A mildly low haemoglobin with low iron stores is common with heavy periods
   and is not an emergency. [Written by Claude, not clinician-reviewed.]

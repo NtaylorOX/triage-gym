@@ -2,7 +2,7 @@ id: v6-head-lice-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 29
+  age: 31
   sex: male
 opening: I found tiny insects in my hair.
 disposition: self_care
@@ -16,52 +16,46 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
 - id: s1
   text: About a week, and it is itchy at night.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
   observable: true
 - id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
   kind: history
   reveal: on_ask
   unlocked_by: Do you have any long-term conditions or take any tablets, and could
     you be pregnant?
   observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
 - id: s5
   text: No sores or discharge on the scalp, no fever.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
-  observable: true
-- id: vitals
-  text: My last readings were pulse 76, blood pressure 125/78, oxygen 98%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
   observable: true
 - id: exam
   text: Live lice and eggs near the scalp, mild scratch marks, no infection.
@@ -70,10 +64,18 @@ facts:
   unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
   observable: true
 - id: tests
-  text: No recent tests or scans, as far as I know.
+  text: I have not had any tests recently.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: vitals
+  text: Pulse 66, blood pressure 133/81, temperature 37.1, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
   observable: true
 rationale: This is head lice. Use a wet-combing method every few days for two weeks
   or an over-the-counter lotion, and check the family. Seek help if the scalp becomes

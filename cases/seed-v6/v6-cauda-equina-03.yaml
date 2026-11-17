@@ -2,58 +2,46 @@ id: v6-cauda-equina-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 52
+  age: 62
   sex: male
-opening: My back and leg are sore, and I have been a bit constipated.
+opening: Sorry to bother you, my sciatica has been bad, and I have had trouble getting
+  started when I pass water.
 disposition: emergency
 acceptable:
 - emergency
 facts:
 - id: vol_1
-  text: I have had a slipped disc before.
+  text: I did some heavy lifting a week ago.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: A week of sciatica down both legs, but in the last day it has got much worse.
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
-- id: vitals
-  text: Pulse 80, blood pressure 124/78, temperature 36.8 C.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
-- id: tests
-  text: A bladder scan found 883 ml retained after passing water.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
   observable: true
 - id: exam
   text: Reduced sensation in the saddle area, weak ankles, reduced reflexes, and a
     loose anal tone.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
   observable: true
 - id: s4
   text: Numb in the saddle area, between my legs, and both legs feel weak.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
   observable: true
 - id: s5
   text: I have not had a temperature or a rash, my neck is fine, and I have no other
@@ -62,20 +50,33 @@ facts:
   reveal: on_ask
   unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
   observable: true
-- id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
-  kind: history
+- id: vitals
+  text: Pulse 78, blood pressure 135/80, temperature 36.8 C.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
   observable: true
 - id: s3
   text: I am having trouble passing water, I cannot feel when I need to go, and I
     have leaked a little.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Have you noticed bleeding, sickness, or a change in the colour of your
+    stools or urine?
+  observable: true
+- id: s1
+  text: A week of sciatica down both legs, but in the last day it has got much worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: tests
+  text: A bladder scan found 620 ml retained after passing water.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
   observable: true
 rationale: Back pain with numbness between the legs, trouble passing water and weak
   legs is cauda equina syndrome and needs 999 for an urgent MRI and surgery. [Written

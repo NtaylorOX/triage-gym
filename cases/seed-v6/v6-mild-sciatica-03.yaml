@@ -2,7 +2,7 @@ id: v6-mild-sciatica-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 50
+  age: 37
   sex: male
 opening: I have had a shooting pain down the back of my leg for a week.
 disposition: routine
@@ -10,7 +10,7 @@ acceptable:
 - routine
 facts:
 - id: vol_1
-  text: It is worse when I sit for a long time.
+  text: It started after I lifted a heavy box.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
@@ -22,33 +22,39 @@ facts:
   unlocked_by: When did this start, and is it getting better, worse or staying the
     same?
   observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
 - id: hist
   text: No cancer or steroids; no fevers.
   kind: history
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
   observable: true
-- id: s4
-  text: Tingling down the outside of the calf, no weakness in the foot, and no numbness
-    around my bottom.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+- id: exam
+  text: Positive straight leg raise at 50 degrees, normal strength and reflexes, normal
+    sensation in the saddle area.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: tests
+  text: No scans or blood tests needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
   observable: true
 - id: s3
   text: No trouble with my waterworks or bowels.
@@ -57,25 +63,20 @@ facts:
   unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
     your stools or urine?
   observable: true
-- id: tests
-  text: No scans or blood tests needed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
-  observable: true
-- id: exam
-  text: Positive straight leg raise at 50 degrees, normal strength and reflexes, normal
-    sensation in the saddle area.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
-  observable: true
 - id: vitals
-  text: Pulse 71, blood pressure 125/82.
+  text: Pulse 74, blood pressure 120/78.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: s4
+  text: Tingling down the outside of the calf, no weakness in the foot, and no numbness
+    around my bottom.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
   observable: true
 rationale: Pain down one leg after lifting with normal strength, bladder and bowel
   function is mild sciatica; keep active, take painkillers and see a GP in the next

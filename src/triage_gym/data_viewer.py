@@ -196,7 +196,7 @@ const $=id=>document.getElementById(id);
 [...new Set(D.map(e=>e.cond))].sort().forEach(c=>$('cond').add(new Option(c,c)));
 function esc(s){return s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]))}
 function apply(){const q=$('q').value.toLowerCase(),c=$('cond').value,g=$('gold').value,o=$('out').value,a=+$('amin').value,b=+$('amax').value,nov=$('nov').checked;
-view=D.filter(e=>(!c||e.cond==c)&&(!g||e.gold==g)&&(!o||e.outcome==o)&&e.n_asks>=a&&e.n_asks<=b&&(!nov||!e.topics.length)&&(!q||(e.id+e.opening+e.asks.join(' ')+e.advice).toLowerCase().includes(q)));
+view=D.filter(e=>(!c||e.cond==c)&&(!g||e.gold==g)&&(!o||e.outcome==o)&&e.n_asks>=a&&e.n_asks<=b&&(!nov||!e.topics.length)&&(!q||(e.id+e.persona+e.opening+e.asks.join(' ')+e.advice).toLowerCase().includes(q)));
 const s=$('sort').value;if(s=='asks')view.sort((x,y)=>x.n_asks-y.n_asks);if(s=='-asks')view.sort((x,y)=>y.n_asks-x.n_asks);if(s=='reward')view.sort((x,y)=>x.reward-y.reward);
 page=0;draw()}
 function body(e){let h='<div class="body">';
@@ -207,7 +207,7 @@ e.segs.forEach((s,i)=>{if(i==0){h+='<details class="sys"><summary class="legend"
 h+='<details><summary>case facts the patient could give (what the agent could ask about)</summary><table class="facts"><tr><th>kind<th>fact<th>unlocked by</tr>'+e.facts.map(f=>'<tr><td>'+f.kind+'<td>'+esc(f.text)+'<td>'+esc(f.unlocked_by)+'</tr>').join('')+'</table></details></div>';return h}
 function draw(){const n=view.length,pages=Math.max(1,Math.ceil(n/PER));$('count').textContent=n+' of '+D.length+' episodes';$('pg').textContent=(page+1)+' / '+pages;
 $('list').innerHTML='';view.slice(page*PER,(page+1)*PER).forEach(e=>{const d=document.createElement('details');d.className='row';
-d.innerHTML='<summary><b>'+esc(e.id)+'</b><span class="tag">gold '+e.gold+'</span><span class="tag '+e.outcome+'">'+e.level+' ('+e.outcome+')</span><span class="tag">'+e.n_asks+' asks</span><span class="tag">reward '+(e.reward??'?')+'</span><span class="legend">'+e.topics.join(', ')+'</span></summary>';
+d.innerHTML='<summary><b>'+esc(e.id)+'</b><span class="tag">gold '+e.gold+'</span><span class="tag '+e.outcome+'">'+e.level+' ('+e.outcome+')</span><span class="tag">'+e.n_asks+' asks</span><span class="tag">'+esc(e.persona||'')+'</span><span class="tag">reward '+(e.reward??'?')+'</span><span class="legend">'+e.topics.join(', ')+'</span></summary>';
 d.addEventListener('toggle',()=>{if(d.open&&!d.querySelector('.body'))d.insertAdjacentHTML('beforeend',body(e))});$('list').appendChild(d)})}
 ['q','cond','gold','out','amin','amax','nov','sort'].forEach(i=>$(i).addEventListener('input',apply));
 $('prev').onclick=()=>{if(page>0){page--;draw()}};$('next').onclick=()=>{if((page+1)*PER<view.length){page++;draw()}};apply();

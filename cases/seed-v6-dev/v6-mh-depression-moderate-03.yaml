@@ -1,0 +1,63 @@
+id: v6-mh-depression-moderate-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 60
+  sex: male
+opening: I have been feeling down for a couple of months and I cannot get going.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have lost a bit of weight without trying.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: si
+  text: No thoughts of harming myself or ending my life at all.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you ever think about hurting yourself, or that you would be better
+    off dead?
+  observable: true
+- id: subst
+  text: Two or three drinks a week, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much alcohol do you drink, and do you use any drugs or take anything
+    else?
+  observable: true
+- id: psych
+  text: No voices, no odd beliefs, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you heard or seen anything others do not, or felt that people
+    are against you?
+  observable: true
+- id: hist
+  text: No past mental illness, no regular medicines, and my mother had depression.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: mood
+  text: Low most days, poor sleep and concentration, and not enjoying things I used
+    to like.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me about your mood and how you have been managing day to day.
+  observable: true
+- id: s1
+  text: It has been creeping on over about two months, up and down but not getting
+    dramatically worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+rationale: This sounds like moderate depression, which is common and treatable. Book
+  a GP appointment in the next few days to talk about talking therapy and treatment,
+  and ring 111 or 999 if you ever think about harming yourself. [Written by Claude,
+  not clinician-reviewed.]

@@ -2,10 +2,10 @@ id: v6-renal-colic-severe-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 26
-  sex: male
-opening: Hi. I have a bad ache in my side and back that comes and goes, I cannot get
-  comfortable.
+  age: 49
+  sex: female
+opening: I think I have a kidney problem, I have had a side pain since last night
+  and some pink urine.
 disposition: urgent
 acceptable:
 - urgent
@@ -16,38 +16,40 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I had kidney stones a few years ago.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
 - id: s1
   text: It began suddenly 8 hours ago, comes in waves, and the pain moves down toward
     my groin.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: tests
+  text: Urine blood 3+, no nitrites; creatinine slightly up at 133, CT shows a 6 mm
+    stone at the right ureter.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
   observable: true
 - id: exam
   text: Tender in the right loin and groin, with no signs of infection or peritonitis.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
-  observable: true
-- id: tests
-  text: Urine blood 3+, no nitrites; creatinine slightly up at 132, CT shows a 6 mm
-    stone at the right ureter.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
   observable: true
 - id: vitals
-  text: Temperature 37.2 C, pulse 96, blood pressure 140/84, pain 9/10.
+  text: Temperature 36.8 C, pulse 91, blood pressure 139/84, pain 9/10.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
   observable: true
 - id: s3
   text: Pink urine, I vomited once, and no problems passing water but it is painful.
@@ -56,20 +58,6 @@ facts:
   unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
     your stools or urine?
   observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: s5
-  text: No fever, but waves of severe pain that make me writhe.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
 - id: hist
   text: No medical conditions, no regular medicines, and pregnancy is not possible.
   kind: history
@@ -77,12 +65,18 @@ facts:
   unlocked_by: Do you have any long-term conditions or take any tablets, and could
     you be pregnant?
   observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: s5
+  text: No fever, but waves of severe pain that make me writhe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
   observable: true
 rationale: Severe colicky loin pain with blood in the urine and a ureteric stone needs
   same-day assessment for pain relief and checks of kidney function. [Written by Claude,

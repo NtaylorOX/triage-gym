@@ -1,0 +1,80 @@
+id: v6-stemi-atypical-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: male
+opening: Hello, I feel a bit sweaty and nauseous, I think it was something I ate.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: My father had a heart attack at 58.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: The ECG shows ST elevation in the inferior leads and the troponin is 568 ng/L
+    (below 14) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 53, blood pressure 94/64, oxygen 95%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+- id: exam
+  text: Pale and sweaty, clammy skin, and a normal chest sound.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: A heavy pressure in the middle of my chest spreading to my jaw, with a cold
+    sweat and some breathlessness.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: hist
+  text: Type 2 diabetes, high blood pressure, ex-smoker, taking metformin and a statin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s1
+  text: It began an hour and a half ago and has not eased with antacids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+rationale: Jaw and arm discomfort with a cold sweat, ST elevation on the ECG and a
+  raised troponin is a heart attack and needs 999 now. [Written by Claude, not clinician-reviewed.]

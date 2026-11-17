@@ -2,9 +2,10 @@ id: v6-asymptomatic-hypertension-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 60
+  age: 57
   sex: male
-opening: A health check found my blood pressure is 165 over 100.
+opening: Sorry to bother you, I took my blood pressure at home and the numbers are
+  high, but I feel fine.
 disposition: routine
 acceptable:
 - routine
@@ -15,71 +16,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I eat a lot of salty food and do little exercise.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: s1
-  text: I only noticed it this week; I have had no symptoms.
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
-- id: vitals
-  text: Blood pressure 161/97 on three readings, pulse 76, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
   observable: true
 - id: tests
   text: The kidney tests and urine dipstick were normal and the ECG was normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s2
+  text: No chest pain, no breathlessness, no sweating and no faintness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s1
+  text: I only noticed it this week; I have had no symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
   observable: true
 - id: exam
   text: Normal heart sounds, a clear chest, and no swelling of the ankles; the eyes
     were healthy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: hist
-  text: No regular medicines; I smoke occasionally.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: Has anyone examined you, and what did they find?
   observable: true
 - id: s4
   text: No headache, no vision changes, no weakness and no confusion.
   kind: distractor
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
   observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
+- id: hist
+  text: No regular medicines; I smoke occasionally.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Blood pressure 168/99 on three readings, pulse 71, oxygen 99%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s2
-  text: No chest pain, no breathlessness, no sweating and no faintness.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
   observable: true
 rationale: A blood pressure of about 165/100 without symptoms, with a normal ECG and
   kidney tests, needs a GP review in the next few days and not an emergency. [Written

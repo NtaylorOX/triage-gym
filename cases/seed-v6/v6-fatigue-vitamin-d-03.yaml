@@ -2,9 +2,9 @@ id: v6-fatigue-vitamin-d-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 56
+  age: 45
   sex: female
-opening: I am so tired I fall asleep at my desk, and my bones are sore.
+opening: I am exhausted all the time and I ache everywhere.
 disposition: routine
 acceptable:
 - routine
@@ -15,66 +15,66 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Over several months, with no sudden change.
-  kind: supportive
+- id: hist
+  text: Vegan diet; no medicines; not pregnant.
+  kind: history
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
   observable: true
-- id: exam
-  text: Generally well, a normal examination, with mild tenderness in the shins.
+- id: s5
+  text: No fever, no night sweats, no weight loss, and no rash.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
   observable: true
-- id: vitals
-  text: Pulse 67, blood pressure 123/69, temperature normal.
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
   observable: true
 - id: tests
-  text: Vitamin D 21 nmol/L (below 30) LOW, haemoglobin and thyroid tests normal,
+  text: Vitamin D 25 nmol/L (below 30) LOW, haemoglobin and thyroid tests normal,
     glucose normal.
   kind: supportive
   reveal: on_ask
   unlocked_by: Have you had any recent blood tests, scans or other test results?
   observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+- id: s1
+  text: Over several months, with no sudden change.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
+  unlocked_by: Have you noticed bleeding, sickness, or a change in the colour of your
+    stools or urine?
   observable: true
-- id: hist
-  text: Vegan diet; no medicines; not pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
-  observable: true
-- id: s5
-  text: No fever, no night sweats, no weight loss, and no rash.
+- id: exam
+  text: Generally well, a normal examination, with mild tenderness in the shins.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: vitals
+  text: Pulse 69, blood pressure 121/68, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
   observable: true
 rationale: Months of tiredness and aching with a low vitamin D and otherwise normal
   tests is common and a GP can recommend supplements in the next few days. [Written

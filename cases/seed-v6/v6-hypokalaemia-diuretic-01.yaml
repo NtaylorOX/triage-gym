@@ -2,9 +2,9 @@ id: v6-hypokalaemia-diuretic-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 75
+  age: 80
   sex: male
-opening: I feel tired and a bit flutter-y in my chest on and off.
+opening: Sorry to bother you, my legs feel weak and heavy and I keep getting cramps.
 disposition: urgent
 acceptable:
 - urgent
@@ -15,59 +15,25 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It has been coming on over about five days and I feel weaker each day.
+- id: vol_2
+  text: I have had loose stools for a few days.
   kind: supportive
-  reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
-- id: tests
-  text: Potassium 2.3 mmol/L (3.5-5.0) LOW and magnesium 0.53 (0.7-1.0) LOW.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
-  observable: true
-- id: vitals
-  text: Pulse 64 with extra beats, blood pressure 113/71.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
-  observable: true
-- id: exam
-  text: Muscle weakness in both thighs and an ECG with flattened T waves and extra
-    beats.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
-  observable: true
-- id: hist
-  text: High blood pressure and heart failure; I take furosemide and bisoprolol.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
+  reveal: volunteered
+  unlocked_by: ''
   observable: true
 - id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
-  observable: true
-- id: s2
-  text: My heart skips and flutters a few times an hour, but no chest pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
   observable: true
 - id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
@@ -76,6 +42,46 @@ facts:
   reveal: on_ask
   unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
     or bloody urine?
+  observable: true
+- id: exam
+  text: Muscle weakness in both thighs and an ECG with flattened T waves and extra
+    beats.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 74 with extra beats, blood pressure 112/66.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: Potassium 2.5 mmol/L (3.5-5.0) LOW and magnesium 0.50 (0.7-1.0) LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: hist
+  text: High blood pressure and heart failure; I take furosemide and bisoprolol.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: s1
+  text: It has been coming on over about five days and I feel weaker each day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: s2
+  text: My heart skips and flutters a few times an hour, but no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
   observable: true
 rationale: A very low potassium with extra heart beats and muscle weakness can trigger
   a dangerous heart rhythm, so you need blood tests and treatment today. [Written

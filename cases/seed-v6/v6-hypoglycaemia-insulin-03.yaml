@@ -10,13 +10,13 @@ acceptable:
 - emergency
 facts:
 - id: vol_1
-  text: I skipped lunch after the injection.
+  text: I take insulin for diabetes.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
 - id: vol_2
-  text: I take insulin for diabetes.
+  text: I skipped lunch after the injection.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
@@ -25,65 +25,61 @@ facts:
   text: It started about an hour ago and the confusion is getting worse.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
   observable: true
 - id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: exam
+  text: Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 104, blood pressure 133/78, sweaty, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
   observable: true
 - id: hist
   text: Type 1 diabetes on insulin, and I took my usual dose and then did not eat.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
     you be pregnant?
-  observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
   observable: true
 - id: s4
   text: Yes, I am confused, my speech is slurred and I cannot do simple things.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
   observable: true
 - id: tests
-  text: Finger-prick glucose 1.3 mmol/L and the glucose gel did not help.
+  text: Finger-prick glucose 1.9 mmol/L and the glucose gel did not help.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
   observable: true
-- id: vitals
-  text: Pulse 111, blood pressure 133/81, sweaty, oxygen 98%.
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
-  observable: true
-- id: exam
-  text: Drowsy and hard to rouse, sweaty, with a slurred speech and a tremor.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
   observable: true
 rationale: A glucose below 2 with confusion and slurred speech on insulin is severe
   hypoglycaemia and needs 999 because they cannot safely swallow sugar. [Written by

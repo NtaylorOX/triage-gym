@@ -2,9 +2,10 @@ id: v6-head-lice-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 45
-  sex: male
-opening: My scalp is really itchy and my son has nits.
+  age: 44
+  sex: female
+opening: Sorry to bother you, I keep scratching my head and my daughter's school sent
+  a lice letter.
 disposition: self_care
 acceptable:
 - self_care
@@ -16,65 +17,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: About a week, and it is itchy at night.
-  kind: supportive
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
   observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+- id: tests
+  text: No recent tests or scans, as far as I know.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
   observable: true
 - id: s5
   text: No sores or discharge on the scalp, no fever.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
   observable: true
 - id: s4
   text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
   observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
+- id: vitals
+  text: 'All normal when last checked: pulse 84, blood pressure 136/84, oxygen 99%.'
+  kind: supportive
   reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: exam
+  text: Live lice and eggs near the scalp, mild scratch marks, no infection.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s1
+  text: About a week, and it is itchy at night.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
-  observable: true
-- id: vitals
-  text: Pulse 64, blood pressure 130/70, temperature 37.0, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
-- id: exam
-  text: Live lice and eggs near the scalp, mild scratch marks, no infection.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
-  observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
   observable: true
 rationale: This is head lice. Use a wet-combing method every few days for two weeks
   or an over-the-counter lotion, and check the family. Seek help if the scalp becomes

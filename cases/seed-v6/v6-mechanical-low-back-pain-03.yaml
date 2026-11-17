@@ -2,9 +2,10 @@ id: v6-mechanical-low-back-pain-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 59
+  age: 28
   sex: male
-opening: Hi. My lower back is stiff and painful since I did some gardening.
+opening: Sorry to bother you, my lower back is stiff and painful since I did some
+  gardening.
 disposition: routine
 acceptable:
 - routine
@@ -15,71 +16,67 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I sit all day at a desk.
+- id: exam
+  text: Tender muscles on both sides of the lower back, normal leg strength and reflexes,
+    and a straight leg raise is negative.
   kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+- id: hist
+  text: No cancer, no steroids, no previous back surgery.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: s4
+  text: No numbness, no leg weakness, and no tingling in the saddle area.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+- id: s3
+  text: No trouble passing water or opening my bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: vitals
+  text: Pulse 71, blood pressure 128/71, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
   observable: true
 - id: s1
   text: A sudden twinge during lifting ten days ago, slowly improving but still sore.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Did it start gradually or all at once, and is it settling?
   observable: true
 - id: s5
   text: I have not had a temperature or a rash, my neck is fine, and I have no other
     bad pain.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
   observable: true
-- id: s3
-  text: No trouble passing water or opening my bowels.
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
-- id: hist
-  text: No cancer, no steroids, no previous back surgery.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
-  observable: true
-- id: s4
-  text: No numbness, no leg weakness, and no tingling in the saddle area.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
   observable: true
 - id: tests
   text: No scans; none needed.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
-  observable: true
-- id: exam
-  text: Tender muscles on both sides of the lower back, normal leg strength and reflexes,
-    and a straight leg raise is negative.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: vitals
-  text: Pulse 70, blood pressure 123/70, temperature normal.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
   observable: true
 rationale: Back pain after lifting with normal strength, normal bladder and bowel
   function and no numbness is a mechanical strain; keep moving, use painkillers and

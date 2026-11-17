@@ -2,9 +2,10 @@ id: v6-tennis-elbow-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 46
-  sex: male
-opening: The outside of my elbow aches whenever I lift a kettle or use a screwdriver.
+  age: 43
+  sex: female
+opening: 'Quick question: My elbow has been sore for a few weeks, especially gripping
+  things.'
 disposition: routine
 acceptable:
 - routine
@@ -15,66 +16,72 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It started about six weeks ago and has been slowly staying the same.
+- id: vol_2
+  text: Resting it eases it but it comes back.
   kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
+  reveal: volunteered
+  unlocked_by: ''
   observable: true
-- id: s4
-  text: No numbness or tingling in my hand and my grip is only sore, not weak.
+- id: tests
+  text: I have not had any tests recently.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
-  observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
   observable: true
 - id: s5
   text: No swelling, redness, fever or locking of the joint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s1
+  text: It started about six weeks ago and has been slowly staying the same.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 60, blood pressure 126/70, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
   observable: true
-- id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: vitals
-  text: 'All normal when last checked: pulse 73, blood pressure 127/73, oxygen 99%.'
+- id: s4
+  text: No numbness or tingling in my hand and my grip is only sore, not weak.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
   observable: true
 - id: exam
   text: Tender on the outer bony point of the elbow, worse when the wrist is lifted
     against resistance, full movement.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
-  observable: true
-- id: tests
-  text: I have not had any tests recently.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Were there any findings when you were examined?
   observable: true
 rationale: Pain on the outside of the elbow with gripping is tennis elbow, which is
   not dangerous; rest, simple pain relief and a GP review in the next few days or

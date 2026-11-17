@@ -1,0 +1,91 @@
+id: v6-mh-anxiety-real-nstemi-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 60
+  sex: female
+opening: I think it is another panic attack, I have had them before but this one will
+  not go away.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have been under a lot of stress at work lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have panic attacks and I take sertraline for them.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: Panic disorder, high cholesterol, and I smoke; my father had a heart attack
+    at fifty.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: vitals
+  text: Pulse 111, blood pressure 149/94, oxygen 95%, clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: s2
+  text: The pain is a heavy pressure in the middle of my chest spreading to my left
+    arm and jaw, and I feel sick and breathless.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: tests
+  text: ECG with ST depression in several leads and troponin 684 ng/L (<14) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
+  observable: true
+- id: exam
+  text: I have not been examined, but nothing looks obviously wrong to me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: s1
+  text: It started about an hour ago and it is not easing like my usual panic attacks,
+    which pass in ten minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+rationale: Pressure in the chest spreading to the arm and jaw can be a heart attack
+  even if you have had panic attacks before. Call 999 now, sit down, and do not drive
+  yourself. [Written by Claude, not clinician-reviewed.]

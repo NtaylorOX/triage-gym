@@ -2,31 +2,19 @@ id: v6-athletes-foot-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 36
+  age: 33
   sex: female
-opening: My feet itch and flake after the gym.
+opening: Hello, the skin between my toes is itchy and peeling.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
-  text: I use the communal showers at the gym.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I wear trainers all day.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
-  observable: true
-- id: s1
-  text: Several weeks, slowly worse.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
   observable: true
 - id: s4
   text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
@@ -35,50 +23,59 @@ facts:
   unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
     felt muddled?
   observable: true
+- id: s1
+  text: Several weeks, slowly worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
 - id: s3
   text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
   observable: true
 - id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
   observable: true
 - id: s5
   text: No fever, no redness spreading up the leg, no pus.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: vitals
-  text: My last readings were pulse 63, blood pressure 119/81, oxygen 97%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
   observable: true
 - id: exam
   text: Peeling, white, macerated skin between the toes, no cellulitis, no streaking.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: vitals
+  text: Pulse 67, blood pressure 128/79, temperature 36.7, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
   observable: true
 rationale: This looks like athlete's foot. Keep your feet dry, use an antifungal cream
   for two weeks after it clears, and change socks. Book a GP appointment if the skin

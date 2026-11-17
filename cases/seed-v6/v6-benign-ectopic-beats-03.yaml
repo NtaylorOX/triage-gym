@@ -2,9 +2,9 @@ id: v6-benign-ectopic-beats-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 53
-  sex: female
-opening: Hi. I think something is wrong with my heart, I can feel it missing beats.
+  age: 41
+  sex: male
+opening: My heart keeps skipping and thumping, it is scaring me.
 disposition: routine
 acceptable:
 - routine
@@ -15,65 +15,64 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: For about three weeks, mostly when I lie down, and no change recently.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
-  observable: true
 - id: s2
   text: The odd thud when I am sitting still, but no chest pain, no breathlessness,
     and I have never fainted.
   kind: distractor
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
   observable: true
-- id: s5
-  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
   observable: true
 - id: hist
   text: Fit and well; my father died of a heart attack at 61; I drink lots of coffee.
   kind: distractor
   reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
   observable: true
-- id: vitals
-  text: Pulse 76 and regular on checking, blood pressure 123/68, oxygen 99%.
+- id: s1
+  text: For about three weeks, mostly when I lie down, and no change recently.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
   observable: true
 - id: exam
   text: Normal heart sounds and a regular pulse, with no murmur.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Pulse 68 and regular on checking, blood pressure 120/68, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
   observable: true
 - id: tests
   text: The 24-hour ECG showed occasional ectopic beats with a normal rhythm otherwise;
     thyroid tests and bloods were normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
   observable: true
 rationale: Occasional extra beats with a normal ECG, normal bloods and no chest pain,
   breathlessness or fainting are benign ectopics and can be reviewed by a GP in the

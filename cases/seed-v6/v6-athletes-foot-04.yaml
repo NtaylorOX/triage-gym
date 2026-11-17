@@ -2,9 +2,9 @@ id: v6-athletes-foot-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 40
+  age: 48
   sex: female
-opening: Hi. My feet itch and flake after the gym.
+opening: I have a rash between my toes and my feet smell.
 disposition: self_care
 acceptable:
 - self_care
@@ -16,63 +16,63 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Several weeks, slowly worse.
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
   observable: true
 - id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
   kind: supportive
   reveal: on_ask
   unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
     or urine?
   observable: true
+- id: exam
+  text: Peeling, white, macerated skin between the toes, no cellulitis, no streaking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
 - id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: s5
-  text: No fever, no redness spreading up the leg, no pus.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
   observable: true
 - id: hist
   text: I am generally healthy and take nothing regularly, and I am not pregnant.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s1
+  text: Several weeks, slowly worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: s5
+  text: No fever, no redness spreading up the leg, no pus.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
   observable: true
 - id: vitals
-  text: My last readings were pulse 67, blood pressure 129/68, oxygen 98%.
+  text: 'All normal when last checked: pulse 65, blood pressure 123/81, oxygen 97%.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
   observable: true
 - id: tests
-  text: No recent tests or scans, as far as I know.
+  text: I have not had any tests recently.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
-  observable: true
-- id: exam
-  text: Peeling, white, macerated skin between the toes, no cellulitis, no streaking.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
   observable: true
 rationale: This looks like athlete's foot. Keep your feet dry, use an antifungal cream
   for two weeks after it clears, and change socks. Book a GP appointment if the skin

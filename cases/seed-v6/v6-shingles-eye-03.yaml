@@ -2,15 +2,15 @@ id: v6-shingles-eye-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 56
+  age: 50
   sex: female
-opening: Hello, I have a painful rash on my forehead and it is starting to blister.
+opening: One side of my head hurts and there are some spots near my eyebrow.
 disposition: urgent
 acceptable:
 - urgent
 facts:
 - id: vol_1
-  text: I had a burning pain on the same side for three days before the spots.
+  text: The tip of my nose has a spot on it too.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
@@ -22,59 +22,61 @@ facts:
   unlocked_by: Can you tell me how this began and whether it is improving or getting
     worse?
   observable: true
-- id: hist
-  text: I am otherwise well and I take no regular medicines.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
-  observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
   observable: true
 - id: s5
   text: No fever to speak of, but the pain is severe and the rash is on one side only.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
   observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
   observable: true
 - id: s4
   text: My eye is red and sore, light bothers it and my vision is slightly blurry
     on that side.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
   observable: true
 - id: exam
   text: Blisters on the forehead and the tip of the nose, a red eye with a cloudy
     cornea.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
   observable: true
-- id: tests
-  text: Nothing has been done recently, no bloods or scans.
-  kind: supportive
+- id: hist
+  text: I am otherwise well and I take no regular medicines.
+  kind: history
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
   observable: true
 - id: vitals
   text: Temperature 37.5, pulse 82, blood pressure 138/84.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
   observable: true
 rationale: Shingles on the forehead with a red, painful eye and blurred vision can
   damage the eye, so you need an eye assessment and antivirals today. [Written by

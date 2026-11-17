@@ -2,9 +2,9 @@ id: v6-post-viral-cough-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 58
+  age: 21
   sex: male
-opening: Hello, I've had a dry cough since a cold two weeks ago.
+opening: Sorry to bother you, I've had a dry cough since a cold two weeks ago.
 disposition: self_care
 acceptable:
 - self_care
@@ -22,62 +22,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: The cold was two weeks ago, and the cough is improving a little.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
-  observable: true
-- id: s3
-  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: s2
-  text: No breathlessness, no coughing blood, no fever, no weight loss.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: tests
-  text: I have not had any tests recently.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
-  observable: true
 - id: vitals
-  text: Pulse 76, blood pressure 113/79, temperature 36.7, oxygen 98%.
+  text: 'All normal when last checked: pulse 84, blood pressure 126/81, oxygen 99%.'
   kind: supportive
   reveal: on_ask
   unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
     or oxygen saturation?
   observable: true
+- id: s1
+  text: The cold was two weeks ago, and the cough is improving a little.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s2
+  text: No breathlessness, no coughing blood, no fever, no weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
 - id: exam
   text: Temperature normal, oxygen 98%, clear chest, no wheeze.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
   observable: true
 rationale: A cough after a cold can last up to three weeks. Honey and lemon, steam
   and fluids help. Book a GP appointment if it lasts more than three weeks, or seek

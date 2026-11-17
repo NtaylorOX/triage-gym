@@ -2,75 +2,80 @@ id: v6-viral-conjunctivitis-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 22
+  age: 20
   sex: male
-opening: Sorry to bother you, my eyes are pink and watering.
+opening: My eyes are pink and watering.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
+  text: I wear glasses.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
   text: My child had it last week.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Two days, now both eyes.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
 - id: s5
   text: My vision is normal, the light doesn't bother me, and no pain beyond grittiness.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
   observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s1
+  text: Two days, now both eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
   observable: true
 - id: s2
   text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
   observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+- id: vitals
+  text: Pulse 70, blood pressure 124/70, temperature 37.2, oxygen 99%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
-  observable: true
-- id: hist
-  text: No medical conditions, no regular medicines, and pregnancy is not possible.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: What were your latest observations, if someone took them?
   observable: true
 - id: exam
   text: Pink eyes with watery discharge, normal pupils and vision, no corneal cloudiness.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
-  observable: true
-- id: vitals
-  text: Pulse 71, blood pressure 113/72, temperature 36.9, oxygen 99%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
   observable: true
 - id: tests
-  text: No recent tests or scans, as far as I know.
+  text: I have not had any tests recently.
   kind: supportive
   reveal: on_ask
   unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?

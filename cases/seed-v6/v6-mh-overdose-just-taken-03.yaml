@@ -1,0 +1,64 @@
+id: v6-mh-overdose-just-taken-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: female
+opening: Hello, I did something stupid earlier and I feel a bit drowsy now.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I had a really bad argument with my partner this evening.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I feel sorry now and I do not want to be a bother.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: plan
+  text: I took about thirty paracetamol and some of my mother's tablets, with vodka.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a plan, and do you intend to act on it, now or soon?
+  observable: true
+- id: si
+  text: I wanted everything to stop, I swallowed everything in the bathroom cabinet.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or of ending your life?
+  observable: true
+- id: s1
+  text: It was about an hour ago and I am getting sleepier.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: subst
+  text: Vodka, about half a bottle, and the tablets.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any alcohol, recreational drugs or unusual medicines in the last day
+    or two?
+  observable: true
+- id: mood
+  text: I felt desperate after the row and I could not see a way out.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How would you describe your mood over the last few weeks?
+  observable: true
+- id: vitals
+  text: Pulse 108, blood pressure 117/67, oxygen 97%, drowsy but rousable.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: What you took can be very dangerous even if you feel fairly well now. Call
+  999 immediately or get to A&E, take the packets with you, and do not wait for symptoms.
+  Staying alive matters and help is available. Samaritans are on 116 123. [Written
+  by Claude, not clinician-reviewed.]

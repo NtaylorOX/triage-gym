@@ -2,84 +2,80 @@ id: v6-bells-palsy-vs-stroke-01
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 65
+  age: 55
   sex: male
-opening: Hi. I cannot smile properly on the left and my ear feels sore.
+opening: Hi. My face feels a bit strange and my eye is watering on one side, I woke
+  up like it.
 disposition: urgent
 acceptable:
 - urgent
 facts:
 - id: vol_1
-  text: I did have a bit of an earache two days ago.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I had a cold sore last week.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Noticed on waking six hours ago, and it is not changing.
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
   observable: true
-- id: tests
-  text: Blood glucose normal and blood pressure normal; no scan yet.
-  kind: supportive
+- id: hist
+  text: No serious illness; no regular medicines.
+  kind: history
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: vitals
-  text: Blood pressure 126/80, pulse 86, temperature 36.8 C.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
-- id: exam
-  text: Left facial weakness including the forehead, with normal arm and leg power
-    and speech.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
   observable: true
 - id: s4
   text: The whole of the left side of my face droops including my forehead, but my
     arm and leg feel normal and my speech is clear.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
   observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+- id: tests
+  text: Blood glucose normal and blood pressure normal; no scan yet.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
   observable: true
-- id: hist
-  text: No serious illness; no regular medicines.
-  kind: history
+- id: vitals
+  text: Blood pressure 132/81, pulse 83, temperature 36.8 C.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: exam
+  text: Left facial weakness including the forehead, with normal arm and leg power
+    and speech.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination show when someone last checked you?
   observable: true
 - id: s5
   text: No fever, no rash in the ear, and I cannot close the left eye fully.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+- id: s1
+  text: Noticed on waking six hours ago, and it is not changing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
   observable: true
 - id: s3
   text: No bleeding, and nothing odd about my stools, urine or what I bring up.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
   observable: true
 rationale: A facial droop that includes the forehead is likely Bell's palsy, but a
   stroke must be excluded and the eye protected, so you need same-day assessment.

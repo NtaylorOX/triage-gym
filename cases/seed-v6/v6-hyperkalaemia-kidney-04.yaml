@@ -2,9 +2,9 @@ id: v6-hyperkalaemia-kidney-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 61
-  sex: female
-opening: I feel a bit odd, a bit flat and my heart feels a bit skippy.
+  age: 77
+  sex: male
+opening: I have been off my food and my muscles ache a bit.
 disposition: emergency
 acceptable:
 - emergency
@@ -15,65 +15,73 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Two days, slowly worsening, and my legs are now quite weak.
+- id: vol_2
+  text: I have kidney disease and see the renal clinic twice a year.
   kind: supportive
-  reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
+  reveal: volunteered
+  unlocked_by: ''
   observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: My heart is skipping and fluttering and I felt faint once, but no chest pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: tests
+  text: Potassium 7.0 mmol/L (3.5-5.3) HIGH, creatinine 361 (60-110) HIGH, and the
+    ECG showed tall peaked T waves.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
   observable: true
 - id: s5
   text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s1
+  text: Two days, slowly worsening, and my legs are now quite weak.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
   observable: true
 - id: hist
   text: Chronic kidney disease, on ramipril and spironolactone, plus a potassium-rich
     salt substitute.
   kind: history
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
-  observable: true
-- id: s2
-  text: My heart is skipping and fluttering and I felt faint once, but no chest pain.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: vitals
-  text: Pulse 51 and irregular, blood pressure 108/60, oxygen 97%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
   observable: true
 - id: exam
   text: Weak legs with reduced reflexes and a slow irregular pulse.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Has anyone examined you, and what did they find?
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
   observable: true
-- id: tests
-  text: Potassium 7.4 mmol/L (3.5-5.3) HIGH, creatinine 409 (60-110) HIGH, and the
-    ECG showed tall peaked T waves.
-  kind: red_flag
+- id: vitals
+  text: Pulse 46 and irregular, blood pressure 104/56, oxygen 97%.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
   observable: true
 rationale: A potassium above 6.5 with ECG changes and a slow irregular pulse in kidney
   disease is life-threatening hyperkalaemia and needs 999. [Written by Claude, not

@@ -1,0 +1,87 @@
+id: v6-spontaneous-pneumothorax-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: male
+opening: I have been a bit short of breath and have a sharp stitch since this morning.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am tall and thin and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I vape most days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: vitals
+  text: Oxygen 86% on air, pulse 128, blood pressure 106/61, breathing 29 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: s5
+  text: No fever, no cough; my heart feels like it is racing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: tests
+  text: The chest X-ray shows a large left pneumothorax with the lung collapsed and
+    the heart pushed to the right.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s2
+  text: Sharp pain on the left that gets worse on breathing in, and I am breathless
+    on walking only a short way.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
+  observable: true
+- id: s1
+  text: Suddenly while sitting at my desk about three hours ago, and getting a bit
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: exam
+  text: No breath sounds on the left side, the chest is hyper-resonant, and the windpipe
+    is pushed slightly to the right.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+rationale: A collapsed lung with low oxygen, a fast pulse and a deviated windpipe
+  is a tension pneumothorax and needs 999. [Written by Claude, not clinician-reviewed.]

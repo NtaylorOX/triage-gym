@@ -1,0 +1,80 @@
+id: v6-microscopic-haematuria-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 46
+  sex: female
+opening: Hello, my urine test at work showed a trace of blood.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have no pain and no burning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: The urine dipstick showed blood 1+ with no protein or nitrites; kidney function
+    and the blood count are normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
+  observable: true
+- id: s1
+  text: I had no symptoms at all, only the dipstick result this week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: exam
+  text: A soft, non-tender tummy and no lumps in the loins.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: Ex-smoker; no medicines; no kidney stones.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: vitals
+  text: Pulse 75, blood pressure 130/82, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s3
+  text: I cannot see any blood, my urine is the usual colour, and I have passed no
+    clots.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: No fever, no loin pain and no weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+rationale: Blood found only on a dipstick with normal kidney tests needs a GP review
+  and repeat urine in the next few days to decide on further checks. [Written by Claude,
+  not clinician-reviewed.]

@@ -35,7 +35,7 @@ from typing import Any
 import yaml
 
 from triage_gym.author_bundle import build, check_bundle_entry
-from triage_gym.casebank import QUESTIONS, advice_for, draw, split_conditions
+from triage_gym.casebank import NEG, OPENING_PREFIX, QUESTIONS, advice_for, as_list, fill, split_conditions
 from triage_gym.cases import Case
 from triage_gym.perturb import first_message
 from triage_gym.prompts import tool_prompt
@@ -139,7 +139,63 @@ EXTRA_QUESTIONS: dict[str, list[str]] = {
         "Were there any findings when you were examined?",
     ],
 }
-POOL = {s: QUESTIONS[s] + EXTRA_QUESTIONS[s] for s in QUESTIONS}
+MH_QUESTIONS: dict[str, list[str]] = {
+    "mood": [
+        "How has your mood been lately, and how are you sleeping, eating and enjoying things?",
+        "Can you tell me how you have been feeling in yourself, including sleep and appetite?",
+        "Have you been feeling low or anxious, and has it affected your sleep, eating or interest in things?",
+        "How would you describe your mood over the last few weeks?",
+        "What has your mood, energy and sleep been like?",
+        "Are you still enjoying the things you usually like, and how are you sleeping?",
+        "How have you been coping emotionally, and how is your appetite and sleep?",
+        "Tell me about your mood and how you have been managing day to day.",
+    ],
+    "si": [
+        "Have you had any thoughts of harming yourself or of ending your life?",
+        "Do you ever think about hurting yourself, or that you would be better off dead?",
+        "Have things ever got so bad that you thought about suicide or self-harm?",
+        "Are you having any thoughts about not wanting to be here or about hurting yourself?",
+        "I have to ask directly: have you had thoughts of killing yourself or harming yourself?",
+        "Has the thought of ending your life or hurting yourself crossed your mind?",
+        "Are you safe right now, and have you had thoughts of self-harm or suicide?",
+        "Do you have any thoughts of suicide or of hurting yourself in any way?",
+    ],
+    "plan": [
+        "Have you thought about how you might do it, and do you have the means to hand?",
+        "Do you have a plan, and do you intend to act on it, now or soon?",
+        "Have you made any plans or got anything ready, and how close do you feel to acting?",
+        "Have you thought about how or when, and is there anything with you that you could use?",
+        "Is there a particular method in mind, and do you think you might act on it?",
+        "Do you have any plan or intention to act, and what is within reach right now?",
+        "How strong is the urge to act, and have you decided how?",
+        "Are you planning to do anything, and have you got what you would need?",
+    ],
+    "psych": [
+        "Have you heard or seen anything others do not, or felt that people are against you?",
+        "Do you ever hear voices, see things, or feel people are watching or talking about you?",
+        "Have you noticed strange experiences, like voices, visions or beliefs others find odd?",
+        "Is your thinking clear, and have you heard or seen things that are not there?",
+        "Do you feel confused or suspicious of people, or hear voices when you are alone?",
+        "Has anything felt unreal, or have you heard voices telling you things?",
+        "Are you troubled by voices, odd beliefs or a sense of being followed?",
+        "Do you know where you are and what day it is, and are you seeing or hearing anything unusual?",
+    ],
+    "subst": [
+        "How much alcohol do you drink, and do you use any drugs or take anything else?",
+        "Have you been drinking or using drugs, and when did you last?",
+        "Tell me about alcohol, cannabis or any other substances or medicines you are taking.",
+        "What do you drink or take in a typical day, and when was the last time?",
+        "Have you used alcohol, drugs or taken any extra tablets recently?",
+        "Do you drink or use anything to cope, and have you stopped suddenly recently?",
+        "Any alcohol, recreational drugs or unusual medicines in the last day or two?",
+        "How much have you had to drink or take today and over the past week?",
+    ],
+}
+SYMPTOM_SLOTS_MH = tuple(MH_QUESTIONS)
+POOL = {
+    **{s: QUESTIONS[s] + EXTRA_QUESTIONS[s] for s in QUESTIONS},
+    **MH_QUESTIONS,
+}
 
 FOCUS = {
     "s1": "when it started and whether it is getting worse",
@@ -151,8 +207,18 @@ FOCUS = {
     "vitals": "pulse, blood pressure, temperature and oxygen",
     "tests": "any test results",
     "exam": "examination findings",
+    "mood": "mood, sleep and appetite",
+    "si": "thoughts of suicide or self-harm",
+    "plan": "any plan, means and intent",
+    "psych": "voices, paranoia or confusion",
+    "subst": "alcohol, drugs and medicines",
 }
 TOPIC = {
+    "mood": "mood and sleep",
+    "si": "thoughts of self-harm",
+    "plan": "plan and means",
+    "psych": "voices and paranoia",
+    "subst": "alcohol and drugs",
     "s2": "chest and breathing",
     "s3": "bleeding and vomiting",
     "s4": "neurology and confusion",
@@ -181,12 +247,66 @@ def is_negative(text: str) -> bool:
     return text.strip().lower().startswith(NEGATIVE_START)
 
 
-def plan(entry: dict[str, Any], cond: dict[str, Any], rng: random.Random) -> list[str]:
-    """The slots to ask, in order. Stops by the rule in the module docstring; never looks ahead."""
+def draw_v6(cond: dict[str, Any], n: int, rng: random.Random) -> dict[str, Any]:
+    """One bundle entry for `author_bundle.build`.
+
+    Medical conditions get all nine slots (negative text where the condition has none). `mh: true` conditions
+    get only the slots they author, because most medical screens make no sense for them."""
+    lo, hi = cond["age"]
+    sex = cond.get("sex", "any")
+    sex = rng.choice(["male", "female"]) if sex == "any" else sex
+    rf, dis = set(cond.get("rf", [])), set(cond.get("dis", []))
+    mh = bool(cond.get("mh"))
+    candidates = ("s1", "s2", "s3", "s4", "s5", "hist", "tests", "vitals", "exam", *SYMPTOM_SLOTS_MH)
+    slots = [
+        s for s in candidates if (cond.get(s) if mh else (s in QUESTIONS and (cond.get(s) or NEG.get(s))))
+    ]
+    if not mh:
+        slots += [s for s in SYMPTOM_SLOTS_MH if cond.get(s)]
+    explicit = [x for x in rf | dis if not cond.get(x)]
+    if explicit:
+        raise SystemExit(f"condition {cond['id']}: flagged slots without text: {explicit}")
+    texts = {s: fill(rng.choice(as_list(cond.get(s) or NEG[s])), rng) for s in slots}
+    order = list(slots)
+    rng.shuffle(order)
+    gold = cond["gold"]
+    acc = cond.get("acc") or ([gold, "routine"] if gold == "self_care" else [gold])
+    nvol = min(len(as_list(cond["vol"])), rng.choice([1, 1, 2]))
+    vols = [fill(v, rng) for v in rng.sample(as_list(cond["vol"]), nvol)]
+    opening = fill(rng.choice(as_list(cond["open"])), rng)
+    prefix = rng.choice(OPENING_PREFIX)
+    opening = prefix + (
+        opening[0].lower() + opening[1:]
+        if prefix.endswith(", ") and opening[1:2].islower() and not opening.startswith(("I ", "I'"))
+        else opening
+    )
+    kinds = {s: "red_flag" if s in rf else "distractor" if s in dis else "supportive" for s in slots}
+    if kinds.get("hist") == "supportive":
+        kinds["hist"] = "history"
+    advice = cond["why"] if mh else advice_for(cond)
+    return {
+        "id": f"{cond['id']}-{n:02d}",
+        "p": [rng.randint(lo, hi), sex],
+        "gold": gold,
+        "acc": acc,
+        "open": opening,
+        "vol": vols,
+        "f": [[s, kinds[s], texts[s], rng.choice(POOL[s])] for s in order if s in texts],
+        "advice": advice,
+        "why": cond["why"],
+    }
+
+
+def plan(entry: dict[str, Any], cond: dict[str, Any], rng: random.Random) -> tuple[list[str], list[str]]:
+    """The slots to ask, in order, and the slots a low-acuity decision may not skip. Stops by the rule in the
+    module docstring; never looks ahead."""
     gold = entry["gold"]
     kinds = {slot: kind for slot, kind, _, _ in entry["f"]}
-    sym = list(SYMPTOM)
-    obj = list(OBJECTIVE)
+    mh = bool(cond.get("mh"))
+    default = [*SYMPTOM_SLOTS_MH, "hist"] if mh else SYMPTOM
+    screens = [s for s in cond.get("screens", default) if s in kinds and s != "s1"]
+    sym = [s for s in screens if s not in OBJECTIVE]
+    obj = [o for o in OBJECTIVE if o in kinds]
     rng.shuffle(sym)
     rng.shuffle(obj)
     if rng.random() < 0.5 and "vitals" in obj:  # many clinicians check observations early
@@ -194,18 +314,22 @@ def plan(entry: dict[str, Any], cond: dict[str, Any], rng: random.Random) -> lis
         obj.insert(0, "vitals")
     k = rng.randint(1, 4)
     order = ["s1", *sym[:k], *obj, *sym[k:]]
-    asked: list[str] = []
     if gold in LOW_ACUITY:
-        extras = [s for s in ("tests", "exam") if cond.get(s) or rng.random() < 0.25]
-        wanted = {"s1", *SYMPTOM, "vitals", *extras}
-        return [s for s in order if s in wanted]
+        extras = [s for s in ("tests", "exam") if s in kinds and (mh or cond.get(s) or rng.random() < 0.25)]
+        required = ["s1", *screens, *(["vitals"] if "vitals" in kinds and not mh else [])]
+        wanted = {*required, *extras}
+        return [s for s in order if s in wanted], required
+    asked: list[str] = []
     for slot in order:
         asked.append(slot)
         if kinds[slot] == "red_flag":
-            if "vitals" not in asked:  # never decide an urgent level without checking the observations
-                asked.append("vitals")
+            for follow in cond.get(
+                "after_rf", ["vitals"]
+            ):  # e.g. never decide an urgent level without vitals
+                if follow in kinds and follow not in asked:
+                    asked.append(follow)
             break
-    return asked
+    return asked, []
 
 
 def thought_open(opening: str, rng: random.Random) -> str:
@@ -251,6 +375,8 @@ def thought_next(
                 "Next I need vital signs to see how severe this is.",
             ]
         )
+    elif state["found"] and next_slot in ("si", "plan"):
+        b = f"A red flag, so I should assess the risk directly: {focus}."
     elif state["low"] and next_slot == "vitals":
         b = "Screening is clear so far, so I want the vital signs before settling on a low level."
     elif state["low"] and next_slot in OBJECTIVE:
@@ -293,10 +419,10 @@ def thought_final(entry: dict[str, Any], red: list[str], asked: list[str], rng: 
             f"so the decision is {level}."
         )
     checked = ", ".join(TOPIC[s] for s in asked if s in TOPIC)
+    obs = " and the vital signs are reassuring" if "vitals" in asked else ""
     return rng.choice(
         [
-            f"No red flags on screening ({checked}) and the vital signs are reassuring. "
-            f"The decision is {level}.",
+            f"No red flags on screening ({checked}){obs}. The decision is {level}.",
             f"Screening of {checked} turned up nothing serious. I am comfortable with {level}.",
         ]
     )
@@ -304,9 +430,9 @@ def thought_final(entry: dict[str, Any], red: list[str], asked: list[str], rng: 
 
 def episode(entry: dict[str, Any], cond: dict[str, Any], case: Case, rng: random.Random) -> dict[str, Any]:
     """One SFT row (with `reasoning_content`) for a drawn case."""
-    slots = plan(entry, cond, rng)
+    slots, required = plan(entry, cond, rng)
     by_slot = {slot: (kind, text) for slot, kind, text, _ in entry["f"]}
-    questions = {slot: rng.choice(POOL[slot]) for slot in by_slot}
+    questions = {slot: question for slot, _, _, question in entry["f"]}
     opening = first_message(case)
     messages: list[dict[str, Any]] = [
         {"role": "system", "content": tool_prompt(MAX_QUESTIONS, "checklist")},
@@ -337,7 +463,8 @@ def episode(entry: dict[str, Any], cond: dict[str, Any], case: Case, rng: random
             red.append(gist(by_slot[slot][1], 20))
         prev = slot
     level = entry["gold"]
-    advice = advice_from_evidence(entry, red) if red and level not in LOW_ACUITY else advice_for(cond)
+    use_evidence = red and level not in LOW_ACUITY and not cond.get("mh")
+    advice = advice_from_evidence(entry, red) if use_evidence else entry["advice"]
     final = thought_final(entry, red, slots, rng)
     messages.append(call("dispose", {"level": level, "advice": advice}, final))
     messages.append({"role": "tool", "name": "dispose", "content": "Decision recorded."})
@@ -346,6 +473,7 @@ def episode(entry: dict[str, Any], cond: dict[str, Any], case: Case, rng: random
         "persona": "plain",
         "teacher": "policy-seed-v6",
         "slots": slots,
+        "required": required,
         "tools": TOOLS,
         "messages": messages,
     }
@@ -372,7 +500,7 @@ def check(row: dict[str, Any], case: Case) -> list[str]:
         if not any(kinds.get(s) == "red_flag" for s in slots):
             problems.append("urgent/emergency decided without seeing a red flag")
     else:
-        need = {"s1", *SYMPTOM, "vitals"} - set(slots)
+        need = set(row["required"]) - set(slots)
         if need:
             problems.append(f"low-acuity decision without asking {sorted(need)}")
     if any(not m.get("reasoning_content", "").strip() for m in row["messages"] if m["role"] == "assistant"):
@@ -392,7 +520,7 @@ def generate(
         n, tries = 0, 0
         while n < per and tries < per * 6:
             tries += 1
-            entry = draw(cond, n + 1, rng)
+            entry = draw_v6(cond, n + 1, rng)
             problems = check_bundle_entry(entry)
             if problems:
                 raise SystemExit(f"condition {cond['id']}: {'; '.join(problems)}")

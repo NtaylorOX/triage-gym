@@ -1,0 +1,69 @@
+id: v6-mh-first-episode-psychosis-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: Sorry to bother you, I am not sure how to explain this, but I think the TV
+  is sending me messages.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: My family say I have been acting differently since the autumn.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have hardly eaten or slept in the last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: mood
+  text: I am very suspicious of everyone, I have stopped going out and I cannot think
+    straight, though I am not sad.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you still enjoying the things you usually like, and how are you
+    sleeping?
+  observable: true
+- id: psych
+  text: I hear whispering when I am alone and I am sure my phone is being tracked;
+    it is frightening but the voices do not tell me to do anything.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed strange experiences, like voices, visions or beliefs
+    others find odd?
+  observable: true
+- id: si
+  text: No, I do not want to harm myself or anyone, I am just scared.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any thoughts of suicide or of hurting yourself in any way?
+  observable: true
+- id: hist
+  text: No mental health diagnosis before and nothing in my family that I know of.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: s1
+  text: It crept up over about two months and has got stronger in the last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: subst
+  text: Cannabis most evenings for a couple of years, no other drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much have you had to drink or take today and over the past week?
+  observable: true
+rationale: What you describe needs an urgent assessment by a mental health team within
+  a day. Call 111 and choose the mental health option, or ask your GP for an urgent
+  appointment today. If you ever feel unsafe or feel pushed to harm yourself or others,
+  call 999. [Written by Claude, not clinician-reviewed.]

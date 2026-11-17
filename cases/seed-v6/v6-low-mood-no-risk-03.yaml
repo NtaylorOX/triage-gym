@@ -2,15 +2,15 @@ id: v6-low-mood-no-risk-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 46
-  sex: female
-opening: I feel flat and tired and I am not enjoying things like I used to.
+  age: 64
+  sex: male
+opening: 'Quick question: I wake at 4am every day and I feel low.'
 disposition: routine
 acceptable:
 - routine
 facts:
 - id: vol_1
-  text: I am not eating much.
+  text: I lost my job two months ago.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
@@ -20,63 +20,62 @@ facts:
     weeks.
   kind: supportive
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
   observable: true
 - id: hist
   text: No past depression, no regular medicines; I drink a little at weekends.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: s5
-  text: No physical symptoms, no fever, no pain; just poor sleep and low energy.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
   observable: true
 - id: s4
   text: I feel low and tired, but no hallucinations, no hopelessness about staying
     alive and no thoughts of harming myself.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
   observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
+- id: s5
+  text: No physical symptoms, no fever, no pain; just poor sleep and low energy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
   observable: true
 - id: tests
   text: My GP checked bloods including thyroid and vitamin B12, which were normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
   observable: true
 - id: exam
   text: Looked tired and low but spoke clearly, with no thoughts of self-harm and
     no psychosis.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
   observable: true
 - id: vitals
-  text: Pulse 73, blood pressure 111/70, weight stable.
+  text: Pulse 72, blood pressure 114/72, weight stable.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
   observable: true
 rationale: Two months of low mood without thoughts of self-harm is likely depression
   and a GP can talk through talking therapy and treatment in the next few days; seek

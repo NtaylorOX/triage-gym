@@ -2,9 +2,9 @@ id: v6-gout-first-toe-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 50
+  age: 38
   sex: male
-opening: Hello, I woke in the night with a hot painful toe, I can't put a sock on.
+opening: I woke in the night with a hot painful toe, I can't put a sock on.
 disposition: routine
 acceptable:
 - routine
@@ -21,64 +21,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It started in the night two days ago and peaked yesterday, a little better
-    this morning.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: hist
-  text: High blood pressure on bendroflumethiazide; I drink beer.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s5
-  text: No fever and no chills; the joint is hot and red but I feel well.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
 - id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
   observable: true
 - id: vitals
-  text: Temperature 37.0 C, pulse 75, blood pressure 135/81.
+  text: Temperature 37.1 C, pulse 78, blood pressure 142/82.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
-  observable: true
-- id: tests
-  text: Uric acid 0.58 mmol/L HIGH, white cells and CRP normal or mildly raised.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
   observable: true
 - id: exam
   text: A red, hot, swollen first toe joint, very tender, with no wound or skin break
     and no other joint involved.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: tests
+  text: Uric acid 0.58 mmol/L HIGH, white cells and CRP normal or mildly raised.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: hist
+  text: High blood pressure on bendroflumethiazide; I drink beer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s5
+  text: No fever and no chills; the joint is hot and red but I feel well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: s1
+  text: It started in the night two days ago and peaked yesterday, a little better
+    this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
   observable: true
 rationale: A hot, red, very painful big toe joint without fever or a wound after alcohol
   and rich food is typical of gout; see a GP in the next few days for treatment. [Written

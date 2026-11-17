@@ -1,0 +1,74 @@
+id: v6-mh-generalised-anxiety-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 40
+  sex: female
+opening: 'Quick question: I feel tense all the time and I cannot relax.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It makes it hard to fall asleep.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I get tension headaches and my shoulders ache.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: psych
+  text: No voices or strange beliefs, it is just ordinary worries going round and
+    round.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know where you are and what day it is, and are you seeing or
+    hearing anything unusual?
+  observable: true
+- id: subst
+  text: Four or five coffees a day and a glass of wine most evenings.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you used alcohol, drugs or taken any extra tablets recently?
+  observable: true
+- id: s2
+  text: No chest pain; sometimes my heart races when I am anxious but it settles when
+    I sit down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: hist
+  text: No conditions and no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s1
+  text: It has been like this for about eight months and is no worse than before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: mood
+  text: Mostly anxious rather than sad, and I still enjoy things when I can relax.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How have you been coping emotionally, and how is your appetite and
+    sleep?
+  observable: true
+- id: si
+  text: No thoughts of harming myself or not wanting to be here.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have things ever got so bad that you thought about suicide or self-harm?
+  observable: true
+rationale: This sounds like generalised anxiety, which is treatable. Book a GP appointment
+  in the next few days to talk about talking therapies and options, and cut back on
+  caffeine in the meantime. [Written by Claude, not clinician-reviewed.]

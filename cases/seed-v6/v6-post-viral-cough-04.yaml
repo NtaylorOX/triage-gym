@@ -2,74 +2,69 @@ id: v6-post-viral-cough-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 50
-  sex: male
-opening: I keep coughing at night and my throat is tickly.
+  age: 36
+  sex: female
+opening: Hello, I've had a dry cough since a cold two weeks ago.
 disposition: self_care
 acceptable:
 - self_care
 - routine
 facts:
 - id: vol_1
-  text: I didn't smoke.
+  text: It is worse when I lie down.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
-  observable: true
-- id: s1
-  text: The cold was two weeks ago, and the cough is improving a little.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
   observable: true
 - id: s2
   text: No breathlessness, no coughing blood, no fever, no weight loss.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
   observable: true
 - id: hist
   text: No medical conditions, no regular medicines, and pregnancy is not possible.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
   observable: true
-- id: s5
-  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
   observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
+- id: s1
+  text: The cold was two weeks ago, and the cough is improving a little.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
-    or urine?
-  observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Can you walk me through how this started and what it has done since?
   observable: true
 - id: vitals
-  text: Pulse 64, blood pressure 134/70, temperature 36.6, oxygen 98%.
+  text: 'All normal when last checked: pulse 80, blood pressure 130/73, oxygen 97%.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
   observable: true
 - id: exam
   text: Temperature normal, oxygen 98%, clear chest, no wheeze.

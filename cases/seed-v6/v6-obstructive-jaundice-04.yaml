@@ -2,80 +2,80 @@ id: v6-obstructive-jaundice-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 52
-  sex: male
-opening: 'Quick question: My eyes look yellow and my urine has been dark, but I feel
-  mostly fine.'
+  age: 73
+  sex: female
+opening: My eyes look yellow and my urine has been dark, but I feel mostly fine.
 disposition: urgent
 acceptable:
 - urgent
 facts:
 - id: vol_1
-  text: I have had some on and off pain under my ribs after meals.
+  text: My stools have been pale for about a week.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
   observable: true
 - id: s1
   text: The yellow colour crept up over about ten days and the itching is getting
     worse.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: tests
-  text: Bilirubin 144 (<21) HIGH, ALP 732 (30-130) HIGH, CRP 81 (<5) HIGH.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
-  observable: true
-- id: vitals
-  text: Temperature 38.6 C, pulse 104, blood pressure 114/72.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
   observable: true
 - id: exam
   text: Yellow eyes and skin, tender under the right ribs, no confusion.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt muddled or sleepy, or noticed trouble speaking, seeing
+    or moving a limb?
   observable: true
 - id: hist
   text: I have gallstones that were never treated, and I do not drink much alcohol.
   kind: history
   reveal: on_ask
-  unlocked_by: Do you have any medical conditions, take regular medicines, or could
-    you be pregnant?
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
   observable: true
 - id: s5
   text: I had a fever and shivers two nights ago, and the pain under my right ribs
     came back.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
-    in your body?
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
   observable: true
 - id: s2
   text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
   observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+- id: tests
+  text: Bilirubin 167 (<21) HIGH, ALP 684 (30-130) HIGH, CRP 115 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: vitals
+  text: Temperature 38.0 C, pulse 103, blood pressure 124/70.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
-  observable: true
-- id: s3
-  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
   observable: true
 rationale: Jaundice with fever, pain and high liver blood tests suggests a blocked
   bile duct with infection, which needs same-day assessment and antibiotics. [Written

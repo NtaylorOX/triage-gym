@@ -2,10 +2,9 @@ id: v6-reflux-heartburn-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 35
-  sex: female
-opening: Hello, I get a burning pain in my chest after meals and it keeps waking me
-  at night.
+  age: 46
+  sex: male
+opening: Hi. My throat feels sour and I have a nagging chest pain when I bend over.
 disposition: routine
 acceptable:
 - routine
@@ -16,65 +15,68 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
+- id: vitals
+  text: Pulse 73, blood pressure 129/78, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
 - id: s1
   text: Over two months, worse in the last two weeks.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
-  observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
-  observable: true
-- id: s2
-  text: A burning in the middle of my chest after meals, not with exertion, no sweating,
-    and no breathlessness.
-  kind: distractor
-  reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
-  observable: true
-- id: hist
-  text: Overweight; I drink two glasses of wine most nights; no medicines.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
-  observable: true
-- id: s3
-  text: A sour taste in my mouth; no vomiting, no black stools, no difficulty swallowing.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
   observable: true
 - id: tests
   text: The ECG was normal two weeks ago, and my bloods, including haemoglobin, were
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: s2
+  text: A burning in the middle of my chest after meals, not with exertion, no sweating,
+    and no breathlessness.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
   observable: true
 - id: exam
   text: Mild tenderness in the upper tummy, otherwise a normal examination.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
   observable: true
-- id: vitals
-  text: Pulse 75, blood pressure 127/76, oxygen 99%.
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: hist
+  text: Overweight; I drink two glasses of wine most nights; no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: s3
+  text: A sour taste in my mouth; no vomiting, no black stools, no difficulty swallowing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
   observable: true
 rationale: Burning after meals that is not linked to exertion, with a normal ECG and
   bloods, is reflux. A GP can review it in a few days; seek urgent help if it comes

@@ -1,0 +1,55 @@
+id: v6-mh-alcohol-withdrawal-moderate-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: female
+opening: Sorry to bother you, I stopped drinking yesterday and I am shaky and anxious.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I decided to quit after a bad weekend.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: High blood pressure and fatty liver; I take amlodipine.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s1
+  text: My last drink was about eighteen hours ago and the shakes are getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: subst
+  text: Half a bottle of whisky every day for years; I had one seizure when I stopped
+    before.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you used alcohol, drugs or taken any extra tablets recently?
+  observable: true
+- id: vitals
+  text: Pulse 112, blood pressure 152/89, temperature 37.4, tremor and sweating.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: psych
+  text: No hallucinations and I know where I am and what day it is.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you ever hear voices, see things, or feel people are watching or
+    talking about you?
+  observable: true
+rationale: Stopping heavy drinking suddenly can bring fits and serious confusion,
+  especially after a previous seizure. You need medical supervision for withdrawal
+  today, so go to an urgent care centre or A&E, or call 111. Call 999 if you have
+  a fit or start seeing things. [Written by Claude, not clinician-reviewed.]

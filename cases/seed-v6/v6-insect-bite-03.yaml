@@ -2,9 +2,9 @@ id: v6-insect-bite-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 17
+  age: 61
   sex: female
-opening: Hello, A bite on my leg has gone red and puffy.
+opening: Hi. My arm is red, itchy and swollen where a bug got me yesterday.
 disposition: self_care
 acceptable:
 - self_care
@@ -16,31 +16,24 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Yesterday, and it's about the same today.
+- id: vol_2
+  text: I was gardening yesterday.
   kind: supportive
-  reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
+  reveal: volunteered
+  unlocked_by: ''
   observable: true
-- id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+- id: vitals
+  text: Pulse 75, blood pressure 123/82, temperature 36.8, oxygen 99%.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  unlocked_by: What were your latest observations, if someone took them?
   observable: true
-- id: s2
-  text: No breathlessness, no swelling of the lips or throat, no rash anywhere else;
-    I feel fine.
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
   observable: true
 - id: hist
   text: I am generally healthy and take nothing regularly, and I am not pregnant.
@@ -49,33 +42,48 @@ facts:
   unlocked_by: Tell me about any health conditions and regular medicines, and whether
     you might be pregnant?
   observable: true
-- id: s3
-  text: I have not seen any blood and I have not been sick; my stools and urine look
-    normal.
+- id: s1
+  text: Yesterday, and it's about the same today.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Did it start gradually or all at once, and is it settling?
   observable: true
-- id: tests
-  text: No recent tests or scans, as far as I know.
+- id: s2
+  text: No breathlessness, no swelling of the lips or throat, no rash anywhere else;
+    I feel fine.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt muddled or sleepy, or noticed trouble speaking, seeing
+    or moving a limb?
   observable: true
 - id: exam
   text: Temperature normal, a 4 cm red itchy swelling with a central punctum, no streaking,
     no pus.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: vitals
-  text: 'All normal when last checked: pulse 78, blood pressure 120/85, oxygen 97%.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Were there any findings when you were examined?
   observable: true
 rationale: A local reaction to a bite settles in a few days. Wash it, use a cold compress,
   take an antihistamine and avoid scratching. Seek help if the redness spreads fast,

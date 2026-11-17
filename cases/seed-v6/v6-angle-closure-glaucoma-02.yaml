@@ -2,44 +2,25 @@ id: v6-angle-closure-glaucoma-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 63
-  sex: female
+  age: 77
+  sex: male
 opening: My eye has been aching and I am seeing rings around lights this evening.
 disposition: urgent
 acceptable:
 - urgent
 facts:
 - id: vol_1
-  text: I am long-sighted and I was in a dim cinema just before it started.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I took a cold and flu tablet this afternoon.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It began three hours ago and the pain in the eye is getting worse.
-  kind: supportive
+- id: exam
+  text: The right pupil is mid-dilated and fixed, the cornea looks cloudy, and the
+    eye feels hard to the touch.
+  kind: red_flag
   reveal: on_ask
-  unlocked_by: How long has this been going on, and is it changing?
-  observable: true
-- id: s2
-  text: My chest feels fine, my breathing is normal and I have not been sweaty or
-    dizzy.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
-  observable: true
-- id: hist
-  text: Long-sighted; no glaucoma known.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: What did the doctor or nurse find when they examined you?
   observable: true
 - id: s5
   text: Severe pain around the right eye, redness, and haloes round the lights; no
@@ -48,39 +29,52 @@ facts:
   reveal: on_ask
   unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
   observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-  kind: supportive
+- id: tests
+  text: Eye pressure 53 mmHg on the right (normal below 21).
+  kind: red_flag
   reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
   observable: true
 - id: s3
   text: I have been sick twice, which is not like a migraine for me.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
-- id: exam
-  text: The right pupil is mid-dilated and fixed, the cornea looks cloudy, and the
-    eye feels hard to the touch.
-  kind: red_flag
+- id: hist
+  text: Long-sighted; no glaucoma known.
+  kind: history
   reveal: on_ask
-  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
   observable: true
-- id: tests
-  text: Eye pressure 54 mmHg on the right (normal below 21).
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
-  observable: true
-- id: vitals
-  text: Blood pressure 146/84, pulse 74.
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
-    or oxygen saturation?
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: vitals
+  text: Blood pressure 146/88, pulse 75.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s1
+  text: It began three hours ago and the pain in the eye is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
   observable: true
 rationale: A painful red eye with haloes, vomiting and a hard cloudy cornea is acute
   angle-closure glaucoma, which needs same-day eye casualty treatment to save the

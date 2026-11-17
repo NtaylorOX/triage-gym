@@ -2,9 +2,9 @@ id: v6-new-type2-diabetes-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 60
-  sex: female
-opening: Hello, I have been thirsty and passing water a lot for a few weeks.
+  age: 45
+  sex: male
+opening: My vision has been a bit blurry and I get cuts that heal slowly.
 disposition: routine
 acceptable:
 - routine
@@ -15,60 +15,60 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: About a month, slowly worse, and no change in the last few days.
+- id: s3
+  text: No vomiting; no blood; I pass a lot of pale urine.
   kind: supportive
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
   observable: true
-- id: hist
-  text: High cholesterol only; no steroid tablets.
-  kind: history
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Tell me about any health conditions and regular medicines, and whether
-    you might be pregnant?
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
   observable: true
 - id: s2
   text: My chest feels fine, my breathing is normal and I have not been sweaty or
     dizzy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
   observable: true
-- id: s3
-  text: No vomiting; no blood; I pass a lot of pale urine.
+- id: s1
+  text: About a month, slowly worse, and no change in the last few days.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
-    urine?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
   observable: true
 - id: s5
-  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
   observable: true
 - id: vitals
-  text: Pulse 88, blood pressure 144/87, oxygen 98%, BMI 33.
+  text: Pulse 80, blood pressure 137/84, oxygen 98%, BMI 33.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
   observable: true
 - id: tests
-  text: Random glucose 15.0 mmol/L and HbA1c 75 mmol/mol, ketones negative on the
+  text: Random glucose 13.3 mmol/L and HbA1c 83 mmol/mol, ketones negative on the
     dipstick.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: hist
+  text: High cholesterol only; no steroid tablets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
   observable: true
 - id: exam
   text: Overweight, otherwise well, breathing normally and not dehydrated.

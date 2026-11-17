@@ -2,69 +2,47 @@ id: v6-renal-colic-severe-03
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 27
-  sex: male
-opening: Hi. I think I have a kidney problem, I have had a side pain since last night
-  and some pink urine.
+  age: 51
+  sex: female
+opening: My back is sore on one side and I keep pacing about.
 disposition: urgent
 acceptable:
 - urgent
 facts:
 - id: vol_1
-  text: I had kidney stones a few years ago.
+  text: I do not drink much water at work.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
   observable: true
 - id: s1
   text: It began suddenly 8 hours ago, comes in waves, and the pain moves down toward
     my groin.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Can you tell me how this began and whether it is improving or getting
-    worse?
-  observable: true
-- id: s3
-  text: Pink urine, I vomited once, and no problems passing water but it is painful.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
-  observable: true
-- id: s5
-  text: No fever, but waves of severe pain that make me writhe.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
-- id: hist
-  text: I am generally healthy and take nothing regularly, and I am not pregnant.
-  kind: history
-  reveal: on_ask
-  unlocked_by: Do you have any long-term conditions or take any tablets, and could
-    you be pregnant?
-  observable: true
-- id: s4
-  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
-    sight, or confusion?
-  observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
   observable: true
 - id: tests
   text: Urine blood 3+, no nitrites; creatinine slightly up at 125, CT shows a 5 mm
     stone at the right ureter.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Are there any recent blood results, scans or other tests you can tell
-    me about?
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
   observable: true
 - id: exam
   text: Tender in the right loin and groin, with no signs of infection or peritonitis.
@@ -72,12 +50,31 @@ facts:
   reveal: on_ask
   unlocked_by: Has anyone examined you, and what did they find?
   observable: true
-- id: vitals
-  text: Temperature 37.0 C, pulse 89, blood pressure 145/88, pain 9/10.
+- id: s3
+  text: Pink urine, I vomited once, and no problems passing water but it is painful.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
-    level?
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: vitals
+  text: Temperature 36.9 C, pulse 90, blood pressure 149/88, pain 9/10.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s5
+  text: No fever, but waves of severe pain that make me writhe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
   observable: true
 rationale: Severe colicky loin pain with blood in the urine and a ureteric stone needs
   same-day assessment for pain relief and checks of kidney function. [Written by Claude,

@@ -2,86 +2,80 @@ id: v6-sepsis-urinary-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 80
+  age: 82
   sex: female
-opening: Hi. I have been more sleepy than usual and my waterworks have been funny.
+opening: Hello, I have been more sleepy than usual and my waterworks have been funny.
 disposition: emergency
 acceptable:
 - emergency
 facts:
 - id: vol_1
-  text: I am on tablets for my blood pressure.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: vol_2
   text: I have had a bit of burning when I pass water for a couple of days.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: It started two days ago and has been getting worse each day.
-  kind: supportive
+- id: hist
+  text: I have type 2 diabetes and I take metformin; no pregnancy possible.
+  kind: history
   reveal: on_ask
-  unlocked_by: When did this start, and is it getting better, worse or staying the
-    same?
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
   observable: true
 - id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: tests
+  text: Blood tests show white cells 22 (4-11) HIGH and CRP 286 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
   observable: true
 - id: s3
   text: I have not seen any blood and I have not been sick; my stools and urine look
     normal.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
   observable: true
-- id: hist
-  text: I take blood pressure tablets and had a urine infection last year.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s4
-  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+- id: s1
+  text: It started two days ago and has been getting worse each day.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
   observable: true
-- id: s5
-  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
-    anywhere else?
-  observable: true
-- id: tests
-  text: Urine dipstick at the pharmacy was positive for leucocytes and nitrites; lactate
-    4.1 mmol/L (0.5-2.0) HIGH.
+- id: vitals
+  text: Blood pressure 81/53, pulse 122, temperature 39.5 C, breathing 29 a minute.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
   observable: true
 - id: exam
   text: Tender over the bladder and the right loin, confused about the date, and skin
     cold and clammy.
   kind: supportive
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: vitals
-  text: Blood pressure 84/43, pulse 127, temperature 39.4 C, breathing 27 a minute.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  unlocked_by: What did the examination show when someone last checked you?
   observable: true
 rationale: Low blood pressure, a fast pulse, fever and a high lactate with a urinary
   infection mean urosepsis, which needs 999 and hospital treatment within the hour.

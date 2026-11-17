@@ -2,10 +2,9 @@ id: v6-threatened-miscarriage-04
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 39
+  age: 22
   sex: female
-opening: Hi. I think my period came back but I am pregnant, the tests were positive
-  last week.
+opening: I have had some cramps low down and a little spotting, it is probably nothing.
 disposition: urgent
 acceptable:
 - urgent
@@ -16,71 +15,65 @@ facts:
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: vol_2
-  text: I have had one miscarriage before.
-  kind: supportive
-  reveal: volunteered
-  unlocked_by: ''
-  observable: true
-- id: s1
-  text: It began this morning with spotting, now it is like a light period.
-  kind: supportive
+- id: s5
+  text: Cramps like period pain on both sides, no shoulder pain, no temperature.
+  kind: red_flag
   reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: s2
-  text: No chest pain, breathlessness or sweating, and I have not felt faint.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
-    fainting?
-  observable: true
-- id: hist
-  text: Previous miscarriage; no coil and no known ectopic.
-  kind: history
-  reveal: on_ask
-  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
-    possible?
-  observable: true
-- id: s4
-  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
-    or feeling confused?
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
   observable: true
 - id: s3
   text: Bright red bleeding, about a pad every few hours, with no clots so far.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
-    or bloody urine?
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
   observable: true
-- id: s5
-  text: Cramps like period pain on both sides, no shoulder pain, no temperature.
-  kind: red_flag
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
-  observable: true
-- id: tests
-  text: Home tests were positive; an early scan was booked, but nothing has been done
-    yet.
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
   kind: supportive
   reveal: on_ask
-  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
-  observable: true
-- id: vitals
-  text: Pulse 95, blood pressure 119/75, not dizzy, temperature 36.9 C.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
   observable: true
 - id: exam
   text: Not examined yet; mild tenderness low in the tummy.
   kind: supportive
   reveal: on_ask
   unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: s1
+  text: It began this morning with spotting, now it is like a light period.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: tests
+  text: Home tests were positive; an early scan was booked, but nothing has been done
+    yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: vitals
+  text: Pulse 86, blood pressure 117/69, not dizzy, temperature 36.9 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: hist
+  text: Previous miscarriage; no coil and no known ectopic.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
   observable: true
 rationale: Bleeding with cramps in early pregnancy needs a same-day early pregnancy
   unit assessment to rule out an ectopic or miscarriage, and 999 if you feel faint

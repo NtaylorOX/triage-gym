@@ -2,65 +2,45 @@ id: v6-gi-bleed-anaemia-02
 source: claude-authored
 reviewed_by: null
 patient:
-  age: 61
-  sex: male
-opening: 'Quick question: I seem to be getting breathless on the stairs, I think I
-  am just getting old.'
+  age: 60
+  sex: female
+opening: I have had some indigestion and I feel washed out.
 disposition: emergency
 acceptable:
 - emergency
 facts:
 - id: vol_1
-  text: I take ibuprofen most days for my knees.
+  text: I have had a sore stomach on and off for months.
   kind: supportive
   reveal: volunteered
   unlocked_by: ''
   observable: true
-- id: s1
-  text: Over about a week, worse in the last two days.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: When did you first notice this, and how has it progressed since?
-  observable: true
-- id: vitals
-  text: Sitting pulse 108, lying blood pressure 111/60, standing 79/50, oxygen 96%.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
-    temperature or oxygen?
-  observable: true
-- id: tests
-  text: Haemoglobin 62 g/L (130-170) LOW, urea 15 mmol/L HIGH, from my GP bloods yesterday.
+- id: s3
+  text: My stools have been black and sticky like tar for three days, and I vomited
+    some dark brown stuff this morning.
   kind: red_flag
   reveal: on_ask
-  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
   observable: true
-- id: exam
-  text: Pale, tender in the upper tummy, and black stool on the rectal examination.
-  kind: supportive
+- id: tests
+  text: Haemoglobin 67 g/L (130-170) LOW, urea 18 mmol/L HIGH, from my GP bloods yesterday.
+  kind: red_flag
   reveal: on_ask
-  unlocked_by: What did the examination find when you were last checked over?
-  observable: true
-- id: s5
-  text: I have not had a temperature or a rash, my neck is fine, and I have no other
-    bad pain.
-  kind: supportive
-  reveal: on_ask
-  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
   observable: true
 - id: s4
   text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
-    felt muddled?
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
   observable: true
-- id: s3
-  text: Yes, I have passed black tarry stools twice today and they smell terrible.
-  kind: red_flag
+- id: exam
+  text: Pale, tender in the upper tummy, and black stool on the rectal examination.
+  kind: supportive
   reveal: on_ask
-  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
-    your stools or urine?
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
   observable: true
 - id: hist
   text: I take ibuprofen for arthritis and low-dose aspirin for my heart.
@@ -69,11 +49,31 @@ facts:
   unlocked_by: Do you have any medical conditions, take regular medicines, or could
     you be pregnant?
   observable: true
-- id: s2
-  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+- id: s1
+  text: Over about a week, worse in the last two days.
   kind: supportive
   reveal: on_ask
-  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: vitals
+  text: Sitting pulse 107, lying blood pressure 106/60, standing 80/50, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
   observable: true
 rationale: Black tarry stools, a haemoglobin around 60 and a fast pulse with a falling
   blood pressure mean a significant upper gastrointestinal bleed, which needs 999.
