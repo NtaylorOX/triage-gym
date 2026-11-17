@@ -6,7 +6,7 @@ Source: `data/seed-hand/*.yaml`. Build and check: `uv run python -m triage_gym.s
 Browse: `uv run --with transformers --with jinja2 python -m triage_gym.data_viewer data/seed-hand.jsonl --cases cases/seed-hand cases/seed-hand-dev`.
 
 ## Mix
-- 77 medical (emergency, urgent, routine, self-care) and 45 mental health (about 9 emergency, 10 urgent, 26 routine or self-care; wait: see counts in the yaml).
+- 87 medical (25 emergency, 26 urgent, 23 routine, 13 self-care) and 35 mental health (9 emergency, 10 urgent, 12 routine, 4 self-care).
 - Patient voices vary: terse, rambling, minimising, embarrassed, tearful, low literacy, panicked relatives, some mid-answer corrections.
 - Emergency and urgent episodes ask for observations (pulse, temperature, oxygen, glucose, blood pressure) or exam findings when the red flag sits there.
 - Mental health is written at triage level: everyday wording, the agent asks directly about suicide and safety, then escalates (999, crisis team, same-day GP or A&E, Samaritans 116 123). No method, drug or quantity detail.
