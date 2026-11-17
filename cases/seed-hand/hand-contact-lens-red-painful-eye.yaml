@@ -1,0 +1,38 @@
+id: hand-contact-lens-red-painful-eye
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: female
+opening: My right eye has gone really red and painful since yesterday, it's watering
+  like mad and the light hurts. I slept in my contact lenses a few times this week
+  and swam in them on holiday. Vision's a bit blurry.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: There's a whitish blur in the middle of the eye in the mirror. Sticky yellow-green
+    discharge this morning. I took the lens out.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there a white or grey spot on the clear part of the eye, any discharge,
+    and did you take the lens out?
+  observable: true
+- id: f2
+  text: Very blurry, like a smear. Pain's a seven.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your vision compared with the other eye, and how bad is the
+    pain out of ten?
+  observable: true
+- id: f3
+  text: Yes, both. My housemate can drive me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you still have the lens and case, and can someone drive you?
+  observable: true
+rationale: A contact lens wearer who slept and swam in her lenses with a day of a
+  painful red watering right eye, a white spot in the cornea, purulent discharge,
+  marked blurring and a pain score of seven. Probable contact lens keratitis, needing
+  same-day eye casualty. [Written by Claude, not clinician-reviewed.]

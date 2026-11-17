@@ -1,0 +1,49 @@
+id: hand-scarlet-fever-child
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 6
+  sex: male
+opening: My son's had a high temperature and a sore throat for two days, and this
+  morning he's got a rough sandpaper rash all over his body and his tongue's gone
+  bright red like a strawberry. There's scarlet fever at school.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: He's drinking small amounts. Wee twice today. Breathing's fine. He's tired
+    but chatty.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he drinking and passing urine, is he breathing normally, and is
+    he alert or very drowsy?
+  observable: true
+- id: f2
+  text: Thirty-eight point eight. Glands are big on both sides. Swallowing hurts but
+    he can do it. His mouth opens okay.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What's his temperature, is his neck swollen, and does he have trouble
+    swallowing or opening his mouth?
+  observable: true
+- id: f3
+  text: It fades when I press it with a glass, it's rough like sandpaper. No stiff
+    neck. No joint pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the rash fade when you press it, is it itchy, and has he got any
+    joint pain or stiff neck?
+  observable: true
+- id: f4
+  text: No allergies. A baby sister at home who's seven months.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he allergic to penicillin, and are there other children or a pregnant
+    woman at home?
+  observable: true
+rationale: A six-year-old with two days of fever up to thirty-eight point eight and
+  sore throat, a blanching sandpaper rash, strawberry tongue and tender neck glands
+  after school exposure, drinking and passing urine, alert, no allergies, with a baby
+  sister at home. Probable scarlet fever, needing a same-day GP or urgent care appointment
+  for antibiotics. [Written by Claude, not clinician-reviewed.]

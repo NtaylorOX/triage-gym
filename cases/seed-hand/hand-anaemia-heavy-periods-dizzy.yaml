@@ -1,0 +1,51 @@
+id: hand-anaemia-heavy-periods-dizzy
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: female
+opening: My periods have been enormous for about six months, I'm flooding through
+  tampons and pads in an hour on the second day with clots. I'm exhausted, I get breathless
+  on the stairs, I've got a thumping heart, I look grey. I think I need iron or something.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: f1
+  text: I'm on day two, so quite heavy, a pad an hour. I've felt close to fainting
+    once last week. No chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you bleeding heavily right now, and have you fainted or nearly
+    fainted, or had chest pain?
+  observable: true
+- id: f2
+  text: A few big clots, yes. My watch says a hundred and ten. I'm a bit dizzy when
+    I stand.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you passing clots bigger than a fifty pence coin, and do you have
+    a pulse reading or any dizziness on standing now?
+  observable: true
+- id: f3
+  text: Regular, every twenty-eight days, but heavy and long, seven days. No bleeding
+    between. I'm not pregnant, I've had my coil removed, we use condoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are the periods regular, do you bleed between them or after sex, and
+    could you be pregnant?
+  observable: true
+- id: f4
+  text: I get nosebleeds. No aspirin. My mum had a hysterectomy for heavy periods.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you bruise or bleed easily elsewhere, take aspirin or other medicines,
+    and has anyone in your family had heavy bleeding or a bleeding disorder?
+  observable: true
+rationale: Six months of regular heavy seven-day periods with flooding, clots, exhaustion,
+  breathlessness on stairs, palpitations with a pulse of a hundred and ten, pallor,
+  a near-faint last week and dizziness on standing, with nosebleeds and a mother who
+  needed a hysterectomy, not pregnant. Probable iron deficiency anaemia from heavy
+  periods, suitable for a prompt same-day or next-day GP appointment. [Written by
+  Claude, not clinician-reviewed.]

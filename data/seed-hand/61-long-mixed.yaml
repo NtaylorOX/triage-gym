@@ -31,6 +31,7 @@
 
 - id: long-pe-cancer-minimising
   p: [57, male]
+  split: dev
   gold: emergency
   style: minimising
   open: "Oh, it's just that I've been a bit puffed lately, and my right ankle's swollen, I thought it was from the long drive. I'm having chemo for bowel cancer. They told me to ring if anything was odd but I don't like bothering people. I can manage."
@@ -118,6 +119,7 @@
 
 - id: long-pneumonia-snoring-man
   p: [47, male]
+  split: dev
   gold: urgent
   style: casual
   open: "Bit of a rubbish week. Had a cold last Sunday, then it went to my chest on Wednesday. Coughing up green stuff, hot and cold at night. Missus says I snore like a train and stop breathing sometimes, I'm always knackered anyway. Today my side hurts when I cough."
@@ -146,6 +148,7 @@
 
 - id: long-b12-fatigue
   p: [66, female]
+  split: dev
   gold: routine
   style: vague
   open: "I'm shattered, been that way since spring, and I get these pins and needles in my toes. My daughter says I'm forgetful and I look pale. I get a bit dizzy when I stand. I eat okay, mostly. I'm not sure what to ask for."

@@ -1,5 +1,6 @@
 - id: knee-osteoarthritis-stairs
   p: [67, female]
+  split: dev
   gold: routine
   style: chatty
   open: "My knees are playing up again, the right one more than the left. It's the stairs mostly, and getting out of the car. My friend Pat says it's wear and tear and I should just get on with it but it's been months now and I'm fed up."

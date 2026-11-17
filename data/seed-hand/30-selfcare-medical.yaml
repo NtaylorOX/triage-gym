@@ -1,5 +1,6 @@
 - id: common-cold-adult
   p: [35, female]
+  split: dev
   gold: self_care
   style: chatty
   open: "I've got a streaming nose and a sore throat and I feel rubbish. It started two days ago after my daughter brought something home from nursery. Is there anything I should be doing? I've got a presentation Friday."

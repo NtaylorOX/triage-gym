@@ -1,6 +1,6 @@
 # Hand-written seed episodes (2026-11-17)
 
-149 whole conversations written by hand by Claude: no templates, no outside model. Not clinician-reviewed, not trained on, not evaluated.
+250 whole (234 train, 16 dev) conversations written by hand by Claude: no templates, no outside model. Not clinician-reviewed, not trained on, not evaluated.
 Source: `data/seed-hand/*.yaml`. Build and check: `uv run python -m triage_gym.seed_hand data/seed-hand/*.yaml`
 (writes `cases/seed-hand*/`, `data/seed-hand.jsonl` (148 train) and `data/seed-hand-dev.jsonl` (1 dev)).
 Browse: `uv run --with transformers --with jinja2 python -m triage_gym.data_viewer data/seed-hand.jsonl --cases cases/seed-hand cases/seed-hand-dev`.
@@ -13,7 +13,7 @@ Browse: `uv run --with transformers --with jinja2 python -m triage_gym.data_view
 - Benign look-alikes of emergencies are included (panic with normal ECG, chest wall pain, viral sore throat), plus the reverse (a panic label hiding a heart attack, depression hiding delirium).
 
 ## Known limits
-- Episode length is 2 to 7 questions (most 3 to 4; 27 episodes have 6 or 7). Nothing yet reaches 8 to 10.
+- Episode length is 2 to 9 questions (most 3 to 4; about 11 reach 8 or 9). Sixteen episodes carry `split: dev` and are written to `data/seed-hand-dev.jsonl` and `cases/seed-hand-dev/`.
 - Thoughts are short and use only what was already said (checked for numbers, not for every fact).
 - Clinical content is Claude's, unreviewed. Treat as a seed, not ground truth.
 - Held-out cases were not read; topic overlap is not checked.

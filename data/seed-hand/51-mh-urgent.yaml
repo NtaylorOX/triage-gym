@@ -25,6 +25,7 @@
 
 - id: mh-first-episode-psychosis-uni
   p: [20, male]
+  split: dev
   gold: urgent
   acc: [urgent, emergency]
   style: guarded
@@ -69,6 +70,7 @@
 
 - id: mh-alcohol-withdrawal-moderate
   p: [46, male]
+  split: dev
   gold: urgent
   acc: [urgent, emergency]
   style: casual

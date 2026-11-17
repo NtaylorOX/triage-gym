@@ -1,0 +1,44 @@
+id: hand-sprained-wrist-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: fell off my bike yesterday onto my hand. wrist is sore and a bit swollen.
+  I can move it.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: Not really in the hollow. It's sore all over a bit, mostly the little-finger
+    side.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there pinpoint tenderness at the base of your thumb in the hollow
+    on the back of the wrist, or over the bone at the thumb side of the wrist?
+  observable: true
+- id: f2
+  text: Normal shape. Fingers are fine. I can grip but it hurts.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the wrist look a normal shape, do your fingers feel normal, and
+    can you grip a cup?
+  observable: true
+- id: f3
+  text: A little puffy, a small bruise. About the same as yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How swollen is it, is there bruising, and is it improving since yesterday?
+  observable: true
+- id: f4
+  text: Paracetamol, it helps. No health conditions.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you taken any painkillers, and do you have any health conditions
+    that affect taking ibuprofen?
+  observable: true
+rationale: A fall onto the outstretched hand with a mildly swollen, bruised wrist,
+  tender mostly on the little-finger side, no scaphoid tenderness, deformity or sensory
+  change, able to grip with pain, and responding to paracetamol. A likely wrist sprain,
+  suitable for self-care. [Written by Claude, not clinician-reviewed.]

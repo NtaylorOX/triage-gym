@@ -45,6 +45,7 @@
 
 - id: mh-gad-worry-all-day
   p: [28, female]
+  split: dev
   gold: routine
   style: rambling
   open: "I just worry about everything all the time. Is the stove off, did I say something stupid at work, what if my mum gets ill. It's been like this for as long as I can remember but it's got worse since I got promoted, and now my shoulders are always tight and I get headaches."
@@ -266,6 +267,7 @@
 
 - id: mh-situational-stress-exam
   p: [17, female]
+  split: dev
   gold: self_care
   style: chatty
   open: "my a-levels start in two weeks and I'm freaking out. I can't sleep properly, I feel sick when I look at my notes, my head feels like it's going to explode. everyone says I'll be fine but I don't believe them"
@@ -288,6 +290,7 @@
 
 - id: mh-normal-grief-week
   p: [58, male]
+  split: dev
   gold: self_care
   style: stoic
   open: "My mother died eight days ago. I keep having moments where I think I'll pick up the phone to tell her something. I'm tearful at odd times, I can't concentrate, and I haven't been sleeping. I wanted to check this is normal."

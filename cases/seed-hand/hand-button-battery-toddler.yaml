@@ -1,0 +1,31 @@
+id: hand-button-battery-toddler
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 2
+  sex: male
+opening: I think my son swallowed a button battery from a remote control, the back's
+  off the remote and one battery is missing. I saw him chewing something shiny about
+  twenty minutes ago. He's coughing a bit and drooling. He's acting okay otherwise.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: He's drooling and keeps gagging, he won't swallow his juice. Breathing's fine.
+    About twenty minutes ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he having trouble swallowing or breathing, is he vomiting or holding
+    his chest or throat, and when did it happen?
+  observable: true
+- id: f2
+  text: He's two. We've got honey. He tried to drink juice and brought it back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he over a year old, do you have honey in the house, and has he had
+    anything to eat or drink since?
+  observable: true
+rationale: A two-year-old who probably swallowed a button battery twenty minutes ago,
+  with drooling, gagging and refusal to swallow. A possible oesophageal button battery
+  needing an urgent ambulance and X-ray. [Written by Claude, not clinician-reviewed.]

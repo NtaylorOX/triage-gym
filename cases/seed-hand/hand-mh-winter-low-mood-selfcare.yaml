@@ -1,0 +1,47 @@
+id: hand-mh-winter-low-mood-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: female
+opening: Every winter I get a bit down, sleep more, crave carbs, I'm sluggish and
+  I don't want to go out. It comes every year when the clocks go back and lifts in
+  spring. This year it's a bit worse. I wondered if there's anything I can do rather
+  than medicine.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No. It's more like a grey flatness. I don't think that way.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or that life isn't worth
+    living, even briefly?
+  observable: true
+- id: f2
+  text: I'm working, a bit slower. I see my friends less. The rest of the year I'm
+    fine, bubbly even.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you still going to work, seeing friends and looking after yourself,
+    and how does your mood compare to the rest of the year?
+  observable: true
+- id: f3
+  text: A bit more wine in winter. I sleep about ten hours and still feel tired.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you drinking more than usual or using anything to cope, and how
+    is your sleep?
+  observable: true
+- id: f4
+  text: No highs that I'd call that. It always lifts by April.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any periods of unusually high energy, or has your low
+    mood ever gone on past the spring?
+  observable: true
+rationale: A thirty-five-year-old with a yearly winter pattern of low mood, oversleeping,
+  carbohydrate craving and sluggishness lifting in spring, still working, mildly worse
+  this year, a little more wine, no suicidal thoughts and no history of highs. A seasonal
+  low mood, suitable for self-care. [Written by Claude, not clinician-reviewed.]
