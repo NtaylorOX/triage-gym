@@ -1,0 +1,43 @@
+id: hand-mh-delirium-vs-depression-elderly
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 84
+  sex: female
+opening: my nan has gone very quiet this week and wont get up. she is not eating.
+  my mum thinks shes depressed after her friend died. she's been muddled too, called
+  me by my mums name and thought it was nighttime in the day
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: She felt hot yesterday and she was a bit shaky. Her wee smells really strong
+    and its dark. No falls that I know of. She's been wetting the bed a bit and she
+    never does that.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has she had a temperature, a cough, burning when she wees, or any new
+    pain, and has she fallen at all?
+  observable: true
+- id: f2
+  text: She can talk but its slow and she keeps drifting off in the chair. She had
+    a few sips of tea. She knew me when I came in but then asked where my granddad
+    was.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can she have a drink and talk to you now, and is she very drowsy or
+    hard to wake?
+  observable: true
+- id: f3
+  text: She takes tablets for her blood pressure and something for her sleep from
+    the doctor. She lives on her own. I'm here with her at the moment.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does she take any tablets, does she live alone, and is anyone with
+    her at the moment?
+  observable: true
+rationale: A week of withdrawal, poor eating and new confusion in an eighty-four-year-old
+  with a recent fever, strong dark urine, new incontinence and drifting drowsiness,
+  living alone. Probable delirium from a urinary infection rather than depression,
+  needing same-day hospital assessment. [Written by Claude, not clinician-reviewed.]

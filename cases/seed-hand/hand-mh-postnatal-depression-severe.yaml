@@ -1,0 +1,44 @@
+id: hand-mh-postnatal-depression-severe
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: I'm six weeks after having my baby and I can't cope. I cry all day, I can't
+  bond with him, I keep thinking I've made a terrible mistake. I feel like a rubbish
+  mum. My husband has gone back to work and I'm on my own all day.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: I've thought about running away. And I've thought that he'd be better off
+    with someone else, that my husband could do it better. Not hurting him. I would
+    never hurt him. I have had thoughts of not wanting to be here, though.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Thank you for telling me. Have you had any thoughts of harming yourself,
+    or of harming or abandoning your baby, even for a moment?
+  observable: true
+- id: f2
+  text: I'm barely eating. I lie awake even when he's asleep. I feed him and change
+    him, he's fine, but everything else is a blur. Nobody's here, my mum lives abroad.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you eating, sleeping when the baby sleeps, and looking after yourself
+    and him, and is anyone with you during the day?
+  observable: true
+- id: f3
+  text: I had depression at university. Nothing strange, no voices, nothing like that.
+    I just feel empty and tearful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had depression or anxiety before, and have you had any strange
+    beliefs, seeing or hearing things, or periods of feeling very high?
+  observable: true
+rationale: Six weeks postpartum with persistent crying, poor bonding, poor eating
+  and sleep, isolation, thoughts of not wanting to be here and of running away, a
+  past depression history, no thoughts of harming the baby and no psychotic symptoms.
+  Severe postnatal depression needing same-day perinatal mental health contact. [Written
+  by Claude, not clinician-reviewed.]

@@ -1,0 +1,46 @@
+id: hand-mh-severe-depression-not-eating
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 71
+  sex: male
+opening: My father hasn't been right since mum died in the summer. He doesn't speak
+  much, he's stopped eating and he's hardly getting out of bed. I took him some food
+  today and he said there's no point and he told me to stop bothering. I don't know
+  if I'm overreacting.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: He said last week he wished he'd gone with her. And he gave away her jewellery
+    to the neighbour. That's not like him. He hasn't said anything about doing something.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: You're not overreacting. Has he said anything about wanting to die,
+    or not wanting to go on, or has he done anything that worries you?
+  observable: true
+- id: f2
+  text: Hardly drinking, I'd say a cup of tea a day. He's lost a lot, his trousers
+    are falling off him. He takes his heart tablets when I put them out, I think.
+    He's not confused, just flat.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he drinking and taking his tablets, and is he confused, unsteady,
+    or has he lost weight?
+  observable: true
+- id: f3
+  text: I'm sitting with him, I came straight round. He has a bit of whisky in the
+    evening. His old tablets from years ago are in a drawer, I want to clear them
+    out.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is anyone with him now, and does he drink alcohol or have anything
+    at home that worries you in terms of his safety?
+  observable: true
+rationale: Months of low mood since his wife's death, stopped eating, little fluid,
+  marked weight loss, withdrawal, a wish to have died with her and giving away her
+  jewellery, a son with him now and old medicines at home. Severe depression with
+  suicide risk and self-neglect, needing same-day assessment. [Written by Claude,
+  not clinician-reviewed.]

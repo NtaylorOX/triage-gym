@@ -1,0 +1,42 @@
+id: hand-mh-anorexia-fainting
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 19
+  sex: female
+opening: My mum made me ring because I fainted at uni this morning. I'm honestly fine,
+  I just stood up too fast. I've been trying to lose a bit of weight and I've been
+  eating very little for a while, it's not a problem.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: Mostly black coffee and an apple or two, I'd say. Maybe three days of that.
+    I've lost about two stone since the summer, I was a bit heavier then.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: I can hear you're not worried, but a faint is worth taking seriously.
+    How much have you been eating and drinking in the last few days, and roughly how
+    much weight have you lost?
+  observable: true
+- id: f2
+  text: My watch says my pulse is 38 which it's never done before. I'm dizzy sat down,
+    my legs are weak, my heart does skip. I feel like I might faint again.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a smartwatch or machine that gives your pulse and blood
+    pressure, and do you feel dizzy, weak, or have chest pain or palpitations now?
+  observable: true
+- id: f3
+  text: I run every morning, about ten miles, and do the gym. I've taken laxatives
+    some weeks. I'm fine, honestly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been making yourself sick, using laxatives or water tablets,
+    or exercising a lot to burn off food?
+  observable: true
+rationale: A faint after near-starvation for days, about two stone lost in a few months,
+  a pulse of 38, dizziness, weak legs and skipped beats, with laxative use and a lot
+  of exercise. Medically unstable restrictive eating, needing emergency hospital assessment.
+  [Written by Claude, not clinician-reviewed.]
