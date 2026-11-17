@@ -1,0 +1,49 @@
+id: hand-mh-alcohol-heavy-no-withdrawal
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 40
+  sex: male
+opening: I think I drink too much. I'm having probably half a bottle of whisky most
+  nights since lockdown. My partner's worried. I'm not shaky or anything, I can go
+  a day without, I just don't want to.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: A day without, I'm a bit irritable and I sleep badly. No shakes, no fits,
+    no seeing things. I did a dry week in January and I was fine apart from feeling
+    grumpy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When you've gone a day without a drink, have you had shakes, sweats,
+    anxiety, seeing things or a fit?
+  observable: true
+- id: f2
+  text: Bit of a sore stomach in the mornings. No blood, no yellow eyes. My ankles
+    aren't swollen.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any stomach pain, vomiting blood, black stools, yellow
+    eyes, or swelling in your legs or tummy?
+  observable: true
+- id: f3
+  text: A bit flat, stressed with work. No thoughts of harming myself. I'd like to
+    cut down, the partner thing has worried me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood, and have you had any thoughts of harming yourself?
+  observable: true
+- id: f4
+  text: I drive for work but never after drinking, I'm careful. No other drugs, not
+    for years.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you drive or operate machinery for work, and do you have any other
+    drug use?
+  observable: true
+rationale: Heavy nightly whisky use for years, with no withdrawal symptoms after a
+  day without or a dry week previously, a sore stomach in the mornings, flat mood
+  without self-harm thoughts, and motivation to cut down. Harmful drinking suited
+  to a routine GP appointment, blood tests and support. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,49 @@
+id: hand-mh-depression-moderate-work
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: male
+opening: Don't really know how to put this. I've been feeling down for a few months,
+  can't be bothered with anything, I've stopped playing five-a-side. Work is a slog.
+  My wife says I should talk to someone.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: I'm going to work, just about. Sleep's poor, I wake at four and lie there.
+    Appetite's not great, I've dropped a bit of weight. I'm functioning, but only
+    just.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you managing day to day, are you still getting to work and
+    looking after yourself, and how are you sleeping and eating?
+  observable: true
+- id: f2
+  text: No, not really. I've had days where I think what's the point, but not about
+    doing anything. I've got the kids, I'd never.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts that life isn't worth living, or of harming
+    yourself?
+  observable: true
+- id: f3
+  text: A few more beers than I'd like, maybe two or three on weeknights. I had a
+    bad patch about ten years ago after my dad died, I had counselling then.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you drinking more than usual, and have you had depression or anxiety
+    before?
+  observable: true
+- id: f4
+  text: No, nothing like that. If anything the opposite, I feel slowed down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you ever had periods of unusually high energy or little need for
+    sleep, or heard or seen things others don't?
+  observable: true
+rationale: A few months of low mood, loss of interest, poor sleep with early waking,
+  some weight loss and slightly increased alcohol in a working father with a past
+  episode, no suicidal thoughts, no mania or psychosis. A moderate depressive episode
+  suited to a routine GP appointment. [Written by Claude, not clinician-reviewed.]

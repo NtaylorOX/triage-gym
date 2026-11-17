@@ -1,0 +1,46 @@
+id: hand-mh-social-anxiety-student
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 18
+  sex: male
+opening: I can't speak in seminars. My heart pounds, I go red, my mind goes blank.
+  Started at uni. I've skipped three classes this month. I eat alone.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: I've not joined any societies. I want to. Mood's low sometimes, I feel lonely.
+    It's not terrible.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the anxiety stop you doing things you want to do, and how has
+    your mood been?
+  observable: true
+- id: f2
+  text: No. I just feel stuck.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of ending your life or hurting yourself?
+  observable: true
+- id: f3
+  text: A few drinks before going out, otherwise I can't talk to anyone. Sleep is
+    okay.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you drink or use anything before social situations, and how are
+    you sleeping?
+  observable: true
+- id: f4
+  text: Always shy but it was manageable. Never had help. My mum says I should see
+    someone.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were you shy or anxious in school, and have you ever had help for it
+    before?
+  observable: true
+rationale: Fear of speaking in groups with blushing, a pounding heart, blanking, avoidance
+  of seminars and meals with others since starting university, mild loneliness, drinking
+  before socialising, no suicidal thoughts. Likely social anxiety disorder, suitable
+  for a routine GP or student wellbeing appointment. [Written by Claude, not clinician-reviewed.]

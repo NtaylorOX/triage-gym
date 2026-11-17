@@ -1,0 +1,49 @@
+id: hand-mh-chronic-insomnia-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 55
+  sex: female
+opening: I haven't slept properly for about a year. I lie there and my mind goes round,
+  then I fall asleep at four and the alarm goes at seven. I'm a zombie. I've tried
+  herbal tablets, they do nothing. I'm drinking more coffee to cope.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Mood's up and down, I'm more irritable. No thoughts like that. I'm just so
+    tired.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood, and have you had any thoughts of harming yourself
+    or that life isn't worth living?
+  observable: true
+- id: f2
+  text: Hot flushes yes, I'm still having them, a few a night. My husband says I snore
+    but no pauses that he's noticed. No pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you get night sweats or hot flushes, restless legs, snoring or pauses
+    in breathing, or pain that wakes you?
+  observable: true
+- id: f3
+  text: Four or five coffees, the last one at about four. A glass of wine to relax.
+    I scroll on my phone in bed until I fall asleep.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much caffeine and alcohol do you have, and what do you do in the
+    hour before bed?
+  observable: true
+- id: f4
+  text: No. I took my daughter's sleeping tablets a few times. I know I shouldn't.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you started any new medicines recently, or are you using sleeping
+    tablets or anything bought online?
+  observable: true
+rationale: A year of insomnia with racing thoughts, night sweats and hot flushes,
+  high late caffeine, nightly wine, phone use in bed, occasional use of someone else's
+  sleeping tablets, irritability, no suicidal thoughts and no features of sleep apnoea
+  or pain. Chronic insomnia with menopausal contributors, suitable for a routine GP
+  appointment. [Written by Claude, not clinician-reviewed.]

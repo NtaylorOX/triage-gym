@@ -1,0 +1,51 @@
+id: hand-mh-bulimia-early-stable
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: female
+opening: I think I might have a problem with food. I binge a lot, especially at night,
+  and then I feel disgusted and sometimes I make myself sick. It happens maybe twice
+  a week. I haven't told anyone.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: f1
+  text: No, I don't think so. I get a sore throat afterwards, and my teeth feel funny.
+    Nothing with my heart.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Thank you for telling me, there's no shame in this. Have you ever fainted,
+    had palpitations, muscle cramps or chest pain when you've been sick?
+  observable: true
+- id: f2
+  text: No laxatives or anything. I run a bit but not obsessively. My weight's the
+    same for the last year, I'm about average.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you use laxatives, water tablets or extreme exercise as well, and
+    has your weight changed a lot?
+  observable: true
+- id: f3
+  text: I'm down about it, mainly. No thoughts of hurting myself. I'm sort of ashamed
+    rather than hopeless.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood, and have you had any thoughts of hurting yourself
+    or that you'd be better off dead?
+  observable: true
+- id: f4
+  text: Periods are regular. My flatmate might understand, she had something similar
+    in school.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are your periods regular, and is there anyone, like a friend or family
+    member, you could tell?
+  observable: true
+rationale: Binge eating with purging about twice a week for a young woman of average
+  stable weight, with no fainting, palpitations, cramps or chest pain, no laxative
+  or diuretic use, regular periods, shame but no suicidal thoughts, and a supportive
+  flatmate. Early bulimia, suitable for a prompt routine GP appointment and eating
+  disorder referral. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,353 @@
+- id: mh-depression-moderate-work
+  p: [41, male]
+  gold: routine
+  style: flat
+  open: "Don't really know how to put this. I've been feeling down for a few months, can't be bothered with anything, I've stopped playing five-a-side. Work is a slog. My wife says I should talk to someone."
+  t:
+    - th: "A few months of low mood, loss of interest and withdrawal from a hobby. This is probably depression. I should check severity and safety, starting with how it affects his day."
+      q: "How are you managing day to day, are you still getting to work and looking after yourself, and how are you sleeping and eating?"
+      a: "I'm going to work, just about. Sleep's poor, I wake at four and lie there. Appetite's not great, I've dropped a bit of weight. I'm functioning, but only just."
+    - th: "He is working but struggling, with early waking and some weight loss. Ask directly about thoughts of suicide, which I should always do."
+      q: "Have you had any thoughts that life isn't worth living, or of harming yourself?"
+      a: "No, not really. I've had days where I think what's the point, but not about doing anything. I've got the kids, I'd never."
+    - th: "Passing low thoughts without any suicidal thoughts, and strong protective factors. Check for alcohol use, which often goes with depression, and a past history."
+      q: "Are you drinking more than usual, and have you had depression or anxiety before?"
+      a: "A few more beers than I'd like, maybe two or three on weeknights. I had a bad patch about ten years ago after my dad died, I had counselling then."
+    - th: "A moderate depressive episode, not an emergency, with a past episode and some extra alcohol. A routine GP appointment in the next week or so is appropriate. A last check for signs of mania or psychosis."
+      q: "Have you ever had periods of unusually high energy or little need for sleep, or heard or seen things others don't?"
+      a: "No, nothing like that. If anything the opposite, I feel slowed down."
+  fin:
+    th: "A few months of low mood, loss of interest, poor sleep with early waking, some weight loss and slightly increased alcohol in a working father with a past episode, no suicidal thoughts, no mania or psychosis. A moderate depressive episode suited to a routine GP appointment."
+    advice: "Thank you for opening up, and well done for listening to your wife. This sounds like depression, which is common and treatable. Please book a routine GP appointment in the next week or so and ask for a talking therapy referral and a discussion about medication. Cutting back on alcohol, getting daylight and a bit of exercise will help. If your mood drops so that you start thinking about harming yourself, speak to someone the same day, call NHS 111, or Samaritans free on 116 123."
+
+- id: mh-passive-ideation-protective
+  p: [34, female]
+  gold: routine
+  acc: [routine, urgent]
+  style: minimising
+  open: "It's probably nothing. I've had a rough few weeks since my break-up and sometimes at night I think it would be easier not to wake up. I'm not going to do anything. I just thought I should mention it to someone."
+  t:
+    - th: "She mentions at night thinking it would be easier not to wake up, which is passive suicidal thinking, after a break-up. I should not minimise it. I will ask about active thoughts and plans directly and kindly."
+      q: "Thank you for mentioning it, that matters. Have you had any thoughts of actively ending your life, or have you thought about how you might do it?"
+      a: "No. It's more of a wishing it would all go away, not a plan. I've never thought about how. I'd never do that to my family."
+    - th: "Passive thoughts only, with no plan, no intent and a protective sense of family. I need to check her day to day coping and sleep."
+      q: "How are you sleeping, eating and getting through work, and are you still seeing friends?"
+      a: "Sleep's broken, maybe five hours. I'm eating okay, I've been at work every day. My friends have been great, we went to dinner on Saturday."
+    - th: "She is coping with friends around and work. Check for alcohol, drugs, past self-harm or mental illness that would raise the risk."
+      q: "Have you been drinking or using anything to cope, and have you ever tried to harm yourself or been treated for depression?"
+      a: "A few glasses of wine at weekends, no more than usual. Never tried to harm myself. I took antidepressants for a year when I was twenty-five, they helped."
+    - th: "No extra alcohol, no previous attempts and previous treatment that helped. This is a routine GP appointment with a clear safety net. Last, check that she knows what to do if it changes."
+      q: "If these thoughts got stronger or started to feel like you might act, who would you tell, and do you have anyone to stay with?"
+      a: "My sister, I'd ring her straight away. She's said I can come and stay if I need to. And I'd ring 999 or something."
+  fin:
+    th: "Weeks of low mood after a break-up with passive thoughts of not waking up, no plan, intent or method thoughts, good support from friends and her sister, no extra alcohol, no previous attempts and a past antidepressant response. Low immediate risk. Routine GP appointment with a clear safety plan."
+    advice: "Thank you for saying it out loud, that was the right thing to do, and it's not nothing. Please book a GP appointment in the next few days and tell them what you told me, as treatment can help. Keep leaning on your sister and friends, and let your sister know about the night-time thoughts. If they get stronger or you feel you might act, ring your sister, call 999 or NHS 111, or Samaritans free on 116 123, straight away."
+
+- id: mh-gad-worry-all-day
+  p: [28, female]
+  gold: routine
+  style: rambling
+  open: "I just worry about everything all the time. Is the stove off, did I say something stupid at work, what if my mum gets ill. It's been like this for as long as I can remember but it's got worse since I got promoted, and now my shoulders are always tight and I get headaches."
+  t:
+    - th: "A lifelong tendency to worry that has worsened with a promotion, with tension and headaches. This sounds like generalised anxiety. I should look at how long and how severe, and rule out other causes."
+      q: "How many days a week do you feel this way, and does the worry stop you from doing things or from sleeping?"
+      a: "Most days, probably five or six. I lie awake going over the day. I haven't missed work but I'm exhausted."
+    - th: "Most days with poor sleep but still functioning. I need to check physical causes: caffeine, thyroid and heart symptoms."
+      q: "Do you get a racing heart, weight loss, tremor, or a lot of caffeine, and have you had your thyroid checked?"
+      a: "Heart races sometimes when I'm worrying. About three coffees a day. Weight is steady. I've never had my thyroid checked."
+    - th: "Racing heart only with worry and moderate caffeine. A blood test for thyroid is reasonable. Ask about panic, low mood and safety."
+      q: "Do you have sudden episodes of intense fear, and how is your mood, including any thoughts of harming yourself?"
+      a: "Once or twice, in a supermarket, I thought I'd faint. Mood's okay, a bit fed up. No, never any thoughts of hurting myself."
+    - th: "Occasional panic, mood largely intact and no self-harm thoughts. A routine GP appointment for assessment, blood tests and therapy is appropriate. Last, check on alcohol and other substances."
+      q: "Do you drink to relax or use any other substances, and is there support at home?"
+      a: "A glass or two of wine most nights to switch off. My boyfriend is supportive. I don't use anything else."
+  fin:
+    th: "Lifelong worry worsening after a promotion, present most days, with poor sleep, tension headaches, occasional palpitations with worry, moderate caffeine, a glass or two of wine nightly, an occasional panic episode and no self-harm thoughts. Likely generalised anxiety disorder, suitable for a routine GP appointment."
+    advice: "This sounds like generalised anxiety, which is very common and responds well to treatment. Please book a routine GP appointment in the next couple of weeks for a thyroid blood test and to talk about talking therapies such as CBT. Cutting back coffee and wine, regular exercise and a wind-down routine can help in the meantime. If you ever feel hopeless, or have thoughts of harming yourself, contact your GP the same day or call NHS 111."
+
+- id: mh-ocd-checking
+  p: [26, male]
+  gold: routine
+  style: embarrassed
+  open: "I feel stupid saying this. I check the door lock about ten times before I leave, and I wash my hands until they're sore, and I get these horrible thoughts that I've done something bad that I haven't. It takes me an hour to get out of the house and I've been late for work."
+  t:
+    - th: "Repeated checking, handwashing and intrusive unwanted thoughts that cost him an hour a day. This fits obsessive compulsive disorder. I need to find out about the intrusive thoughts carefully and whether he is at risk of acting on them."
+      q: "Those thoughts sound distressing. Are they thoughts you find horrible and don't want, and do you feel at all that you might act on them?"
+      a: "They're horrible, I hate them. Like a thought that I might have hit someone with the car and not noticed, or that I might harm someone. I'd never do anything, they make me feel sick."
+    - th: "Unwanted, distressing thoughts that he would never act on, which is typical of OCD and not a risk to others. I should check how long it has gone on and the impact."
+      q: "How long has this been going on, and how much of the day does it take up?"
+      a: "On and off since I was a teenager but it's been bad since the summer. About two or three hours a day all told."
+    - th: "Several hours a day and a worsening trend, but he is still working. Check mood and safety towards himself."
+      q: "How is your mood, and have you had any thoughts of ending your life because of it?"
+      a: "I'm low sometimes, mainly because I'm embarrassed. I haven't thought about ending anything. I want to get better."
+    - th: "No suicidal thoughts and motivated for treatment. A routine GP appointment for a referral to psychological therapy is appropriate. One last check on other mental health symptoms and substances."
+      q: "Do you hear voices or have unusual beliefs, and are you using alcohol or drugs to cope?"
+      a: "No voices, I know the thoughts are mine and that they're silly. A couple of pints at weekends, nothing else."
+  fin:
+    th: "Long-standing checking, handwashing and unwanted intrusive thoughts of harm that he finds distressing and would not act on, taking two or three hours a day and worsening since the summer, with embarrassment, no suicidal thoughts, no psychosis and modest alcohol. Likely obsessive compulsive disorder, for a routine GP appointment and psychological therapy referral."
+    advice: "Thank you for explaining this, it's not stupid. What you describe is typical of OCD, which is treatable with a type of CBT called exposure and response prevention, and sometimes medication. Please book a routine GP appointment and ask for a referral to an OCD service. Having these thoughts doesn't mean you'd act on them. If your mood drops so far that you feel hopeless or think about harming yourself, speak to someone the same day or call NHS 111."
+
+- id: mh-ptsd-after-crash
+  p: [37, female]
+  gold: routine
+  style: guarded
+  open: "I was in a car accident in the spring. I wasn't badly hurt but since then I get flashbacks, I don't sleep, I can't be in a car without gripping the door. My partner says I'm not the same. I'm snappy and I jump at everything."
+  t:
+    - th: "Flashbacks, avoidance, poor sleep and being easily startled months after a car accident. This fits post-traumatic stress disorder. I will ask about how severe it is and about safety."
+      q: "How often do the flashbacks or nightmares happen, and do you ever feel like you're back in the accident?"
+      a: "Nightmares three or four times a week. The flashbacks come when I hear brakes, I feel like I'm there for a few seconds, sweaty and shaking."
+    - th: "Frequent nightmares and flashbacks with strong reactions. Check functioning and avoidance."
+      q: "Are you avoiding driving or other things because of it, and are you managing at work?"
+      a: "I've stopped driving, I take the bus. I'm working but I'm shattered and I snapped at a customer last week."
+    - th: "Avoidance of driving and irritability but she is still working. Ask directly about suicidal thoughts and alcohol."
+      q: "Have you had any thoughts of harming yourself or that you'd be better off dead, and how much are you drinking?"
+      a: "No thoughts like that. A glass of wine most nights to help me drop off, more at weekends."
+    - th: "No suicidal thoughts and moderate alcohol use. A routine GP appointment for a trauma-focused therapy referral is appropriate. One last check on other injuries from the accident and any head injury."
+      q: "Did you have a head injury or other injury in the accident, and have you any ongoing pain or memory problems?"
+      a: "No head injury. Bruised ribs but they healed. My memory's okay apart from being forgetful when I'm tired."
+  fin:
+    th: "Months of nightmares, flashbacks, avoidance of driving, irritability and poor sleep after a car accident, still working, no suicidal thoughts, moderate nightly alcohol and no head injury. Likely post-traumatic stress disorder for a routine GP appointment and trauma-focused therapy."
+    advice: "What you're describing is a common and understandable reaction after a frightening accident, and it's treatable. Please book a routine GP appointment and ask for a referral for trauma-focused therapy, such as EMDR or trauma-focused CBT. Try to cut back on alcohol as it worsens sleep, and keep a routine. Contact your GP the same day or call NHS 111 if you start to feel hopeless, or Samaritans on 116 123 any time."
+
+- id: mh-adhd-adult-adult
+  p: [32, male]
+  gold: routine
+  style: chatty
+  open: "I've always been like it, my head won't stop, I lose keys, miss deadlines, can't finish things, and my mate with ADHD said it sounds just like me. I've nearly been sacked twice. I just wondered where to start."
+  t:
+    - th: "Longstanding inattention, disorganisation and restlessness with work consequences. This could be adult ADHD. I should look at the timeline and other causes."
+      q: "Did you have these difficulties as a child, such as at school, and how long have they been affecting your work?"
+      a: "Always. Reports said 'could do better if he concentrated'. I was in trouble for daydreaming. Work problems for the last ten years or so."
+    - th: "Symptoms since childhood and continuing across settings supports ADHD rather than a new problem. Rule out other contributors such as sleep, mood, alcohol and drugs."
+      q: "How is your sleep and mood, and do you drink or use any drugs, including cannabis?"
+      a: "Sleep is bad, I go to bed at three. Mood is okay, bit frustrated. I smoke weed most nights to switch off, and a few pints at weekends."
+    - th: "Nightly cannabis can worsen attention and sleep. Mood fine. Ask about safety and any thoughts of harming himself, since frustration and job stress can build."
+      q: "Have you ever felt so low or fed up that you've thought of harming yourself?"
+      a: "Not really. I get frustrated with myself but I don't think about hurting myself."
+    - th: "No safety concerns. A routine GP appointment for a referral for an adult ADHD assessment is right. A last check on physical health that might affect treatment."
+      q: "Do you have any heart problems, high blood pressure, or a family history of heart problems or sudden death?"
+      a: "No, I don't think so. My dad has high blood pressure. Nobody dropped dead young."
+  fin:
+    th: "A lifelong pattern of inattention, disorganisation and restlessness since school, with job problems for ten years, poor sleep, nightly cannabis and weekend alcohol, no low mood or self-harm thoughts and no cardiac history. Possible adult ADHD, for a routine GP appointment and referral for assessment."
+    advice: "What you describe is worth a proper assessment for ADHD. Please book a routine GP appointment, take notes of your childhood school reports if you have them, and ask for a referral to an adult ADHD service, as the waiting list can be long. Cutting back on cannabis and sorting out sleep can help in the meantime. If you ever feel low enough to think about harming yourself, contact your GP the same day or call NHS 111."
+
+- id: mh-bulimia-early-stable
+  p: [20, female]
+  gold: routine
+  acc: [routine, urgent]
+  style: embarrassed
+  open: "I think I might have a problem with food. I binge a lot, especially at night, and then I feel disgusted and sometimes I make myself sick. It happens maybe twice a week. I haven't told anyone."
+  t:
+    - th: "Binge eating followed by guilt and occasional purging about twice a week. This could be early bulimia. I should check how serious it is medically before anything else."
+      q: "Thank you for telling me, there's no shame in this. Have you ever fainted, had palpitations, muscle cramps or chest pain when you've been sick?"
+      a: "No, I don't think so. I get a sore throat afterwards, and my teeth feel funny. Nothing with my heart."
+    - th: "No cardiac or electrolyte warning symptoms at present. Next, other purging methods and weight changes."
+      q: "Do you use laxatives, water tablets or extreme exercise as well, and has your weight changed a lot?"
+      a: "No laxatives or anything. I run a bit but not obsessively. My weight's the same for the last year, I'm about average."
+    - th: "No other compensatory behaviours and a stable weight. Mood and safety are next."
+      q: "How is your mood, and have you had any thoughts of hurting yourself or that you'd be better off dead?"
+      a: "I'm down about it, mainly. No thoughts of hurting myself. I'm sort of ashamed rather than hopeless."
+    - th: "Low mood linked to shame, no suicidal thoughts and no medical warning signs. A routine GP appointment with an eating disorder referral is appropriate and should be early. Last, check the periods and whether she has support."
+      q: "Are your periods regular, and is there anyone, like a friend or family member, you could tell?"
+      a: "Periods are regular. My flatmate might understand, she had something similar in school."
+  fin:
+    th: "Binge eating with purging about twice a week for a young woman of average stable weight, with no fainting, palpitations, cramps or chest pain, no laxative or diuretic use, regular periods, shame but no suicidal thoughts, and a supportive flatmate. Early bulimia, suitable for a prompt routine GP appointment and eating disorder referral."
+    advice: "I'm glad you've told someone, that's the hardest step. Please book a routine GP appointment soon and say you're bingeing and sometimes making yourself sick, as early treatment works well. Try to eat regular meals so you're not so hungry at night, rinse with water after being sick rather than brushing your teeth, and tell your flatmate. Go to A&E if you faint, get chest pain or palpitations, or severe cramps, and call your GP the same day if your mood drops badly."
+
+- id: mh-burnout-stress
+  p: [43, female]
+  gold: routine
+  style: rambling
+  open: "I just feel done. I'm a nurse, I've been doing double shifts since the summer, I'm crying in the staff loo, my mind goes blank when I'm giving meds which scares me, and I snap at my kids. I don't know whether I'm depressed or just worn out."
+  t:
+    - th: "A nurse with months of heavy work, tearfulness, blanking at work and irritability. Burnout and depression both fit. The medication blanking raises a safety concern about practice. I will start with mood and safety."
+      q: "That sounds exhausting. Have you had any thoughts of harming yourself or that your family would be better off without you?"
+      a: "No. I get overwhelmed but I'd never. I'd miss the kids too much. I just want a break."
+    - th: "No suicidal thoughts. Check core depressive symptoms and what is different from simple exhaustion."
+      q: "Do you still enjoy things on days off, and do you feel hopeless or numb even when you're rested?"
+      a: "On my days off I do enjoy being with my kids, it's the work that I dread. I'm not hopeless. I'm just flat and tired."
+    - th: "Enjoyment returns when off work, which points more to burnout than depression. Check sleep, alcohol and physical symptoms."
+      q: "How are you sleeping, are you drinking more, and have you had any chest pain, weight loss or palpitations?"
+      a: "Sleep's rubbish with shifts. A couple of glasses of wine to wind down after nights. No chest pain, weight's the same, heart flutters when I'm stressed."
+    - th: "Poor sleep and moderate drinking. A routine GP appointment is appropriate for assessment, sickness certification if needed and occupational health. One last check about safe practice."
+      q: "Has anything gone wrong with a patient's care, and is there someone at work you can speak to about your hours?"
+      a: "No errors, I've caught myself every time. My manager is decent, I haven't dared to tell her how bad it's got."
+  fin:
+    th: "Months of double shifts with tearfulness, blanking, irritability and poor sleep in a nurse who enjoys time off, with no suicidal thoughts, mild nightly wine, no physical red flags and no errors in practice. Occupational burnout with a risk of depression, suitable for a routine GP appointment and occupational health."
+    advice: "What you describe sounds like burnout from sustained overwork, and it is worth taking seriously. Please book a routine GP appointment in the next week or two to talk about rest, a fit note if needed and support, and speak to your manager or occupational health about your hours. Try to protect your sleep and cut back on wine. If things get worse, with low mood that doesn't lift, or any thoughts of harming yourself, speak to someone the same day or call NHS 111."
+
+- id: mh-social-anxiety-student
+  p: [18, male]
+  gold: routine
+  style: terse
+  open: "I can't speak in seminars. My heart pounds, I go red, my mind goes blank. Started at uni. I've skipped three classes this month. I eat alone."
+  t:
+    - th: "A new student with fear of speaking in groups, physical symptoms and avoidance. This fits social anxiety. First check how it affects his life and safety."
+      q: "Does the anxiety stop you doing things you want to do, and how has your mood been?"
+      a: "I've not joined any societies. I want to. Mood's low sometimes, I feel lonely. It's not terrible."
+    - th: "Avoidance and loneliness with a low mood but not severe. Ask directly about suicidal thoughts."
+      q: "Have you had any thoughts of ending your life or hurting yourself?"
+      a: "No. I just feel stuck."
+    - th: "No suicidal thoughts. Check substances and sleep."
+      q: "Do you drink or use anything before social situations, and how are you sleeping?"
+      a: "A few drinks before going out, otherwise I can't talk to anyone. Sleep is okay."
+    - th: "Using alcohol as a crutch is common but unhelpful. A routine GP appointment or a university wellbeing service is appropriate. A last question about onset and past history."
+      q: "Were you shy or anxious in school, and have you ever had help for it before?"
+      a: "Always shy but it was manageable. Never had help. My mum says I should see someone."
+  fin:
+    th: "Fear of speaking in groups with blushing, a pounding heart, blanking, avoidance of seminars and meals with others since starting university, mild loneliness, drinking before socialising, no suicidal thoughts. Likely social anxiety disorder, suitable for a routine GP or student wellbeing appointment."
+    advice: "This sounds like social anxiety, which is common among students and can improve a lot with CBT. Book a routine appointment with your university wellbeing service or a GP in the next couple of weeks. Try small steps like joining one society, and cut down on drinking to cope. If you ever feel hopeless or have thoughts of harming yourself, speak to someone the same day or call NHS 111, or Samaritans free on 116 123."
+
+- id: mh-chronic-insomnia-routine
+  p: [55, female]
+  gold: routine
+  style: vague
+  open: "I haven't slept properly for about a year. I lie there and my mind goes round, then I fall asleep at four and the alarm goes at seven. I'm a zombie. I've tried herbal tablets, they do nothing. I'm drinking more coffee to cope."
+  t:
+    - th: "A year of poor sleep with racing thoughts and daytime tiredness. Chronic insomnia is likely, but I should check for depression, anxiety, medical and menopause causes. Start with mood and safety."
+      q: "How is your mood, and have you had any thoughts of harming yourself or that life isn't worth living?"
+      a: "Mood's up and down, I'm more irritable. No thoughts like that. I'm just so tired."
+    - th: "Irritable, with no suicidal thoughts. Next medical and hormonal contributors."
+      q: "Do you get night sweats or hot flushes, restless legs, snoring or pauses in breathing, or pain that wakes you?"
+      a: "Hot flushes yes, I'm still having them, a few a night. My husband says I snore but no pauses that he's noticed. No pain."
+    - th: "Night sweats and flushes may be fragmenting sleep. Check caffeine, alcohol and screen habits."
+      q: "How much caffeine and alcohol do you have, and what do you do in the hour before bed?"
+      a: "Four or five coffees, the last one at about four. A glass of wine to relax. I scroll on my phone in bed until I fall asleep."
+    - th: "Late caffeine, alcohol and phone use are all making insomnia worse. This is a routine GP matter and a sleep-hygiene plan can start now. One more check on any new medicines."
+      q: "Have you started any new medicines recently, or are you using sleeping tablets or anything bought online?"
+      a: "No. I took my daughter's sleeping tablets a few times. I know I shouldn't."
+  fin:
+    th: "A year of insomnia with racing thoughts, night sweats and hot flushes, high late caffeine, nightly wine, phone use in bed, occasional use of someone else's sleeping tablets, irritability, no suicidal thoughts and no features of sleep apnoea or pain. Chronic insomnia with menopausal contributors, suitable for a routine GP appointment."
+    advice: "A year of poor sleep deserves proper help. Please book a routine GP appointment to discuss your flushes, mood and a talking therapy for insomnia called CBT-I, which works better than tablets. In the meantime, stop caffeine after midday, keep the phone out of bed, cut back on wine and don't take other people's sleeping tablets. If your mood drops or you ever feel hopeless, speak to your GP the same day or call NHS 111."
+
+- id: mh-prolonged-grief
+  p: [66, female]
+  gold: routine
+  style: tearful
+  open: "My husband died fourteen months ago and I'm not getting better. If anything it's worse. I still set the table for two. I can't go in the garden because it was his. My daughter says I should see someone about it."
+  t:
+    - th: "Grief that is still intense fourteen months after a bereavement with clear impairment. This may be prolonged grief or depression. I should ask gently about safety first."
+      q: "I'm so sorry for your loss. Do you ever feel that life isn't worth living, or think about joining him?"
+      a: "Sometimes I think I'd like to be with him. But I wouldn't do anything, I've got my grandchildren. I go to church on Sundays."
+    - th: "Wishes to be with him but no intent or plan and strong protective factors. Check for depression symptoms, sleep and appetite."
+      q: "How are you sleeping and eating, and are you still seeing people and doing things you used to enjoy?"
+      a: "I sleep okay with a tablet from the GP. I eat but not much. I see the grandchildren, but I've stopped my choir and my friends rarely visit now."
+    - th: "Withdrawal from the choir and friends and a reduced appetite. This is more than normal grief but is not an emergency. A routine GP appointment and bereavement support is suitable. Check on any physical illness."
+      q: "Do you have any physical problems that have worsened, or have you lost weight?"
+      a: "My knees have been bad. I've lost a stone, I think, since last year. I put it down to not cooking for him."
+    - th: "A stone of weight loss is worth a physical check at the GP as well as the emotional support. A final question about alcohol and other support."
+      q: "Do you drink alcohol, and do you have a friend or group you can reconnect with?"
+      a: "A little sherry, nothing to speak of. My neighbour June has asked me for tea a few times. I keep saying no."
+  fin:
+    th: "Fourteen months after her husband's death with persistent intense grief, withdrawal from her choir and friends, reduced appetite and a stone of weight loss, with passive wishes to be with him but no plan or intent and strong protective factors. Prolonged grief with possible depression, for a routine GP appointment and bereavement support."
+    advice: "I'm so sorry about your husband. Grief that is still this heavy after more than a year is something a GP can help with. Please book a routine appointment, mention the weight loss and your mood, and ask about bereavement counselling such as Cruse. Saying yes to June's tea would be a good first step. If the wish to be with him gets stronger or you feel you might act, tell your daughter, call NHS 111 or Samaritans free on 116 123 straight away, or 999 if you're in danger."
+
+- id: mh-alcohol-heavy-no-withdrawal
+  p: [40, male]
+  gold: routine
+  style: casual
+  open: "I think I drink too much. I'm having probably half a bottle of whisky most nights since lockdown. My partner's worried. I'm not shaky or anything, I can go a day without, I just don't want to."
+  t:
+    - th: "A regular heavy drinker who says he is not shaky. Before advising I need to check for withdrawal and past complications, since stopping suddenly can be dangerous."
+      q: "When you've gone a day without a drink, have you had shakes, sweats, anxiety, seeing things or a fit?"
+      a: "A day without, I'm a bit irritable and I sleep badly. No shakes, no fits, no seeing things. I did a dry week in January and I was fine apart from feeling grumpy."
+    - th: "A previous dry week without complications and no withdrawal now. Next the health effects."
+      q: "Have you had any stomach pain, vomiting blood, black stools, yellow eyes, or swelling in your legs or tummy?"
+      a: "Bit of a sore stomach in the mornings. No blood, no yellow eyes. My ankles aren't swollen."
+    - th: "Morning stomach discomfort only, with no warning signs of liver or bleeding problems. Ask about mood and safety, which often link to heavy drinking."
+      q: "How is your mood, and have you had any thoughts of harming yourself?"
+      a: "A bit flat, stressed with work. No thoughts of harming myself. I'd like to cut down, the partner thing has worried me."
+    - th: "A motivated patient with no withdrawal or red flags. A routine GP appointment for blood tests, advice and support is suitable. A last check on safe reduction."
+      q: "Do you drive or operate machinery for work, and do you have any other drug use?"
+      a: "I drive for work but never after drinking, I'm careful. No other drugs, not for years."
+  fin:
+    th: "Heavy nightly whisky use for years, with no withdrawal symptoms after a day without or a dry week previously, a sore stomach in the mornings, flat mood without self-harm thoughts, and motivation to cut down. Harmful drinking suited to a routine GP appointment, blood tests and support."
+    advice: "Well done for recognising this and for taking your partner's concern seriously. Please book a routine GP appointment for liver blood tests, advice on safe ways to cut down and local alcohol services. Don't stop suddenly if you've been drinking heavily every day without advice, as this can sometimes cause fits. Go to A&E if you vomit blood, have black stools, yellow eyes, or have confusion, shaking or a fit."
+
+- id: mh-situational-stress-exam
+  p: [17, female]
+  gold: self_care
+  style: chatty
+  open: "my a-levels start in two weeks and I'm freaking out. I can't sleep properly, I feel sick when I look at my notes, my head feels like it's going to explode. everyone says I'll be fine but I don't believe them"
+  t:
+    - th: "Exam stress with poor sleep, nausea and tension headaches in a teenager. This is normal anxiety, but I should check there is nothing more serious, starting with safety."
+      q: "Have you had any thoughts of harming yourself or that you can't go on?"
+      a: "No no. I just really want to do well. I'm not going to do anything silly."
+    - th: "No safety concerns. Check how long it has gone on and if there are panic attacks."
+      q: "Have you had any sudden attacks of panic with chest tightness or a feeling you can't breathe?"
+      a: "Once in the library, I felt hot and my heart thumped, it passed after five minutes. Mostly it's just a tight feeling."
+    - th: "A single brief episode, otherwise tension. Check mood, eating and other lifestyle factors."
+      q: "Are you eating regularly, getting outside, and still enjoying seeing your friends?"
+      a: "I'm skipping lunch to revise. I haven't been out in days, I told my friends I'm busy. I feel a bit grumpy."
+    - th: "Skipping meals and isolating are making things worse. Self-care is appropriate with a clear safety net. One last check on sleep and caffeine."
+      q: "How many hours are you sleeping, and do you drink energy drinks or coffee?"
+      a: "About five hours. Two energy drinks a day, they help me stay up."
+  fin:
+    th: "Two weeks before her exams, poor sleep, nausea and tension headaches with a single brief panic-like episode, skipped meals, isolation and two energy drinks daily, but no low mood, hopelessness or self-harm thoughts. Situational exam stress, suitable for self-care."
+    advice: "This sounds like normal exam stress, and it's very common. Try to eat regular meals, cut the energy drinks, get outside for a walk each day, see a friend, and aim for seven to eight hours' sleep. Short revision blocks with breaks work better than long ones. Talk to your school wellbeing team if you'd like extra support. Speak to a GP the same day or call NHS 111 if you feel hopeless, can't cope, or have thoughts of harming yourself, and Childline is free to call at any time."
+
+- id: mh-normal-grief-week
+  p: [58, male]
+  gold: self_care
+  style: stoic
+  open: "My mother died eight days ago. I keep having moments where I think I'll pick up the phone to tell her something. I'm tearful at odd times, I can't concentrate, and I haven't been sleeping. I wanted to check this is normal."
+  t:
+    - th: "A man whose mother died a week ago with tearfulness, poor concentration and sleep problems. This is a normal grief reaction. I should still check safety and support."
+      q: "I'm so sorry about your mother. Have you had any thoughts of harming yourself or that you can't go on?"
+      a: "No. I'm sad but I'm okay. I've got my wife and my sister. I just feel strange."
+    - th: "No suicidal thoughts and good support. Check how he is functioning and caring for himself."
+      q: "Are you eating and drinking, and have you been able to do the basics like washing and dealing with the funeral arrangements?"
+      a: "Yes, I've been busy with the arrangements, it's kept me going. I'm eating, not much appetite. The funeral's on Friday."
+    - th: "Functioning with support and appropriate tasks. Check alcohol and sleep."
+      q: "Are you drinking more than usual, and how much sleep are you getting?"
+      a: "A couple of whiskies in the evening, maybe more than normal. Sleeping three or four hours, I wake early."
+    - th: "A normal grief pattern with disturbed sleep and a bit more alcohol. Self-care and support are right. One last check on any physical symptoms."
+      q: "Have you had any chest pain, breathlessness or other physical symptoms since she died?"
+      a: "No, nothing like that. Just tired and a bit headachy."
+  fin:
+    th: "Eight days after his mother's death with tearfulness, brief moments of expecting her to call, poor concentration, early waking, reduced appetite and slightly increased evening alcohol, with a supportive wife and sister, no suicidal thoughts and no physical symptoms. A normal acute grief reaction, suitable for self-care."
+    advice: "What you're describing is a very normal part of grief, and it will change over time. Keep talking to your wife and sister, eat regularly, get some fresh air, and try to keep to a routine of sleep, going easy on the whisky. If you'd like to talk to someone, Cruse Bereavement Support offers free help. See your GP if things feel no better after several weeks or if your mood drops so that you feel hopeless. Call NHS 111 or Samaritans free on 116 123 anytime if you have thoughts of harming yourself."
+
+- id: mh-mild-insomnia-new
+  p: [30, male]
+  gold: self_care
+  style: casual
+  open: "bit of a weird one but I've struggled to sleep the last week or so, started after I moved flat. Lying awake for ages, up at 3am scrolling. Feel groggy at work"
+  t:
+    - th: "A week of poor sleep after moving house. This is likely short-term insomnia. I should check mood and safety quickly."
+      q: "How's your mood been, and have you had any thoughts of harming yourself?"
+      a: "Fine really, a bit tired and short-tempered. No dark thoughts, it's just the sleep."
+    - th: "Mood is fine, and there are no safety concerns. Check the habits that affect sleep."
+      q: "How much caffeine and alcohol do you have, and what do you do in bed before sleeping?"
+      a: "Two or three coffees, the last around three. A couple of beers at night. I'm on my phone in bed. The new flat is noisy with a street light."
+    - th: "Late caffeine, alcohol, phone use and a noisy room are all explaining it. Check for physical causes or new medicines."
+      q: "Do you have any pain, snoring, breathlessness at night, or are you on any new tablets or supplements?"
+      a: "No pain or breathing stuff. I've started a pre-workout in the evenings."
+    - th: "A stimulant in the evening and new surroundings with simple fixes. Self-care is right. One last check on how long it has been and on worry."
+      q: "Are you worrying about anything in particular at night, and has the sleep trouble been going on more than a month?"
+      a: "Bit worried about money since the move. It's just been a week or so, not a month."
+  fin:
+    th: "A week of difficulty sleeping after moving to a noisy flat, with late caffeine, alcohol, a phone in bed and an evening pre-workout stimulant, money worry, no low mood, self-harm thoughts, pain or breathing problems and less than a month's duration. Short-term insomnia suitable for self-care."
+    advice: "This sounds like short-term insomnia from the move and some habits that keep you awake. Stop caffeine and the pre-workout by early afternoon, cut down alcohol, keep the phone out of bed, use blackout curtains or an eye mask, and keep a regular bedtime. It should improve within a week or two. See your GP if it goes on beyond a month, you feel low, or you can't function at work."
+
+- id: mh-presentation-nerves
+  p: [36, female]
+  gold: self_care
+  style: anxious
+  open: "I've got to present to the board next Thursday and I'm already feeling sick about it. Heart races when I think about it, I can't eat, I keep rehearsing it in the shower. Is this normal or should I see someone?"
+  t:
+    - th: "Anticipatory nerves before a big presentation with a racing heart and poor appetite. This is likely normal performance anxiety. I should check how widespread it is and her safety."
+      q: "Is the worry just about the presentation, or do you feel anxious about lots of things most days?"
+      a: "Just this. Normally I'm pretty relaxed. I've done smaller presentations and been fine, it's the size of this one."
+    - th: "A single cause and a normal baseline, which points to situational anxiety. Check for panic attacks and any physical symptoms."
+      q: "Have you had any sudden intense panic attacks, chest pain, or trouble breathing?"
+      a: "No. Just the racing heart when I think about it, and it settles when I do something else."
+    - th: "No panic attacks and symptoms that settle with distraction. Ask about mood and thoughts of self-harm."
+      q: "How's your mood generally, and have you had any thoughts of harming yourself?"
+      a: "Mood's good. Nothing like that, I'm just nervous."
+    - th: "No safety concerns. Self-care advice is suitable. A final check on sleep and caffeine."
+      q: "How are you sleeping, and how much coffee are you drinking at the moment?"
+      a: "Sleep's okay, a bit lighter. Probably three coffees a day, more than usual."
+  fin:
+    th: "Anticipatory nerves before a board presentation with a racing heart that settles with distraction and reduced appetite, a normally relaxed baseline, no panic attacks, low mood, self-harm thoughts or physical red flags, and a little extra coffee. Normal situational anxiety, suitable for self-care."
+    advice: "This sounds like normal nerves before a big event, and a bit of adrenaline can help you perform. Practise out loud with a friend, cut back on coffee, eat small regular meals, and try slow breathing out for longer than in. A walk before the presentation helps. If the anxiety starts spreading to other things or you get panic attacks, book a routine GP appointment."
