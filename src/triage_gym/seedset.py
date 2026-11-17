@@ -8,7 +8,7 @@ never asked for vitals, tests or an exam, and spent 84% of its loss on long thin
 built by a policy, not sampled from a model, so nothing is filtered out for being long:
 
 - **Stopping rule.** Emergency and urgent cases: screen until the first red-flag answer, then always check
-  vitals if not yet asked, then decide (length 2 to 8, set by where the red flag sits). Routine and
+  vitals if not yet asked, then decide (2 to 8 questions, by where the red flag sits). Routine and
   self-care cases: never decide before every screening question and the vitals have been asked (length 7 to 9).
 - **No peeking.** The question order is random within that rule, so the policy never asks the one right question
   first. Reasoning and advice use only the opening and the replies seen so far, never the hidden facts.
