@@ -1,0 +1,51 @@
+id: hand-mh-shift-worker-insomnia-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I'm a night shift paramedic and I can't switch off when I get home, I lie
+  there for hours then sleep till two, then I'm up all night again. I'm snappy with
+  my partner and I'm relying on energy drinks. Is there anything I can do other than
+  quit?
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: Fine, bit flat after a bad shift. No thoughts like that. I enjoy my job. I'm
+    just knackered.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood outside work, and have you had any thoughts of harming
+    yourself or that life isn't worth living?
+  observable: true
+- id: f2
+  text: Sometimes I think about a job for a day or two, it passes. No nightmares or
+    flashbacks. I talk to my crew about it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do bad jobs replay in your mind, do you get nightmares or flashbacks,
+    or do you avoid reminders?
+  observable: true
+- id: f3
+  text: Three cans a shift. A couple of beers after the last shift to help me sleep.
+    No tablets.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many energy drinks do you have, do you drink alcohol to wind down,
+    and do you use any sleeping tablets or other substances?
+  observable: true
+- id: f4
+  text: I snore a bit, my partner says no pauses. I've never fallen asleep driving,
+    I've felt very close once or twice on the way home.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you snore, stop breathing in your sleep, or wake gasping, and have
+    you fallen asleep driving or on duty?
+  observable: true
+rationale: A night-shift paramedic with daytime sleep difficulty, irritability, three
+  energy drinks a shift and beer to wind down, with ordinary work-related rumination,
+  supportive colleagues, no low mood, trauma symptoms, self-harm thoughts or apnoea
+  features, but occasional drowsiness driving home. Shift work sleep disruption, suitable
+  for self-care. [Written by Claude, not clinician-reviewed.]

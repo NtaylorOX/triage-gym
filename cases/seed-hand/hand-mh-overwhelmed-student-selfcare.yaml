@@ -1,0 +1,49 @@
+id: hand-mh-overwhelmed-student-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: female
+opening: I'm so overwhelmed with uni, three essays due, I've been skipping meals,
+  I haven't slept properly, I cried in the library, and I'm worried I'm failing. I've
+  never been like this. My housemate said maybe I should talk to someone but I think
+  I just need to get through the week.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No, I just feel stressed and behind. I don't feel hopeless, I just want to
+    get my essays done.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or that life isn't worth
+    living?
+  observable: true
+- id: f2
+  text: Yes, I enjoyed things before term. I was out last weekend and had fun. It's
+    just the deadlines.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When you're not working, do you still enjoy things like seeing friends
+    or hobbies, and was your mood okay before this term?
+  observable: true
+- id: f3
+  text: Lots of coffee, about five a day. No alcohol this week. No other drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much caffeine and alcohol are you having, and any study drugs or
+    other substances?
+  observable: true
+- id: f4
+  text: I had a pasta bake yesterday. No chest pain or fainting. My heart races sometimes
+    after the coffee.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you eating at least one proper meal a day, and have you had any
+    chest pain, fainting or palpitations?
+  observable: true
+rationale: A twenty-year-old with deadline-related stress, skipped meals, poor sleep,
+  one tearful episode, high caffeine, preserved enjoyment and no previous mental health
+  problems, self-harm thoughts, substance use or cardiac symptoms. A situational stress
+  reaction, suitable for self-care. [Written by Claude, not clinician-reviewed.]

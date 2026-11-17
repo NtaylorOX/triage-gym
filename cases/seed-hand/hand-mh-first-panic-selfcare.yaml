@@ -1,0 +1,51 @@
+id: hand-mh-first-panic-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I had the weirdest episode on the Tube this morning, my heart was pounding,
+  I felt like I couldn't breathe, I got pins and needles in my hands and I thought
+  I was dying. I got off at the next stop and it passed in about fifteen minutes.
+  I've never had it before. Should I be worried?
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: A bit of tightness in my chest but no real pain. Nothing in my arm or jaw.
+    I didn't faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you have any chest pain or pressure, pain going into your arm or
+    jaw, or fainting during the episode?
+  observable: true
+- id: f2
+  text: Back to normal, a bit shaky. I had two coffees and a coke on the way, I'm
+    a big coffee person. No new medicines.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel completely back to normal now, and have you had a lot of
+    coffee, energy drinks, or any new medicines?
+  observable: true
+- id: f3
+  text: Work's been full on and I've slept about five hours a night this week. No,
+    nothing like that, I'm fine in myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been under stress or sleeping badly lately, and have you had
+    thoughts of harming yourself?
+  observable: true
+- id: f4
+  text: No heart problems. Nobody in the family. No thyroid issues. It didn't happen
+    during exercise, I was just standing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a heart condition, a family history of sudden death, thyroid
+    problems, or has this happened while exercising?
+  observable: true
+rationale: A single episode of pounding heart, breathlessness, tingling hands and
+  fear lasting fifteen minutes on the Tube, with mild chest tightness but no pain,
+  fainting or exertional trigger, after heavy caffeine, a stressful week and little
+  sleep, with no cardiac, thyroid or mood concerns. A likely one-off panic attack,
+  suitable for self-care. [Written by Claude, not clinician-reviewed.]

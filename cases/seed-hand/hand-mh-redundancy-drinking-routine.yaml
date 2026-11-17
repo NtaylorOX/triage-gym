@@ -1,0 +1,49 @@
+id: hand-mh-redundancy-drinking-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 49
+  sex: male
+opening: I got made redundant last month after twenty years. I'm drinking more than
+  I should, a bottle of wine most nights, I'm not sleeping and I snap at the kids.
+  I don't know what to do with myself. My wife says to see someone.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: No. I've had days I feel low but I'd never do that. I have the kids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: I'm sorry about the redundancy. Have you had any thoughts that life
+    isn't worth living, or of harming yourself?
+  observable: true
+- id: f2
+  text: About a month at that level, before it was a glass or two. Mornings I feel
+    a bit anxious and rough, no shakes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you been drinking a bottle a night, and do you get shakes,
+    sweats or morning anxiety?
+  observable: true
+- id: f3
+  text: I still watch the football but I can't be bothered to go out. Appetite's okay.
+    Energy is low.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you still enjoy things like football or time with the kids, and
+    how is your appetite and energy?
+  observable: true
+- id: f4
+  text: A bit of money worry, I've got a pay-off to last a few months. A mate from
+    work, we speak. I haven't signed on yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have money worries, and have you got anyone to talk to like
+    a friend or support from the job centre?
+  observable: true
+rationale: A month after redundancy a forty-nine-year-old with a bottle of wine a
+  night, poor sleep, irritability, low energy and withdrawn interests, with no suicidal
+  thoughts, no withdrawal symptoms, a supportive wife, a friend and a few months of
+  money. Adjustment reaction with harmful drinking and possible low mood, suitable
+  for a routine GP appointment. [Written by Claude, not clinician-reviewed.]
