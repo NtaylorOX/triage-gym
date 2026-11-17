@@ -1,0 +1,63 @@
+id: hand-vlong-iih-headache-vision
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: female
+opening: I've had a headache for about two months that's worse in the mornings and
+  when I cough or bend over. Lately I get these blackouts in my vision when I stand
+  up and a whooshing sound in my ears like my pulse. I've put on quite a bit of weight
+  this year. Paracetamol doesn't touch it.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: The blackouts last a few seconds when I stand up. Last week I saw double for
+    a day. And when I look to the side my vision seems a bit grey at the edges.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any loss of part of your vision, double vision, or
+    blurring that lasts more than a few seconds?
+  observable: true
+- id: f2
+  text: No fever, no stiff neck. It's not sudden. No weakness, no fits.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a fever, stiff neck, sudden severe headache, weakness,
+    or fits?
+  observable: true
+- id: f3
+  text: I take the combined pill and I took doxycycline for my acne until about a
+    month ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you on the pill or take any vitamin A, acne tablets, tetracycline
+    antibiotics or steroids?
+  observable: true
+- id: f4
+  text: About twenty kilos in the last year. I've been stressed and not exercising.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much weight have you gained and over what time?
+  observable: true
+- id: f5
+  text: I don't think so, I take the pill properly. Sleeping badly because of the
+    headache. A bit down but coping.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Could you be pregnant, and are you having any trouble sleeping or low
+    mood?
+  observable: true
+- id: f6
+  text: I drive for work, my sister could take me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you drive, and can someone take you to an eye casualty or A&E today?
+  observable: true
+rationale: Two months of morning headaches worse on coughing and bending, with brief
+  visual blackouts, a day of double vision, peripheral greying, pulsing tinnitus,
+  twenty kilos of weight gain in a year, a recent doxycycline course and the combined
+  pill, with no fever, neck stiffness, weakness or fits. Probable idiopathic intracranial
+  hypertension with visual involvement, needing same-day eye and neurological assessment.
+  [Written by Claude, not clinician-reviewed.]
