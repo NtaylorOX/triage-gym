@@ -1,0 +1,33 @@
+id: hand-first-seizure-not-waking
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: My boyfriend just had a fit I think, shaking all over on the kitchen floor,
+  it stopped a minute ago but he isn't really waking up properly. He's never had anything
+  like this.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: I don't know, felt like ages, maybe five or six minutes? He's breathing, snoring
+    sort of, and he groaned when I said his name but his eyes keep rolling.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How long did the shaking last, and is he breathing and making any response
+    to your voice?
+  observable: true
+- id: f2
+  text: He banged his head on the cupboard when he went down, there's a bit of blood.
+    No diabetes. He's been off work with a headache and a temperature for two days,
+    he thought it was flu.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did he hit his head, does he have diabetes or take any drugs or alcohol,
+    and has he had a fever or headache lately?
+  observable: true
+rationale: A first seizure of about five or six minutes with slow recovery, a head
+  injury, and two days of fever and headache beforehand. This could be a brain infection
+  or a bleed and needs an ambulance now. [Written by Claude, not clinician-reviewed.]

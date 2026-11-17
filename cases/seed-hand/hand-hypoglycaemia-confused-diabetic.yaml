@@ -1,0 +1,33 @@
+id: hand-hypoglycaemia-confused-diabetic
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: male
+opening: It's my husband, he's type 1, he's been sweating and saying silly things
+  and now he's looking right through me. He took his insulin an hour ago and we were
+  having a late lunch but I don't think he ate much.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: He can sit up but he's pushing me away and he won't drink anything. I tried
+    the meter, it says 1.9. That's way too low isn't it?
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can he sit up, follow what you say and swallow something, and has he
+    got a glucose meter you can use now?
+  observable: true
+- id: f2
+  text: There's a red box in the fridge, I think that's it, I've never used it. He
+    did a long bike ride this morning and had two beers with lunch.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a glucagon pen in the house, and has he been drinking alcohol
+    or doing extra exercise today?
+  observable: true
+rationale: Type 1 diabetes, insulin an hour ago, little food, a long bike ride, alcohol,
+  confusion and refusal to drink, with a meter reading of 1.9. Severe hypoglycaemia
+  that he cannot treat himself. Ambulance now, glucagon if she can. [Written by Claude,
+  not clinician-reviewed.]
