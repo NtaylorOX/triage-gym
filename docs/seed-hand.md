@@ -1,8 +1,8 @@
 # Hand-written seed episodes (2026-11-17)
 
-122 whole conversations written by hand by Claude: no templates, no outside model. Not clinician-reviewed, not trained on, not evaluated.
+149 whole conversations written by hand by Claude: no templates, no outside model. Not clinician-reviewed, not trained on, not evaluated.
 Source: `data/seed-hand/*.yaml`. Build and check: `uv run python -m triage_gym.seed_hand data/seed-hand/*.yaml`
-(writes `cases/seed-hand*/`, `data/seed-hand.jsonl` (121 train) and `data/seed-hand-dev.jsonl` (1 dev)).
+(writes `cases/seed-hand*/`, `data/seed-hand.jsonl` (148 train) and `data/seed-hand-dev.jsonl` (1 dev)).
 Browse: `uv run --with transformers --with jinja2 python -m triage_gym.data_viewer data/seed-hand.jsonl --cases cases/seed-hand cases/seed-hand-dev`.
 
 ## Mix
@@ -13,7 +13,7 @@ Browse: `uv run --with transformers --with jinja2 python -m triage_gym.data_view
 - Benign look-alikes of emergencies are included (panic with normal ECG, chest wall pain, viral sore throat), plus the reverse (a panic label hiding a heart attack, depression hiding delirium).
 
 ## Known limits
-- Episode length is 2 to 5 questions (most 3 to 4). Longer, more tangled histories are still missing.
+- Episode length is 2 to 7 questions (most 3 to 4; 27 episodes have 6 or 7). Nothing yet reaches 8 to 10.
 - Thoughts are short and use only what was already said (checked for numbers, not for every fact).
 - Clinical content is Claude's, unreviewed. Treat as a seed, not ground truth.
 - Held-out cases were not read; topic overlap is not checked.
