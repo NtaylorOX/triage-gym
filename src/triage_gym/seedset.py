@@ -13,13 +13,13 @@ built by a policy, not sampled from a model, so nothing is filtered out for bein
 - **No peeking.** The order is random within that rule, so the policy never asks the one right question first.
   Reasoning and advice use only the opening and the replies seen so far, never the hidden facts.
 - **Short reasoning**, one to three sentences per turn, so the action carries a large share of the loss.
-- **Gate** (`check`): correct level, the stopping rule respected, no repeats, no fact the case does not have. No
-  reward floor and no per-question cost in the selection.
+- **Gate** (`check`): correct level, the stopping rule respected, no repeats, no fact the case does not have.
+  No reward floor and no per-question cost in the selection.
 
-Honest label: the reasoning is templated from the kind of each reply (red flag, alarming but benign, other), which
-the policy knows from the case file. It is a seed to scale from (the next step is an LLM rewriting the thoughts
-from the same skeletons), not model-written reasoning. Conditions are written by Claude, not clinician-reviewed.
-Held-out cases are never read.
+Honest label: the reasoning is templated from the kind of each reply (red flag, alarming but benign, other),
+which the policy knows from the case file. It is a seed to scale from (the next step is an LLM rewriting the
+thoughts from the same skeletons), not model-written reasoning. Conditions are written by Claude, not
+clinician-reviewed. Held-out cases are never read.
 """
 
 from __future__ import annotations
@@ -295,7 +295,8 @@ def thought_final(entry: dict[str, Any], red: list[str], asked: list[str], rng: 
     checked = ", ".join(TOPIC[s] for s in asked if s in TOPIC)
     return rng.choice(
         [
-            f"No red flags on screening ({checked}) and the vital signs are reassuring. The decision is {level}.",
+            f"No red flags on screening ({checked}) and the vital signs are reassuring. "
+            f"The decision is {level}.",
             f"Screening of {checked} turned up nothing serious. I am comfortable with {level}.",
         ]
     )
