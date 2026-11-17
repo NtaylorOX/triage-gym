@@ -1,0 +1,334 @@
+- id: long-mh-friend-message-teen
+  p: [16, female]
+  gold: emergency
+  style: unreliable_historian
+  open: "I don't know if I should be doing this. My best friend sent me a really weird message about ten minutes ago, saying thanks for everything and that she's sorry and that I'll be okay without her. She's not answering her phone. Her parents are away this weekend. I'm at my gran's, I'm like forty minutes away."
+  t:
+    - th: "A teenager worried about a friend's goodbye-style message, with no reply and the friend home alone. This is a potential suicide emergency, and the caller is a friend with limited power to act. I need the friend's address and what is known, and to get emergency services moving."
+      q: "You did the right thing contacting us. Do you know your friend's address and her full name, and is anyone else near her house?"
+      a: "Her name's Maya Patel, she lives on Holly Road, number fourteen, I don't know the postcode. Her neighbours are old, I don't know them. Her older brother's at uni."
+      rf: true
+    - th: "I have a name and an address. I need to learn about risk: previous attempts, recent events, and anything she has said or sent."
+      q: "Has she talked about wanting to die before, has anything bad happened this week, and did the message mention anything she might do or have?"
+      a: "She told me in the summer she'd thought about it. She had a breakup on Wednesday and her mum shouted at her about her grades. The message didn't say how or anything. It just sounded like goodbye. She sent a photo of us at the beach."
+      rf: true
+    - th: "A previous disclosure, a recent breakup and family conflict, and a goodbye message. The risk is high. Before I advise, I will check whether anyone can reach her faster."
+      q: "Do you have a number for her parents, brother or another friend who is closer to her, and have you tried calling or messaging them?"
+      a: "I've got her mum's number, I'll call it. Her friend Zoe lives near but I don't have her number. I messaged Maya about eight times."
+    - th: "The friend should call the parents while emergency services are called. I will check if she can also stay on the line and share the last message."
+      q: "Did the message come from her phone just now, and does it say anything about where she is or when she sent it?"
+      a: "From her own number, ten minutes ago, about quarter to nine. She wrote 'I'm in my room'."
+  fin:
+    th: "A sixteen-year-old friend with a previous disclosure of suicidal thoughts, a recent breakup and family conflict, who sent a goodbye message ten minutes ago and now does not answer, alone at home at fourteen Holly Road. High risk of suicide, needing emergency services to attend immediately."
+    advice: "Thank you for acting so quickly. Please call 999 now, tell them your friend Maya Patel at fourteen Holly Road has sent a goodbye message, isn't answering and is home alone, and say what you know about the breakup and what she said in the summer. Then call her mum and tell her to ring 999 and get home or send someone. You can't do more from your gran's, and you've done the right thing. If you'd like to talk after, Samaritans are free on 116 123, and your gran can sit with you."
+
+- id: long-mh-veteran-crisis
+  p: [47, male]
+  gold: emergency
+  style: guarded
+  open: "I don't know what I'm doing ringing this. It's the anniversary of something that happened on tour and I've been drinking all day, and I keep seeing it. I've got nobody here, my partner left in the spring. I don't see a way out of this. I can't sleep, haven't for days."
+  t:
+    - th: "A man with a trauma anniversary, heavy drinking, flashbacks, isolation and the words about no way out. I will ask directly about suicide while keeping a calm, respectful tone."
+      q: "Thank you for ringing, it can't have been easy. When you say you don't see a way out, are you thinking about ending your life?"
+      a: "Yeah. I have been. Tonight it's louder. It's quiet in the house and it all comes back."
+      rf: true
+    - th: "Active suicidal thoughts, worse tonight. I need to know about plan, intent and means without asking for details of the method."
+      q: "Have you made a plan, do you have anything at home that you've thought of using, and do you intend to act tonight?"
+      a: "I've thought about it. It's in the house. I haven't decided about tonight but I keep going back to it. I don't know."
+      rf: true
+    - th: "A plan with the means in the house and uncertainty about tonight, with alcohol, insomnia and isolation. The risk is high. I want to learn what holds him back and whether anyone can come."
+      q: "Is there anyone who matters to you, like family, a mate or a daughter, that you'd think of before acting, and could anyone be with you tonight?"
+      a: "I've got a daughter, she's eleven, she lives with her mum, I see her at weekends. A mate from my unit, Dave, he'd come but he's two hours away."
+    - th: "A daughter is a strong protective factor. I need to find out how much he has had to drink and whether he has taken anything else tonight."
+      q: "How much have you had to drink today, and have you taken any tablets or anything else tonight?"
+      a: "Most of a bottle of whisky since lunch. No tablets. Not yet."
+    - th: "Heavy drinking raises impulsivity. The means being in the house is a problem. I will ask whether he can put the means out of reach or hand them to someone and where he is."
+      q: "Would you be willing to put what you've been thinking about out of the house or somewhere hard to reach, and can you tell me where you are tonight?"
+      a: "I could put it in the shed, I suppose. I'm at home, thirty-one Wellington Road."
+    - th: "He has shared his address and agreed to move the means, which is hopeful. The risk is still high tonight with alcohol, so emergency help is needed. I will check he is safe at this moment."
+      q: "Are you safe right at this moment, and are you able to put it away now while we get help to you?"
+      a: "Yeah. I'm doing it now. Hang on. Done, it's in the shed. I feel a bit better doing that."
+    - th: "He has acted to reduce the risk. He still needs same-day emergency help and company, with the alcohol and trauma. A final check on his readiness to accept help."
+      q: "Would you be okay with someone from the emergency services or a crisis team coming to check on you, and would you call Dave to come over tonight?"
+      a: "Okay. Yeah. I'll ring Dave. I don't want police kicking the door in."
+  fin:
+    th: "A man with trauma flashbacks on an anniversary, heavy whisky drinking, days without sleep, isolation, active suicidal thoughts with a plan and the means in the house, uncertain intent for tonight, and a daughter and a friend as protective factors. He has put the means in the shed and shared his address. A high immediate risk needing emergency help tonight."
+    advice: "Thank you for telling me, and well done for putting that away, that was a strong thing to do. Because tonight is dangerous, I want you to call 999 now, or I can help you do it, and say you've been having thoughts of ending your life, you've been drinking and you have your address ready. Ring Dave and ask him to come or to speak to you on the phone. Stay in the lit room, don't have any more to drink, and keep the means out of reach. If you want someone to talk to, Samaritans are free on 116 123 and veterans' services can help afterwards."
+
+- id: long-mh-widow-anxiety-routine
+  p: [71, female]
+  gold: routine
+  style: rambling
+  open: "I've not been right since my husband died in the spring. I worry all the time, I check the doors, I can't breathe sometimes, my chest goes tight, and then I think I'm having a heart attack, but the doctor said my heart's fine. I live alone. My daughter's in Canada. I'm a bit lost to be honest."
+  t:
+    - th: "A recently widowed woman living alone with constant worry, checking, chest tightness and a heart check already normal. Grief, anxiety and loneliness are likely. I need to check safety and the breathing episodes."
+      q: "I'm sorry about your husband. When the chest goes tight and you can't breathe, how long does it last, and does it happen when you're doing something or sat still?"
+      a: "Mostly in the evenings, sitting there, it goes on for about ten minutes. It comes with a thumping heart and I feel like I'm going to pass out. I've never fainted."
+    - th: "Episodes at rest lasting ten minutes with a thumping heart and fear, with a normal heart check. These sound like panic attacks. I will ask about physical symptoms that might need attention."
+      q: "Do you ever get chest pain when walking, swollen ankles, a cough that won't go, or weight loss?"
+      a: "No. I'm walking to the shop fine. My ankles are fine. No cough. I've lost a bit of weight because I'm not cooking for one."
+    - th: "No exertional or other physical warning signs, and weight loss from poor cooking. Check mood and safety questions."
+      q: "How low is your mood, do you enjoy anything, and have you had thoughts of life not being worth living?"
+      a: "Low most days. I enjoy my radio and the cat. Sometimes I think I'd just like to go to sleep and be with him, but I wouldn't do anything. I've got the cat."
+    - th: "Passive thoughts of wanting to be with him, with no plan and a protective factor, in the context of grief. She should be asked once more about intent and plan."
+      q: "Have you ever thought about how you might do that, or taken any steps towards it?"
+      a: "No, never. It's just a thought when I'm lonely at night. I'd never do anything, I couldn't leave the cat."
+    - th: "No plan or intent. I need to find out about sleep, alcohol and support."
+      q: "How are you sleeping, do you drink alcohol, and who do you see in the week?"
+      a: "I wake at four every morning. A small sherry in the evening. I see a lady from church on Sundays and the woman next door waves."
+    - th: "Early waking, small alcohol and limited contact. She would benefit from a routine GP review with talking therapy and a social link worker. Check that she has the means to call for help."
+      q: "If you felt worse, who would you ring, and have you got your daughter's number and the Samaritans number?"
+      a: "My daughter, but she's six hours behind. I don't have the Samaritans number written down."
+    - th: "I can give the Samaritans number in my advice. A last check on her medicines in case of side effects or interactions."
+      q: "What medicines do you take, and has anyone talked to you about counselling or a bereavement group?"
+      a: "Blood pressure tablets and something for my thyroid. No one's mentioned counselling. I thought it was just something you get through."
+  fin:
+    th: "Several months after her husband's death, a seventy-one-year-old living alone with panic-like episodes in the evening and a normal heart check, constant worry, checking, low mood, early waking, a small weight loss, passive wishes to be with him without plan or intent, and a cat, church and neighbours as protective factors. Grief with anxiety, depression and loneliness, suitable for a prompt routine GP appointment."
+    advice: "I'm so sorry about your husband. What you describe is common in grief, and it's not something you just have to get through. Please book a routine GP appointment in the next week, tell them about the panic episodes, the early waking and the lonely nights, and ask about bereavement counselling and a link worker. Write down Samaritans on 116 123 and keep it by your phone. If the wish to be with him gets stronger or you think about acting, call them, or 999, straight away."
+
+- id: long-mh-brother-psychosis-agitated
+  p: [26, male]
+  gold: emergency
+  style: panicked_relative
+  open: "It's my brother Callum. He's in the garden shouting, he thinks our dad's been replaced and that we're all going to be taken. He hasn't slept in four days. He broke a window earlier. He keeps saying he has to protect us. I've never seen him like this."
+  t:
+    - th: "A man in the garden shouting with delusions, no sleep for four days and a broken window, saying he must protect the family. This is acute psychosis with some risk of harm. First, safety for the family at this moment."
+      q: "Is he calm enough that you and your family are safe inside, and has he threatened or hurt anyone, or does he have anything in his hands?"
+      a: "We're all inside. He hasn't hurt anyone yet. He's got a garden spade, he's waving it about, not at us, at the air. Mum is scared."
+      rf: true
+    - th: "A man with a tool in a paranoid state, who has said he must protect them. This needs the police and an ambulance. I need to know what led to this and what he takes."
+      q: "Has he had any mental health problems before, does he take medication, and has he used any drugs or alcohol recently?"
+      a: "No mental health history. He's been smoking a lot of weed and he took some pills at a festival two weeks ago. He's been odd since."
+    - th: "A first episode, likely linked to substances, but still an emergency. I need to check for self-harm statements and whether the injury from the window needs care."
+      q: "Has he said anything about hurting himself, and is he cut or bleeding from the window?"
+      a: "He said he'd rather die than let them take us. His hand's bleeding, a cut from the glass, he hasn't noticed."
+      rf: true
+    - th: "A statement that he would rather die and a bleeding hand. The risk is both to himself and others. I need to give the family clear safety instructions."
+      q: "Can you and your family stay inside, keep the doors locked, and stay away from him until help arrives?"
+      a: "Yes. We're in the lounge. Mum wants to go out and talk to him."
+    - th: "She must not go out. I will confirm the address and any other people at risk, like children."
+      q: "What's the address, and are there any children or vulnerable people in the house?"
+      a: "Seventeen Birch Avenue. My niece is here, she's four. Me, mum and dad are all here."
+  fin:
+    th: "A twenty-six-year-old with no history, four sleepless days, cannabis and festival pills, delusions of replacement and protecting the family, a broken window with a bleeding hand, a spade in the garden, a statement that he would rather die than let them be taken, and a four-year-old in the house. An acute psychotic episode with risk to himself and others, needing police and an ambulance now."
+    advice: "Please stay inside with the doors locked, keep your mum and your niece in a room away from the garden and don't go out to him. Call 999 now and ask for the police and an ambulance, saying your brother is psychotic, has a spade and hasn't slept in four days. Give the address, Seventeen Birch Avenue. Don't argue with what he believes, speak calmly through a window if you must, and tell the call handler his hand is bleeding and he's said he'd rather die."
+
+- id: long-mh-bipolar-depression-crash
+  p: [40, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: flat
+  open: "I'm bipolar. I've been so high for weeks, and now it's crashed. I can't get out of bed, I can't wash, I haven't eaten properly in days, I've got nothing to look forward to. My psychiatrist is on leave. I just want to sleep and not wake up."
+  t:
+    - th: "A woman with bipolar disorder who has crashed from a high into severe depression, with self-neglect and a wish to sleep and not wake up. This is a high-risk phase. I will ask directly about suicide."
+      q: "I'm sorry you're feeling this low. When you say you want to sleep and not wake up, are you having thoughts of ending your life?"
+      a: "Yes. Pretty much all the time. I think everyone would be better off. I haven't done anything. I've thought about it more since yesterday."
+      rf: true
+    - th: "Constant suicidal thoughts that are intensifying. I need to know whether she has a plan, a method at hand, and any past attempts."
+      q: "Have you thought about how, do you have what you'd need at home, and have you ever tried to end your life before?"
+      a: "I had an overdose six years ago after my last crash, I was in hospital. I've got my tablets, I've been counting them. I haven't decided."
+      rf: true
+    - th: "A previous attempt, a stock of tablets she is counting, and uncertainty. This is a high risk of acting. I need to find out how much she has used and whether she is taking her mood stabiliser."
+      q: "Are you still taking your regular medication, and have you had any alcohol or anything else today?"
+      a: "I stopped the lithium two weeks ago when I felt high, I thought I didn't need it. I took the sleeping tablets last night. No alcohol, I'm too tired."
+    - th: "Stopped mood stabiliser, plus a stock of tablets. She needs a same-day crisis assessment. I will ask who is with her."
+      q: "Is anyone at home with you, and would you be willing to give your tablets to someone you trust or put them out of reach?"
+      a: "My sister's here, she's downstairs. I'd give them to her, yes. I don't want to scare her."
+    - th: "She is willing to hand over the tablets and her sister is present. This is encouraging. I need to learn if she has seen anyone recently and who knows about the risk."
+      q: "Does your sister know how bad things are, and do you have a crisis plan or a number for your mental health team while your psychiatrist is away?"
+      a: "She knows I've been low, not about the counting. I have a crisis number on a card somewhere. A care coordinator. I haven't rung."
+    - th: "A sister who can support her, but she needs urgent professional contact. I will ask her to hand over the tablets now and to ring the crisis team, with emergency services if she can't be kept safe."
+      q: "Will you go and tell your sister now about the tablets and the thoughts, and let her sit with you while you ring the crisis number?"
+      a: "I will. I'll go and get her."
+    - th: "A good step. A final check on whether she has taken anything today that she hasn't told me."
+      q: "Since the sleeping tablets last night, have you taken anything else, more than usual, and do you feel drowsy or unwell now?"
+      a: "No. I'm just tired and flat. I haven't taken anything more, I promise."
+  fin:
+    th: "A woman with bipolar disorder who stopped lithium two weeks ago and has crashed into severe depression with self-neglect, constant suicidal thoughts, a previous overdose six years ago, tablets she has been counting, and a sister at home, who agrees to take the tablets and call the crisis team, with nothing taken beyond her usual. High suicide risk needing same-day urgent mental health assessment."
+    advice: "Thank you for telling me, and going to tell your sister is the right thing. Please give her all your tablets now and ask her to stay with you. Then call your care coordinator or the crisis number on your card, or NHS 111 and ask for the urgent mental health service, and say you've stopped lithium and are having suicidal thoughts with a plan. If you feel you might act, take anything, or can't wait for them, call 999 or go to A&E with your sister. Samaritans are free on 116 123 any time."
+
+- id: long-mh-anorexia-teen-parent
+  p: [15, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: unreliable_historian
+  open: "It's my daughter, she's fifteen, she's been getting smaller for months and now she's exercising secretly at night and says she isn't hungry. She eats a few bites of salad and says she's fine. Her periods stopped in the summer. She looks grey and her hands are blue. She fainted at school today, they said she's okay."
+  t:
+    - th: "A mother describing a teenager with months of restriction, secret exercise, absent periods, grey colour, blue hands and a faint at school. This is probable anorexia with possible medical instability. I need to know what the school found and her current state."
+      q: "Did the school check her pulse, blood pressure or weight after she fainted, and how is she right now?"
+      a: "The nurse said her pulse was forty-four and sent her home with a note to see the GP. She's upstairs lying down, she says she's tired and dizzy. She won't let me weigh her."
+      rf: true
+    - th: "A pulse of forty-four in a teenager after a faint is dangerous. This needs hospital assessment today. I need to check her symptoms and intake."
+      q: "What has she eaten or drunk in the last two days, and does she have chest pain, palpitations, or feel faint when she stands?"
+      a: "A yoghurt and some black coffee yesterday, nothing today that I've seen. She's dizzy when she stands. She says her heart feels strange. No chest pain."
+      rf: true
+    - th: "Almost no intake and a strange heart. Ask about purging or laxatives, weight loss, and her mood and safety."
+      q: "Do you know how much weight she's lost, has she used laxatives, made herself sick, or said anything about not wanting to live?"
+      a: "She's lost at least two stone since March. I found laxative boxes in her bag. I haven't heard her say anything like that, but she wrote in her diary that she's disgusting."
+    - th: "Significant weight loss and laxatives with a very low self-image. Safety thoughts are not known. I will ask whether there is a pattern of other risk behaviours."
+      q: "Has she harmed herself in other ways, and does she have friends or an adult she's close to?"
+      a: "I don't think she's cut herself. She's pulled away from friends. She still talks to her grandma."
+    - th: "Withdrawal but a connection to her grandmother. Medically she is unstable and needs hospital today. I should ask about getting her there safely."
+      q: "Is she able to walk to the car or does she need an ambulance, and has she agreed to go?"
+      a: "She can walk but she's wobbly. She's refusing to go to hospital, she says she'll be fat."
+    - th: "She is refusing, which is common. Medical safety comes first: a pulse of forty-four with fainting justifies an ambulance. I will explain this gently and ask about a parent present."
+      q: "Is there another adult at home who can help, and can you tell her you love her and that the doctors will help with the food and the fear?"
+      a: "My husband's home. I'll tell her that. She's crying now."
+  fin:
+    th: "A fifteen-year-old with months of weight loss of about two stone, restriction, secret exercise, absent periods since the summer, laxative use, a faint at school with a pulse of forty-four, dizziness, a strange heart sensation and almost no intake, refusing hospital. Probable anorexia nervosa with medical instability, needing emergency hospital assessment today."
+    advice: "A pulse of forty-four and fainting means her body is under real strain, so she needs to be seen in A&E today. Please call 999 if she can't walk safely, or take her in now with your husband, and bring the school note. Tell her the doctors will first check her heart and blood tests and then help with the eating and the fear, and that none of this is her fault or yours. Don't try to make her eat in the car, and stay with her. Call 999 if she faints again or has chest pain."
+
+- id: long-mh-gambling-debt
+  p: [43, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: embarrassed
+  open: "I've done something stupid. I've lost a lot of money on betting, it's out of control, we've got debts my wife doesn't know about and I've remortgaged without telling her. She's found a letter. I can't face her tonight. I can't sleep, I can't eat. I've been in the car for hours."
+  t:
+    - th: "A man with severe gambling debts, hidden from his wife, a letter discovered, insomnia, poor eating and sitting in the car for hours. This situation carries a risk of suicide, and I should ask directly."
+      q: "That sounds incredibly stressful. Have you had thoughts of ending your life, or of not being here?"
+      a: "Yes. Tonight especially. I keep thinking my family would be better off with the insurance. I haven't done anything."
+      rf: true
+    - th: "Suicidal thoughts with a financial rationale. I need to ask about plan and means in a safe way."
+      q: "Have you thought about how or when, and do you have anything with you in the car or at home that you've thought of using?"
+      a: "I've thought about it. I haven't got anything with me. I know where I'd go. I haven't decided on tonight."
+      rf: true
+    - th: "A rough plan and a location in mind, but no means with him and uncertainty about tonight. High risk. I need to know about protective factors and the family."
+      q: "Who's at home, do you have children, and is there someone you could talk to tonight about what has happened?"
+      a: "My wife and two kids, ten and seven. My brother knows I bet a bit but not how bad. I can't tell my wife yet."
+    - th: "Two children and a brother who might help. I need to see about alcohol or drugs and his current whereabouts."
+      q: "Have you been drinking or taking anything tonight, and where are you parked right now?"
+      a: "Two cans, nothing else. I'm in the car park of the old retail place near the ring road."
+    - th: "A little alcohol and an isolated place. He needs company and a safe plan tonight. I will ask if he will ring his brother and go to a safe place."
+      q: "Would you be willing to ring your brother now and ask him to come and meet you or to stay on the phone, while we make a plan for tonight?"
+      a: "I could. He'd be angry but he'd come. He lives twenty minutes away."
+    - th: "He is willing to call his brother. I should encourage immediate action, give him a debt support resource idea without numbers, and check he will not drive while upset. A final check on commitment to safety."
+      q: "Can you promise yourself that you will stay where you are, call your brother now and not drive off until he is with you?"
+      a: "Yes. I'll ring him now. I won't go anywhere."
+    - th: "Moderate to high risk tonight but he has agreed to a plan. A same-day crisis or GP assessment is needed, and emergency services if he can't keep to it. I will keep the escalation clear."
+      q: "If you start to feel you might act before he gets there, will you ring 999 or come back to this line?"
+      a: "I will. I'll ring."
+  fin:
+    th: "A forty-three-year-old with hidden gambling debts and a remortgage, a letter found by his wife, poor sleep and eating, active suicidal thoughts with a rough plan and location but no means with him, two cans of alcohol, a brother twenty minutes away, two children and agreement to call his brother and stay put. High risk tonight, needing urgent same-day mental health contact and company."
+    advice: "Thank you for telling me, and well done for agreeing to ring your brother. Please call him now and stay where you are until he arrives, don't drive anywhere, and have no more to drink. Tomorrow morning, or tonight if you can, contact your GP or NHS 111 and ask for the urgent mental health service, say you've had suicidal thoughts and a gambling problem. Debts can be dealt with, with help from free debt and gambling support services. If you feel you might act before he gets there, call 999, and Samaritans are free on 116 123."
+
+- id: long-mh-autistic-overload-routine
+  p: [27, male]
+  gold: routine
+  style: terse
+  open: "I get overloaded. Loud places, changes at work, my manager rearranged the desks and I couldn't cope. I shut down, can't speak, then I shout at my flatmate. I think I might have autism. I've been struggling since I was a kid. I'm exhausted from pretending to be normal."
+  t:
+    - th: "A man who suspects he is autistic, with sensory overload, trouble with change, shutdowns and exhaustion from masking. I should first check his safety and mood, since exhaustion and isolation can lead to depression."
+      q: "How is your mood, and have you ever felt that life isn't worth living or had thoughts of harming yourself?"
+      a: "Low sometimes. Not hopeless. No, no thoughts like that. I'd never. I just want to understand myself."
+    - th: "A low mood without suicidal thoughts. Next, how long and the effect."
+      q: "How long has this been going on, and how does it affect your work and relationships?"
+      a: "Since school. I've lost two jobs because of conflicts. I've got a flatmate I get on with, mostly. I don't have friends outside work."
+    - th: "A lifelong pattern with job loss and few friends. Autism assessment is suitable via the GP. I should check sleep, eating and substances."
+      q: "How are you sleeping and eating, and do you drink or take anything to cope with the stress?"
+      a: "I sleep badly when things change. I eat the same things every day. A few beers on Fridays to unwind. No drugs."
+    - th: "No substance concern. Next, other conditions that may overlap: anxiety, ADHD, depression."
+      q: "Do you have a lot of worry, panic, trouble focusing, or low mood that has needed treatment before?"
+      a: "I get anxious a lot. I had counselling at uni for anxiety. Focusing is okay if I'm interested."
+    - th: "Anxiety and previous counselling. He needs a routine GP appointment for assessment referral. I will check for any signs that would make it urgent, such as shutdowns lasting days or self-injury during meltdowns."
+      q: "When you have a meltdown, do you hurt yourself or others, or ever feel unsafe?"
+      a: "Sometimes I hit the wall. I've broken my hand once. I've never hurt anyone."
+    - th: "Some self-injury in meltdowns that is a concern. A routine GP appointment is appropriate with a safety net. Check for support in his workplace."
+      q: "Does your employer know, and do you have anyone who understands you at work or at home?"
+      a: "No, I haven't told them. My flatmate says I'm just quirky. My mum thinks I've got it too."
+    - th: "A final check that he has coping tools and knows what to do if overwhelmed."
+      q: "What helps you recover after an overload, and would you want someone to check in with you?"
+      a: "Quiet, headphones, dark room, walking. A text from my mum is okay. Phone calls are hard."
+  fin:
+    th: "A twenty-seven-year-old with a lifelong pattern of sensory overload, difficulty with change, shutdowns, masking exhaustion, two job losses, limited friendships, anxiety with previous counselling, occasional wall-hitting in meltdowns, no suicidal thoughts and supportive coping strategies. Suspected autism, suitable for a routine GP appointment and referral for assessment."
+    advice: "What you describe is a good reason to ask for an autism assessment, and your instincts about it are worth following. Please book a routine GP appointment, and say you think you might be autistic and have had anxiety and meltdowns, and ask for a referral. You can write down your examples to take with you, as phone calls are hard. In the meantime, use your quiet routines and ask your employer for simple adjustments such as a quiet desk. Contact your GP the same day or call NHS 111 if you start to feel hopeless or you injure yourself badly, and call 999 in an emergency."
+
+- id: long-mh-school-refusal-panic
+  p: [13, female]
+  gold: routine
+  style: unreliable_historian
+  open: "My daughter hasn't been in school for three weeks. She says she feels sick every morning, then she cries and her heart races and she begs me not to make her go. She's fine at weekends. She says nothing's wrong at school. I think she's just being difficult, my husband says she's manipulating us."
+  t:
+    - th: "A thirteen-year-old with morning sickness, racing heart and tears on school mornings, refusing school for three weeks, fine at weekends. This pattern fits school-related anxiety or panic. The parents may be frustrated. I will check the physical side first, then the school and safety."
+      q: "Does she have any physical symptoms at other times, like weight loss, fevers, tummy pain, headaches, or has she been seen by a doctor recently?"
+      a: "Just in the mornings, tummy ache and nausea. She's eating okay. No fevers. She had a check at the GP in the summer for something else and it was normal."
+    - th: "Symptoms confined to school mornings and normal eating suggest an anxiety rather than a physical illness. Next, what is happening at school."
+      q: "Has anything changed at school, such as friendships, a teacher, bullying, schoolwork or an incident, and what does she say when you ask?"
+      a: "She says it's nothing. There was a falling out with her best friend in October, they were close. She had a bad time in PE when they made her do a thing in front of everyone, I heard from another mum."
+    - th: "A friendship breakdown and a humiliating event could contribute. Now check her mood and safety, which matters in a child who is withdrawn."
+      q: "How is her mood, is she still enjoying things at home, and has she said anything about hurting herself or not wanting to be here?"
+      a: "She's a bit low, she's stopped her drama club. She's on her phone a lot. She said last week she hated everything. I haven't heard her say anything about hurting herself."
+    - th: "A low mood and loss of interests, but no self-harm talk. I will ask about sleep, eating and screens, which are relevant to anxiety."
+      q: "How is her sleep, and is she using her phone late at night or worried about messages from classmates?"
+      a: "She's up until midnight on her phone. She gets upset when her phone buzzes. She won't let me see it."
+    - th: "A possible online element with the friendship issue. This should be explored supportively with the school and GP. I will check what the school knows."
+      q: "Has the school been told, and have they offered any support like a pastoral lead or an attendance plan?"
+      a: "I emailed the head of year, they said they'd look into it. Nothing since. They're sending attendance letters."
+    - th: "A routine GP appointment and school contact are appropriate, with a safety net about worsening mood or self-harm. A last check on how to approach her at home."
+      q: "How do you usually respond when she refuses in the mornings, and would she talk to anyone, such as a grandparent or school counsellor?"
+      a: "I get cross and then I feel awful. She talks to her nan. I think she'd see the school counsellor if she wasn't scared of being seen."
+    - th: "Parents are caught in the cycle. Advice should be warm and practical. One more check on whether there are any other risk signs."
+      q: "Has she ever had panic attacks, injured herself, run away from school, or refused to eat?"
+      a: "She had what looked like a panic attack in the supermarket, last month. She's never harmed herself or run off."
+  fin:
+    th: "A thirteen-year-old with three weeks of school refusal, school-morning nausea, tearfulness and racing heart, a friendship breakdown and a humiliating PE incident, a low mood with dropped activities, late phone use, one panic-like episode, no self-harm talk and a school that has not yet offered support. Likely school-related anxiety with low mood, suitable for a routine GP appointment and school plan."
+    advice: "She isn't being difficult or manipulating you, this looks like real anxiety and a low mood that started after the friendship fall-out. Please book a routine GP appointment in the next week or two to talk about support such as CBT, and ask the school for a pastoral lead, the school counsellor and a gentle return plan. Stay calm in the mornings, keep her connected to her nan, and encourage her to put the phone away at bedtime. Contact your GP the same day or call NHS 111 if she talks about harming herself or not wanting to be here, and call 999 in an emergency. Childline is free for her to call."
+
+- id: long-mh-lonely-man-alcohol
+  p: [68, male]
+  gold: routine
+  style: stoic
+  open: "My daughter says I should talk to someone. I'm a bit of a hermit since I retired, I don't see many people. I have a few cans in the evening, more than I used to. I sleep badly. I'm not complaining."
+  t:
+    - th: "A retired man living alone with increased evening alcohol and poor sleep, urged by his daughter. This may be loneliness, depression or alcohol harm. I will ask about mood and safety directly but gently."
+      q: "How has your mood been since you retired, and have you ever felt that life isn't worth living or had thoughts of harming yourself?"
+      a: "Flat, I'd say. I miss the lads at work. No thoughts of that sort. I'd not do that to my daughter."
+    - th: "A flat mood and no suicidal thoughts. Now the drinking: how much and any withdrawal."
+      q: "How many cans do you have in an evening, and do you get shakes, sweats or morning anxiety when you've not had a drink?"
+      a: "Six or seven of the strong ones, most nights. If I skip it I'm a bit jumpy and I sleep worse. No shakes."
+    - th: "Moderately heavy daily drinking with mild withdrawal-like symptoms. He should be advised not to stop suddenly without support. Next his physical health."
+      q: "Have you had stomach pain, vomiting blood, black stools, yellow eyes, leg swelling, falls or memory trouble?"
+      a: "Heartburn, sometimes. Two falls in the last year, I put it down to tripping. My memory's not what it was. No blood or yellow eyes."
+    - th: "Falls and memory trouble add to the concern. He needs a routine GP review for blood tests, a memory check and alcohol support. Check eating and weight."
+      q: "Are you eating proper meals, and have you lost weight or noticed your trousers loose?"
+      a: "Mostly toast and ready meals. My belt's on a new hole. I've lost a bit."
+    - th: "Poor intake and weight loss with drinking raise thiamine deficiency risk. This is not an emergency but should be seen soon. Check social contacts and activities."
+      q: "Who do you see in a week, and is there anything you used to enjoy that you've stopped?"
+      a: "Daughter on Sundays on the phone. I used to do the allotment and the pub quiz. I've not been since March."
+    - th: "A step back from activities and low contact. Social prescribing might help. Ask about his willingness to see a doctor and any practical barriers."
+      q: "Would you be willing to see your GP about the drinking, the falls and your mood, and is there anything that would stop you going?"
+      a: "I'd go, if my daughter drove me. I don't like talking about it. Don't want to be told off."
+    - th: "He is willing with support. A final check of safety advice and what to do if he decides to stop drinking."
+      q: "If you decide to cut down, do you know to do it gradually or with advice, and is there a number you can call if you feel unwell?"
+      a: "I'd just stop, I thought. Don't know any number."
+  fin:
+    th: "A sixty-eight-year-old recently retired and living alone with a flat mood, six or seven strong cans most nights with mild withdrawal-like jumpiness, poor sleep, two falls, memory complaints, heartburn, weight loss with a poor diet, stopped activities, no suicidal thoughts and a daughter who can take him. Harmful drinking with loneliness and low mood, suitable for a routine GP appointment."
+    advice: "Thank you for being honest, no one is going to tell you off. Please ask your daughter to take you to a routine GP appointment in the next week or two to check your blood, your memory, your falls and your drinking. Don't stop suddenly, cutting down gradually or with advice is much safer after this much daily drinking. Try the allotment or the quiz again, and ask your GP about a social link worker. Go to A&E if you vomit blood, have black stools, shakes, confusion, hallucinations or a fit, and call 999 in an emergency."
+
+- id: long-mh-benzodiazepine-withdrawal
+  p: [52, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: rambling
+  open: "I've been on diazepam for about eight years for my nerves, a few milligrams a night, and my GP said to stop it, so last week I just ran out and stopped. I've had no sleep for five days, I'm shaking, my heart is pounding, I've got buzzing in my ears and I feel like I'm losing my mind. I keep thinking I'm going to have a fit. Is this normal?"
+  t:
+    - th: "A woman stopped long-term diazepam abruptly with five sleepless days, shaking, pounding heart, ear buzzing and fear of a fit. This is benzodiazepine withdrawal, which can cause seizures and psychosis. I need to find out how bad it is and about warning signs."
+      q: "Have you had any twitching, jerking, a fit or blackout, or seen or heard things that aren't there?"
+      a: "My arm jerked twice yesterday and my face twitches. No fit. I did hear someone saying my name last night but nobody was there. I wasn't scared, I was just confused."
+      rf: true
+    - th: "Muscle jerks and a possible auditory hallucination are red flags for withdrawal complications. I need her pulse and temperature, and her mental state."
+      q: "Do you have a pulse reading and temperature, and do you know where you are and what day it is?"
+      a: "My watch says my pulse is a hundred and fourteen. Temperature's normal. I know what day it is. I'm very jumpy and sweaty."
+      rf: true
+    - th: "A fast pulse and sweating. She is still orientated. The key point is to avoid further abrupt stopping and get same-day medical help for supervised management. I will check alcohol, other medicines and safety."
+      q: "Do you drink alcohol, take any other sleeping tablets or antidepressants, and have you had any thoughts of harming yourself in this?"
+      a: "A glass of wine most nights, none this week. I take sertraline too. I haven't had thoughts of harming myself, I just want it to stop."
+    - th: "No alcohol this week, and sertraline continuing. No suicidal thoughts. She needs to be assessed today, likely restarted on a reducing dose. Ask about prior fits and any chest pain."
+      q: "Have you ever had a seizure before, or any chest pain, difficulty breathing, or confusion that is getting worse?"
+      a: "No seizures ever. No chest pain. It feels like panic but it doesn't stop. I haven't been confused."
+    - th: "No previous seizures. She still needs a same-day assessment. A final check on who is with her and ability to get to a doctor."
+      q: "Is someone with you, and can you get to A&E or an urgent care centre today, or would you need an ambulance?"
+      a: "My husband's here. He can drive me. I don't want an ambulance, it's embarrassing."
+  fin:
+    th: "Eight years of nightly diazepam stopped abruptly a week ago, with five sleepless days, tremor, a pulse of a hundred and fourteen, sweating, ear buzzing, muscle jerks and a brief auditory hallucination, on sertraline, no alcohol this week, no previous seizures and no self-harm thoughts. Benzodiazepine withdrawal with seizure risk, needing same-day medical assessment."
+    advice: "What you describe is benzodiazepine withdrawal, and stopping suddenly after eight years can be dangerous because of the risk of seizures, so please don't stay at home waiting. Ask your husband to take you to A&E or an urgent care centre now, tell them you stopped diazepam a week ago and the jerks and voices you've had, and show them your tablets. Doctors can restart it at a safer dose and reduce it slowly. Call 999 if you have a fit, become very confused, or the hallucinations get worse."
