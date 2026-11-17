@@ -1,0 +1,56 @@
+id: hand-febrile-seizure-recovered
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 2
+  sex: male
+opening: My son just had a fit, he went stiff and shook for about two minutes while
+  he had a high temperature, he's come round now but he's sleepy and floppy. He's
+  never done that before. He's had a cold for two days.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: He's looking at me, a bit dazed, he's whimpering. Breathing's normal and he's
+    pink.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he rousing and looking at you now, and is his breathing normal and
+    his colour pink?
+  observable: true
+- id: f2
+  text: No rash that I can see. He's bending his neck okay. The soft spot's flat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a rash that doesn't fade under a glass, a stiff neck, a bulging
+    soft spot or he's hating the light?
+  observable: true
+- id: f3
+  text: Thirty-nine point six. Both arms and legs, the whole of him, his eyes rolled
+    up.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How high was his temperature, and did the shaking affect both sides
+    equally?
+  observable: true
+- id: f4
+  text: He was on the sofa, didn't bang anything. He's now sitting up and asking for
+    juice.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did he hit his head, and is he getting back to normal after ten minutes?
+  observable: true
+- id: f5
+  text: Yes, up to date. My brother had febrile fits as a kid.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are his vaccinations up to date, and has anyone in the family had febrile
+    fits or epilepsy?
+  observable: true
+rationale: A two-year-old with a two-minute generalised seizure during a temperature
+  of thirty-nine point six, recovering within ten minutes, with no rash, neck stiffness,
+  head injury or bulging fontanelle, and a family history of febrile fits. Probable
+  first simple febrile seizure, needing same-day assessment. [Written by Claude, not
+  clinician-reviewed.]

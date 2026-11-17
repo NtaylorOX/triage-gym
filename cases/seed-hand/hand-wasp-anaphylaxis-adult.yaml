@@ -1,0 +1,31 @@
+id: hand-wasp-anaphylaxis-adult
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: male
+opening: I just got stung by a wasp on the neck about ten minutes ago in the garden
+  and my throat feels tight, my face is swelling, I've come out in hives everywhere
+  and I feel dizzy. I've got an EpiPen from last year, do I use it?
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: My voice sounds funny, hoarse. It's hard to swallow, and I'm wheezing a bit.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you struggling to breathe or swallow, and can you speak normally?
+  observable: true
+- id: f2
+  text: It says it expires in March, so it's fine. I had a big reaction two years
+    ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the pen in date, and have you ever been told you're allergic to
+    stings?
+  observable: true
+rationale: A wasp sting ten minutes ago with a tight throat, hoarse voice, difficulty
+  swallowing, wheeze, facial swelling, hives and dizziness in a man with a previous
+  large reaction and an in-date adrenaline pen. Anaphylaxis, needing adrenaline immediately
+  and an ambulance. [Written by Claude, not clinician-reviewed.]
