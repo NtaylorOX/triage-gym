@@ -1,0 +1,88 @@
+id: v6-allergic-reaction-airway-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: female
+opening: My face feels a bit puffy and I have a cough since the meal.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I am allergic to nuts but I thought the sauce was safe.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a prawn curry about 20 minutes ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started 20 minutes after eating and is getting worse every few minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: hist
+  text: Hay fever and asthma; I carry an adrenaline pen that I have not used yet.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: My throat feels tight, my voice is hoarse, I am wheezing and I feel faint.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: tests
+  text: No tests; the paramedic noted oxygen 92%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: Swollen lips and tongue, widespread hives, and a wheeze on breathing out.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Pulse 125, blood pressure 88/46, oxygen 92%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: Hives with lip and tongue swelling, a tight throat, wheeze and low blood
+  pressure after food is anaphylaxis and needs adrenaline and 999 now. [Written by
+  Claude, not clinician-reviewed.]

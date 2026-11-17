@@ -1,0 +1,79 @@
+id: v6-pneumonia-moderate-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: male
+opening: I keep coughing up green stuff and I have felt hot and cold.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a cold that went to my chest.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A cold for five days, then in the last two days a fever and a worse cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: tests
+  text: Chest X-ray shows right lower lobe consolidation; CRP 162, white cells 18,
+    urea normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Oxygen 94% on air, pulse 107, breathing 25 a minute, blood pressure 123/73.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Crackles and bronchial breathing at the right base, alert and talking in sentences.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: A sharp pain on the right side when I breathe in, and I am breathless on walking.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: Temperature of 38.8, sweats and shivers, and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+rationale: A chest infection with pleurisy, fever and oxygen around 93% needs same-day
+  assessment for antibiotics and checking whether it needs hospital. [Written by Claude,
+  not clinician-reviewed.]

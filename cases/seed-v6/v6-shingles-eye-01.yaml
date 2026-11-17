@@ -1,0 +1,81 @@
+id: v6-shingles-eye-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: One side of my head hurts and there are some spots near my eyebrow.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: The tip of my nose has a spot on it too.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The pain began four days ago and the spots came out yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: I am otherwise well and I take no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: No fever to speak of, but the pain is severe and the rash is on one side only.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: My eye is red and sore, light bothers it and my vision is slightly blurry
+    on that side.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 37.5, pulse 82, blood pressure 138/84.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Blisters on the forehead and the tip of the nose, a red eye with a cloudy
+    cornea.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: Shingles on the forehead with a red, painful eye and blurred vision can
+  damage the eye, so you need an eye assessment and antivirals today. [Written by
+  Claude, not clinician-reviewed.]

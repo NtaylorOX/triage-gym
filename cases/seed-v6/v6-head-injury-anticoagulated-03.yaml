@@ -1,0 +1,87 @@
+id: v6-head-injury-anticoagulated-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 82
+  sex: female
+opening: I slipped in the garden and knocked my head, no big deal.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did not lose consciousness.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have a small lump on the right side of my forehead.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened four hours ago and I have a mild headache that is getting a little
+    worse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: I felt sick once, but no vomiting and no bleeding from the ears or nose.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: I take warfarin for an irregular heartbeat, and my last INR was high at 4.5.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: No tests yet; my last INR a week ago was 4.4.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: A 4 cm swelling on the forehead, alert and orientated, no neurological problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Blood pressure 143/87, pulse 77, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: A head injury while on a blood thinner with a growing headache can cause
+  a delayed bleed inside the head, so you need a same-day scan even if you feel well.
+  [Written by Claude, not clinician-reviewed.]

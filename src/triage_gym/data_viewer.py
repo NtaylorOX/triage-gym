@@ -27,6 +27,8 @@ from typing import Any
 import yaml
 
 DEFAULT_CASE_DIRS = [
+    "cases/seed-v6",
+    "cases/seed-v6-dev",
     "cases/train-v5",
     "cases/dev-v5",
     "cases/train-v4",

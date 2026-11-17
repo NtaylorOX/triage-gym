@@ -1,0 +1,87 @@
+id: v6-meningitis-adult-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: I have a headache and I feel a bit achy, I think I am coming down with flu.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a high temperature on and off since yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I took paracetamol and it helped for an hour or two.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began last night and the headache is much worse this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: tests
+  text: CRP 256 (<5) HIGH, white cells 23 (4-11) HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 39.2 C, pulse 122, blood pressure 102/63.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Neck stiffness on examination and the spots do not fade when a glass is pressed
+    on them.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: s4
+  text: I feel muddled and sleepy, and I cannot stand the light.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s5
+  text: My neck feels stiff and it hurts to put my chin on my chest, and I have a
+    few small purple spots on my legs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: I am fit and healthy, no medicines, and I live in student halls.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+rationale: Fever, headache, a stiff neck, light sensitivity, confusion and non-blanching
+  spots point to meningitis or meningococcal infection, which needs 999 and antibiotics
+  straight away. [Written by Claude, not clinician-reviewed.]

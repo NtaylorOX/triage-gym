@@ -1,0 +1,83 @@
+id: v6-otitis-externa-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 15
+  sex: female
+opening: Sorry to bother you, I have a blocked sore ear and it hurts when I touch
+  the outside.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I use cotton buds in my ears.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days, with the pain increasing and some discharge since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: hist
+  text: No diabetes; no previous ear surgery or grommets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s5
+  text: No fever, no swelling behind the ear, and no dizziness; hearing is a bit muffled.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: exam
+  text: Red, swollen ear canal with some debris, painful when the ear is pulled, and
+    the eardrum cannot be seen.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Temperature 37.1 C, pulse 74, blood pressure normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: No tests done.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: An itchy painful ear after swimming with a tender swollen canal is otitis
+  externa that usually needs ear drops, so book a GP appointment in the next few days.
+  [Written by Claude, not clinician-reviewed.]

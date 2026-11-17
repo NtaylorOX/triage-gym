@@ -1,0 +1,81 @@
+id: v6-perimenopause-flushes-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: female
+opening: Sorry to bother you, I feel on edge and I am not sleeping, I think it might
+  be my age.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My periods have been every five to seven weeks lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has built up over about eight months and is no worse than a month ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s3
+  text: No heavy bleeding or bleeding between periods or after sex.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: No conditions, no regular medicines, and I am not on the pill.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: FSH 30 IU/L (high in the menopause transition); thyroid test normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: I have not been examined, but nothing looks obviously wrong to me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Pulse 69, blood pressure 122/80, temperature 36.7.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: Flushes, night sweats and irregular periods around this age are typical
+  of the menopause transition; book a GP appointment in the next few days to talk
+  about treatment. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,88 @@
+id: v6-epistaxis-anticoagulated-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 82
+  sex: male
+opening: My nose has been bleeding on and off since breakfast, I am a bit dizzy.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I take warfarin for a heart valve.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I blew my nose hard this morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started this morning, stopped for a bit, and restarted three times; now
+    continuous for 40 minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: Blood from the right nostril and running down the back of my throat, I have
+    swallowed a lot and felt sick.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: hist
+  text: Warfarin for a mechanical heart valve, and I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: The INR was 5.8 (target 2.5-3.5) at the anticoagulation clinic this week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 103, blood pressure 116/66, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Active bleeding from the right nostril that does not stop after 15 minutes
+    of firm pressure.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+rationale: A nosebleed that will not stop with a high INR on warfarin needs same-day
+  packing and reversal of the blood thinner, and 999 if you faint or bleeding is heavy.
+  [Written by Claude, not clinician-reviewed.]

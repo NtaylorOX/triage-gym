@@ -1,0 +1,78 @@
+id: v6-gi-bleed-anaemia-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 60
+  sex: female
+opening: Hello, I have had some indigestion and I feel washed out.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take ibuprofen most days for my knees.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over about a week, worse in the last two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: I take warfarin for an irregular heartbeat.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: Yes, I have passed black tarry stools twice today and they smell terrible.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: exam
+  text: Pale, tender in the upper tummy, and black stool on the rectal examination.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Sitting pulse 111, lying blood pressure 112/60, standing 79/50, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Haemoglobin 60 g/L (130-170) LOW, urea 16 mmol/L HIGH, from my GP bloods yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Black tarry stools, a haemoglobin around 60 and a fast pulse with a falling
+  blood pressure mean a significant upper gastrointestinal bleed, which needs 999.
+  [Written by Claude, not clinician-reviewed.]

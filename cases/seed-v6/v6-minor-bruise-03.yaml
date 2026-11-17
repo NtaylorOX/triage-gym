@@ -1,0 +1,81 @@
+id: v6-minor-bruise-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 47
+  sex: male
+opening: Hello, I have a bruise on my arm and I cannot remember hitting it.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: It is sore to touch but I can walk and use the arm normally.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It happened two days ago and it is turning green and yellow now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s3
+  text: No bleeding from my gums or nose, and nothing odd in my stools or urine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: No fever, no spreading redness and no severe pain, just a tender patch.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: I take nothing regularly, no blood thinners, and I have no bleeding problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 81, blood pressure 116/74, oxygen 97%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: I have not been examined, but nothing looks obviously wrong to me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: A bruise that changes colour over a few days after a knock is normal; rest
+  it, use a cold pack early on, and see a GP if it keeps growing or you bruise easily
+  with no cause. [Written by Claude, not clinician-reviewed.]

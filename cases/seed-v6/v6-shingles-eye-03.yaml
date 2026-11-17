@@ -1,0 +1,81 @@
+id: v6-shingles-eye-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: female
+opening: Hello, I have a painful rash on my forehead and it is starting to blister.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a burning pain on the same side for three days before the spots.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The pain began four days ago and the spots came out yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: hist
+  text: I am otherwise well and I take no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: No fever to speak of, but the pain is severe and the rash is on one side only.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s4
+  text: My eye is red and sore, light bothers it and my vision is slightly blurry
+    on that side.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: exam
+  text: Blisters on the forehead and the tip of the nose, a red eye with a cloudy
+    cornea.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 37.5, pulse 82, blood pressure 138/84.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Shingles on the forehead with a red, painful eye and blurred vision can
+  damage the eye, so you need an eye assessment and antivirals today. [Written by
+  Claude, not clinician-reviewed.]

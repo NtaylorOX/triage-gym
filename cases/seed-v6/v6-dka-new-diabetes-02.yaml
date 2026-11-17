@@ -1,0 +1,89 @@
+id: v6-dka-new-diabetes-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: female
+opening: I have lost some weight lately and now I feel unwell with tummy ache.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have lost about 6 kilos without trying.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have been drinking litres of water for weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Weeks of feeling run down, then the vomiting began yesterday and is getting
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: hist
+  text: I am fit and well usually and take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: I have been sick several times but there is no blood in it, and my urine is
+    pale and plentiful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: vitals
+  text: Pulse 125, breathing 25 a minute and deep, blood pressure 107/66, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: Glucose 30.5 mmol/L on the pharmacy meter, ketones 4.7, bicarbonate 11 (22-29)
+    LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Breath smells of pear drops, dry mouth, deep sighing breathing, and the tummy
+    is mildly tender all over.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: A very high glucose with high ketones, acidic blood and deep fast breathing
+  is diabetic ketoacidosis and needs 999 and hospital treatment today. [Written by
+  Claude, not clinician-reviewed.]

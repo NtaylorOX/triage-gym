@@ -1,0 +1,80 @@
+id: v6-persistent-rhinitis-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: male
+opening: 'Quick question: My nose has been blocked and streaming for months and sprays
+  are not helping.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It is worse in spring but never fully goes away.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Over three months, a little worse in the last few weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: hist
+  text: Mild eczema as a child; no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s5
+  text: No fever, no facial pain, and no discoloured discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: A bit of a wheeze at night, but no breathlessness and no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: exam
+  text: Pale swollen nasal lining and clear discharge, and clear lungs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: No tests done so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 78, blood pressure 116/76, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Months of blocked, streaming nose and itchy eyes without fever is allergic
+  rhinitis; a GP can review the treatment in the next few days. [Written by Claude,
+  not clinician-reviewed.]

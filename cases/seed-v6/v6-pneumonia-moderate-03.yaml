@@ -1,0 +1,80 @@
+id: v6-pneumonia-moderate-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: female
+opening: I keep coughing up green stuff and I have felt hot and cold.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a cold that went to my chest.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A cold for five days, then in the last two days a fever and a worse cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s2
+  text: A sharp pain on the right side when I breathe in, and I am breathless on walking.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: Temperature of 38.8, sweats and shivers, and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: exam
+  text: Crackles and bronchial breathing at the right base, alert and talking in sentences.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Oxygen 94% on air, pulse 108, breathing 23 a minute, blood pressure 120/67.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: tests
+  text: Chest X-ray shows right lower lobe consolidation; CRP 166, white cells 14,
+    urea normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: A chest infection with pleurisy, fever and oxygen around 93% needs same-day
+  assessment for antibiotics and checking whether it needs hospital. [Written by Claude,
+  not clinician-reviewed.]

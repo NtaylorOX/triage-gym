@@ -1,0 +1,88 @@
+id: v6-tinnitus-hearing-loss-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 50
+  sex: female
+opening: I have a ringing in my ears all the time and it is driving me mad.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I worked in a noisy factory for years.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have been stressed and sleeping poorly.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has been there for about three months, no change lately.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s4
+  text: No facial droop, no weakness, no dizziness, no sudden hearing loss.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: No ear surgery; no medicines other than occasional aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: tests
+  text: A hearing test showed mild bilateral high-frequency loss; no scans so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Blood pressure 137/83, pulse 79.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Wax in the right ear, normal eardrums, and a mild symmetrical high-frequency
+    hearing loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Long-standing tinnitus on both sides with mild high-frequency hearing loss
+  and no sudden change is common and a GP can review it in the next few days. [Written
+  by Claude, not clinician-reviewed.]

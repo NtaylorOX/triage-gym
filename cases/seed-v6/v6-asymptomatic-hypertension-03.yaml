@@ -1,0 +1,86 @@
+id: v6-asymptomatic-hypertension-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 61
+  sex: male
+opening: A health check found my blood pressure is 165 over 100.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I eat a lot of salty food and do little exercise.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: My father had high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I only noticed it this week; I have had no symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: vitals
+  text: Blood pressure 159/100 on three readings, pulse 78, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Normal heart sounds, a clear chest, and no swelling of the ankles; the eyes
+    were healthy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: The kidney tests and urine dipstick were normal and the ECG was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: No chest pain, no breathlessness, no sweating and no faintness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: No headache, no vision changes, no weakness and no confusion.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: No regular medicines; I smoke occasionally.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+rationale: A blood pressure of about 165/100 without symptoms, with a normal ECG and
+  kidney tests, needs a GP review in the next few days and not an emergency. [Written
+  by Claude, not clinician-reviewed.]

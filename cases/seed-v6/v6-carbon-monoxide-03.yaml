@@ -1,0 +1,82 @@
+id: v6-carbon-monoxide-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: male
+opening: Hello, my head has ached on and off for days and I have felt sick, probably
+  a bug going round the house.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had the gas boiler on a lot this week during the cold snap.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has built up over a week and it gets better when I am away from the house.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: hist
+  text: No medical problems; my boiler has not been serviced for three years.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: I have chest tightness, and my heart is racing even when I rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s4
+  text: I feel muddled and have vision problems, and I nearly fainted this morning.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: vitals
+  text: Pulse 109, blood pressure 140/82; oxygen 100% on the finger probe, which can
+    be falsely normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Cherry-pink flushed skin, unsteady walking, and slow thinking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: The fire service meter showed carbon monoxide at 119 ppm in the kitchen; the
+    COHb on my blood gas was 25.2% (below 3 normally).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: Headaches, dizziness and confusion in several people at home that improve
+  away from it, with a high carboxyhaemoglobin, is carbon monoxide poisoning; leave
+  the house and call 999. [Written by Claude, not clinician-reviewed.]

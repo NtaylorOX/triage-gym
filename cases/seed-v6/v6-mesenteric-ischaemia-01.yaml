@@ -1,0 +1,87 @@
+id: v6-mesenteric-ischaemia-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 75
+  sex: female
+opening: I have had a griping tummy since this morning and I have gone off my food.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have an irregular heartbeat and I am on a blood thinner, though I missed
+    some doses this week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had one loose motion today.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It came on suddenly about six hours ago and the pain keeps getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: I was sick once and my last stool was loose with a little blood in it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: I have atrial fibrillation and I stopped my warfarin by mistake about a week
+    ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Very severe pain but the tummy is soft with little tenderness, which they
+    said is out of proportion.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: Lactate 4.1 mmol/L (0.5-2.0) HIGH, white cells 24 (4-11) HIGH, bicarbonate
+    17 (22-29) LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Pulse 122 and irregular, blood pressure 96/64, temperature 37.5 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+rationale: Sudden severe tummy pain with atrial fibrillation off anticoagulation and
+  a high lactate suggests bowel ischaemia from a blocked artery, which needs 999 and
+  emergency surgery. [Written by Claude, not clinician-reviewed.]

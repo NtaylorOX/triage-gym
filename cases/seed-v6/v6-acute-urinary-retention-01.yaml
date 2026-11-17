@@ -1,0 +1,81 @@
+id: v6-acute-urinary-retention-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 85
+  sex: male
+opening: I have not been able to pass water properly since this morning and my tummy
+  feels tight.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I took a cold and flu remedy yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It stopped completely about ten hours ago and the pressure in my lower tummy
+    is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: hist
+  text: Enlarged prostate, I take tamsulosin, and I have had no operations.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: I have a lot of discomfort low down but no fever and no back pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: tests
+  text: Bladder scan showing 1096 mL left in the bladder; creatinine 130 (60-110)
+    HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: A swollen tender bladder you can feel above the pubic bone.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Pulse 87, blood pressure 160/81, temperature 36.9.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Being unable to pass urine with a very full bladder and kidneys that are
+  starting to strain needs a catheter today, so you should be seen urgently. [Written
+  by Claude, not clinician-reviewed.]

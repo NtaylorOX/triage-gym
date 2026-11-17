@@ -1,0 +1,81 @@
+id: v6-meningitis-adult-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: Sorry to bother you, I have been feeling rough since last night and the light
+  is bothering my eyes.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a high temperature on and off since yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began last night and the headache is much worse this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: tests
+  text: CRP 223 (<5) HIGH, white cells 21 (4-11) HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: Neck stiffness on examination and the spots do not fade when a glass is pressed
+    on them.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: vitals
+  text: Temperature 39.1 C, pulse 121, blood pressure 96/62.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s4
+  text: I feel muddled and sleepy, and I cannot stand the light.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: My neck feels stiff and it hurts to put my chin on my chest, and I have a
+    few small purple spots on my legs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: I am fit and healthy, no medicines, and I live in student halls.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+rationale: Fever, headache, a stiff neck, light sensitivity, confusion and non-blanching
+  spots point to meningitis or meningococcal infection, which needs 999 and antibiotics
+  straight away. [Written by Claude, not clinician-reviewed.]

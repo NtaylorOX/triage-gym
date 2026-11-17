@@ -1,0 +1,83 @@
+id: v6-pyelonephritis-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: I have an ache on one side of my back and I have been off my food.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I am drinking lots but still feel rough.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of burning and, since yesterday, a pain in my right loin and a
+    fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: I have been sick once and my urine is cloudy and smells strong; no blood that
+    I can see.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: Temperature 38.7 last night with shaking chills, and a sharp pain in my right
+    loin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: exam
+  text: Tender over the right loin, no tenderness in the lower tummy, and the rest
+    of the examination was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: Urine dipstick showed leucocytes 3+ and nitrites positive; white cells 18
+    HIGH, CRP 124 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Temperature 38.5 C, pulse 100, blood pressure 122/64, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: A urine infection with fever, loin pain and vomiting suggests pyelonephritis
+  that needs same-day assessment and probably antibiotics, bloods and a sample. [Written
+  by Claude, not clinician-reviewed.]

@@ -1,0 +1,82 @@
+id: v6-obstructive-jaundice-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 67
+  sex: female
+opening: Hello, I have been itchy all over for a couple of weeks and my family says
+  my skin looks yellow.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: My stools have been pale for about a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The yellow colour crept up over about ten days and the itching is getting
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: hist
+  text: I have gallstones that were never treated, and I do not drink much alcohol.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: I had a fever and shivers two nights ago, and the pain under my right ribs
+    came back.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: exam
+  text: Yellow eyes and skin, tender under the right ribs, no confusion.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Bilirubin 198 (<21) HIGH, ALP 558 (30-130) HIGH, CRP 67 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 38.6 C, pulse 105, blood pressure 126/77.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Jaundice with fever, pain and high liver blood tests suggests a blocked
+  bile duct with infection, which needs same-day assessment and antibiotics. [Written
+  by Claude, not clinician-reviewed.]

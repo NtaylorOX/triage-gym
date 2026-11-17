@@ -1,0 +1,82 @@
+id: v6-low-mood-no-risk-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: male
+opening: Hi. I feel flat and tired and I am not enjoying things like I used to.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I lost my job two months ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It crept in over two months, and it has been about the same for the past three
+    weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: I feel low and tired, but no hallucinations, no hopelessness about staying
+    alive and no thoughts of harming myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No physical symptoms, no fever, no pain; just poor sleep and low energy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No past depression, no regular medicines; I drink a little at weekends.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Looked tired and low but spoke clearly, with no thoughts of self-harm and
+    no psychosis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: My GP checked bloods including thyroid and vitamin B12, which were normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Pulse 78, blood pressure 118/74, weight stable.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Two months of low mood without thoughts of self-harm is likely depression
+  and a GP can talk through talking therapy and treatment in the next few days; seek
+  urgent help if you ever feel unsafe. [Written by Claude, not clinician-reviewed.]

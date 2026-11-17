@@ -1,0 +1,87 @@
+id: v6-haemorrhoids-bleeding-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: male
+opening: Hi. I have some itching and pain around my bottom and I saw blood.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have been constipated and straining.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I sit for long periods at work.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A few weeks, on and off, and always after hard stools.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s5
+  text: No fever, no severe pain, no lumps that cannot be pushed back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: Bright red blood on the paper only; stools are not black; no weight loss and
+    no change in bowel habit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: No family history of bowel cancer; no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 73, blood pressure 120/80, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Blood tests, including a blood count, were normal last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Small external piles, a soft tummy and no masses.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: Bright red blood on the paper after straining with normal bloods is usually
+  haemorrhoids; a GP review in the next few days can confirm it and discuss treatment.
+  [Written by Claude, not clinician-reviewed.]

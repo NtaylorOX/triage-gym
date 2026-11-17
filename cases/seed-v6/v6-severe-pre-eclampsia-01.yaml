@@ -1,0 +1,84 @@
+id: v6-severe-pre-eclampsia-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: 'Quick question: My feet and hands are very swollen and I am seeing little
+  flashing lights.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: The midwife mentioned my blood pressure was a little high last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: The headache began yesterday and is worse today; the flashing lights started
+    this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: No chest pain, but I am a bit short of breath lying flat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s4
+  text: I keep seeing flashing lights, the vision is blurred, and I feel a bit muddled.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: exam
+  text: Swollen face and hands, brisk reflexes with clonus, and tenderness under the
+    right ribs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: Urine protein 3+ on the dipstick; platelets 90 (150-400) LOW and ALT 307 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Blood pressure 183/118, pulse 105, oxygen 97%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: A severe headache with flashing lights, a blood pressure of 170/110 and
+  protein in the urine at 35 weeks is severe pre-eclampsia and needs 999 to prevent
+  a seizure. [Written by Claude, not clinician-reviewed.]

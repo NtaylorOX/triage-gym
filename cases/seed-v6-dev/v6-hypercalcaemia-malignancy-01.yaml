@@ -1,0 +1,82 @@
+id: v6-hypercalcaemia-malignancy-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 76
+  sex: female
+opening: I am so thirsty and I keep needing the toilet, and I am not myself.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have lost some weight over the last two months without trying.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has built up over about three weeks and the last few days I have been more
+    drowsy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s3
+  text: I have been feeling sick and I have had no appetite, but no bleeding.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: I am sleepier than usual and I lost track of the day yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: I had a breast cancer treated six years ago and I take vitamin D and calcium
+    tablets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: vitals
+  text: Pulse 109, blood pressure 113/72, temperature 36.8, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Dry mouth, tender over the lower spine and slightly drowsy but orientated.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: Corrected calcium 3.5 mmol/L (2.2-2.6) HIGH and creatinine 254 (60-110) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: A very high calcium with kidney injury and drowsiness in someone with a
+  past cancer needs 999 and hospital fluids and treatment today. [Written by Claude,
+  not clinician-reviewed.]

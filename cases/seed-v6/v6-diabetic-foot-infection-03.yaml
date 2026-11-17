@@ -1,0 +1,90 @@
+id: v6-diabetic-foot-infection-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 80
+  sex: female
+opening: I have a sore on my foot that is not healing and it smells a bit.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I do not feel much in my feet because of my diabetes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I had a blister from new shoes that burst.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started ten days ago, with redness spreading up the foot over the last
+    two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s5
+  text: I have had sweats and chills since yesterday and the foot is throbbing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: Type 2 diabetes for fifteen years, on metformin and insulin, with poor numbness
+    in both feet.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: tests
+  text: Glucose 18.6 mmol/L, white cells 19 (4-11) HIGH, CRP 151 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 38.4 C, pulse 109, blood pressure 124/71.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: A deep ulcer on the ball of the foot with pus, redness up past the ankle and
+    a faint pulse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: A deep infected foot ulcer with spreading redness, fever and a high glucose
+  in diabetes can threaten the limb, so you need to be seen in hospital today. [Written
+  by Claude, not clinician-reviewed.]

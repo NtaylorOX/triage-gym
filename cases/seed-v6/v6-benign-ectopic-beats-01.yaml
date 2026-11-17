@@ -1,0 +1,81 @@
+id: v6-benign-ectopic-beats-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 37
+  sex: male
+opening: Sorry to bother you, I feel flutters in my chest several times a day and
+  sometimes a big thud.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I drink four coffees a day and I have been stressed at work.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: For about three weeks, mostly when I lie down, and no change recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: tests
+  text: The 24-hour ECG showed occasional ectopic beats with a normal rhythm otherwise;
+    thyroid tests and bloods were normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: vitals
+  text: Pulse 63 and regular on checking, blood pressure 120/72, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Normal heart sounds and a regular pulse, with no murmur.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: The odd thud when I am sitting still, but no chest pain, no breathlessness,
+    and I have never fainted.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: Fit and well; my father died of a heart attack at 61; I drink lots of coffee.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+rationale: Occasional extra beats with a normal ECG, normal bloods and no chest pain,
+  breathlessness or fainting are benign ectopics and can be reviewed by a GP in the
+  next few days. [Written by Claude, not clinician-reviewed.]

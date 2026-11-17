@@ -1,0 +1,80 @@
+id: v6-recurrent-migraine-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: male
+opening: My head throbs on one side and I feel sick, it happens again and again.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: Stress and lack of sleep seem to bring them on.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Years of these, but they are now twice a week and last up to a day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s4
+  text: The zigzags last about 20 minutes then clear fully; no numbness or weakness
+    or slurred speech, same pattern as always.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s5
+  text: No fever, no stiff neck, no rash; light and noise bother me during an attack.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: I take sumatriptan and ibuprofen; I am on the combined pill.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: exam
+  text: Normal neurology and eye exam; blood pressure normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: vitals
+  text: Blood pressure 120/77, pulse 69.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+rationale: Recurring headaches with the same aura pattern, sickness and light sensitivity
+  are migraines; a GP can review preventive treatment in the next few days. [Written
+  by Claude, not clinician-reviewed.]

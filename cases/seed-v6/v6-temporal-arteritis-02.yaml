@@ -1,0 +1,83 @@
+id: v6-temporal-arteritis-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: female
+opening: Hello, I have had a headache for a few weeks that is on one side, it is just
+  tender at the temple.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have felt run down with no appetite and a low fever.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three weeks of headache that is worse than anything before, getting more severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: s4
+  text: A brief blur in my right eye yesterday and I saw double for a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: Polymyalgia rheumatica; I take no steroids at the moment.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s5
+  text: Jaw pain after a few minutes of chewing and a tender lump over the right temple;
+    temperature 37.8.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: vitals
+  text: Blood pressure 139/85, pulse 87, temperature 38.0 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: ESR 87 mm/h (below 30) HIGH and CRP 155 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: exam
+  text: A tender, thickened, non-pulsatile right temporal artery, and normal vision
+    at the moment.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: Temple tenderness, jaw pain on chewing, brief visual symptoms and a very
+  high ESR suggest giant cell arteritis, which needs same-day steroids to prevent
+  permanent blindness. [Written by Claude, not clinician-reviewed.]

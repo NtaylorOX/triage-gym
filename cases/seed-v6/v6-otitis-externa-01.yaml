@@ -1,0 +1,82 @@
+id: v6-otitis-externa-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 16
+  sex: male
+opening: Sorry to bother you, I have a blocked sore ear and it hurts when I touch
+  the outside.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I swim three times a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days, with the pain increasing and some discharge since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever, no swelling behind the ear, and no dizziness; hearing is a bit muffled.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: No diabetes; no previous ear surgery or grommets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: exam
+  text: Red, swollen ear canal with some debris, painful when the ear is pulled, and
+    the eardrum cannot be seen.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: No tests done.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 36.7 C, pulse 71, blood pressure normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+rationale: An itchy painful ear after swimming with a tender swollen canal is otitis
+  externa that usually needs ear drops, so book a GP appointment in the next few days.
+  [Written by Claude, not clinician-reviewed.]

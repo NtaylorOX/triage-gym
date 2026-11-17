@@ -1,0 +1,82 @@
+id: v6-acute-stroke-wakeup-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: female
+opening: I woke up a bit clumsy on my right side and my mouth feels odd.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have atrial fibrillation and high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: I found it when I woke up three hours ago; it has not changed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: The right side of my face droops, my right arm drifts down and my speech is
+    slurred.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever and no rash, no headache, but I dropped my cup.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: Atrial fibrillation and high blood pressure; I take apixaban but I missed
+    a few doses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: vitals
+  text: Blood pressure 176/106, pulse 101 irregular, glucose 7.1 mmol/L.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: exam
+  text: Right facial droop, right arm drift, slurred speech, and reduced power in
+    the right hand.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: Facial droop, arm weakness and slurred speech are the signs of a stroke,
+  and 999 is needed now because clot-busting treatment works only in the first hours.
+  [Written by Claude, not clinician-reviewed.]

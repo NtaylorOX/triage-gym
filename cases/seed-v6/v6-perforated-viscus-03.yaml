@@ -1,0 +1,84 @@
+id: v6-perforated-viscus-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: female
+opening: 'Quick question: I feel a bit bloated and the pain has spread across my tummy.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take diclofenac for arthritis and I have had a bit of indigestion lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had stomach ulcers before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began suddenly three hours ago in the upper tummy and it is spread all
+    over now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: tests
+  text: Air under the diaphragm on the chest X-ray and white cells 23 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: The tummy is rigid and board-like, with tenderness all over and no bowel sounds.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Pulse 114, blood pressure 100/55, temperature 38.1 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: I have vomited once; no blood, but I have not passed wind.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: Fever of 38.2 and the pain is severe; every bump in the car made it worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+rationale: Sudden severe tummy pain with a rigid abdomen and free air under the diaphragm
+  is a perforation with peritonitis and needs 999 for emergency surgery. [Written
+  by Claude, not clinician-reviewed.]

@@ -1,0 +1,82 @@
+id: v6-pulmonary-embolism-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: male
+opening: My calf has been a bit sore after the long drive, and I feel a bit short
+  of puff.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take the contraceptive pill and I smoke.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It crept on over four days and has been worse today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever, no rash, but my left calf is swollen and sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: Yes, a sharp side pain on breathing, breathlessness on small effort, and I
+    felt faint on the stairs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: hist
+  text: I had an operation recently and I take the pill; no blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: exam
+  text: The left calf is swollen and tender, and the nurse heard nothing wrong in
+    my chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: tests
+  text: D-dimer was 3180 (below 500) HIGH, and the ECG showed a fast rate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Pulse 120, oxygen 89% on air, blood pressure 108/65, breathing 24 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Breathlessness with pleuritic pain, a fast pulse and low oxygen after a
+  recent operation or long flight is a suspected pulmonary embolism and needs 999.
+  [Written by Claude, not clinician-reviewed.]

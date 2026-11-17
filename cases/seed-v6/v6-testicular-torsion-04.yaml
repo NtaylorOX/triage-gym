@@ -1,0 +1,81 @@
+id: v6-testicular-torsion-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 23
+  sex: male
+opening: Sorry to bother you, I have had a stomach ache and felt sick since last night.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have not had any injury.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started suddenly about five hours ago, and the pain is much worse now.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 64, blood pressure 133/73, oxygen 99%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Urine dipstick was negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: The left testicle lies higher and horizontally compared with the right and
+    any touch causes severe pain.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: I have vomited twice, no blood and no problems passing water.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s5
+  text: No fever; the pain is severe and the left testicle is swollen and very tender.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+rationale: Sudden severe testicular pain in a young male with a high, tender testicle
+  is torsion until proven otherwise, and needs 999 because surgery within hours saves
+  the testicle. [Written by Claude, not clinician-reviewed.]

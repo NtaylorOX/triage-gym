@@ -1,0 +1,82 @@
+id: v6-recurrent-migraine-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 23
+  sex: female
+opening: 'Quick question: My head throbs on one side and I feel sick, it happens again
+  and again.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I see flashing zigzag lights for about 20 minutes beforehand.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Years of these, but they are now twice a week and last up to a day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s4
+  text: The zigzags last about 20 minutes then clear fully; no numbness or weakness
+    or slurred speech, same pattern as always.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s5
+  text: No fever, no stiff neck, no rash; light and noise bother me during an attack.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: hist
+  text: I take sumatriptan and ibuprofen; I am on the combined pill.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: vitals
+  text: Blood pressure 121/68, pulse 71.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: exam
+  text: Normal neurology and eye exam; blood pressure normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: Recurring headaches with the same aura pattern, sickness and light sensitivity
+  are migraines; a GP can review preventive treatment in the next few days. [Written
+  by Claude, not clinician-reviewed.]
