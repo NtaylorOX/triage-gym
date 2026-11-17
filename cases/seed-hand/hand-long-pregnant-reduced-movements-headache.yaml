@@ -1,0 +1,54 @@
+id: hand-long-pregnant-reduced-movements-headache
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: female
+opening: Hello, sorry my English not so good. I am pregnant, thirty-six weeks. The
+  baby not moving like before, and I have the pain in the head, and my feet are big.
+  My husband say wait until morning.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: This morning I feel her a little, maybe two times. Yesterday she move many
+    times, in the night also. Now nothing since lunch.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you feel the baby move last, and is it moving less than yesterday?
+  observable: true
+- id: f2
+  text: The head is bad, since yesterday. Sometimes I see small light, like stars.
+    The midwife measure last week, she say a little high, one thirty-eight over eighty-eight.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the headache bad, do you see spots or flashing lights, and did anybody
+    measure your blood pressure?
+  observable: true
+- id: f3
+  text: Pain here, under the ribs on the right, little bit. No blood. No water.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any pain in the tummy under the ribs, any blood, or water
+    coming from the vagina?
+  observable: true
+- id: f4
+  text: No diabetes. My husband is here, he have a car. Is it very bad?
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have diabetes or any other illness, and who can take you to
+    the hospital now?
+  observable: true
+- id: f5
+  text: Yes, the pink papers, in my bag. No contractions.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have your pregnancy notes with you, and have you felt any tightening
+    or contractions?
+  observable: true
+rationale: Thirty-six weeks pregnant with no baby movements since lunch, a headache
+  since yesterday with flashing lights, right upper abdominal pain and a borderline
+  blood pressure last week. Possible pre-eclampsia with reduced fetal movements, needing
+  same-day maternity assessment now. [Written by Claude, not clinician-reviewed.]

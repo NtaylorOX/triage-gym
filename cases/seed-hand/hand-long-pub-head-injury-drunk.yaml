@@ -1,0 +1,67 @@
+id: hand-long-pub-head-injury-drunk
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 26
+  sex: male
+opening: Mate got hit in the pub car park with a bottle or a fist, I dunno, about
+  an hour ago. He's fine, he's just a bit sleepy and he's been sick. We're all a bit
+  wasted to be fair. He keeps saying it's nothing.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: He went down like a sack and was out for maybe a minute, I thought he was
+    dead. Now he wakes up if you shake him but he says weird stuff, like he asked
+    what pub we were in twice.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did he pass out at any point, and can you wake him up easily and get
+    proper answers?
+  observable: true
+- id: f2
+  text: Right side of his head above the ear, there's a big swelling like an egg and
+    a bit of blood in his hair. Nothing from the nose. There's a bit of watery stuff
+    behind his ear, maybe.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Where was he hit and is there a lump, a cut or blood coming from his
+    ears or nose?
+  observable: true
+- id: f3
+  text: Three times now. His head's killing him, he's been holding it. No fit. His
+    hand twitched a bit when he was in the car, I think.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How many times has he been sick, and has he had any twitching, a fit,
+    or complained of a bad headache?
+  observable: true
+- id: f4
+  text: He's breathing a bit slow and snorey. Kinda grey looking. He just went quiet
+    again.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is his breathing normal, and is he going pale, clammy or noisy when
+    he breathes?
+  observable: true
+- id: f5
+  text: He's on the back seat on his back. I'm not too bad, I've had less than the
+    rest of them. I can ring.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he lying on his back or can you put him on his side, and is there
+    someone sober who can ring for help?
+  observable: true
+- id: f6
+  text: The Plough on the A road, the car park round the back. Dan's with him.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What's the nearest road or pub name so the ambulance can find you,
+    and is anyone with him at the moment?
+  observable: true
+rationale: An hour after a blow to the right side of the head with a loss of consciousness,
+  a boggy swelling and possible fluid behind the ear, repeated vomiting, severe headache,
+  a twitch, repeated questions, slow snoring breathing and a grey colour, in an intoxicated
+  young man. A probable skull fracture with an intracranial bleed and a falling conscious
+  level, needing an ambulance now. [Written by Claude, not clinician-reviewed.]

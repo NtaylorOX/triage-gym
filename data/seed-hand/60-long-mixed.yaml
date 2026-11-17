@@ -1,0 +1,367 @@
+- id: long-dementia-carer-fall-retention
+  p: [86, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: unreliable_historian
+  open: "It's my husband Ken, he's eighty-six, he has the memory problems. He's not himself since Sunday, he's got very grumpy and he keeps holding his tummy and his hip. He had a tumble in the night I think, but he says he didn't. He won't let me near him."
+  t:
+    - th: "An older man with dementia, a possible fall, a painful tummy and hip and a change in behaviour. The history will come mostly from his wife, and he may deny things. I will start with the fall and walking."
+      q: "Did you see him fall or find him on the floor, and can he walk on that leg today?"
+      a: "I found him on the bathroom floor Monday at about four in the morning, he said he was just resting. He's been walking but he winces and he's sort of dragging the left leg. He says it's fine."
+      rf: true
+    - th: "A found-on-the-floor fall with a limp and a painful hip is a possible fracture even if he is walking. Next his tummy and what he is passing."
+      q: "When did he last pass urine, and has his tummy got bigger or hard?"
+      a: "He's been up and down to the toilet all night but nothing seems to come, just dribbles. His tummy is big and tight, like a football low down, he flinches if I touch it. He's wet himself twice, which he never does."
+      rf: true
+    - th: "Small dribbles with a swollen, tender lower tummy and new wetting suggest urinary retention with overflow, which is painful and can harm the kidneys. Next his bowels, because constipation is a common cause."
+      q: "When did his bowels last open, and is he eating and drinking?"
+      a: "I can't remember, Thursday maybe. He won't eat, he's been picking at things, and he hardly drinks."
+    - th: "No bowel action for several days with poor intake adds to the picture. I need to know whether he is feverish or more confused than his usual."
+      q: "Is he hot or shivery, and is he more muddled than usual, such as not knowing you?"
+      a: "He felt warm yesterday and shivery in the night. He's much more muddled, he called me by his sister's name, and he thinks he's at his old work."
+      rf: true
+    - th: "Fever with new confusion on top of dementia fits delirium, probably from urinary infection and retention. I want any measurements, since an older man with a fever and retention can deteriorate."
+      q: "Have you any thermometer or oxygen reading, and does he seem breathless or very drowsy?"
+      a: "The thermometer said 38.4. I don't have the clip thing. He's not breathless but he's very sleepy this afternoon, he keeps shutting his eyes."
+    - th: "A temperature of 38.4 and increasing sleepiness. He needs hospital today. I will check his medicines and any blood thinners, since there was a fall."
+      q: "What tablets does he take, and is he on any blood thinners or sleeping tablets?"
+      a: "A water tablet, something for his prostate, and the memory tablet. And a blood thinner for his heart, apixaban. And a night-time tablet to help him sleep, the doctor gave it in the summer."
+  fin:
+    th: "An eighty-six-year-old with dementia found on the floor, with a limp and hip pain, a swollen tender bladder with dribbling and wetting, no bowel action for days, a temperature of 38.4, new confusion and increasing sleepiness, on apixaban and a sedative. Probable urinary retention and infection with delirium and a possible hip injury. Same-day hospital care."
+    advice: "Ken needs to be seen in hospital today. He may have a blocked bladder and an infection, which is making him confused, and he may have injured his hip in the fall. Please take him to A&E now, or call 999 if he's too sleepy or sore to move safely. Tell them he's on apixaban, that he fell on Monday, that his temperature was 38.4, and take his tablet list. If he becomes very drowsy, very breathless or can't be woken, call 999 straight away."
+
+- id: long-tangled-chest-angina
+  p: [63, male]
+  gold: emergency
+  style: rambling
+  open: "I don't know where to start, the knee's been bad since the gardening and my back is stiff, I'm just tired and I've had indigestion on and off for a few weeks but today I had it worse when I walked to the post office. The wife wants me to ring someone. It's probably my knee."
+  t:
+    - th: "A man lists several vague complaints but mentions that indigestion was worse when walking. That exertional pattern is the one I need to explore, whatever he says about the knee."
+      q: "Tell me about the indigestion. Where is it, what brings it on, and what makes it better?"
+      a: "Up in my chest, kind of behind the bone, a tight burning thing. It comes when I walk up the hill or carry the shopping and goes if I stop for a few minutes. I took Rennies, they didn't really do much. It's got a bit more frequent."
+      rf: true
+    - th: "A tight central chest feeling that comes with exertion, eases with rest, and is getting more frequent. This is a pattern for angina that may be unstable. I need to know about today's episode."
+      q: "Did today's episode go away when you rested, and are you having any of it now?"
+      a: "At the post office it came on after about two hundred yards and I stood still for ten minutes, then it went. Then at lunch I sat down and I had a bit again, just sitting. It's mild now, a dull ache."
+      rf: true
+    - th: "A pain at rest today, which makes this unstable angina or a possible heart attack. I will ask about other symptoms and risk factors."
+      q: "Have you felt sweaty, sick, breathless or had the pain going into your arm or jaw?"
+      a: "A bit sweaty at lunchtime, I thought it was the soup. Not sick. My left arm feels a bit heavy now you say it, but I've been carrying that bag."
+      rf: true
+    - th: "A cluster of symptoms that fits a heart attack. I will check his risk factors."
+      q: "Do you have high blood pressure, diabetes or high cholesterol, do you smoke, and has anyone in your family had heart disease?"
+      a: "Blood pressure tablets. I smoke about ten a day, been at it since I was seventeen. My dad died at fifty-nine, heart attack in the garden."
+    - th: "Several major risks and a father who died young. I want to check any readings he has, and whether he has any aspirin allergy for the call handler."
+      q: "Has anyone taken your pulse or blood pressure today, and are you allergic to aspirin or on any blood thinners?"
+      a: "The wife took it, one forty-eight over ninety-four and the pulse was ninety-six. No allergies, no blood thinners."
+    - th: "A raised blood pressure and a normal-ish pulse do not lower the concern. The pain at rest plus exertional history make this an emergency."
+      q: "Is the discomfort still there right now, and is anyone with you?"
+      a: "A dull ache, yes. The wife is here, she's making me a cup of tea, she's been nagging me."
+  fin:
+    th: "Weeks of exertional chest tightness getting more frequent, a pain at rest today with sweating and a heavy left arm, in a smoker with high blood pressure and a father who died of a heart attack at fifty-nine. Probable unstable angina or heart attack, needing an ambulance now."
+    advice: "Your wife is right to nag. This sounds like your heart, not your knee, and the pain at rest today means it needs treating now. Please call 999, sit down and rest, and don't drive or walk anywhere. Unless you are allergic, the call handler may tell you to chew an aspirin. Leave the tea, and tell them about the ache at rest, the heavy arm, your smoking and your dad's heart attack."
+
+- id: long-pub-head-injury-drunk
+  p: [26, male]
+  gold: emergency
+  style: intoxicated
+  open: "Mate got hit in the pub car park with a bottle or a fist, I dunno, about an hour ago. He's fine, he's just a bit sleepy and he's been sick. We're all a bit wasted to be fair. He keeps saying it's nothing."
+  t:
+    - th: "An intoxicated group with a friend hit on the head an hour ago, now sleepy and vomiting. Alcohol can hide the signs of a serious head injury, so I should treat sleepiness and vomiting as significant. The friend is an unreliable historian, so I need basic facts."
+      q: "Did he pass out at any point, and can you wake him up easily and get proper answers?"
+      a: "He went down like a sack and was out for maybe a minute, I thought he was dead. Now he wakes up if you shake him but he says weird stuff, like he asked what pub we were in twice."
+      rf: true
+    - th: "A loss of consciousness, and repeated questions with sleepiness. These are warning signs for a brain injury. Next the injury itself."
+      q: "Where was he hit and is there a lump, a cut or blood coming from his ears or nose?"
+      a: "Right side of his head above the ear, there's a big swelling like an egg and a bit of blood in his hair. Nothing from the nose. There's a bit of watery stuff behind his ear, maybe."
+      rf: true
+    - th: "A boggy swelling above the ear with possible fluid behind it suggests a skull fracture. I should ask about the vomiting and any fits."
+      q: "How many times has he been sick, and has he had any twitching, a fit, or complained of a bad headache?"
+      a: "Three times now. His head's killing him, he's been holding it. No fit. His hand twitched a bit when he was in the car, I think."
+      rf: true
+    - th: "Repeated vomiting with a severe headache and a twitch. This is a possible bleed. I need his breathing and colour."
+      q: "Is his breathing normal, and is he going pale, clammy or noisy when he breathes?"
+      a: "He's breathing a bit slow and snorey. Kinda grey looking. He just went quiet again."
+      rf: true
+    - th: "Slow, snoring breathing, a grey colour and drifting off are signs of a falling conscious level. This is an emergency. I need to be sure someone safe stays with him, with his airway protected."
+      q: "Is he lying on his back or can you put him on his side, and is there someone sober who can ring for help?"
+      a: "He's on the back seat on his back. I'm not too bad, I've had less than the rest of them. I can ring."
+    - th: "Give simple instructions to protect his airway and ring now. A final check on whether the others are with him and the location."
+      q: "What's the nearest road or pub name so the ambulance can find you, and is anyone with him at the moment?"
+      a: "The Plough on the A road, the car park round the back. Dan's with him."
+  fin:
+    th: "An hour after a blow to the right side of the head with a loss of consciousness, a boggy swelling and possible fluid behind the ear, repeated vomiting, severe headache, a twitch, repeated questions, slow snoring breathing and a grey colour, in an intoxicated young man. A probable skull fracture with an intracranial bleed and a falling conscious level, needing an ambulance now."
+    advice: "Call 999 right now and tell them 'head injury, knocked out, vomiting, slow snoring breathing, getting less responsive', and give the pub name and car park. Roll him onto his side with his head tilted back a little so he can't choke, and don't leave him alone. Don't give him anything to eat or drink. Stay on the phone and tell the crew about the alcohol, the fluid behind the ear and the twitch."
+
+- id: long-child-new-diabetes
+  p: [6, female]
+  gold: emergency
+  style: vague
+  open: "She's been a bit off for about two weeks, sleepy, going to the toilet loads, wet the bed which she hasn't done since she was three. I thought maybe a growth spurt. Tonight she's been sick and her breath smells funny, like nail polish remover. Not sure it's anything."
+  t:
+    - th: "A six-year-old with two weeks of tiredness, frequent urination, bedwetting and now vomiting and breath that smells of nail polish remover. This is new type one diabetes with ketoacidosis until proven otherwise. I need to ask about thirst and weight, but first how she is now."
+      q: "Is she awake and responding normally right now, and is she breathing fast or deeply?"
+      a: "She's awake, she's lying on the sofa and she's very floppy, her eyes keep closing. She's breathing deep and sort of fast, like she's puffing, even when she's lying still."
+      rf: true
+    - th: "Floppy, drowsy and breathing deeply and fast. This is the picture of severe diabetic ketoacidosis. I need to confirm the story and make sure there is help with her."
+      q: "Has she been drinking a lot, and has she lost weight lately?"
+      a: "Drinking like a fish, she was drinking from the bath tap. She's lost weight, her school trousers are falling off. My mum said she looks thin."
+      rf: true
+    - th: "Intense thirst with weight loss. This confirms the story. I should check for abdominal pain and any glucose reading."
+      q: "Does she have tummy pain, and has anyone checked her sugar, for example with a meter at home or from a relative with diabetes?"
+      a: "She said her tummy hurts. My dad is type two diabetic, he has a meter, I tried it and it just says HI."
+      rf: true
+    - th: "A meter reading of HI means very high blood sugar. This needs an ambulance now. Check the airway and give safety instructions."
+      q: "Is she able to sit up and answer questions or has she gone unresponsive, and who is with you?"
+      a: "She answers if I shout but then she's gone again. My husband's here."
+  fin:
+    th: "Two weeks of tiredness, thirst, bedwetting and weight loss in a six-year-old, now vomiting, with ketone breath, deep fast breathing, floppiness, abdominal pain and a meter reading of HI. Diabetic ketoacidosis with a falling conscious level, needing an ambulance now."
+    advice: "Please call 999 right now. This looks like very high blood sugar from undiagnosed diabetes, and she needs treatment in hospital straight away. Put her on her side if she becomes less responsive, don't give her food or drink, and don't give any insulin of your dad's. Tell the crew about the weight loss, the thirst, the breath and the meter reading, and unlock the front door."
+
+- id: long-pregnant-reduced-movements-headache
+  p: [29, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: second_language
+  open: "Hello, sorry my English not so good. I am pregnant, thirty-six weeks. The baby not moving like before, and I have the pain in the head, and my feet are big. My husband say wait until morning."
+  t:
+    - th: "A woman at thirty-six weeks reporting reduced baby movements, headache and swollen feet, with limited English. Reduced movements need same-day assessment. I will use short simple questions."
+      q: "When did you feel the baby move last, and is it moving less than yesterday?"
+      a: "This morning I feel her a little, maybe two times. Yesterday she move many times, in the night also. Now nothing since lunch."
+      rf: true
+    - th: "Few movements this morning and none since lunch. This is a red flag in late pregnancy. I need the headache and her blood pressure."
+      q: "Is the headache bad, do you see spots or flashing lights, and did anybody measure your blood pressure?"
+      a: "The head is bad, since yesterday. Sometimes I see small light, like stars. The midwife measure last week, she say a little high, one thirty-eight over eighty-eight."
+      rf: true
+    - th: "A strong headache with flashing lights and a borderline blood pressure last week raises the concern for pre-eclampsia as well. I need to check for pain, bleeding and waters."
+      q: "Do you have any pain in the tummy under the ribs, any blood, or water coming from the vagina?"
+      a: "Pain here, under the ribs on the right, little bit. No blood. No water."
+    - th: "Right upper abdominal pain, flashing lights and a headache. This needs hospital today. Does she have any way to get there, and any other health conditions?"
+      q: "Do you have diabetes or any other illness, and who can take you to the hospital now?"
+      a: "No diabetes. My husband is here, he have a car. Is it very bad?"
+    - th: "She asks if it is bad. I should be honest and calm. I will check that she has her notes and nothing else is wrong, then advise going now."
+      q: "Do you have your pregnancy notes with you, and have you felt any tightening or contractions?"
+      a: "Yes, the pink papers, in my bag. No contractions."
+  fin:
+    th: "Thirty-six weeks pregnant with no baby movements since lunch, a headache since yesterday with flashing lights, right upper abdominal pain and a borderline blood pressure last week. Possible pre-eclampsia with reduced fetal movements, needing same-day maternity assessment now."
+    advice: "Please go to the hospital maternity unit now, do not wait until morning. When the baby moves less and you have a bad headache and flashing lights, the doctors need to check you and the baby straight away. Your husband can drive you, and please take your pink pregnancy notes. If you cannot go quickly, or you have bleeding, strong pain or a fit, call 999."
+
+- id: long-health-anxiety-benign
+  p: [35, male]
+  gold: routine
+  style: anxious
+  open: "I've got a long list, sorry. I've had a flutter in my chest, a tingling in my left hand, a headache on and off, I felt dizzy in the shower, I've got a lump behind my ear, my stomach's been gurgly and I've read online it could be like seven different cancers. I haven't slept well for a week."
+  t:
+    - th: "A long list of symptoms with a lot of online reading and poor sleep. Many are probably benign, but I must not dismiss them. I will start with the ones that matter most: chest, hand and head."
+      q: "Tell me about the flutter in your chest. How long does it last, and does it come with chest pain, breathlessness or fainting?"
+      a: "A few seconds, like a skipped beat, mostly when I'm lying in bed or sat still. No pain, I'm not breathless, I haven't fainted. My watch says my heart's normal, it said sixty-eight."
+    - th: "Brief skipped beats at rest with a normal watch reading are typically harmless ectopics. Now the tingling hand and headache."
+      q: "The tingling in your hand, is it constant or does it come with your neck or position, and any weakness, facial droop or speech trouble?"
+      a: "It's in the fingertips, mainly after I've been on the laptop for ages or lying on my arm. No weakness. No face thing or speech trouble. It goes when I shake my hand."
+    - th: "Positional hand tingling with no weakness or speech change points to nerve compression. Next the headache and the dizzy spell."
+      q: "How is the headache, and is the dizziness a spinning feeling or feeling faint, and what was happening when it began?"
+      a: "A dull one across the forehead, mostly in the afternoon at work. The shower thing was feeling faint after a hot shower, it was gone in a minute. I hadn't eaten."
+    - th: "A tension-type headache and a brief faint feeling in a hot shower without eating. Now the lump behind the ear, which can be a normal node."
+      q: "What does the lump behind your ear feel like, and have you had any fever, sore throat, weight loss or night sweats?"
+      a: "A little pea thing, soft, moves, I can feel it more when I press. No fever. I had a cold two weeks ago. No weight loss, I'm actually eating more because I'm stressed."
+    - th: "A small mobile soft node after a cold with no systemic features is reassuring. The stomach symptoms are next."
+      q: "Describe the stomach, any blood, black stools, vomiting, or pain, and has your bowel habit changed?"
+      a: "Just noisy, bloated sometimes after dinner. No blood. Bowels regular. No vomiting."
+    - th: "No alarm features. His general mood and sleep matter, because stress and worry are driving the symptoms. I will ask about thoughts of harming himself."
+      q: "How is your mood, and have you had any thoughts of harming yourself?"
+      a: "I'm anxious more than low. No, nothing like that. I just want someone to say I'm not ill."
+    - th: "A health-anxiety pattern with no red flags. A routine GP appointment for an examination and discussion is the right route. Last, caffeine and alcohol."
+      q: "How much coffee and alcohol do you have, and what is going on at work or home that might be stressing you?"
+      a: "Four or five coffees. A couple of pints Fridays. My dad had a heart attack at fifty-two in August, which is why I've been searching everything."
+  fin:
+    th: "A week of poor sleep with a long list: brief skipped beats at rest with a normal watch rate, positional fingertip tingling, tension-type afternoon headache, a faint feeling after a hot shower without food, a small mobile node behind the ear after a cold, and a bloated gurgly stomach, with no red flags. Heavy caffeine, a father's recent heart attack and a health-anxiety pattern. Suitable for a routine GP appointment."
+    advice: "Nothing on your list sounds dangerous, and several of the symptoms have ordinary explanations such as stress, caffeine, nerve pressure from your laptop position and a node after a cold. Given your dad's heart attack, it makes sense to book a routine GP appointment, have a proper check including blood pressure and a heart tracing, and talk about the worry. Cutting back on coffee and online searching will help. Call 999 if you get crushing chest pain, fainting or weakness on one side, and contact your GP the same day if your mood drops badly."
+
+- id: long-teen-late-period-abdominal-pain
+  p: [16, female]
+  gold: emergency
+  style: minimising
+  open: "Hi. I have a stomach ache, low down on one side, and I feel faint. It's nothing, probably my period which is a bit late. Please don't tell my mum."
+  t:
+    - th: "A teenager with one-sided low abdominal pain, faintness and a late period, who asks me to keep it from her mum. Ectopic pregnancy has to be considered. I will be kind and ask clearly, without judgement."
+      q: "I'll keep this between us as far as I safely can. Which side is the pain, and has it come on suddenly or slowly?"
+      a: "The right, down by my hip. It started this morning in maths and it's getting worse. It's like a stabbing thing."
+    - th: "A one-sided, worsening stabbing pain with a late period. I need to ask about bleeding and the chance of pregnancy."
+      q: "Have you had any bleeding or spotting, and is there any chance you could be pregnant?"
+      a: "A bit of brown spotting yesterday. I... there might be. I did a test and it was a faint line, I didn't believe it. I'm six weeks late maybe. I haven't told anyone."
+      rf: true
+    - th: "A positive test, spotting and one-sided pain make ectopic pregnancy likely. I need to check for shoulder pain and signs of internal bleeding."
+      q: "Do you have pain at the tip of your shoulder, feel dizzy or sweaty when you stand, or feel like you might faint?"
+      a: "My shoulder hurts on that side, I thought I slept on it wrong. I nearly passed out in the toilets. I'm cold and sweaty."
+      rf: true
+    - th: "Shoulder-tip pain, near-fainting and a cold sweat are signs of bleeding inside the abdomen. This is an emergency. I need to know whether she is alone and where she is."
+      q: "Where are you right now, and is there an adult, like a teacher or nurse, who can be with you?"
+      a: "I'm at school, in the medical room. The first aider is here. She doesn't know. Can you really not tell my mum?"
+    - th: "She is worried about confidentiality. I should be honest about what must happen: an ambulance, and that an adult at school will help. I will confirm her safety and then escalate."
+      q: "Is it okay if I ask the first aider to help you call for an ambulance right now?"
+      a: "Okay. I'm scared. Yeah."
+  fin:
+    th: "A sixteen-year-old with a late period and a faint positive test, worsening right-sided stabbing pain, spotting, shoulder-tip pain, near-fainting and a cold sweat. A probable ruptured ectopic pregnancy with internal bleeding, needing an ambulance now."
+    advice: "You've been really brave telling me. These signs mean you may be bleeding inside, which is an emergency, so the first aider needs to call 999 right now. Lie down with your legs raised, don't eat or drink, and tell the ambulance crew everything you told me. The hospital team will look after you kindly and privately, and you won't be in trouble. A grown-up you trust will need to be told, and I can help you work out how."
+
+- id: long-smoker-weight-loss-cough
+  p: [68, male]
+  gold: routine
+  acc: [routine, urgent]
+  style: minimising
+  open: "The wife's sent me. I've had a cough since the spring and I'm a bit tired and I've dropped some weight, but I put it down to the heat and not eating as much since I retired. I'm a smoker, been one for fifty years, I know, I know."
+  t:
+    - th: "A long-term smoker with a months-long cough, tiredness and weight loss. These are features that need a prompt investigation for lung cancer or other serious illness. I need the details, starting with the cough and any blood."
+      q: "Has the cough changed, and have you coughed up any blood or had any chest pain or hoarseness?"
+      a: "It's a smoker's cough, but it's different now, deeper. Once or twice there was a bit of pink in the phlegm. No chest pain. My voice goes a bit croaky by the evening."
+    - th: "A changed cough with some blood-streaked phlegm and a hoarse voice. These warrant an urgent referral, though not an emergency unless he is breathless or bleeding heavily. I need to know about his breathing and the weight loss."
+      q: "How much weight have you lost, over what time, and are you short of breath at rest or on small efforts?"
+      a: "About a stone and a half since March. I'm puffed on the hill but fine on the flat. Not at rest."
+    - th: "Significant weight loss and breathlessness only on hills. Now night sweats and fever, and then appetite."
+      q: "Have you had any night sweats or fevers, and how is your appetite?"
+      a: "Some sweats, the sheets are damp a couple of times a week. Appetite's poor, I just don't fancy things."
+    - th: "Night sweats and poor appetite add to the concern. Ask about bone pain, headaches and swelling in the neck which may suggest spread."
+      q: "Do you have any bone pain, new headaches, confusion, or swelling or lumps in your neck or face?"
+      a: "Back pain on and off, I put it down to age. No headaches, no lumps. My face is fine."
+    - th: "A back pain may or may not be related. He is clinically stable and talking in full sentences. A prompt GP appointment with a chest X-ray and urgent referral is suitable. A final check on the home situation."
+      q: "Have you ever had a chest X-ray, and do you take any blood thinners or have lung problems like COPD?"
+      a: "My last X-ray was years ago for a chest infection. I have a puffer for breathing, my COPD I suppose. No blood thinners."
+    - th: "A history of COPD and heavy smoking. Last check on safety and support, since he has been minimising."
+      q: "Are you managing at home, eating and drinking, and does the wife know about the blood in the phlegm?"
+      a: "I'm managing. She knows about the weight. I haven't told her about the pink bit."
+  fin:
+    th: "A fifty-year smoker with a changed deeper cough since spring, a few blood-streaked sputum episodes, evening hoarseness, a stone and a half of weight loss, night sweats, poor appetite, back pain, breathlessness only on hills, stable and managing at home. Suspicious for lung cancer, needing a prompt GP appointment this week and an urgent chest X-ray and referral."
+    advice: "Thank you for telling me everything, and please do tell your wife about the blood. A cough that has changed, together with weight loss, sweats and some blood in the phlegm, needs to be checked quickly, so please book a GP appointment in the next day or two and say 'cough with blood and weight loss'. They will arrange an urgent chest X-ray and a referral. Stopping smoking will help whatever the cause. Go to A&E or call 999 if you cough up more than a spoonful of blood, become very breathless or have chest pain."
+
+- id: long-postnatal-wound-sepsis
+  p: [31, female]
+  gold: emergency
+  style: tearful
+  open: "I had a caesarean eight days ago, we're home, and I feel awful. Hot and cold, shaky, my tummy scar is really sore and weepy. I'm so tired and I keep crying, I just think I'm a bad mum, the baby won't settle."
+  t:
+    - th: "Eight days after a caesarean with feeling hot and cold, shakiness, a sore weeping wound and tearfulness. Wound infection and sepsis are possible, and her low mood may be real but should not distract from the physical illness. I need the temperature and wound details."
+      q: "What was your temperature, and what does the scar look like, is it red, hot, swollen, or oozing anything?"
+      a: "39.1 just now. The scar's all red and puffy at one end, it's hot, and there's yellow-green stuff coming out that smells. It's gone really tender, I can hardly bear my top touching it."
+      rf: true
+    - th: "A fever of 39.1 with a red, hot, discharging wound is an infected wound with a systemic illness. I need to check for sepsis signs: heart rate, breathing and confusion."
+      q: "Is your heart racing, are you breathing faster than normal, or do you feel dizzy or confused?"
+      a: "My heart's thumping, my watch says 124. I get dizzy standing up. I'm not confused but I keep forgetting why I came into the kitchen."
+      rf: true
+    - th: "A pulse of 124 with dizziness suggests sepsis. Check for other sources such as womb infection or breast problems, and bleeding."
+      q: "Do you have any belly pain besides the scar, heavy or smelly bleeding, or pain or redness in your breasts?"
+      a: "The bleeding's still a bit, the smell's a bit off I think. My tummy aches deep inside. Breasts are okay, just full."
+      rf: true
+    - th: "Possible womb infection as well as a wound infection. Check the blood pressure, the legs and the oxygen as a sign of other complications."
+      q: "Do you have a blood pressure machine or oxygen clip, and is either calf swollen or sore, or are you breathless?"
+      a: "The midwife left a cuff, it says 92 over 58. Not breathless. Legs are fine."
+      rf: true
+    - th: "A blood pressure of 92 over 58 and a pulse of 124 with fever is probable sepsis after childbirth. She needs an ambulance. I will check who is with the baby and with her."
+      q: "Is your partner or someone with you, and is the baby safe with them?"
+      a: "My husband's here with the baby. I feel so awful and I don't want to leave her, she's only little."
+    - th: "She is anxious about leaving the baby. I should be reassuring and explain that treating the infection is the best for her baby too, then escalate."
+      q: "Do you have any allergies to antibiotics, and are you breastfeeding at the moment?"
+      a: "No allergies. Yes I'm breastfeeding, mostly."
+  fin:
+    th: "Eight days after a caesarean with a temperature of 39.1, a red hot discharging wound, a pulse of 124, dizziness, a blood pressure of 92 over 58, deep abdominal ache and offensive bleeding, tearful and exhausted. Probable postnatal sepsis from a wound and possible womb infection, needing an ambulance now."
+    advice: "Getting treated is the best thing you can do for your baby too. This looks like a serious infection that has spread, and it needs antibiotics through a drip in hospital as soon as possible. Please call 999 now and say 'eight days after a caesarean with a fever, a fast pulse and a low blood pressure, possible sepsis'. Stay lying down, let your husband look after the baby, and take your notes and your baby's things if the crew say you can. Feeling tearful is common and a lot of this is the illness, there'll be support for it afterwards."
+
+- id: long-mh-alcohol-chest-passive-ideation
+  p: [50, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: rambling
+  open: "I've had a bad week. The chest's been tight on and off, not sure if it's the drink or the stress. I've been on the vodka since my wife moved out, I don't really know how much. I've missed work. I'm not sleeping. Honestly I wonder what the point of it all is."
+  t:
+    - th: "A man with chest tightness, heavy drinking since his wife left, missed work, no sleep and a comment about the point of it all. There are both physical and mental health risks. I will deal with the chest first, as it could be cardiac, and then ask about suicide."
+      q: "When does the chest tightness happen, does it come with walking or effort, and is it there right now?"
+      a: "It comes in the morning mostly, a tightness and a thumping heart, and it goes after a few drinks. Not with walking. It's a bit there now, a flutter."
+    - th: "Morning symptoms that ease with alcohol suggest withdrawal, with a possibly irregular heart rate. I need to know about the drinking and his last drink."
+      q: "How much are you drinking in a day, and when was your last drink?"
+      a: "Most of a bottle, a litre bottle I mean, I get through it in two days. Last drink was last night about eleven. It's now lunch time and I'm shaking."
+      rf: true
+    - th: "A litre of spirits every two days with a morning tremor suggests significant dependence and withdrawal starting. He is shaking. I need to ask about fits and hallucinations and then the thoughts he alluded to."
+      q: "Have you had any fits, seen or heard anything that isn't there, or felt confused?"
+      a: "No fits. I thought I heard the phone this morning and there was nothing. I'm not confused. Just very shaky and sweaty."
+      rf: true
+    - th: "Possible auditory disturbance and ongoing withdrawal. Now the thoughts he mentioned about the point of it all. I will ask directly and kindly."
+      q: "When you say you wonder what the point is, are you having thoughts of ending your life?"
+      a: "Yes. I've had them since she left. Not tonight. I think about it when I'm on my own in the evenings, mostly. I've not done anything."
+      rf: true
+    - th: "Suicidal thoughts without stated intent tonight, with alcohol and isolation increasing the risk. I need to ask about plan and means without detail."
+      q: "Have you made a plan or decided when, and do you feel you could keep yourself safe tonight?"
+      a: "No plan. I don't think I'd do it tonight. I've got a daughter, she rings on Sundays. But I don't trust myself when I'm drunk."
+    - th: "No plan and a protective daughter, but the alcohol undermines his safety. He needs a same-day medical and mental health assessment, and supervised withdrawal. I will ask about previous seizures or heart problems."
+      q: "Have you ever had a fit when stopping drinking, or been told you have a heart problem, and is anyone with you today?"
+      a: "I had a fit about two years ago, ended up in hospital. No heart problems that I know. I'm on my own, the neighbour might come."
+    - th: "A previous withdrawal fit with current withdrawal and suicidal thoughts. He needs to be seen in hospital today and not left alone. Last check on any pulse reading."
+      q: "Have you got a watch or machine that shows your pulse, and what does it say?"
+      a: "I've got my daughter's old watch. It says 136, which is a lot."
+  fin:
+    th: "A heavy spirit drinker with a morning tremor, sweating, palpitations with a pulse of 136, a possible auditory disturbance, a previous withdrawal fit, suicidal thoughts without a plan or intent tonight, a daughter as a protective factor and no one at home. Alcohol withdrawal with suicide risk, needing same-day hospital assessment."
+    advice: "Thank you for being so honest. Your racing heart and shaking, together with the fit you had before, mean that stopping on your own isn't safe, and the thoughts about ending your life deserve proper help. Please go to A&E today, and ask your neighbour to take you or call 999 if you can't get there safely. Tell them everything you've told me. Don't drink more to steady yourself, the hospital can do this safely. Ring your daughter today as well, and if you ever feel you might act on the thoughts, call 999, or Samaritans free on 116 123."
+
+- id: long-mh-thyroid-vs-anxiety
+  p: [24, female]
+  gold: urgent
+  acc: [urgent, routine]
+  style: chatty
+  open: "I think I've got terrible anxiety because my heart is always racing, I'm shaky, I can't sit still, I've been sweating at night and I'm barely sleeping. I keep snapping at my flatmates. My GP said last month to try breathing exercises. I'm also losing weight which is great, honestly, but my mum is freaking out."
+  t:
+    - th: "A young woman with racing heart, tremor, restlessness, night sweats, poor sleep, irritability and weight loss. This could be anxiety, but a thyroid problem fits the physical features. I will ask about the speed of weight loss and her appetite."
+      q: "How much weight have you lost, over how long, and has your appetite changed?"
+      a: "About a stone and a half over three months. I'm eating more than usual, honestly, I'm always starving. I've not been dieting."
+    - th: "Weight loss despite a bigger appetite is a classic sign of an overactive thyroid. Next the heat intolerance, neck and eyes."
+      q: "Do you feel too hot when others are comfortable, have you noticed a swelling at the front of your neck, or changes in your eyes?"
+      a: "I'm always boiling, I sleep with the window open in winter. My neck feels a bit full when I swallow. My eyes feel gritty and my flatmate says they look big."
+    - th: "Heat intolerance, a fuller neck and bulging eyes fit Graves' disease. I need to check the heart rate and any signs of a thyroid storm, such as high fever and confusion."
+      q: "Do you have a pulse reading or temperature, and have you felt confused, very hot, vomiting, or had diarrhoea?"
+      a: "My watch says my resting pulse is 120. Temperature normal. Not confused. Bowels are a bit loose lately. Not vomiting."
+      rf: true
+    - th: "A resting pulse of 120 is high and needs a same-day blood test and treatment. No storm features. Check her periods and pregnancy, which matter for treatment."
+      q: "Are your periods regular, and could you be pregnant?"
+      a: "Periods have got light and a bit irregular. I'm on the pill and always take it, so I don't think I'm pregnant."
+    - th: "Light periods are consistent with an overactive thyroid. Now mood and safety, since anxiety is part of the picture."
+      q: "How low or anxious are you in yourself, and have you had any thoughts of harming yourself?"
+      a: "Anxious, jittery, but not low. No, I haven't had thoughts of hurting myself. I just want to feel normal."
+    - th: "No suicidal thoughts. She needs blood tests and an urgent GP review today or tomorrow, not breathing exercises. Check for any chest pain or breathlessness."
+      q: "Have you had any chest pain, palpitations that last for hours, breathlessness, or fainting?"
+      a: "The palpitations are constant, but I've not fainted. I get puffed on the stairs now, which is new. No chest pain."
+  fin:
+    th: "Three months of racing heart with a resting pulse of 120, tremor, heat intolerance, night sweats, a stone and a half of weight loss despite eating more, loose bowels, light periods, gritty prominent eyes and a full neck, with new breathlessness on stairs, anxiety but no suicidal thoughts. Probable overactive thyroid needing same-day or next-day blood tests and treatment."
+    advice: "These symptoms sound much more like an overactive thyroid than simple anxiety, and it needs a blood test and treatment soon because your heart rate is high. Please call your GP surgery today and ask for a same-day appointment with thyroid blood tests, saying you have a resting pulse of 120, weight loss and bulging eyes. If it can't be done today, go to urgent care. Call 999 if you get chest pain, severe breathlessness, fainting, a high fever or confusion."
+
+- id: long-mh-schizophrenia-off-meds-chest-infection
+  p: [44, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: guarded
+  open: "It's Mr Hargreave from number nine, I'm ringing about the man next door. He's been shouting at his walls all night, he's told me he's being watched through the sockets. He looks dreadful, he's coughing his lungs up and he's very thin. He says he doesn't need anyone. His family have gone abroad."
+  t:
+    - th: "A neighbour describing a man who may have an untreated psychotic illness and is also coughing and thin. The caller is a third party, so the information is limited, and the man himself is reluctant. I will ask about his safety and what is known."
+      q: "Thank you for ringing. Do you know if he has a mental health diagnosis or has been in hospital before, and does he take any medicines?"
+      a: "I know he has schizophrenia, he told me years ago. He used to get an injection from a nurse every month and I haven't seen her come since the summer. I don't think he takes tablets."
+      rf: true
+    - th: "Probably relapsed after stopping his injection. I need to find out about his state today, starting with the cough and his breathing."
+      q: "Can you see whether he is breathing fast, going blue, or too weak to stand, and how long has the cough been going on?"
+      a: "A couple of weeks the cough, and it's wet. I stood at the door and he was gasping between sentences. His lips looked a bit grey to me in the light. He sat on the step and I thought he'd go over."
+      rf: true
+    - th: "A wet cough for two weeks, gasping between sentences and grey lips. This is a possible severe chest infection and he may be hypoxic. I need to find out whether he has been eating and drinking."
+      q: "Does he seem to be eating and drinking, and does he look dehydrated or confused?"
+      a: "He told me he's not eating because the food's poisoned. There's no milk in his house. He hasn't got any water running I don't think, he keeps shutting the tap off. He seems muddled but I can't tell if that's the illness."
+      rf: true
+    - th: "Refusal of food and water because of delusions, and possibly confusion from infection. He is at risk. I need to find out if he has been threatening anyone or himself."
+      q: "Has he threatened you or anyone, said anything about hurting himself, or has he got anything he could use as a weapon?"
+      a: "He hasn't threatened me. He said he'd rather die than be taken away by them, whoever they are. He's got a kitchen knife he waves, but he hasn't done anything with it."
+      rf: true
+    - th: "A knife that he waves and a statement that he'd rather die than be taken, in the context of paranoia. The police may be needed alongside an ambulance. I will ask whether the neighbour is safe and where he is."
+      q: "Are you in a safe place at the moment, and is he inside his house or outside?"
+      a: "I'm in my kitchen, I locked the door. He's on his front step, he's coughing again, he's got the knife in his pocket I think."
+    - th: "She or he should stay safe and not approach. I will ask for the address, and whether other neighbours or his family are nearby, before escalating."
+      q: "What is the address, and is there anyone from his family or the mental health team you know of who we can contact?"
+      a: "Nine Elm Close, I'm at number eleven. There's a sister in Spain, no number. Nothing else."
+    - th: "Enough information to escalate. The situation is not suitable for the neighbour to handle and needs ambulance and police together. A last check on whether he has any history of violence."
+      q: "Has he ever hurt anyone before, to your knowledge?"
+      a: "No, he's always been gentle, just when he's unwell like this he's frightened. He once chased a lad out of the garden but didn't touch him."
+  fin:
+    th: "A man with schizophrenia whose monthly injection stopped in the summer, now paranoid and refusing food and water, with a two-week wet cough, gasping and grey lips, a knife in his pocket, a statement that he'd rather die than be taken away, and a neighbour who is safe indoors. A relapse of psychosis with a probable severe chest infection, needing an ambulance with police support."
+    advice: "Thank you for ringing, you've done the right thing. Please stay inside with your door locked and don't approach him. Call 999 now, ask for an ambulance and the police, and say that a neighbour with schizophrenia who has stopped his injection is very unwell with a chest infection, is paranoid and has a knife. Give the address, Nine Elm Close, and tell them he's on his step. If you can see him from a safe place, keep an eye on whether he collapses and tell the call handler."

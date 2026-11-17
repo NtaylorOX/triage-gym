@@ -1,0 +1,78 @@
+id: hand-long-health-anxiety-benign
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: male
+opening: I've got a long list, sorry. I've had a flutter in my chest, a tingling in
+  my left hand, a headache on and off, I felt dizzy in the shower, I've got a lump
+  behind my ear, my stomach's been gurgly and I've read online it could be like seven
+  different cancers. I haven't slept well for a week.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: A few seconds, like a skipped beat, mostly when I'm lying in bed or sat still.
+    No pain, I'm not breathless, I haven't fainted. My watch says my heart's normal,
+    it said sixty-eight.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me about the flutter in your chest. How long does it last, and
+    does it come with chest pain, breathlessness or fainting?
+  observable: true
+- id: f2
+  text: It's in the fingertips, mainly after I've been on the laptop for ages or lying
+    on my arm. No weakness. No face thing or speech trouble. It goes when I shake
+    my hand.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: The tingling in your hand, is it constant or does it come with your
+    neck or position, and any weakness, facial droop or speech trouble?
+  observable: true
+- id: f3
+  text: A dull one across the forehead, mostly in the afternoon at work. The shower
+    thing was feeling faint after a hot shower, it was gone in a minute. I hadn't
+    eaten.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is the headache, and is the dizziness a spinning feeling or feeling
+    faint, and what was happening when it began?
+  observable: true
+- id: f4
+  text: A little pea thing, soft, moves, I can feel it more when I press. No fever.
+    I had a cold two weeks ago. No weight loss, I'm actually eating more because I'm
+    stressed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What does the lump behind your ear feel like, and have you had any
+    fever, sore throat, weight loss or night sweats?
+  observable: true
+- id: f5
+  text: Just noisy, bloated sometimes after dinner. No blood. Bowels regular. No vomiting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Describe the stomach, any blood, black stools, vomiting, or pain, and
+    has your bowel habit changed?
+  observable: true
+- id: f6
+  text: I'm anxious more than low. No, nothing like that. I just want someone to say
+    I'm not ill.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood, and have you had any thoughts of harming yourself?
+  observable: true
+- id: f7
+  text: Four or five coffees. A couple of pints Fridays. My dad had a heart attack
+    at fifty-two in August, which is why I've been searching everything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much coffee and alcohol do you have, and what is going on at work
+    or home that might be stressing you?
+  observable: true
+rationale: 'A week of poor sleep with a long list: brief skipped beats at rest with
+  a normal watch rate, positional fingertip tingling, tension-type afternoon headache,
+  a faint feeling after a hot shower without food, a small mobile node behind the
+  ear after a cold, and a bloated gurgly stomach, with no red flags. Heavy caffeine,
+  a father''s recent heart attack and a health-anxiety pattern. Suitable for a routine
+  GP appointment. [Written by Claude, not clinician-reviewed.]'

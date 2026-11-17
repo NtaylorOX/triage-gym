@@ -1,0 +1,80 @@
+id: hand-long-mh-schizophrenia-off-meds-chest-infection
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: male
+opening: It's Mr Hargreave from number nine, I'm ringing about the man next door.
+  He's been shouting at his walls all night, he's told me he's being watched through
+  the sockets. He looks dreadful, he's coughing his lungs up and he's very thin. He
+  says he doesn't need anyone. His family have gone abroad.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: I know he has schizophrenia, he told me years ago. He used to get an injection
+    from a nurse every month and I haven't seen her come since the summer. I don't
+    think he takes tablets.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Thank you for ringing. Do you know if he has a mental health diagnosis
+    or has been in hospital before, and does he take any medicines?
+  observable: true
+- id: f2
+  text: A couple of weeks the cough, and it's wet. I stood at the door and he was
+    gasping between sentences. His lips looked a bit grey to me in the light. He sat
+    on the step and I thought he'd go over.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you see whether he is breathing fast, going blue, or too weak to
+    stand, and how long has the cough been going on?
+  observable: true
+- id: f3
+  text: He told me he's not eating because the food's poisoned. There's no milk in
+    his house. He hasn't got any water running I don't think, he keeps shutting the
+    tap off. He seems muddled but I can't tell if that's the illness.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does he seem to be eating and drinking, and does he look dehydrated
+    or confused?
+  observable: true
+- id: f4
+  text: He hasn't threatened me. He said he'd rather die than be taken away by them,
+    whoever they are. He's got a kitchen knife he waves, but he hasn't done anything
+    with it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has he threatened you or anyone, said anything about hurting himself,
+    or has he got anything he could use as a weapon?
+  observable: true
+- id: f5
+  text: I'm in my kitchen, I locked the door. He's on his front step, he's coughing
+    again, he's got the knife in his pocket I think.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you in a safe place at the moment, and is he inside his house or
+    outside?
+  observable: true
+- id: f6
+  text: Nine Elm Close, I'm at number eleven. There's a sister in Spain, no number.
+    Nothing else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What is the address, and is there anyone from his family or the mental
+    health team you know of who we can contact?
+  observable: true
+- id: f7
+  text: No, he's always been gentle, just when he's unwell like this he's frightened.
+    He once chased a lad out of the garden but didn't touch him.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he ever hurt anyone before, to your knowledge?
+  observable: true
+rationale: A man with schizophrenia whose monthly injection stopped in the summer,
+  now paranoid and refusing food and water, with a two-week wet cough, gasping and
+  grey lips, a knife in his pocket, a statement that he'd rather die than be taken
+  away, and a neighbour who is safe indoors. A relapse of psychosis with a probable
+  severe chest infection, needing an ambulance with police support. [Written by Claude,
+  not clinician-reviewed.]
