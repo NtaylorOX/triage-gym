@@ -1,0 +1,43 @@
+id: hand-tia-resolved
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: male
+opening: Funny thing happened this morning, my right hand went numb and I couldn't
+  get my words out properly for ten minutes or so. It's all fine now so I'm not sure
+  why I'm ringing, the wife made me.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: Started about quarter to nine, was over by five to. Nothing wrong now, I've
+    had my breakfast and everything. Maybe my hand feels a bit tingly still, if I
+    think about it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When exactly did it start and stop, and is anything still not right,
+    like your face, arm, speech or vision?
+  observable: true
+- id: f2
+  text: Blood pressure and cholesterol tablets. Used to smoke twenty a day, gave up
+    about eight years ago. Doctor said once my pulse was a bit irregular but nothing
+    came of it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have high blood pressure, diabetes, an irregular heartbeat or
+    high cholesterol, and do you smoke?
+  observable: true
+- id: f3
+  text: Aye, it says 164 over 92 and the pulse 88, it flashes a little heart symbol
+    which I think means irregular.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a home blood pressure monitor, and what does it say now?
+  observable: true
+rationale: A transient episode of right hand numbness and speech disturbance lasting
+  about ten minutes, residual tingling, high blood pressure, cholesterol, ex-smoker,
+  a possibly irregular pulse and a blood pressure of 164 over 92. Probable TIA, which
+  carries a high short-term stroke risk and needs assessment today. [Written by Claude,
+  not clinician-reviewed.]

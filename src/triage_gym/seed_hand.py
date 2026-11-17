@@ -72,7 +72,7 @@ def check(e: dict[str, Any]) -> list[str]:
             problems.append("low-acuity episode asks fewer than 4 questions")
     elif not flags:
         problems.append("urgent/emergency episode without a red flag reply")
-    seen = numbers(e["open"])
+    seen = numbers(e["open"]) | {str(e["p"][0])}
     for i, t in enumerate(turns):
         if t["q"].count("?") != 1 or not t["q"].strip().endswith("?"):
             problems.append(f"turn {i}: not one question")

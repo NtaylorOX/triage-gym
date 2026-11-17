@@ -1,0 +1,40 @@
+id: hand-asthma-not-responding
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: female
+opening: I've got asthma and I've been wheezy since yesterday and my blue inhaler
+  isn't lasting like it normally does. I'm worried it's getting worse. I'm on my own
+  in the flat.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: I can talk but I have to stop halfway through sometimes, like this. I've done
+    ten puffs since lunch and it helps for about an hour and then it's tight again.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you speak in full sentences right now, and how many puffs have
+    you used in the last few hours?
+  observable: true
+- id: f2
+  text: I do, my normal is about 450. Just now I got 260. I was up twice last night
+    coughing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a peak flow meter, and are you waking at night with it?
+  observable: true
+- id: f3
+  text: No blue, I don't think, I'm just anxious. Preventer, yes, brown one, but I've
+    been rubbish at taking it for a month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are your lips or fingertips blue or are you feeling drowsy, and do
+    you take a steroid preventer inhaler?
+  observable: true
+rationale: Wheeze and tightness with an unusual shortening of reliever effect, speaking
+  in broken sentences, ten puffs in a few hours, night waking and a peak flow of 260
+  against a usual 450. A moderate asthma attack not responding to her reliever needs
+  same-day treatment with nebulisers and steroids. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,40 @@
+id: hand-dvt-calf
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: female
+opening: I think I pulled something in my calf on the flight back from Bali, it's
+  sort of swollen and sore, kind of warm. It's been four days. Probably nothing?
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: No, nothing like that. Breathing's fine. Maybe I get a bit puffed on stairs
+    but I'm unfit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, shortness of breath, or coughed up any
+    blood?
+  observable: true
+- id: f2
+  text: Left only. It's definitely fatter than the right, like a couple of centimetres
+    I measured with my sewing tape. Tender at the back when I squeeze it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is it just one leg, and is it noticeably bigger than the other, red
+    or tender along the vein?
+  observable: true
+- id: f3
+  text: I'm on the combined pill. No clots before. My nan had one in her leg after
+    a hip operation, if that counts.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you on the pill or any hormones, have you had a clot before, or
+    does anyone in your family?
+  observable: true
+rationale: A unilateral swollen tender calf four days after a long-haul flight, on
+  the combined pill, with a family history. A deep vein thrombosis is likely. No chest
+  symptoms, so urgent same-day assessment with a scan rather than an ambulance. [Written
+  by Claude, not clinician-reviewed.]

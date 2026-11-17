@@ -1,0 +1,46 @@
+id: hand-appendicitis-teen
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 16
+  sex: male
+opening: my stomach hurts. started round my belly button last night, now its lower
+  down on the right. mum made me ring
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: constant. like 7. it hurts more when i walk or when mum pressed on it
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the pain constant or coming and going, and how bad is it out of
+    ten?
+  observable: true
+- id: f2
+  text: i was sick once this morning. not hungry at all which is weird for me. mum
+    says i feel warm
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, been sick, or lost your appetite?
+  observable: true
+- id: f3
+  text: 38.1. its not hard, its just really sore in one spot and every bump in the
+    car made it worse
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone taken your temperature, and is your tummy hard or swollen,
+    or is the pain spreading everywhere?
+  observable: true
+- id: f4
+  text: no operations, no medicines. allergic to penicillin, came up in a rash when
+    i was little
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any operations, and are you on any medicines or have any
+    allergies?
+  observable: true
+rationale: Pain that started at the navel and moved to the right lower abdomen, constant,
+  worse on movement, with vomiting, no appetite and a temperature of 38.1. Likely
+  appendicitis, needs surgical assessment today, and he has a penicillin allergy to
+  flag. [Written by Claude, not clinician-reviewed.]
