@@ -1,0 +1,219 @@
+- id: common-cold-adult
+  p: [35, female]
+  gold: self_care
+  style: chatty
+  open: "I've got a streaming nose and a sore throat and I feel rubbish. It started two days ago after my daughter brought something home from nursery. Is there anything I should be doing? I've got a presentation Friday."
+  t:
+    - th: "A runny nose and sore throat for two days after exposure to a child sounds like a common cold. I will check for anything more serious, starting with fever and breathing."
+      q: "Have you had a high temperature, trouble breathing, or any chest pain?"
+      a: "Just a bit warm, nothing mad. My breathing is fine, just a blocked nose. No chest pain."
+    - th: "Mild warmth only and no breathing trouble. Next the throat: severe pain, trouble swallowing or a muffled voice would point elsewhere."
+      q: "Is it difficult to swallow your saliva, and can you open your mouth fully?"
+      a: "It's scratchy and a bit sore when I swallow but I can eat soup. Mouth opens fine."
+    - th: "A mild throat, able to eat and open her mouth. I will check the ears, face and any other warning signs."
+      q: "Do you have face or ear pain, a severe headache, or a stiff neck?"
+      a: "A bit of pressure across my cheeks from the blocked nose. No ear pain. Headache is dull. Neck is fine."
+    - th: "A sinus pressure with a cold, no neck stiffness, and a mild illness at day two. Self-care is right. One last check on risk factors."
+      q: "Do you have asthma, a weak immune system, or are you pregnant?"
+      a: "No to all. I'm quite healthy, honestly, just run down."
+  fin:
+    th: "Two days of runny nose, sore throat and cheek pressure with a low temperature, normal breathing and swallowing, no neck stiffness and no risk factors. A common cold, suitable for self-care."
+    advice: "This sounds like a common cold, which usually clears in a week to ten days. Rest, plenty of fluids, paracetamol for aches, salt-water gargles, and a saline spray for the nose will help. Antibiotics won't. See your GP or call 111 if you get breathing difficulty, a high fever that won't settle, severe throat pain with trouble swallowing, or you're not improving after about ten days."
+
+- id: viral-gastro-adult
+  p: [27, male]
+  gold: self_care
+  style: casual
+  open: "been throwing up since last night and the other end isn't great either. my girlfriend had the same thing. can't keep much down. should I go anywhere?"
+  t:
+    - th: "Vomiting and diarrhoea after contact with someone else who was ill suggests viral gastroenteritis. I need to check for dehydration and any red flags, starting with the vomit and stool."
+      q: "Is there any blood in the vomit or stool, and is the vomit green or black?"
+      a: "no blood, no black. just water and bits of the chicken wrap from yesterday. the other end is watery"
+    - th: "No blood and a watery stool. Next I will check for dehydration."
+      q: "Are you passing urine, and do you feel dizzy when you stand up?"
+      a: "Went about three hours ago, it was darker than normal. a bit dizzy if I stand up quickly but I'm fine sat down"
+    - th: "Dark urine and mild dizziness on standing suggest mild dehydration, which is manageable with oral fluids if he can keep them down. I will check the pain and fever."
+      q: "Do you have severe tummy pain, a high temperature, or a stiff neck?"
+      a: "Just crampy before I go. Temperature's probably a bit up but I haven't measured. No stiff neck."
+    - th: "Crampy pain only, no neck stiffness. Check how long it has gone on and whether he can sip fluids."
+      q: "Can you keep small sips of water or rehydration drink down, and have you been abroad or had any antibiotics recently?"
+      a: "I can keep tiny sips down if I go slow. No travel. No antibiotics. It's been about fourteen hours since it began."
+  fin:
+    th: "About fourteen hours of vomiting and watery diarrhoea after contact with a similarly ill partner, no blood, mild dehydration, able to take sips, no severe pain, travel or antibiotics. Viral gastroenteritis, suitable for self-care."
+    advice: "This sounds like a stomach bug, which usually settles in a day or two. Keep taking small, frequent sips of water or oral rehydration solution, eat plain foods when you feel able, rest, and wash your hands often to protect others. Call 111 or see a doctor if you can't keep fluids down for a day, pass no urine for eight hours or more, see blood, get severe pain, or feel confused or faint."
+
+- id: ankle-sprain-football
+  p: [22, male]
+  gold: self_care
+  style: terse
+  open: "rolled my ankle playing five-a-side an hour ago. swollen on the outside. hurts."
+  t:
+    - th: "An inversion injury with outer ankle swelling. I need the Ottawa rules: can he take weight, and is there bony tenderness."
+      q: "Could you take four steps straight after it happened, and can you take four steps now?"
+      a: "Hobbled off but I could walk. Now it's sore but I managed to walk to the car."
+    - th: "He can bear weight, which makes a fracture less likely. Next the tender spots on the bones."
+      q: "Is it very painful if you press on the bony bump at the back of the outer or inner ankle, or the bone on the outside of the foot?"
+      a: "Sore in the soft part just in front of the bump on the outside. Not the bone itself, I don't think."
+    - th: "Tenderness in the soft ligament area and not over bone. Check the circulation and sensation in the foot, and any deformity."
+      q: "Is the foot warm, with normal feeling in the toes, and does the ankle look an odd shape?"
+      a: "Toes are fine, warm, I can feel them. It looks puffy but a normal shape."
+    - th: "Normal circulation and sensation with no deformity. A mild to moderate sprain suitable for self-care with rest and protection. One last check on a history that would make a fracture more likely."
+      q: "Have you got any medical problems like diabetes or weak bones, and have you hurt this ankle before?"
+      a: "No health issues. Rolled it a couple of times years back, nothing broken."
+  fin:
+    th: "A twisted ankle during football, able to walk four steps, tenderness over soft tissue and not bone, normal foot sensation and circulation, no deformity, and no risk factors. A likely ligament sprain, suitable for self-care."
+    advice: "This sounds like a ligament sprain. Rest it for the first day or two, use ice wrapped in a cloth for twenty minutes at a time, compress with a bandage and keep it raised. Take paracetamol or ibuprofen if suitable, and start gentle movement and walking as soon as it's tolerable. Go to a minor injuries unit if you can't put weight on it, the bone is very tender, or it isn't better in about a week."
+
+- id: sunburn-holiday
+  p: [41, female]
+  gold: self_care
+  style: chatty
+  open: "Daft question. I fell asleep by the pool in Tenerife yesterday and my shoulders and chest are bright red and sore. It stings in the shower. I've got three days left of the holiday. Should I be worried?"
+  t:
+    - th: "A day-old sunburn with pain on the shoulders and chest. I need to check for blisters, how much skin is involved and any sign of heat illness."
+      q: "Are there any blisters, and how much of your body is burnt?"
+      a: "A few little blisters on one shoulder, small ones. It's mainly across my shoulders, upper chest and back of my arms. Not my legs."
+    - th: "Small blisters and a limited area. Now heat illness: headache, dizziness, vomiting or a high temperature."
+      q: "Do you feel dizzy, sick, have a bad headache, a high temperature or the shivers?"
+      a: "I had a bit of a headache this morning, which went with water and paracetamol. No sickness. Slightly chilly last night but I wasn't feverish."
+    - th: "A mild headache that settled and no fever. I should check that she is drinking and passing urine."
+      q: "Are you drinking plenty and passing urine as normal?"
+      a: "Yes, lots of water and a few drinks too, my husband says I should stop that. Urine's pale."
+    - th: "Well hydrated and no dizziness. The burn is limited with small blisters, which is manageable. One last check on any skin conditions or medicines that increase sun sensitivity."
+      q: "Do you take any medicines like antibiotics or tablets for acne, or use creams that make you sensitive to the sun?"
+      a: "No. Only the pill."
+  fin:
+    th: "A day-old sunburn over the shoulders and chest with a few small blisters, a mild headache that settled, normal hydration and urine, no fever and no sun-sensitising medicines. Mild to moderate sunburn, suitable for self-care."
+    advice: "This sounds like a mild to moderate sunburn. Keep out of the sun for the next few days, take cool showers, use aftersun or aloe vera, drink plenty of water, and take paracetamol or ibuprofen for the soreness. Don't pop the blisters. See a doctor or call 111 if you get large blisters, a fever, dizziness, vomiting or confusion, or if the burn looks infected."
+
+- id: insect-bite-local
+  p: [9, female]
+  gold: self_care
+  style: anxious
+  open: "My daughter got bitten on her forearm in the garden yesterday and it's come up red and swollen about the size of a fifty pence piece and itchy. Is it infected?"
+  t:
+    - th: "A local red, swollen, itchy bite the size of a coin after a day outdoors. This is likely a local reaction. I need to look for spreading redness, heat and fever."
+      q: "Is the redness spreading beyond the bite, is it hot or throbbing, and does she have a temperature?"
+      a: "It's about the same as this morning, pink not dark red. A bit warm but not hot. She's not had a temperature, she's been playing all day."
+    - th: "A stable size and no fever. I should ask about allergic symptoms, which would change the advice."
+      q: "Has she had any wheeze, swelling of her lips or face, or hives anywhere else?"
+      a: "No, nothing like that. Her face looks normal. Just that one patch."
+    - th: "No allergic features and a contained reaction. I need to check if there was a tick or a bite from an animal."
+      q: "Did you see what bit her, and was it a tick, a wasp or bee sting, or an animal?"
+      a: "I didn't see it. We have loads of midges and horseflies. No ticks that I could see. It's not a bullseye or anything."
+    - th: "Probably a flying insect bite. Self-care with antihistamine and cold compress is appropriate. One last check on her general health."
+      q: "Is she otherwise well, with no eczema flare, no immune problems and up to date with tetanus injections?"
+      a: "She's fine. She had her school jabs so I think tetanus is covered. No health problems."
+  fin:
+    th: "A coin-sized red, swollen, itchy bite on the forearm that has not spread, with no fever, allergic features, tick or animal bite, in a well child with normal immunisations. A local insect bite reaction, suitable for self-care."
+    advice: "This looks like a normal reaction to an insect bite. Wash it with soap and water, use a cold compress, and ask a pharmacist about an antihistamine or a mild hydrocortisone cream. Try to stop her scratching. See your GP or call 111 if the redness spreads, the area becomes hot and painful, she gets a fever, or you notice swelling of the face or breathing trouble, in which case call 999."
+
+- id: mild-constipation-adult
+  p: [48, female]
+  gold: self_care
+  style: vague
+  open: "I haven't been regularly for about a week and my stomach feels full and uncomfortable. I've been on iron tablets since my last blood test and I think that's part of it. I don't usually have trouble."
+  t:
+    - th: "A week of constipation with a full tummy in someone starting iron tablets is a common, benign cause. I need to check for warning signs such as vomiting, severe pain or blood."
+      q: "Have you been vomiting, had severe tummy pain, or seen any blood in your stool?"
+      a: "No vomiting. It's a dull fullness, not severe. I haven't seen any blood, and I've only passed small hard bits."
+    - th: "Small hard stools with no blood or vomiting. Next the other warning features: weight loss, a change in habit over months, or passing wind."
+      q: "Are you still passing wind, has your weight dropped without trying, and has your bowel habit changed over the last few months?"
+      a: "Wind yes, plenty. Weight's the same. It's been regular until I started the iron about three weeks ago."
+    - th: "A clear timeline to the iron tablets. Check diet and fluids."
+      q: "How much fluid and fibre do you get, and have you been less active lately?"
+      a: "Not much water, probably two cups of tea a day. Not many vegetables. I've been on the sofa more since I hurt my knee."
+    - th: "Low fluids, low fibre and less activity on top of iron. Self-care is suitable. One last check on other medicines and thyroid or pregnancy symptoms."
+      q: "Do you take any other medicines such as codeine painkillers, and is there any chance you could be pregnant?"
+      a: "I took co-codamol for the knee for a few days. Not pregnant, I'm past all that."
+  fin:
+    th: "A week of small hard stools and a full tummy since starting iron tablets, with low fluid and fibre intake, less activity and a recent codeine painkiller, and no vomiting, severe pain, blood, weight loss or long-term bowel change. Mild constipation, suitable for self-care."
+    advice: "This sounds like constipation brought on by the iron, codeine and not much fluid or fibre. Drink more water, add fruit, vegetables and wholegrain, walk when you can, and ask a pharmacist about a gentle laxative such as ispaghula or lactulose. Don't stop the iron without checking with your GP. See your GP if it lasts beyond two weeks, or sooner for blood in the stool, vomiting, severe pain, or weight loss."
+
+- id: cold-sore-recurrent
+  p: [29, male]
+  gold: self_care
+  style: casual
+  open: "I've got that tingly thing on my lip again and there's a blister coming. Always get them when I'm stressed. Is there anything I can do before it gets massive? I've got a date on Saturday"
+  t:
+    - th: "A tingling then a blister on the lip in someone who gets them with stress is a recurrent cold sore. I need to check that this is not something that needs earlier care, like involvement of the eye."
+      q: "Is any of it near or in your eye, do you have eye pain or blurred vision, or is the rash anywhere else?"
+      a: "No, it's just on the edge of my top lip. Eyes are fine. Nothing anywhere else."
+    - th: "Only the lip is involved. Check for general illness or a weakened immune system."
+      q: "Do you feel generally unwell with a fever or swollen glands, and do you have any condition affecting your immune system or eczema?"
+      a: "Not unwell, just stressed with work. No immune problems. I did have eczema as a kid."
+    - th: "No immune problem. A past eczema history matters only for widespread infection, which he does not have. Check how often these occur."
+      q: "How often do you get them, and how long do they usually take to clear?"
+      a: "Maybe three or four times a year. They normally take about a week to ten days to scab over and go."
+    - th: "Typical frequency and duration. Self-care with early antiviral cream is reasonable. One last check on spread and his usual treatments."
+      q: "Have you got any cream already, and do you have a partner or baby you'd need to be careful around?"
+      a: "Just some from last time that's out of date. My girlfriend knows what it is. No babies in the picture, thank god."
+  fin:
+    th: "A typical recurrent cold sore on the upper lip with tingling, triggered by stress, no eye involvement, fever or immune problem, three or four episodes a year lasting about a week. Self-care with early antiviral cream."
+    advice: "This sounds like a typical cold sore. Buy a fresh antiviral cream such as aciclovir from a pharmacist and start it now while it's tingling, as early use works best. Avoid kissing and sharing towels or cups until it has scabbed over, and don't touch it then rub your eyes. See your GP if it's near your eye, spreads widely, doesn't heal in two weeks, or you get frequent severe outbreaks."
+
+- id: heartburn-after-meals-mild
+  p: [44, male]
+  gold: self_care
+  style: plain
+  open: "I get a burning feeling behind my breastbone after big meals, especially curry or if I lie down soon after. It's been about a month. Just wondered if I should be doing something."
+  t:
+    - th: "A burning retrosternal feeling after meals and on lying down suggests reflux. The main worry is that cardiac pain can be mistaken for it, so I will check the pattern first."
+      q: "Does the burning ever come on with walking or exertion, spread to your arm or jaw, or come with sweating or breathlessness?"
+      a: "No, it's only after eating or when I lie down. It never comes when I'm walking about. No arm or jaw feelings. No sweats."
+    - th: "Purely meal-related with no exertional features. Now the other red flags: swallowing, weight loss, black stools or vomiting."
+      q: "Have you had trouble swallowing, vomited, lost weight, or noticed black stools?"
+      a: "No trouble swallowing. Not vomited. Weight's steady. Stools are normal colour."
+    - th: "No alarm symptoms. Review lifestyle and medicines."
+      q: "Do you smoke, drink a lot of alcohol or coffee, take anti-inflammatory painkillers, or eat late at night?"
+      a: "I don't smoke. A few pints at the weekend. I eat late, about nine, then go to bed at ten. Ibuprofen only for the odd headache."
+    - th: "Late eating, alcohol and big meals are likely contributors. Self-care with an antacid is reasonable. One last check on how often it happens and previous cardiac history."
+      q: "How many days a week do you get it, and have you ever been told you have heart problems or high cholesterol?"
+      a: "Maybe two or three times a week. No heart problems, cholesterol was fine last year. My dad had a bypass at sixty-eight."
+  fin:
+    th: "A month of burning behind the breastbone after large late meals and on lying down, two or three times a week, with no exertional pattern, arm or jaw spread, sweating, swallowing difficulty, vomiting, weight loss or black stool, and a family history of a late bypass. Probable reflux, suitable for self-care."
+    advice: "This sounds like acid reflux. Try eating smaller meals, finishing your last meal at least three hours before bed, cutting back on alcohol and spicy food, and raising the head of your bed. Ask a pharmacist about an antacid or alginate such as Gaviscon. See your GP if it's still bothering you after four weeks of this. Call 999 if the burning comes on with exertion, spreads to your arm or jaw, or comes with sweating or breathlessness."
+
+- id: period-cramps-teen
+  p: [16, female]
+  gold: self_care
+  style: terse
+  open: "bad cramps on my period today. worse than usual. mum said to ask. exam tomorrow"
+  t:
+    - th: "Period cramps that are worse than usual in a sixteen-year-old. I need to check that this is typical, and not something else like a pregnancy complication or infection."
+      q: "Is the period on time and similar in amount to usual, or is the bleeding heavier or lighter than normal?"
+      a: "On time. Same as always. maybe a bit heavy on day two."
+    - th: "A normal period and amount. I will check for features that suggest another cause such as pain at other times, fever or discharge."
+      q: "Do you have pain between periods, a fever, a smelly discharge, or pain during sex?"
+      a: "No pain other times. No fever. No discharge. Not had sex."
+    - th: "No features of infection or pelvic disease, and pregnancy is unlikely. I should check the severity and function."
+      q: "Can you do normal things like walk and eat, and are you feeling faint or sick?"
+      a: "I can do things, it's just a dull ache across the bottom of my tummy and my back. A bit sick with it sometimes. Not faint."
+    - th: "Typical period pain with mild nausea. Self-care with heat and simple pain relief is right. One last check on past pain relief use and asthma."
+      q: "Have you taken anything so far, and do you have asthma or any stomach problems that stop you taking ibuprofen?"
+      a: "Only a hot water bottle. No asthma or stomach problems. I've not taken any tablets."
+  fin:
+    th: "Period cramps on a regular cycle with normal flow, a dull lower abdominal and back ache with mild nausea, no pain between periods, no fever, discharge or sexual activity, and no contraindication to ibuprofen. Primary dysmenorrhoea, suitable for self-care."
+    advice: "This sounds like normal period pain, which is common. A hot water bottle, a warm bath, light movement, and ibuprofen or paracetamol taken with food at the first signs of pain usually help. Book a routine appointment with your GP if period pains regularly stop you going to school, or if the pain isn't relieved by tablets. Get help the same day for severe pain, fainting, a fever or very heavy bleeding."
+
+- id: minor-nosebleed-child
+  p: [6, male]
+  gold: self_care
+  style: panicked_parent
+  open: "My son's had a nosebleed just now, it was running down his face and all over his school shirt, I don't know how long it lasted. It's stopped now. He's six. I'm a bit freaked out by all the blood."
+  t:
+    - th: "A nosebleed in a young child that has stopped, with a lot of blood on the clothes. Most are from the front of the nose. I should check how long it lasted and whether it was after a knock."
+      q: "Did it stop after pinching the nose, how long did it take, and did he bang his nose or face?"
+      a: "I pinched it like they say on Google, it took maybe ten minutes. He didn't hit it. He was picking his nose in front of the telly, to be fair."
+    - th: "A short bleed that stopped with pressure, likely from picking. I need to check for bleeding disorders or bruising."
+      q: "Does he bruise easily, bleed from the gums or other places, or has anyone in the family got a bleeding problem?"
+      a: "No, not that I've noticed. His knees are always bruised from football though. No family bleeding problems that I know of."
+    - th: "Normal football bruises and no family history. Check for recent illness, medication and how often this happens."
+      q: "How often does he get nosebleeds, and is he on any medicines or has he had a recent cold?"
+      a: "Maybe once every month or two. He's had a snotty nose all week. Only his hay fever medicine in spring."
+    - th: "Occasional bleeds with a recent cold and nose picking. Self-care. A final check on how he is now."
+      q: "Is he pale, dizzy, or unwell in any way now, and has he swallowed lots of blood or been sick?"
+      a: "He's back to being a pest. Colour's normal. No sick, he's asking for his tea."
+  fin:
+    th: "A single nosebleed in a six-year-old, stopped with pressure after about ten minutes, from nose picking and a cold, with no injury, easy bruising beyond football, family bleeding problem, pallor or vomiting. A minor anterior nosebleed, suitable for self-care."
+    advice: "This sounds like a minor nosebleed, which is very common in children and usually comes from the front of the nose. Next time, sit him up leaning forward, pinch the soft part of the nose for ten to fifteen minutes without letting go, and spit out any blood. Keep his fingernails short and try a dab of petroleum jelly inside the nostril at bedtime. See your GP if bleeds are frequent or last longer than twenty minutes, or call 999 if you can't stop it or he looks pale or faint."

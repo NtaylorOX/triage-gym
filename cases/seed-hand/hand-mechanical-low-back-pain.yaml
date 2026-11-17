@@ -1,0 +1,47 @@
+id: hand-mechanical-low-back-pain
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: male
+opening: My lower back's been sore since I moved some boxes for my mum on Sunday.
+  It's stiff in the morning and it twinges if I bend. It's not getting better and
+  I've got a lot on at work.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: A bit of an ache in the right buttock sometimes. Doesn't go below the knee.
+    No numbness. Bladder and bowels are normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the pain go down either leg, and do you have any numbness, weakness,
+    or changes in your bladder or bowels?
+  observable: true
+- id: f2
+  text: No to all of that. It's fine in bed, just stiff in the morning for half an
+    hour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had fevers, unexplained weight loss, or any past cancer, and
+    is the pain there at night even at rest?
+  observable: true
+- id: f3
+  text: I've been trying to keep moving. A hot water bottle and ibuprofen help a bit.
+    Sitting at my desk is the worst part.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been staying active, and have painkillers or heat helped?
+  observable: true
+- id: f4
+  text: A couple of episodes years ago, same sort of thing. I'm working, just uncomfortable,
+    and I sleep okay if I get the pillow right.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had back problems before, and are you able to work and sleep?
+  observable: true
+rationale: Back pain after lifting with morning stiffness, a mild buttock ache, no
+  leg weakness, numbness, bladder or bowel change, fever or night pain, and partial
+  relief with activity and ibuprofen. Mechanical low back pain, with a routine physio
+  or GP review if it persists. [Written by Claude, not clinician-reviewed.]

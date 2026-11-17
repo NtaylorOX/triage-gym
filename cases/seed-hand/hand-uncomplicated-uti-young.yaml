@@ -1,0 +1,47 @@
+id: hand-uncomplicated-uti-young
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 26
+  sex: female
+opening: ugh I think I've got a UTI, the burning thing again, and I keep needing to
+  go but only a tiny bit comes out. started yesterday
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: no temp that I know of, I haven't checked. no back pain. just low down in
+    my tummy it feels crampy
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivering, or pain in your back or sides?
+  observable: true
+- id: f2
+  text: um a tiny bit of pink when I wiped. no discharge. I don't think I'm pregnant,
+    I'm on the pill and my period's due next week
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood in the urine, any discharge, or is there
+    a chance you could be pregnant?
+  observable: true
+- id: f3
+  text: Maybe three in the last two years. They went away with antibiotics each time.
+    No diabetes or kidney issues.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many urine infections have you had before, and do you have any
+    kidney problems or diabetes?
+  observable: true
+- id: f4
+  text: yeah I'm fine eating, just feel a bit gross. not been sick. drinking loads
+    of water
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you able to drink and eat normally, and have you felt sick or been
+    vomiting?
+  observable: true
+rationale: A day of burning, frequency and a little blood in a young woman with no
+  fever, back pain, vomiting or pregnancy concern, with a few previous simple infections.
+  Likely uncomplicated cystitis for a routine appointment or pharmacy first service.
+  [Written by Claude, not clinician-reviewed.]

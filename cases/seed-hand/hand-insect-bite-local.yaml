@@ -1,0 +1,47 @@
+id: hand-insect-bite-local
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 9
+  sex: female
+opening: My daughter got bitten on her forearm in the garden yesterday and it's come
+  up red and swollen about the size of a fifty pence piece and itchy. Is it infected?
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: It's about the same as this morning, pink not dark red. A bit warm but not
+    hot. She's not had a temperature, she's been playing all day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the redness spreading beyond the bite, is it hot or throbbing, and
+    does she have a temperature?
+  observable: true
+- id: f2
+  text: No, nothing like that. Her face looks normal. Just that one patch.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has she had any wheeze, swelling of her lips or face, or hives anywhere
+    else?
+  observable: true
+- id: f3
+  text: I didn't see it. We have loads of midges and horseflies. No ticks that I could
+    see. It's not a bullseye or anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you see what bit her, and was it a tick, a wasp or bee sting, or
+    an animal?
+  observable: true
+- id: f4
+  text: She's fine. She had her school jabs so I think tetanus is covered. No health
+    problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is she otherwise well, with no eczema flare, no immune problems and
+    up to date with tetanus injections?
+  observable: true
+rationale: A coin-sized red, swollen, itchy bite on the forearm that has not spread,
+  with no fever, allergic features, tick or animal bite, in a well child with normal
+  immunisations. A local insect bite reaction, suitable for self-care. [Written by
+  Claude, not clinician-reviewed.]

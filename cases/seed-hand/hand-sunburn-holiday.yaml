@@ -1,0 +1,46 @@
+id: hand-sunburn-holiday
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: female
+opening: Daft question. I fell asleep by the pool in Tenerife yesterday and my shoulders
+  and chest are bright red and sore. It stings in the shower. I've got three days
+  left of the holiday. Should I be worried?
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: A few little blisters on one shoulder, small ones. It's mainly across my shoulders,
+    upper chest and back of my arms. Not my legs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any blisters, and how much of your body is burnt?
+  observable: true
+- id: f2
+  text: I had a bit of a headache this morning, which went with water and paracetamol.
+    No sickness. Slightly chilly last night but I wasn't feverish.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel dizzy, sick, have a bad headache, a high temperature or
+    the shivers?
+  observable: true
+- id: f3
+  text: Yes, lots of water and a few drinks too, my husband says I should stop that.
+    Urine's pale.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you drinking plenty and passing urine as normal?
+  observable: true
+- id: f4
+  text: No. Only the pill.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you take any medicines like antibiotics or tablets for acne, or
+    use creams that make you sensitive to the sun?
+  observable: true
+rationale: A day-old sunburn over the shoulders and chest with a few small blisters,
+  a mild headache that settled, normal hydration and urine, no fever and no sun-sensitising
+  medicines. Mild to moderate sunburn, suitable for self-care. [Written by Claude,
+  not clinician-reviewed.]
