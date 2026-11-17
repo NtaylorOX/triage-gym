@@ -1,0 +1,34 @@
+id: hand-toddler-swallowed-tablets
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 2
+  sex: female
+opening: I think my daughter's got into my mum's handbag and eaten some tablets, there's
+  an open strip on the floor and she's got white powder round her mouth. I don't know
+  how many. They're heart tablets, I think.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: It says bisoprolol, five milligram, and there were probably ten in the strip
+    and now there's two left. She's awake but she's a bit floppy and sleepy, she's
+    not running around like usual.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you read the name on the strip and tell me how many tablets are
+    missing, and is she alert and acting normally?
+  observable: true
+- id: f2
+  text: Breathing okay but slow, maybe, and she's looking at me but not talking. The
+    strip was fine when I put my mum's bag down about forty minutes ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is she breathing normally and responding to you, and how long ago do
+    you think she took them?
+  observable: true
+rationale: A two-year-old who has probably swallowed up to eight bisoprolol tablets
+  about forty minutes ago and is now floppy and sleepy with slow breathing. A beta-blocker
+  overdose in a toddler is life-threatening, needing an ambulance now. [Written by
+  Claude, not clinician-reviewed.]

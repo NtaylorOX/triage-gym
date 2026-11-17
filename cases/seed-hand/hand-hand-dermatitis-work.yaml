@@ -1,0 +1,48 @@
+id: hand-hand-dermatitis-work
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: female
+opening: The skin on my hands has gone red, dry and cracked, bleeding in the creases
+  of my knuckles. I'm a hairdresser. It's been about two months and it's getting worse.
+  I can't wear gloves for long, they make it itch.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: A little bit of weeping on one knuckle but no yellow crusts. No fever. It's
+    sore but it's just the hands.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weeping, yellow crusting, or spreading redness, and do
+    you have a fever?
+  observable: true
+- id: f2
+  text: Shampoo, colour, bleach, perm lotion, all day. I use a hand cream when I remember.
+    I bought hydrocortisone from the chemist and it helps a bit for a day or two.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What products do you handle, and have you been using any moisturiser
+    or steroid cream?
+  observable: true
+- id: f3
+  text: I had eczema as a child. Better after a long weekend or a holiday, yes. Hay
+    fever in summer.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have eczema, asthma or hay fever, and is it better on days off?
+  observable: true
+- id: f4
+  text: I'm managing but I'm dreading it getting worse. I haven't mentioned it. I'm
+    self-employed so it's all on me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is it stopping you from doing your job, and have you spoken to your
+    employer about gloves or time off?
+  observable: true
+rationale: Two months of worsening red, dry, cracked hands in a hairdresser with childhood
+  eczema, improvement away from work, a small amount of weeping and no infection or
+  fever. Occupational contact dermatitis, suitable for a routine GP appointment. [Written
+  by Claude, not clinician-reviewed.]

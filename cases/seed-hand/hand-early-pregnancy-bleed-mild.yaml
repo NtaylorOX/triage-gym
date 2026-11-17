@@ -1,0 +1,41 @@
+id: hand-early-pregnancy-bleed-mild
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 31
+  sex: female
+opening: I'm about seven weeks and I've started bleeding a bit, bright red, like the
+  start of a period, and I've got a mild dull ache low down. I'm so scared. I had
+  a miscarriage last year.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: The ache is low and all across, not one side. No shoulder pain. I'm not faint.
+    I've used about two pads since lunchtime, not soaked, and a couple of small clots.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the pain on one side or in your shoulder tip, do you feel faint,
+    and how much are you bleeding?
+  observable: true
+- id: f2
+  text: No scan yet, I was due for one next week. No treatment, conceived naturally.
+    No ectopic before, just the one early miscarriage.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a scan so far, and are you using any fertility treatment
+    or have you had an ectopic or tubal problem before?
+  observable: true
+- id: f3
+  text: I think I'm A positive. No fever, no smell or discharge other than the blood.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your blood group, and have you had a fever or an unusual
+    discharge?
+  observable: true
+rationale: Seven weeks pregnant with a mild central lower abdominal ache, bright red
+  bleeding with small clots, no faintness, shoulder pain or one-sided pain, no scan
+  yet and a previous miscarriage. Needs same-day early pregnancy assessment to check
+  for miscarriage or ectopic. [Written by Claude, not clinician-reviewed.]

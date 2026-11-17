@@ -1,0 +1,44 @@
+id: hand-testicular-lump-lad
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 24
+  sex: male
+opening: um, I found a small hard lump on one of my balls when I was in the shower.
+  Left one. It doesn't really hurt. I'm a bit weirded out.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: I think it's on the testicle itself, like a small pea at the front. I only
+    just noticed it, I don't know if it's bigger.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the lump part of the testicle or separate from it, and is it getting
+    bigger?
+  observable: true
+- id: f2
+  text: No pain, just a weird feeling when I think about it. No injury. A bit heavy
+    maybe. No fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any pain, redness, fever or a feeling of heaviness, and has
+    there been any injury?
+  observable: true
+- id: f3
+  text: No to all of that. I don't think I had undescended ones, my mum would know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any back pain, breast tenderness, breathlessness or weight
+    loss, and did you have undescended testicles as a baby?
+  observable: true
+- id: f4
+  text: Nervous. My girlfriend knows, she says I should go. I'll go.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you feeling about this, and is there someone you can talk to?
+  observable: true
+rationale: A new painless pea-sized lump on the left testicle itself with some heaviness,
+  no pain, injury, fever, systemic symptoms or maldescent history. A testicular lump
+  needing a prompt GP appointment and scan, within days. [Written by Claude, not clinician-reviewed.]

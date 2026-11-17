@@ -1,0 +1,41 @@
+id: hand-new-jaundice-painless
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: My wife's been on at me for a week that my eyes look yellow, and now I've
+  seen it myself. My wee's gone like tea and my stools are pale. No pain. I've also
+  lost a bit of weight but I put that down to dieting.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: About three months. Probably a stone and a half, nearly two stone. I wasn't
+    really dieting, I'd just gone off my food.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How long have you been losing weight, and roughly how much have you
+    lost?
+  observable: true
+- id: f2
+  text: No fever. The itch is terrible at night though, I've been scratching my legs
+    raw.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any fever or shivering, and is your skin itchy, especially
+    at night?
+  observable: true
+- id: f3
+  text: A couple of beers a night, nothing mad. No liver problems, gallstones, no.
+    I had my gallbladder out? No wait, that was my brother. Mine's still in.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much do you drink, and have you ever had hepatitis, gallstones
+    or liver problems?
+  observable: true
+rationale: A week of painless yellow eyes with dark urine, pale stools and night-time
+  itching, plus three months of unintended weight loss of nearly two stone in a man
+  in his late sixties. Obstructive jaundice with a possible cancer cause needs same-day
+  assessment. [Written by Claude, not clinician-reviewed.]
