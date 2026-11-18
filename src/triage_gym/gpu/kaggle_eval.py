@@ -4,7 +4,7 @@
         --sim-url http://localhost:8001/v1 --sim-model sim --cases cases/dev-v5 --n 80 \\
         --out out/eval-base.json
 
-Same protocol as TRL's rollouts: `ask` and `dispose` tools, `tool_choice` left on auto, thinking off, plain
+Same protocol as TRL's rollouts: `ask` and `dispose` tools, `tool_choice` left on auto, thinking on, plain
 persona, one episode per case. Scoring is `TriageEpisode.score()` (reward v3), so numbers are comparable
 with the training reward. Cases are a fixed stratified sample (same cases for every model).
 """
@@ -95,8 +95,8 @@ def run_episode(
             messages=messages,
             tools=TOOLS,
             temperature=0.7,
-            max_tokens=700,
-            extra_body={"chat_template_kwargs": {"enable_thinking": False}},
+            max_tokens=3000,  # room to think before each tool call
+            extra_body={"chat_template_kwargs": {"enable_thinking": True}},
         )
         msg = r.choices[0].message
         calls = msg.tool_calls or []
