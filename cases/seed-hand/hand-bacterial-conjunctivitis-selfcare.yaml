@@ -1,0 +1,44 @@
+id: hand-bacterial-conjunctivitis-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: woke up with my right eye stuck shut with yellow gunk, red and gritty. today
+  the other one's started. no pain really. it's not affecting my vision
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No pain, just gritty. Light's fine. Vision's clear when I blink the gunk off.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any pain inside the eye, sensitivity to light, or blurred
+    vision that doesn't clear on blinking?
+  observable: true
+- id: f2
+  text: No lenses. Nothing in my eye. I had a cold last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you wear contact lenses, has anything gone in your eye, or do you
+    have a cold or sore throat?
+  observable: true
+- id: f3
+  text: No, nothing like that.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you any eye conditions, take steroid drops, or have a weakened
+    immune system?
+  observable: true
+- id: f4
+  text: I work in an office. I share a bathroom with my flatmates, we probably share
+    towels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you work around vulnerable people or babies, and do you share towels?
+  observable: true
+rationale: A day or two of red, gritty eyes with yellow discharge spreading to the
+  second eye after a cold, with no pain, light sensitivity, vision change, contact
+  lens use, injury or immune problem. Likely infective conjunctivitis, suitable for
+  self-care. [Written by Claude, not clinician-reviewed.]

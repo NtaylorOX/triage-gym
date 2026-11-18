@@ -1,0 +1,47 @@
+id: hand-mh-normal-grief-week
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: My mother died eight days ago. I keep having moments where I think I'll pick
+  up the phone to tell her something. I'm tearful at odd times, I can't concentrate,
+  and I haven't been sleeping. I wanted to check this is normal.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No. I'm sad but I'm okay. I've got my wife and my sister. I just feel strange.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: I'm so sorry about your mother. Have you had any thoughts of harming
+    yourself or that you can't go on?
+  observable: true
+- id: f2
+  text: Yes, I've been busy with the arrangements, it's kept me going. I'm eating,
+    not much appetite. The funeral's on Friday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you eating and drinking, and have you been able to do the basics
+    like washing and dealing with the funeral arrangements?
+  observable: true
+- id: f3
+  text: A couple of whiskies in the evening, maybe more than normal. Sleeping three
+    or four hours, I wake early.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you drinking more than usual, and how much sleep are you getting?
+  observable: true
+- id: f4
+  text: No, nothing like that. Just tired and a bit headachy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, breathlessness or other physical symptoms
+    since she died?
+  observable: true
+rationale: Eight days after his mother's death with tearfulness, brief moments of
+  expecting her to call, poor concentration, early waking, reduced appetite and slightly
+  increased evening alcohol, with a supportive wife and sister, no suicidal thoughts
+  and no physical symptoms. A normal acute grief reaction, suitable for self-care.
+  [Written by Claude, not clinician-reviewed.]

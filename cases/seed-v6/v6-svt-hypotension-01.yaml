@@ -1,0 +1,84 @@
+id: v6-svt-hypotension-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I felt a flutter after coffee and it has not settled, I am a bit clammy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had short episodes of fast heartbeat before that settled by themselves.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have an overactive thyroid.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s1
+  text: It started suddenly three hours ago and has not stopped, unlike my usual episodes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: exam
+  text: Pale, cold hands, and a very fast regular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: vitals
+  text: Pulse 202, blood pressure 81/51, oxygen 94%, clammy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: hist
+  text: No regular medicines apart from carbimazole; I have been ill recently.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: tests
+  text: The ECG shows a regular narrow-complex tachycardia at 185 per minute.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s2
+  text: Chest pressure with the racing heart, breathless and I nearly fainted twice.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+rationale: A very fast heart rate with chest pressure, near-fainting and low blood
+  pressure means the rhythm is not tolerated and needs 999 and urgent treatment. [Written
+  by Claude, not clinician-reviewed.]

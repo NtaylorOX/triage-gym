@@ -1,0 +1,33 @@
+id: hand-shingles-forehead-eye
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 61
+  sex: male
+opening: I've had a pain on the right side of my forehead for a few days, like burning,
+  and I thought it was a headache or sinuses, but this morning I noticed a rash coming
+  out, little blisters, across my forehead and a bit on the tip of my nose. My eye
+  feels gritty.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: A bit red. Light is annoying. My vision is maybe a tiny bit blurry now but
+    that might be tears.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the eye red or painful in light, and is your vision blurred compared
+    with the other eye?
+  observable: true
+- id: f2
+  text: This morning, about six hours. No conditions. I take a statin and that's it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did the blisters first appear, and do you have any condition or
+    tablets that weaken your immune system?
+  observable: true
+rationale: Several days of burning right forehead pain, then a blistering rash on
+  the forehead and nose tip with a gritty, red, light-sensitive eye and possible blurring.
+  Shingles involving the eye needs antivirals and an eye check today. [Written by
+  Claude, not clinician-reviewed.]

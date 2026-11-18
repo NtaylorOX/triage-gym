@@ -1,0 +1,45 @@
+id: hand-nappy-rash-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 1
+  sex: female
+opening: My baby's got a sore red bottom, it's raw in the creases and it looks angry.
+  She's nine months. She's been teething and had a lot of loose nappies. She cries
+  when I change her.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No blisters. A few red spots round the edges, I think. No crusts.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any blisters, weeping sores, yellow crusts, or bright red
+    patches with spots outside the main rash?
+  observable: true
+- id: f2
+  text: No fever. She's feeding fine and happy between changes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does she have a fever, is she feeding and drinking normally, and is
+    she otherwise well?
+  observable: true
+- id: f3
+  text: Every three or four hours, with baby wipes. I haven't put anything on.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often do you change her, what do you use to clean her, and have
+    you used any creams?
+  observable: true
+- id: f4
+  text: No antibiotics. A little dry skin on her cheeks, nothing major.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has she had antibiotics recently, and does she have any other skin
+    problems like eczema?
+  observable: true
+rationale: A well nine-month-old with a red sore nappy area in the creases, a few
+  satellite spots and loose stools while teething, with no fever, blisters, crusts,
+  weeping or recent antibiotics. Likely nappy rash, possibly with mild thrush, suitable
+  for self-care. [Written by Claude, not clinician-reviewed.]

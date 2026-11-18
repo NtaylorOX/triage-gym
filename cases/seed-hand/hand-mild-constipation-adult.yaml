@@ -1,0 +1,49 @@
+id: hand-mild-constipation-adult
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 48
+  sex: female
+opening: I haven't been regularly for about a week and my stomach feels full and uncomfortable.
+  I've been on iron tablets since my last blood test and I think that's part of it.
+  I don't usually have trouble.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No vomiting. It's a dull fullness, not severe. I haven't seen any blood, and
+    I've only passed small hard bits.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been vomiting, had severe tummy pain, or seen any blood in
+    your stool?
+  observable: true
+- id: f2
+  text: Wind yes, plenty. Weight's the same. It's been regular until I started the
+    iron about three weeks ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you still passing wind, has your weight dropped without trying,
+    and has your bowel habit changed over the last few months?
+  observable: true
+- id: f3
+  text: Not much water, probably two cups of tea a day. Not many vegetables. I've
+    been on the sofa more since I hurt my knee.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much fluid and fibre do you get, and have you been less active
+    lately?
+  observable: true
+- id: f4
+  text: I took co-codamol for the knee for a few days. Not pregnant, I'm past all
+    that.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you take any other medicines such as codeine painkillers, and is
+    there any chance you could be pregnant?
+  observable: true
+rationale: A week of small hard stools and a full tummy since starting iron tablets,
+  with low fluid and fibre intake, less activity and a recent codeine painkiller,
+  and no vomiting, severe pain, blood, weight loss or long-term bowel change. Mild
+  constipation, suitable for self-care. [Written by Claude, not clinician-reviewed.]

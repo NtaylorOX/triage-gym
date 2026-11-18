@@ -1,0 +1,84 @@
+id: v6-spontaneous-pneumothorax-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: male
+opening: 'Quick question: I have a sharp pain at the top of my chest on one side,
+  I think I pulled something.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I vape most days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: No breath sounds on the left side, the chest is hyper-resonant, and the windpipe
+    is pushed slightly to the right.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s5
+  text: No fever, no cough; my heart feels like it is racing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s1
+  text: Suddenly while sitting at my desk about three hours ago, and getting a bit
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: s2
+  text: Sharp pain on the left that gets worse on breathing in, and I am breathless
+    on walking only a short way.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: tests
+  text: The chest X-ray shows a large left pneumothorax with the lung collapsed and
+    the heart pushed to the right.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: vitals
+  text: Oxygen 86% on air, pulse 126, blood pressure 101/63, breathing 28 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
+  observable: true
+rationale: A collapsed lung with low oxygen, a fast pulse and a deviated windpipe
+  is a tension pneumothorax and needs 999. [Written by Claude, not clinician-reviewed.]

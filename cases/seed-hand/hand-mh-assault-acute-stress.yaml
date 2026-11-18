@@ -1,0 +1,58 @@
+id: hand-mh-assault-acute-stress
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 21
+  sex: female
+opening: Something happened to me last night at a party. I don't want to say much.
+  I'm at home, I haven't showered, I can't stop shaking and I feel numb. I don't know
+  if I should tell anyone. I don't think I want police.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: I'm at my flat. My flatmate's at work. I'm safe, he doesn't know where I live.
+    I feel sick and everything hurts a bit.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: I'm really sorry that happened to you, and thank you for reaching out.
+    Are you safe right now, and is there someone with you?
+  observable: true
+- id: f2
+  text: A bit of bleeding, not much. Sore. I think I was drugged, the night's patchy
+    and I can't remember some of it. I didn't hit my head.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you bleeding, in a lot of pain, or injured anywhere that worries
+    you, and did you hit your head or lose time?
+  observable: true
+- id: f3
+  text: Numb and ashamed. I keep thinking about it. No, I haven't thought about hurting
+    myself. I just feel dirty.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you feeling in yourself, and have you had any thoughts of harming
+    yourself or not wanting to be here?
+  observable: true
+- id: f4
+  text: I think so. If no one forces me to go to the police. My friend Rina could
+    come.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: There's a specialist service called a sexual assault referral centre
+    that offers care, tests and support without you having to report to the police.
+    Would you be willing to go, and could your flatmate or a friend go with you?
+  observable: true
+- id: f5
+  text: That they'll judge me. And that my parents will find out.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there anything you're worried about, like how it will be treated
+    or who will know?
+  observable: true
+rationale: A twenty-one-year-old who reports being possibly assaulted and drugged
+  at a party last night, with memory gaps, mild bleeding, soreness, shaking and numbness
+  but no suicidal thoughts, safe at home, with a friend who can accompany her and
+  fear of judgement and her parents finding out. Needs same-day specialist care at
+  a sexual assault referral centre. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,66 @@
+id: v6-mh-normal-grief-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 61
+  sex: male
+opening: My dad died a month ago and I keep crying out of nowhere.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I am still going to work and seeing people.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: si
+  text: No, I do not want to harm myself and I want to carry on.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you having any thoughts about not wanting to be here or about hurting
+    yourself?
+  observable: true
+- id: hist
+  text: No conditions and no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s1
+  text: It has been about four weeks, and the waves are a little less often than at
+    the start.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: subst
+  text: A glass of wine with dinner sometimes, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me about alcohol, cannabis or any other substances or medicines
+    you are taking.
+  observable: true
+- id: psych
+  text: Sometimes I think I hear his voice for a second, but I know it is my memory.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know where you are and what day it is, and are you seeing or
+    hearing anything unusual?
+  observable: true
+- id: mood
+  text: Sad and tearful but I can still enjoy a meal or a film, and I look forward
+    to seeing family.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has your mood been lately, and how are you sleeping, eating and
+    enjoying things?
+  observable: true
+rationale: What you are feeling is a normal part of grief, even though it hurts. Lean
+  on family and friends, keep to simple routines, and consider a bereavement service;
+  see your GP if it is not easing after a couple of months or you feel unable to cope,
+  and call 111 if you ever feel unsafe. [Written by Claude, not clinician-reviewed.]

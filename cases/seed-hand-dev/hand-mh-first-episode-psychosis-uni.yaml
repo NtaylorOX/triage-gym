@@ -1,0 +1,45 @@
+id: hand-mh-first-episode-psychosis-uni
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: male
+opening: My housemates think there's something wrong with me but I'm fine. It's other
+  people who are the problem. I know that people on the course have been putting messages
+  into the TV for me and I'm not sleeping much. I just want them to stop.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: Since about the start of term, maybe six weeks. It's got worse. I hear them
+    talking about me at night through the wall, I know it's them. My housemates say
+    it's not there.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: That sounds really stressful to deal with. How long has this been going
+    on, and are you hearing or seeing things that other people don't?
+  observable: true
+- id: f2
+  text: They just talk about me. They don't say do things. I'm not going to hurt anyone,
+    I'm scared of them. I've been smoking weed to calm down, quite a lot, and I tried
+    something at a party in October.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do the voices tell you to do anything, have you had any thoughts of
+    hurting yourself or anyone else, and have you been using any drugs?
+  observable: true
+- id: f3
+  text: My housemate Dan is okay, he's the only one I trust. I'm not registered with
+    a doctor here, I never got round to it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there someone you trust you can be with today, and do you have a
+    GP here or a way to be seen today?
+  observable: true
+rationale: Six weeks of worsening paranoid beliefs about messages in the TV, voices
+  talking about him at night, poor sleep, heavy cannabis use and a recent unknown
+  drug, with fear but no command voices or intent to harm. A probable first episode
+  of psychosis needing a same-day mental health assessment. [Written by Claude, not
+  clinician-reviewed.]

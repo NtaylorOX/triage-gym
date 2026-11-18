@@ -1,0 +1,33 @@
+id: hand-newborn-fever-two-weeks
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 0
+  sex: male
+opening: My baby is sixteen days old, and he feels really hot, I took his temperature
+  and it's thirty-eight point three. He's sleepier than usual and not feeding well.
+  We had to take him out to the shops yesterday. Is it just a cold?
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: He wakes if I undress him but falls back asleep. He took only half a feed.
+    Breathing's a bit fast. He looks a bit mottled.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he rousable and feeding at all, and is he breathing normally with
+    a good colour?
+  observable: true
+- id: f2
+  text: Two, which is fewer than usual. A few spots on his tummy, I haven't tried
+    the glass.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How many wet nappies has he had today, and is there any rash that doesn't
+    fade under a glass?
+  observable: true
+rationale: A sixteen-day-old with a temperature of thirty-eight point three, sleepiness,
+  half-feeds, fast breathing, mottled skin, fewer wet nappies and a possible rash.
+  A febrile neonate with possible sepsis, needing an ambulance now. [Written by Claude,
+  not clinician-reviewed.]

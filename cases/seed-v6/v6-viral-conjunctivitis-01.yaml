@@ -1,0 +1,85 @@
+id: v6-viral-conjunctivitis-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: male
+opening: My eyes are pink and watering.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I wear glasses.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: My child had it last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: My vision is normal, the light doesn't bother me, and no pain beyond grittiness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s1
+  text: Two days, now both eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: vitals
+  text: Pulse 70, blood pressure 124/70, temperature 37.2, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: exam
+  text: Pink eyes with watery discharge, normal pupils and vision, no corneal cloudiness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+rationale: This is probably viral conjunctivitis. Clean the lids with cooled boiled
+  water, wash your hands, and avoid sharing towels. Seek help if your vision drops,
+  the eye becomes painful or light-sensitive. [Written by Claude, not clinician-reviewed.]

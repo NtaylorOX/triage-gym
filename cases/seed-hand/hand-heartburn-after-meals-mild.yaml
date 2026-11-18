@@ -1,0 +1,49 @@
+id: hand-heartburn-after-meals-mild
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: male
+opening: I get a burning feeling behind my breastbone after big meals, especially
+  curry or if I lie down soon after. It's been about a month. Just wondered if I should
+  be doing something.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No, it's only after eating or when I lie down. It never comes when I'm walking
+    about. No arm or jaw feelings. No sweats.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the burning ever come on with walking or exertion, spread to your
+    arm or jaw, or come with sweating or breathlessness?
+  observable: true
+- id: f2
+  text: No trouble swallowing. Not vomited. Weight's steady. Stools are normal colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had trouble swallowing, vomited, lost weight, or noticed black
+    stools?
+  observable: true
+- id: f3
+  text: I don't smoke. A few pints at the weekend. I eat late, about nine, then go
+    to bed at ten. Ibuprofen only for the odd headache.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you smoke, drink a lot of alcohol or coffee, take anti-inflammatory
+    painkillers, or eat late at night?
+  observable: true
+- id: f4
+  text: Maybe two or three times a week. No heart problems, cholesterol was fine last
+    year. My dad had a bypass at sixty-eight.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many days a week do you get it, and have you ever been told you
+    have heart problems or high cholesterol?
+  observable: true
+rationale: A month of burning behind the breastbone after large late meals and on
+  lying down, two or three times a week, with no exertional pattern, arm or jaw spread,
+  sweating, swallowing difficulty, vomiting, weight loss or black stool, and a family
+  history of a late bypass. Probable reflux, suitable for self-care. [Written by Claude,
+  not clinician-reviewed.]

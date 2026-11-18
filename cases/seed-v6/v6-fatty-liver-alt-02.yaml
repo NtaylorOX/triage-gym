@@ -1,0 +1,85 @@
+id: v6-fatty-liver-alt-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 50
+  sex: male
+opening: My blood test said my liver is a bit off, should I be worried?
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I take no regular medicines.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I drink about 10 units a week and I am overweight.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s1
+  text: A few days now, and it is not really changing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: tests
+  text: ALT 62 (below 40) mildly raised, bilirubin and albumin normal, ultrasound
+    shows a bright fatty liver.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: hist
+  text: Gained weight over the past years; no hepatitis in the family.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Slightly overweight with a soft tummy, no jaundice, no tenderness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: s5
+  text: No fever and no pain; my urine and stools are normal colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: vitals
+  text: Pulse 71, blood pressure 134/87, weight 98 kg, BMI 32.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+rationale: A mildly raised ALT with a fatty liver on ultrasound is common and needs
+  routine follow-up of alcohol, weight and repeat tests. [Written by Claude, not clinician-reviewed.]

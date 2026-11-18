@@ -1,0 +1,85 @@
+id: v6-friction-blister-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 26
+  sex: female
+opening: My foot has a fluid-filled blister after the walk.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I walked ten miles in new boots.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It hasn't popped.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Yesterday, and it's the same today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: vitals
+  text: Pulse 75, blood pressure 127/73, temperature 36.6, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: exam
+  text: An intact fluid-filled blister on the heel with no redness around it or pus.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: s5
+  text: No redness spreading, no pus, no fever, and no diabetes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+rationale: A friction blister heals on its own. Leave it intact, cover it with a plaster
+  or blister dressing, and wear soft socks. Seek help if it becomes red, hot or pus-filled.
+  [Written by Claude, not clinician-reviewed.]

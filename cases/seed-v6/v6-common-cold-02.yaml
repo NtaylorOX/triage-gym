@@ -1,0 +1,77 @@
+id: v6-common-cold-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 42
+  sex: female
+opening: Hi. I feel bunged up and sneezy, I think I have a cold.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: My kids had colds last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Temperature 37.5, a runny nose, red throat but no white patches, chest clear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the doctor or nurse find when they examined you?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: s1
+  text: Two days, getting a little better today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 66, blood pressure 125/74, oxygen 97%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
+  observable: true
+- id: s2
+  text: No chest pain or breathlessness; just a blocked nose and a tickly cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+rationale: A cold usually clears in about a week. Rest, drink fluids and take paracetamol
+  if you need it. Seek help if you get breathless, have a high fever for several days
+  or feel much worse. [Written by Claude, not clinician-reviewed.]

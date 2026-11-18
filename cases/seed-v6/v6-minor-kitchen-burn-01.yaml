@@ -1,0 +1,84 @@
+id: v6-minor-kitchen-burn-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 24
+  sex: female
+opening: Sorry to bother you, I splashed hot water on my forearm and it hurts.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I ran it under the cold tap for ten minutes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: An hour ago, and it's stinging less now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: s5
+  text: No blisters bigger than a coin, no numbness, and it's not on my face, hands
+    joints or genitals.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: exam
+  text: A small red area of about 2 cm with no blister or charring, normal feeling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 63, blood pressure 124/70, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
+  observable: true
+rationale: A small first-degree burn heals in a few days. Cool it under running water,
+  keep it clean, use a non-stick dressing and take paracetamol. Seek help if it blisters,
+  is bigger than your palm, or turns white or numb. [Written by Claude, not clinician-reviewed.]

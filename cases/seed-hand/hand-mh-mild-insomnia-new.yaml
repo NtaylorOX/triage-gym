@@ -1,0 +1,46 @@
+id: hand-mh-mild-insomnia-new
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 30
+  sex: male
+opening: bit of a weird one but I've struggled to sleep the last week or so, started
+  after I moved flat. Lying awake for ages, up at 3am scrolling. Feel groggy at work
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: Fine really, a bit tired and short-tempered. No dark thoughts, it's just the
+    sleep.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How's your mood been, and have you had any thoughts of harming yourself?
+  observable: true
+- id: f2
+  text: Two or three coffees, the last around three. A couple of beers at night. I'm
+    on my phone in bed. The new flat is noisy with a street light.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much caffeine and alcohol do you have, and what do you do in bed
+    before sleeping?
+  observable: true
+- id: f3
+  text: No pain or breathing stuff. I've started a pre-workout in the evenings.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any pain, snoring, breathlessness at night, or are you
+    on any new tablets or supplements?
+  observable: true
+- id: f4
+  text: Bit worried about money since the move. It's just been a week or so, not a
+    month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you worrying about anything in particular at night, and has the
+    sleep trouble been going on more than a month?
+  observable: true
+rationale: A week of difficulty sleeping after moving to a noisy flat, with late caffeine,
+  alcohol, a phone in bed and an evening pre-workout stimulant, money worry, no low
+  mood, self-harm thoughts, pain or breathing problems and less than a month's duration.
+  Short-term insomnia suitable for self-care. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,80 @@
+id: v6-ace-inhibitor-cough-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 65
+  sex: female
+opening: Hello, I keep coughing and clearing my throat and it is driving me mad.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have not been ill otherwise.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: s1
+  text: It began a few weeks after the new tablet and has not changed since.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: exam
+  text: The chest is clear and the throat looks normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: vitals
+  text: Pulse 73, blood pressure 129/86, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: hist
+  text: High blood pressure, on ramipril, and I do not smoke.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s2
+  text: No chest pain, no wheeze, no breathlessness and no sweating.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+rationale: A dry cough that began after starting an ACE inhibitor with a clear chest
+  is a common side effect; ask your GP to review the tablet in the next few days.
+  [Written by Claude, not clinician-reviewed.]

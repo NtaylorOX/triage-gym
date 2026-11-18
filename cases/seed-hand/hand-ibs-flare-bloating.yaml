@@ -1,0 +1,56 @@
+id: hand-ibs-flare-bloating
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: female
+opening: Sorry this is a bit awkward. My stomach has been really bloated and crampy
+  for a few weeks and I'm up and down to the toilet, sometimes loose, sometimes nothing.
+  It's worse when I'm stressed. It's affecting my social life.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: No blood. No black. My weight's about the same, maybe up a bit from comfort
+    eating.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any blood in your stool, black stools, or lost weight
+    without trying?
+  observable: true
+- id: f2
+  text: Doesn't wake me. No fever. My aunt has Crohn's, I think. Mum had her gallbladder
+    out.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do the symptoms wake you at night, have you had a fever, or does anyone
+    in your family have bowel disease or coeliac disease?
+  observable: true
+- id: f3
+  text: Going to the loo usually helps a bit. Worse after coffee, bread, and onions,
+    to be honest. Better when I'm on holiday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does opening your bowels relieve the pain, and does anything particular,
+    like certain foods, make it worse?
+  observable: true
+- id: f4
+  text: I'm eating, I just avoid things. No vomiting. The pain moves around, it's
+    not in one spot.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you managing to eat and drink normally, and have you had any vomiting
+    or pain in the right lower tummy?
+  observable: true
+- id: f5
+  text: I get the odd mouth ulcer, don't think that's anything. No joint pains.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any mouth ulcers, joint pains, or skin changes with
+    this?
+  observable: true
+rationale: Weeks of bloating, cramps and variable stools in a young woman, relieved
+  by opening her bowels and linked to stress and certain foods, with no blood, weight
+  loss, fever or night symptoms, but an aunt with Crohn's. Likely irritable bowel
+  syndrome, with a routine GP review and a stool test. [Written by Claude, not clinician-reviewed.]

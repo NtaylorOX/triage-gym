@@ -1,0 +1,86 @@
+id: v6-meningococcal-septicaemia-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: female
+opening: 'Quick question: I am feeling rough since this morning and I have some spots
+  on my legs.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I started uni last month and have not had my meningitis vaccine.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: Not yet done; the paramedic noted lactate 4.2 mmol/L HIGH on the machine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: hist
+  text: I am normally fit and take nothing regular; I have not had the meningitis
+    jab.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s4
+  text: Light hurts my eyes and I feel muddled and very sleepy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: exam
+  text: Non-blanching purple rash spreading over the legs and trunk, neck stiffness,
+    and cold mottled limbs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: vitals
+  text: Pulse 129, blood pressure 96/55, temperature 39.8 C, breathing 26 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s5
+  text: A rash of small purple spots on my legs that does not fade when I press a
+    glass on it, a stiff neck and cold hands and feet.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s1
+  text: It started about eight hours ago and I have got much worse over the evening.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+rationale: A non-blanching rash, fever, neck stiffness, sensitivity to light and a
+  fast pulse with low blood pressure mean meningococcal sepsis or meningitis and need
+  999 immediately. [Written by Claude, not clinician-reviewed.]

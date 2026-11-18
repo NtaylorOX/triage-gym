@@ -1,0 +1,46 @@
+id: hand-viral-gastro-adult
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: been throwing up since last night and the other end isn't great either. my
+  girlfriend had the same thing. can't keep much down. should I go anywhere?
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: no blood, no black. just water and bits of the chicken wrap from yesterday.
+    the other end is watery
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in the vomit or stool, and is the vomit green or
+    black?
+  observable: true
+- id: f2
+  text: Went about three hours ago, it was darker than normal. a bit dizzy if I stand
+    up quickly but I'm fine sat down
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you passing urine, and do you feel dizzy when you stand up?
+  observable: true
+- id: f3
+  text: Just crampy before I go. Temperature's probably a bit up but I haven't measured.
+    No stiff neck.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have severe tummy pain, a high temperature, or a stiff neck?
+  observable: true
+- id: f4
+  text: I can keep tiny sips down if I go slow. No travel. No antibiotics. It's been
+    about fourteen hours since it began.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you keep small sips of water or rehydration drink down, and have
+    you been abroad or had any antibiotics recently?
+  observable: true
+rationale: About fourteen hours of vomiting and watery diarrhoea after contact with
+  a similarly ill partner, no blood, mild dehydration, able to take sips, no severe
+  pain, travel or antibiotics. Viral gastroenteritis, suitable for self-care. [Written
+  by Claude, not clinician-reviewed.]

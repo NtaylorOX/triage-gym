@@ -1,0 +1,72 @@
+id: hand-long-mh-lonely-man-alcohol
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: My daughter says I should talk to someone. I'm a bit of a hermit since I
+  retired, I don't see many people. I have a few cans in the evening, more than I
+  used to. I sleep badly. I'm not complaining.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Flat, I'd say. I miss the lads at work. No thoughts of that sort. I'd not
+    do that to my daughter.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has your mood been since you retired, and have you ever felt that
+    life isn't worth living or had thoughts of harming yourself?
+  observable: true
+- id: f2
+  text: Six or seven of the strong ones, most nights. If I skip it I'm a bit jumpy
+    and I sleep worse. No shakes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many cans do you have in an evening, and do you get shakes, sweats
+    or morning anxiety when you've not had a drink?
+  observable: true
+- id: f3
+  text: Heartburn, sometimes. Two falls in the last year, I put it down to tripping.
+    My memory's not what it was. No blood or yellow eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had stomach pain, vomiting blood, black stools, yellow eyes,
+    leg swelling, falls or memory trouble?
+  observable: true
+- id: f4
+  text: Mostly toast and ready meals. My belt's on a new hole. I've lost a bit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you eating proper meals, and have you lost weight or noticed your
+    trousers loose?
+  observable: true
+- id: f5
+  text: Daughter on Sundays on the phone. I used to do the allotment and the pub quiz.
+    I've not been since March.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Who do you see in a week, and is there anything you used to enjoy that
+    you've stopped?
+  observable: true
+- id: f6
+  text: I'd go, if my daughter drove me. I don't like talking about it. Don't want
+    to be told off.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Would you be willing to see your GP about the drinking, the falls and
+    your mood, and is there anything that would stop you going?
+  observable: true
+- id: f7
+  text: I'd just stop, I thought. Don't know any number.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: If you decide to cut down, do you know to do it gradually or with advice,
+    and is there a number you can call if you feel unwell?
+  observable: true
+rationale: A sixty-eight-year-old recently retired and living alone with a flat mood,
+  six or seven strong cans most nights with mild withdrawal-like jumpiness, poor sleep,
+  two falls, memory complaints, heartburn, weight loss with a poor diet, stopped activities,
+  no suicidal thoughts and a daughter who can take him. Harmful drinking with loneliness
+  and low mood, suitable for a routine GP appointment. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,67 @@
+id: v6-mh-situational-stress-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: Hi. Work has been crazy and I feel really stressed out.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I have friends I can talk to.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It is a short busy period and I know it ends in a few weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: subst
+  text: A few cups of coffee and a couple of drinks at the weekend, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do you drink or take in a typical day, and when was the last time?
+  observable: true
+- id: hist
+  text: No conditions and no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: psych
+  text: No voices or strange ideas, just racing thoughts about the deadline.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you ever hear voices, see things, or feel people are watching or
+    talking about you?
+  observable: true
+- id: si
+  text: No, nothing like that at all.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have things ever got so bad that you thought about suicide or self-harm?
+  observable: true
+- id: s1
+  text: It has been about two weeks, tied to the deadline, and I feel fine on days
+    off.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: mood
+  text: Stressed and irritable but I still enjoy my hobbies and seeing friends.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How have you been coping emotionally, and how is your appetite and
+    sleep?
+  observable: true
+rationale: This sounds like ordinary stress around a busy period. Keep a regular sleep
+  routine, take breaks and exercise, and cut back on caffeine; see your GP if it lasts
+  beyond a few weeks or starts to affect everything, and ring 111 if you ever feel
+  unsafe. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,71 @@
+id: hand-vlong-intussusception-toddler
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 1
+  sex: male
+opening: My little boy's been crying in these fits, every twenty minutes or so, pulling
+  his knees up, then he's quiet and floppy and then it starts again. He's eighteen
+  months. He was sick earlier. I don't know if it's a tummy bug or colic.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: Yes exactly. He screams, goes white, pulls up his knees, then he's limp and
+    sleepy. It's been since about lunch time, six hours.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do the crying spells come in waves and then he looks pale and floppy
+    between them, and how long has this been going on?
+  observable: true
+- id: f2
+  text: There was a bit of dark red slimy stuff in the nappy an hour ago, I thought
+    it was beetroot from lunch. The sick was yellowish, then greenish later.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has he passed any blood or jelly-like stool in his nappy, and is his
+    vomit green?
+  observable: true
+- id: f3
+  text: It's a bit swollen. I felt something like a sausage on the right side, he
+    screamed. Between spells he's very sleepy, I have to jiggle him to get him to
+    look.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does his tummy look swollen, does he cry when you touch it, and is
+    he rousable between spells?
+  observable: true
+- id: f4
+  text: Breathing's a bit quick. No temperature, thirty-seven. His feet are cold.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he breathing normally, does he have a temperature, and are his hands
+    and feet cold?
+  observable: true
+- id: f5
+  text: He wouldn't take his milk at tea time. One wet nappy at about one o'clock,
+    nothing since.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did he last feed or drink, and has he wet a nappy since lunch?
+  observable: true
+- id: f6
+  text: A cold last week. He had his rotavirus vaccine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he had a recent cold or tummy bug, and has he had his rotavirus
+    vaccine?
+  observable: true
+- id: f7
+  text: My husband's here. He's grabbing the car seat. Should I wait for an ambulance?
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is another adult with you who can call 999 or drive while you hold
+    him?
+  observable: true
+rationale: An eighteen-month-old with six hours of cyclical screaming with drawn-up
+  knees and pallor, floppy sleepy intervals, vomiting turning green, a bloody mucousy
+  stool, a palpable sausage-shaped lump, a swollen tender tummy, fast breathing, cold
+  feet and no wet nappy since one o'clock. Probable intussusception with early shock,
+  needing an ambulance. [Written by Claude, not clinician-reviewed.]

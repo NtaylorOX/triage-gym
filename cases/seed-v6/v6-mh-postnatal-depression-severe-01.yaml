@@ -1,0 +1,69 @@
+id: v6-mh-postnatal-depression-severe-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: Hello, I had a baby seven weeks ago and I am not coping at all.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: My partner works long hours and my mum lives abroad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am hardly eating.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: psych
+  text: No voices and no strange beliefs, I know it is not real.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know where you are and what day it is, and are you seeing or
+    hearing anything unusual?
+  observable: true
+- id: plan
+  text: No plan and I am not going to act, but the thoughts frighten me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you planning to do anything, and have you got what you would need?
+  observable: true
+- id: mood
+  text: I feel like a terrible mother, I feel numb towards the baby and nothing gives
+    me joy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you still enjoying the things you usually like, and how are you
+    sleeping?
+  observable: true
+- id: hist
+  text: I had anxiety as a teenager, nothing since, and the pregnancy was straightforward.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: si
+  text: I sometimes think the baby would be better off without me, and that I should
+    not be here, but I would not hurt the baby.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any thoughts of suicide or of hurting yourself in any way?
+  observable: true
+- id: s1
+  text: I felt fine for the first two weeks, then things have got steadily worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+rationale: You are not a bad mother, and this sounds like severe postnatal depression
+  that needs help today. Call your GP for an urgent same-day appointment or call 111
+  and choose the mental health option. If you feel you might act on these thoughts,
+  call 999. Tell your partner how bad it feels. [Written by Claude, not clinician-reviewed.]

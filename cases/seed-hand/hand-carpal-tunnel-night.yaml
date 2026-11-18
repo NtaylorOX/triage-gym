@@ -1,0 +1,49 @@
+id: hand-carpal-tunnel-night
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: female
+opening: My right hand goes numb and tingly at night, the thumb and first two fingers,
+  wakes me up, I have to shake it. It's worse when I'm driving or doing the crochet.
+  I'm a checkout operator. It's been about two months.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: I drop my cup a bit. No neck pain. The base of my thumb is maybe a little
+    flatter, my sister noticed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any weakness in the hand, dropping things, wasting at the
+    base of the thumb, or neck pain spreading down the arm?
+  observable: true
+- id: f2
+  text: No diabetes. I've been tired and my periods are changing. No swelling in the
+    joints.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have diabetes, thyroid problems, are you pregnant or have you
+    gone through the menopause, or do you have joint swelling?
+  observable: true
+- id: f3
+  text: The left hand a little at night. Not my feet. Balance is fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have tingling in the other hand or your feet, or any change
+    in your balance or walking?
+  observable: true
+- id: f4
+  text: I'm struggling with scanning at work and I sleep badly. I haven't tried splints.
+    Paracetamol does nothing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is it affecting your work and sleep, and have you tried wrist splints
+    or painkillers?
+  observable: true
+rationale: Two months of night-time numbness and tingling in the right thumb and first
+  two fingers, worse with driving and crochet, with some dropping of things and possible
+  thumb base flattening, mild left-hand symptoms, tiredness and changing periods,
+  with no neck pain, other neurological signs or diabetes. Probable carpal tunnel
+  syndrome, suitable for a routine GP appointment. [Written by Claude, not clinician-reviewed.]

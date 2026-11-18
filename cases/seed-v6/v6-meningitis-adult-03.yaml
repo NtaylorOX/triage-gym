@@ -1,0 +1,83 @@
+id: v6-meningitis-adult-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 21
+  sex: male
+opening: Hello, I have a headache and I feel a bit achy, I think I am coming down
+  with flu.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a high temperature on and off since yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began last night and the headache is much worse this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: exam
+  text: Neck stiffness on examination and the spots do not fade when a glass is pressed
+    on them.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: hist
+  text: I am fit and healthy, no medicines, and I live in student halls.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
+  observable: true
+- id: s5
+  text: My neck feels stiff and it hurts to put my chin on my chest, and I have a
+    few small purple spots on my legs.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: tests
+  text: CRP 266 (<5) HIGH, white cells 25 (4-11) HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
+  observable: true
+- id: s4
+  text: I feel muddled and sleepy, and I cannot stand the light.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
+  observable: true
+- id: vitals
+  text: Temperature 39.9 C, pulse 117, blood pressure 107/57.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+rationale: Fever, headache, a stiff neck, light sensitivity, confusion and non-blanching
+  spots point to meningitis or meningococcal infection, which needs 999 and antibiotics
+  straight away. [Written by Claude, not clinician-reviewed.]

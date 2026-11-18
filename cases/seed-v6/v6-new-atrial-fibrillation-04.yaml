@@ -1,0 +1,89 @@
+id: v6-new-atrial-fibrillation-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 77
+  sex: female
+opening: Sorry to bother you, I feel tired and my pulse feels irregular on my watch.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I drank a lot of wine at a wedding last night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Irregularly irregular pulse, a clear chest and no swelling of the ankles.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 128 irregular, blood pressure 124/65, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: tests
+  text: The ECG shows atrial fibrillation with a rate of 121; thyroid tests are still
+    pending.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: hist
+  text: High blood pressure; no blood thinners and no previous irregular rhythm.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: s2
+  text: A fluttery chest, breathless on walking, a little light-headed; no chest pain
+    and I have not fainted.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s1
+  text: Started this morning when I woke up and it has been constant for about nine
+    hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+rationale: A new irregular fast heartbeat with breathlessness is probably atrial fibrillation
+  and needs a same-day ECG and rate control, and 999 if you get chest pain or faint.
+  [Written by Claude, not clinician-reviewed.]

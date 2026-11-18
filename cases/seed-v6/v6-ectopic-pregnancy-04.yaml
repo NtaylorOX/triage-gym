@@ -1,0 +1,91 @@
+id: v6-ectopic-pregnancy-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: 'Quick question: I have had some low tummy discomfort on one side since yesterday,
+  probably my period starting.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a coil fitted before and I had a chlamydia infection two years
+    ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: My last period was seven weeks ago, which is a bit late for me.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 114, blood pressure 95/57, oxygen 99%, temperature 36.9 C.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: exam
+  text: Tender on the left of the lower tummy with guarding, and pale and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: hist
+  text: No regular medicines; I had a coil removed last month and I am not sure if
+    I am pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: s3
+  text: Some dark spotting for two days; the pain is now sharp and my shoulder tip
+    hurts.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s1
+  text: The ache began yesterday and became sharper this afternoon, mostly on the
+    left.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: tests
+  text: A home pregnancy test was positive and the clinic blood hCG was 3365, with
+    no pregnancy seen in the womb on the scan.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+rationale: A positive pregnancy test, one-sided pain, shoulder-tip pain and a low
+  blood pressure with a fast pulse suggest a ruptured ectopic pregnancy and need 999.
+  [Written by Claude, not clinician-reviewed.]

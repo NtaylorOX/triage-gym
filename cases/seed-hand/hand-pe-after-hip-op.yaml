@@ -1,0 +1,41 @@
+id: hand-pe-after-hip-op
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: Hi. I had a hip operation three weeks ago and I've got a stitch-like pain
+  in my right side when I breathe in. It started at the weekend and I thought it was
+  a pulled muscle from the crutches.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: Maybe a four or five out of ten, but it's definitely worse than Saturday.
+    Today it catches properly when I take a deep breath.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How bad is the pain, and has it been getting better, worse or staying
+    the same since the weekend?
+  observable: true
+- id: f2
+  text: Yes, I get puffed out walking to the kitchen which isn't like me, even with
+    the hip. My heart does seem to be going a lot. And now you say it, my left calf
+    has been swollen and sore for a few days. I assumed it was from the operation.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you short of breath, coughing anything up, or have you noticed
+    your heart racing or either leg swelling?
+  observable: true
+- id: f3
+  text: The nurse came yesterday for the wound and did the little finger clip. She
+    said 91 and wrote it down, and my pulse was 118. She said the wound looked fine.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your oxygen level or pulse from when the district nurse
+    last checked you?
+  observable: true
+rationale: Pleuritic chest pain, breathlessness on minimal effort, a swollen calf,
+  a pulse of 118 and oxygen of 91 three weeks after a hip operation. A pulmonary embolism
+  is likely and is life-threatening. [Written by Claude, not clinician-reviewed.]

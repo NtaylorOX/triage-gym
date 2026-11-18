@@ -1,0 +1,50 @@
+id: hand-mh-passive-ideation-protective
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: It's probably nothing. I've had a rough few weeks since my break-up and sometimes
+  at night I think it would be easier not to wake up. I'm not going to do anything.
+  I just thought I should mention it to someone.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: f1
+  text: No. It's more of a wishing it would all go away, not a plan. I've never thought
+    about how. I'd never do that to my family.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Thank you for mentioning it, that matters. Have you had any thoughts
+    of actively ending your life, or have you thought about how you might do it?
+  observable: true
+- id: f2
+  text: Sleep's broken, maybe five hours. I'm eating okay, I've been at work every
+    day. My friends have been great, we went to dinner on Saturday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you sleeping, eating and getting through work, and are you
+    still seeing friends?
+  observable: true
+- id: f3
+  text: A few glasses of wine at weekends, no more than usual. Never tried to harm
+    myself. I took antidepressants for a year when I was twenty-five, they helped.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been drinking or using anything to cope, and have you ever
+    tried to harm yourself or been treated for depression?
+  observable: true
+- id: f4
+  text: My sister, I'd ring her straight away. She's said I can come and stay if I
+    need to. And I'd ring 999 or something.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: If these thoughts got stronger or started to feel like you might act,
+    who would you tell, and do you have anyone to stay with?
+  observable: true
+rationale: Weeks of low mood after a break-up with passive thoughts of not waking
+  up, no plan, intent or method thoughts, good support from friends and her sister,
+  no extra alcohol, no previous attempts and a past antidepressant response. Low immediate
+  risk. Routine GP appointment with a clear safety plan. [Written by Claude, not clinician-reviewed.]

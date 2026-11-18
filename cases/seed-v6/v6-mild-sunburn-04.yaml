@@ -1,0 +1,88 @@
+id: v6-mild-sunburn-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: male
+opening: Sorry to bother you, I fell asleep in the sun and my shoulders are bright
+  red and stinging.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I used SPF 15 but sweated it off.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I'm drinking water.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Temperature normal, red skin on shoulders with no blisters, pulse normal,
+    not dehydrated.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the doctor or nurse find when they examined you?
+  observable: true
+- id: s1
+  text: Yesterday afternoon, redness peaked this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: vitals
+  text: Pulse 69, blood pressure 127/79, temperature 36.7, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: s5
+  text: No dizziness, no vomiting, no blistering over large areas, and I'm not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+rationale: This is mild sunburn. Cool showers, aftersun lotion, plenty of fluids,
+  and paracetamol or ibuprofen. Stay out of the sun. Seek help if you blister widely,
+  feel faint, vomit, or have a high temperature. [Written by Claude, not clinician-reviewed.]

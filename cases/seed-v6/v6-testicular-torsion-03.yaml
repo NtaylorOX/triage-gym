@@ -1,0 +1,81 @@
+id: v6-testicular-torsion-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: male
+opening: I have had a stomach ache and felt sick since last night.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have not had any injury.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: s1
+  text: It started suddenly about five hours ago, and the pain is much worse now.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 62, blood pressure 110/75, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s5
+  text: No fever; the pain is severe and the left testicle is swollen and very tender.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: exam
+  text: The left testicle is high, swollen, red and extremely tender, with no cremasteric
+    reflex.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: Urine dipstick was negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s3
+  text: I have vomited twice, no blood and no problems passing water.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+rationale: Sudden severe testicular pain in a young male with a high, tender testicle
+  is torsion until proven otherwise, and needs 999 because surgery within hours saves
+  the testicle. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,33 @@
+id: hand-cocaine-chest-pain-young
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: Look, I don't want to get in trouble but I did a few lines on Saturday night
+  and I've had a crushing feeling in my chest for about an hour, it's gone into my
+  left arm. I thought it'd pass. I feel dead sweaty.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: Still there, tight like a belt. A bit short of breath and my head feels swimmy.
+    My heart's going like the clappers.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Thanks for being honest, that helps me. Is the pain still there right
+    now, and are you breathless or feeling faint?
+  observable: true
+- id: f2
+  text: Watch says 131. No heart stuff I know about. My uncle dropped dead at forty-two,
+    never found out why.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a pulse reading or a watch, and have you got any heart
+    problems or family history of sudden death?
+  observable: true
+rationale: An hour of ongoing crushing chest pain spreading to the left arm with sweating,
+  breathlessness, light-headedness, a pulse of 131, recent cocaine use and an uncle
+  who died suddenly at forty-two. Probable acute coronary syndrome or arrhythmia needing
+  an ambulance now. [Written by Claude, not clinician-reviewed.]

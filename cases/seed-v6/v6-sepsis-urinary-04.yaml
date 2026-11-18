@@ -1,0 +1,81 @@
+id: v6-sepsis-urinary-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 62
+  sex: male
+opening: 'Quick question: My mum seems a bit off today, probably just tired. She is
+  not herself.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a bit of burning when I pass water for a couple of days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: I take blood pressure tablets and had a urine infection last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: exam
+  text: Tender over the bladder and the right loin, confused about the date, and skin
+    cold and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the doctor or nurse find when they examined you?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+- id: s1
+  text: Slowly worse over three days, but much worse since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: vitals
+  text: Blood pressure 80/49, pulse 134, temperature 38.9 C, breathing 29 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: tests
+  text: Blood tests show white cells 23 (4-11) HIGH and CRP 315 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+rationale: Low blood pressure, a fast pulse, fever and a high lactate with a urinary
+  infection mean urosepsis, which needs 999 and hospital treatment within the hour.
+  [Written by Claude, not clinician-reviewed.]

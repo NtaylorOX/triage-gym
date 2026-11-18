@@ -1,0 +1,418 @@
+- id: asthma-child-cant-speak
+  p: [8, male]
+  gold: emergency
+  style: panicked_parent
+  open: "He's wheezing really badly, his blue inhaler isn't touching it and I've given him ten puffs through the spacer. He can't finish a sentence and he's gone very quiet. His ribs are sucking in."
+  t:
+    - th: "A child with asthma who cannot speak a full sentence, has chest indrawing and no response to ten puffs of reliever. This is a life-threatening attack. I need the colour of his lips and how alert he is."
+      q: "What colour are his lips, and is he alert and talking to you or drowsy?"
+      a: "A bit grey around the mouth. He's looking at me but he's exhausted, his head's drooping, he won't answer when I ask him things."
+      rf: true
+    - th: "Grey lips, exhaustion and a poor response to repeated inhaler doses. This is a life-threatening asthma attack. Help is needed now, and the treatment can be started while waiting."
+      q: "Are you alone, and does he have a pulse oximeter or any steroid tablets at home?"
+      a: "My husband's here. No oximeter. We have the little red steroid tablets, the pharmacy gave them last winter."
+      rf: true
+  fin:
+    th: "A child with known asthma unable to speak in sentences, with grey lips, drooping and exhaustion, chest indrawing and no response to ten puffs of reliever. A life-threatening asthma attack needing an ambulance now."
+    advice: "Call 999 right now, or have your husband do it, and say 'severe asthma attack, grey lips, not responding to his inhaler'. Keep him sitting upright, give another puff every minute or so through the spacer while you wait, and keep him calm. Don't make him lie down, and tell the crew about the steroid tablets."
+
+- id: cocaine-chest-pain-young
+  p: [34, male]
+  gold: emergency
+  style: minimising
+  open: "Look, I don't want to get in trouble but I did a few lines on Saturday night and I've had a crushing feeling in my chest for about an hour, it's gone into my left arm. I thought it'd pass. I feel dead sweaty."
+  t:
+    - th: "Crushing chest pain going into the left arm with sweating, in a young man after cocaine use. Cocaine can trigger a heart attack at any age. He is worried about being judged, so I will make it clear this is a medical call only."
+      q: "Thanks for being honest, that helps me. Is the pain still there right now, and are you breathless or feeling faint?"
+      a: "Still there, tight like a belt. A bit short of breath and my head feels swimmy. My heart's going like the clappers."
+      rf: true
+    - th: "Ongoing crushing chest pain with breathlessness and a fast heart rate. This needs an ambulance. I need to check his observations and any cardiac history."
+      q: "Do you have a pulse reading or a watch, and have you got any heart problems or family history of sudden death?"
+      a: "Watch says 131. No heart stuff I know about. My uncle dropped dead at forty-two, never found out why."
+      rf: true
+  fin:
+    th: "An hour of ongoing crushing chest pain spreading to the left arm with sweating, breathlessness, light-headedness, a pulse of 131, recent cocaine use and an uncle who died suddenly at forty-two. Probable acute coronary syndrome or arrhythmia needing an ambulance now."
+    advice: "This could be a heart attack triggered by cocaine, and it needs treating right away. Call 999 now, tell them exactly what you've used, as it changes the treatment and nobody there is going to judge you. Sit down and stay still, don't drive, and don't take any more of anything. Unlock the door if you can."
+
+- id: toddler-swallowed-tablets
+  p: [2, female]
+  gold: emergency
+  style: panicked_parent
+  open: "I think my daughter's got into my mum's handbag and eaten some tablets, there's an open strip on the floor and she's got white powder round her mouth. I don't know how many. They're heart tablets, I think."
+  t:
+    - th: "A toddler who may have swallowed an unknown number of an adult's heart tablets. Some of these are dangerous in small amounts. I need the name and what she is like now."
+      q: "Can you read the name on the strip and tell me how many tablets are missing, and is she alert and acting normally?"
+      a: "It says bisoprolol, five milligram, and there were probably ten in the strip and now there's two left. She's awake but she's a bit floppy and sleepy, she's not running around like usual."
+      rf: true
+    - th: "Possible ingestion of up to eight beta-blocker tablets in a two-year-old, with new sleepiness. This is a poisoning emergency that can cause a dangerously slow heart rate and low sugar. No further delay."
+      q: "Is she breathing normally and responding to you, and how long ago do you think she took them?"
+      a: "Breathing okay but slow, maybe, and she's looking at me but not talking. The strip was fine when I put my mum's bag down about forty minutes ago."
+      rf: true
+  fin:
+    th: "A two-year-old who has probably swallowed up to eight bisoprolol tablets about forty minutes ago and is now floppy and sleepy with slow breathing. A beta-blocker overdose in a toddler is life-threatening, needing an ambulance now."
+    advice: "Call 999 right now and tell them she may have swallowed up to eight bisoprolol tablets about forty minutes ago and is drowsy. Don't try to make her sick or give her anything to eat or drink. Keep her on her side if she gets sleepier, stay with her, and take the strip with you to hospital."
+
+- id: renal-colic-fever
+  p: [42, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: plain
+  open: "Terrible pain in my right loin going down to my groin, comes in waves, I can't get comfy. I was sick twice. I had a stone last year, this feels the same. I've also felt a bit shivery since lunchtime."
+  t:
+    - th: "Loin-to-groin colicky pain with a previous stone points to renal colic. Shivering raises concern for an infected blocked kidney, which needs emergency care. I need the temperature."
+      q: "Have you taken your temperature, and what did it read?"
+      a: "38.7 about an hour ago. I took two paracetamol and ibuprofen. I'm sweating a lot now."
+      rf: true
+    - th: "A fever of 38.7 with stone pain suggests infection above a blockage, which can progress to sepsis. He needs same-day hospital care. A last check on the urine and general state."
+      q: "Are you passing urine, is it cloudy or bloody, and do you feel dizzy or confused?"
+      a: "A bit, small amounts, it's pinkish. Not confused but I feel a bit light-headed when I stand."
+      rf: true
+  fin:
+    th: "Right loin-to-groin colicky pain with a past stone, vomiting, a temperature of 38.7, shivering, pink urine and light-headedness. A possible infected obstructed kidney, which needs same-day hospital assessment."
+    advice: "The fever with kidney-stone pain could mean the kidney is blocked and infected, which can turn serious quickly. Please go to A&E now and don't drive yourself. Call 999 if you feel faint, confused, breathless or you stop passing urine. Tell them about your last stone and the paracetamol and ibuprofen you took."
+
+- id: early-pregnancy-bleed-mild
+  p: [31, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: anxious
+  open: "I'm about seven weeks and I've started bleeding a bit, bright red, like the start of a period, and I've got a mild dull ache low down. I'm so scared. I had a miscarriage last year."
+  t:
+    - th: "Early pregnancy bleeding with a mild ache, with a previous miscarriage. I need to look for signs of an ectopic pregnancy or heavy bleeding, which are emergencies."
+      q: "Is the pain on one side or in your shoulder tip, do you feel faint, and how much are you bleeding?"
+      a: "The ache is low and all across, not one side. No shoulder pain. I'm not faint. I've used about two pads since lunchtime, not soaked, and a couple of small clots."
+      rf: true
+    - th: "Central mild pain, no shoulder pain or faintness and a modest blood loss. Not a clear emergency, but she needs an early pregnancy assessment today. I will check whether the pregnancy has been confirmed in the right place."
+      q: "Have you had a scan so far, and are you using any fertility treatment or have you had an ectopic or tubal problem before?"
+      a: "No scan yet, I was due for one next week. No treatment, conceived naturally. No ectopic before, just the one early miscarriage."
+    - th: "No scan to confirm location yet, so an ectopic cannot be excluded. Check her blood group, as it affects treatment, and any fever or discharge."
+      q: "Do you know your blood group, and have you had a fever or an unusual discharge?"
+      a: "I think I'm A positive. No fever, no smell or discharge other than the blood."
+  fin:
+    th: "Seven weeks pregnant with a mild central lower abdominal ache, bright red bleeding with small clots, no faintness, shoulder pain or one-sided pain, no scan yet and a previous miscarriage. Needs same-day early pregnancy assessment to check for miscarriage or ectopic."
+    advice: "I'm sorry you're going through this. Bleeding in early pregnancy is common and doesn't always mean a miscarriage, but you need a check today. Please contact your local early pregnancy assessment unit or A&E now. Call 999 if you get severe pain, especially on one side or in your shoulder, soak a pad every hour, feel faint, or collapse."
+
+- id: child-wrist-fracture
+  p: [10, female]
+  gold: urgent
+  style: chatty
+  open: "My daughter fell off her scooter about two hours ago and landed on her outstretched hand. Her wrist is swollen and she says it really hurts when she moves it, and she's holding it against her body. Her friend's mum said it's just a sprain."
+  t:
+    - th: "A fall onto an outstretched hand with a swollen painful wrist. Children often break the forearm rather than sprain it. I need to check for deformity and the circulation."
+      q: "Does the wrist look bent or an odd shape, and are her fingers warm, pink and able to move normally?"
+      a: "It's a bit of a bump on the back of the wrist, kind of like a step. Fingers are pink and warm, she can wiggle them but it hurts."
+      rf: true
+    - th: "A visible step-like deformity makes a fracture likely. Check for numbness and any head injury or other injuries from the fall."
+      q: "Does she have any tingling or numbness in her fingers, and did she hit her head or hurt anything else?"
+      a: "She says her fingers feel a bit pins and needles. She had a helmet on and didn't hit her head. Just a grazed knee."
+    - th: "Pins and needles with a step deformity need an X-ray today. Check what she has had to eat and drink in case she needs a procedure."
+      q: "When did she last eat or drink, and has she had any painkiller?"
+      a: "She had a sandwich at one o'clock. I gave her some Calpol an hour ago and it's helped a bit."
+  fin:
+    th: "A fall from a scooter onto an outstretched hand with a swollen, deformed wrist, pins and needles in her fingers and a helmet worn. A probable wrist fracture needing an X-ray today."
+    advice: "This could well be a broken wrist, so she needs an X-ray today. Take her to A&E or a minor injuries unit that does children's X-rays now. Support the arm in a sling or a folded towel, keep it still, and don't let her eat or drink anything big until she's been seen in case she needs it set. Give paracetamol as directed on the bottle."
+
+- id: shingles-forehead-eye
+  p: [61, male]
+  gold: urgent
+  style: rambling
+  open: "I've had a pain on the right side of my forehead for a few days, like burning, and I thought it was a headache or sinuses, but this morning I noticed a rash coming out, little blisters, across my forehead and a bit on the tip of my nose. My eye feels gritty."
+  t:
+    - th: "A burning forehead pain followed by a blistering rash, including the tip of the nose and a gritty eye. This is shingles of the ophthalmic nerve, and involvement of the nose tip signals risk to the eye. I need to check the vision and redness."
+      q: "Is the eye red or painful in light, and is your vision blurred compared with the other eye?"
+      a: "A bit red. Light is annoying. My vision is maybe a tiny bit blurry now but that might be tears."
+      rf: true
+    - th: "A red, light-sensitive eye with possible blurring. This needs same-day eye assessment and antiviral treatment. I need to check how long the rash has been out and his general health."
+      q: "When did the blisters first appear, and do you have any condition or tablets that weaken your immune system?"
+      a: "This morning, about six hours. No conditions. I take a statin and that's it."
+  fin:
+    th: "Several days of burning right forehead pain, then a blistering rash on the forehead and nose tip with a gritty, red, light-sensitive eye and possible blurring. Shingles involving the eye needs antivirals and an eye check today."
+    advice: "This looks like shingles on the nerve that supplies your forehead and eye, and treating it early with antivirals protects your sight. Please go to an emergency eye department or A&E today, and don't wait for a routine appointment. Avoid touching or rubbing the eye, don't share towels, and stay away from pregnant women, babies and anyone who hasn't had chickenpox."
+
+- id: new-jaundice-painless
+  p: [68, male]
+  gold: urgent
+  style: stoic
+  open: "My wife's been on at me for a week that my eyes look yellow, and now I've seen it myself. My wee's gone like tea and my stools are pale. No pain. I've also lost a bit of weight but I put that down to dieting."
+  t:
+    - th: "Painless yellowing of the eyes, dark urine and pale stools in an older man with weight loss. This suggests a blockage of the bile duct, which can be from stones or a tumour of the pancreas or bile duct. He needs urgent investigation. I need the timeline and the other features."
+      q: "How long have you been losing weight, and roughly how much have you lost?"
+      a: "About three months. Probably a stone and a half, nearly two stone. I wasn't really dieting, I'd just gone off my food."
+      rf: true
+    - th: "Unplanned weight loss of nearly two stone with jaundice. Now fever or itching, which would change the urgency."
+      q: "Have you had any fever or shivering, and is your skin itchy, especially at night?"
+      a: "No fever. The itch is terrible at night though, I've been scratching my legs raw."
+    - th: "Itching and no fever. A painless jaundice with weight loss should be seen the same day for blood tests and a scan. A last check on his alcohol and past liver history."
+      q: "How much do you drink, and have you ever had hepatitis, gallstones or liver problems?"
+      a: "A couple of beers a night, nothing mad. No liver problems, gallstones, no. I had my gallbladder out? No wait, that was my brother. Mine's still in."
+  fin:
+    th: "A week of painless yellow eyes with dark urine, pale stools and night-time itching, plus three months of unintended weight loss of nearly two stone in a man in his late sixties. Obstructive jaundice with a possible cancer cause needs same-day assessment."
+    advice: "Yellow eyes with dark urine, pale stools and weight loss means something may be blocking the bile duct, and this needs blood tests and a scan urgently. Please go to A&E or an acute medical unit today. Bring a list of your medicines and tell them about the weight loss. Call 999 if you develop a fever with shivering, severe pain or become confused."
+
+- id: scald-toddler-tea
+  p: [2, male]
+  gold: urgent
+  style: panicked_parent
+  open: "He pulled a mug of tea off the table onto his chest and tummy about twenty minutes ago. He's screaming and the skin is bright red with some blisters coming up. I've run it under the cold tap."
+  t:
+    - th: "A scald to a toddler's chest and tummy that has already been cooled. I need the size of the burn and whether the airway is involved. Burns in this age group and area need hospital care."
+      q: "How big is the area, roughly the size of his hand or bigger, and is it anywhere near his face, mouth or neck?"
+      a: "Bigger than his hand, probably two or three hands over his chest and tummy. Not on his face but a bit near his neck."
+      rf: true
+    - th: "Several hand-sizes on the trunk with blisters in a two-year-old. This needs hospital assessment today. I want to check how he is generally and whether the burn is being managed properly."
+      q: "Is he breathing normally, is the skin white or leathery anywhere, and how long did you run it under cold water?"
+      a: "Breathing's fine, just crying a lot. It's red and wet, not white. I ran it for about ten minutes then wrapped it in cling film."
+    - th: "Appropriate first aid and a deep burn is less likely, but the area is large. He needs pain relief and a professional review. Last check on any other injury and consent."
+      q: "Did he swallow any tea or hurt his face or head, and is he up to date with immunisations?"
+      a: "He didn't swallow any. Didn't hit his head. He's had all his jabs up to now."
+  fin:
+    th: "A scald to the chest and abdomen of two or three hand-sizes with blisters in a two-year-old, cooled for ten minutes and covered in cling film, breathing normally, with no facial involvement or swallowed fluid. Burn size in a toddler needs same-day assessment, probably at a children's emergency department."
+    advice: "You've done the first aid very well. A burn this big on a toddler's chest and tummy needs to be looked at today, so please take him to A&E or a children's emergency department now. Keep the cling film on lengthways, keep him warm but not hot, and give paracetamol as directed on the bottle. Call 999 if he's struggling to breathe or becomes floppy."
+
+- id: new-type2-thirst
+  p: [52, male]
+  gold: routine
+  style: chatty
+  open: "I'm always thirsty and up half the night for a wee, been like that for about two months. I'm a lorry driver so I don't get much chance to see a doctor. My eyes have been a bit blurry on and off too. I got a finger-prick thing from the pharmacy and it said 11.8."
+  t:
+    - th: "Thirst, frequent urination at night, blurred vision and a glucose of 11.8 suggest new diabetes. The key question is whether he is dangerously unwell now with high ketones or dehydration. I will ask directly."
+      q: "Are you vomiting, breathing fast, having tummy pain, or feeling very drowsy or confused?"
+      a: "No, nothing like that. I'm tired but I put it down to the long shifts. Tummy's fine, I'm eating normal."
+    - th: "No signs of ketoacidosis. Next the weight and other features."
+      q: "Have you lost weight without trying, and do you get any infections like thrush or slow-healing sores?"
+      a: "A bit, I've dropped about a stone maybe, I thought I was just walking more at the depots. Had a sore on my foot that took ages to heal and a bit of soreness down below."
+    - th: "A stone lost and slow healing, which fits type two diabetes. I should check the foot and the family history."
+      q: "Is the foot sore healed now, and does anyone in your family have diabetes?"
+      a: "Healed, mostly. My dad and my brother both have type two."
+    - th: "A strong family history and a mild glucose rise. A routine GP appointment within a few days is right, with a formal test. Last, check driving and safety."
+      q: "Have you had any episodes of vision loss, chest pain, or fainting while driving?"
+      a: "No, never. Vision gets blurry at the end of a long day, not while I'm actually going."
+  fin:
+    th: "Two months of thirst, nocturia, blurred vision, a stone of weight loss, a slow-healing foot sore and a pharmacy glucose of 11.8, with a strong family history, and no vomiting, breathlessness, abdominal pain or drowsiness. Probable new type two diabetes needing a routine GP appointment within days."
+    advice: "These symptoms and your result suggest you may have type two diabetes, which is very treatable. Please book a GP appointment in the next few days for a formal blood test, and mention you're a lorry driver as they'll advise about work. Eat regularly and cut sugary drinks in the meantime. Get same-day help if you start vomiting, breathe fast, have tummy pain or feel drowsy or confused."
+
+- id: gout-big-toe
+  p: [56, male]
+  gold: routine
+  style: casual
+  open: "my big toe has blown up overnight, red and boiling and I can't bear the duvet touching it. had steak and a good few pints at my mate's birthday. I think it's gout, had it before"
+  t:
+    - th: "A hot, red, exquisitely painful big toe after a rich meal and beer, with a past history, fits gout. I need to be sure that it is not a septic joint, which can look the same, and he is well otherwise."
+      q: "Do you have a fever or the shivers, and can you put any weight on the foot?"
+      a: "Temperature was 37.6 this morning. I can hobble on my heel. It's mostly just the toe, no other joints."
+    - th: "A low-grade temperature and a single joint after an obvious trigger. A fever above this, or a very unwell patient, would need hospital. Check kidneys, stomach and medicines before painkillers."
+      q: "Do you take any regular tablets like water tablets or aspirin, and do you have kidney problems or a stomach ulcer?"
+      a: "Bendroflumethiazide for blood pressure. No kidney or stomach problems that I know of."
+    - th: "A water tablet is a known contributor to gout. Ask about past attacks and whether he has treatment at home."
+      q: "How many attacks have you had before, and do you have any colchicine, naproxen or other tablets from last time?"
+      a: "Maybe four in six years. I've got a pack of naproxen at home from the last one. Never been on allopurinol."
+    - th: "Repeated attacks and no preventive treatment. Self-care with a prescribed anti-inflammatory now, and a routine review for prevention. A last check that nothing else is going on."
+      q: "Has there been any injury to the toe, a wound, or any other swollen joints or rash?"
+      a: "No injury. No wounds. Just the toe, it's the right one, same as before."
+  fin:
+    th: "Overnight onset of a hot red painful right big toe after steak and beer, with a temperature of 37.6, four earlier attacks, a thiazide water tablet and no injury or other joints. Probable acute gout, suitable for a routine appointment on the day or tomorrow."
+    advice: "This sounds like another gout attack. Take your naproxen with food as directed from last time, rest and raise the foot, and use an ice pack wrapped in a cloth. Please book a routine GP appointment soon to talk about stopping attacks with a medicine like allopurinol and to review your water tablet. Go to A&E if you get a high fever, the joint becomes extremely hot with spreading redness, or you can't move it at all."
+
+- id: postmenopausal-bleeding
+  p: [62, female]
+  gold: routine
+  style: embarrassed
+  open: "I don't like to make a fuss but I had a bit of spotting last week, pinkish when I wiped, first time in years. I stopped periods twelve years ago. It hasn't come back since. I'm sure it's nothing."
+  t:
+    - th: "Any bleeding more than a year after the menopause needs investigation, even if light and stopped. It is not an emergency unless there is heavy bleeding or she is unwell. I need the amount and any pain."
+      q: "How much did you see, has it happened again, and have you had any pain or discharge?"
+      a: "Just a spot on the tissue, twice in one day. Nothing since. No pain and no discharge that I've noticed."
+    - th: "Very light, stopped, and no pain. Next, hormone treatment, which can explain bleeding, and other symptoms like weight loss."
+      q: "Are you taking hormone replacement or any blood thinner, and have you lost weight or felt unwell?"
+      a: "No hormones. Just a baby aspirin every day. No weight loss. I feel fine, I'm quite energetic."
+    - th: "Aspirin may contribute, but the bleeding still needs checking. Ask about the cervical screening and the risk factors."
+      q: "When was your last cervical screening, and do you have a family history of womb, ovarian or bowel cancer?"
+      a: "I think it was five years ago, normal. My mum had womb cancer in her seventies. That's why I'm a bit uneasy."
+    - th: "A mother with womb cancer makes the referral more important. It does not need emergency care, but she should be seen within two weeks through the usual urgent pathway. A last check on bowel and bladder symptoms."
+      q: "Have you noticed any blood in your urine or stool, or any change in your bowel habit?"
+      a: "No, nothing like that."
+  fin:
+    th: "A single day of light spotting twelve years after her periods stopped, with no pain, hormone use, or weight loss, on daily aspirin, and a mother with womb cancer. Postmenopausal bleeding needing a routine but prompt GP appointment and a two-week referral."
+    advice: "You were right to mention it. Bleeding after the menopause is usually caused by something harmless, but it should always be checked, particularly with your mum's history. Please book a GP appointment this week and say 'postmenopausal bleeding' so they can arrange the fast-track scan or clinic. Get help the same day if the bleeding becomes heavy, or you get pain, dizziness or a fever."
+
+- id: breast-lump-found
+  p: [39, female]
+  gold: routine
+  style: anxious
+  open: "I found a lump in my left breast in the shower three days ago and I've barely slept. It's hard and about the size of a grape and it doesn't hurt. I'm terrified, I've got two small kids."
+  t:
+    - th: "A new breast lump in a woman in her late thirties. Most are benign, but all need assessment. I need the details of the lump and any skin or nipple changes."
+      q: "Is the lump fixed or does it move under your fingers, and have you noticed any dimpling, nipple change, discharge, or redness?"
+      a: "It kind of rolls about a bit. No dimpling that I can see. Nipple looks the same. No discharge."
+    - th: "A mobile lump without skin or nipple changes is reassuring, but it still needs an examination. I should ask about its relationship with her cycle and any lumps in the armpit."
+      q: "Does it change with your period, and do you feel any lumps under your armpit?"
+      a: "I'm not sure if it changes. My period is due in a few days so I'll watch. No lumps in the armpit that I can feel."
+    - th: "Unclear cycle pattern and no armpit lumps. A family history and any cancer risks are relevant to the speed of review."
+      q: "Does anyone in your family have breast or ovarian cancer, and have you had a breast lump or biopsy before?"
+      a: "My grandmother had breast cancer in her eighties. No lumps before. I'm breastfeeding my youngest, she's fourteen months."
+    - th: "Breastfeeding can cause benign lumps such as blocked ducts or fibroadenomas. A prompt routine appointment is appropriate. A last check on general health and mood given her anxiety."
+      q: "How are you coping, and have you been feeling unwell, with weight loss, bone pain or night sweats?"
+      a: "Anxious, as you can tell. No weight loss, no pain, no sweats. I'm fine otherwise, honestly."
+  fin:
+    th: "A new, painless, mobile grape-sized left breast lump in a breastfeeding woman, with no skin or nipple changes, discharge, armpit lumps or systemic symptoms, and a grandmother with breast cancer in her eighties. Most likely benign but needs assessment, so a prompt routine GP appointment this week."
+    advice: "Most breast lumps turn out to be harmless, particularly while breastfeeding, and what you describe has several reassuring features. All new lumps do need to be checked, so please book a GP appointment this week and say you've found a new lump so they can arrange a breast clinic if needed. Try not to search online. See someone sooner if the lump grows quickly, the skin changes, or you notice nipple discharge or armpit lumps."
+
+- id: testicular-lump-lad
+  p: [24, male]
+  gold: routine
+  style: embarrassed
+  open: "um, I found a small hard lump on one of my balls when I was in the shower. Left one. It doesn't really hurt. I'm a bit weirded out."
+  t:
+    - th: "A painless lump on the testicle in a young man needs prompt assessment because of the chance of testicular cancer. It is not a same-day emergency unless there is pain, swelling or illness. First I need the details."
+      q: "Is the lump part of the testicle or separate from it, and is it getting bigger?"
+      a: "I think it's on the testicle itself, like a small pea at the front. I only just noticed it, I don't know if it's bigger."
+    - th: "A pea-sized lump on the testicle itself is the sort that needs a scan. I need to check there is no pain, infection or swelling."
+      q: "Is there any pain, redness, fever or a feeling of heaviness, and has there been any injury?"
+      a: "No pain, just a weird feeling when I think about it. No injury. A bit heavy maybe. No fever."
+    - th: "A painless lump with heaviness. No sign of torsion or infection. Ask about other symptoms and history."
+      q: "Have you had any back pain, breast tenderness, breathlessness or weight loss, and did you have undescended testicles as a baby?"
+      a: "No to all of that. I don't think I had undescended ones, my mum would know."
+    - th: "No systemic symptoms. A GP appointment within days with a scan is right. A last check on how he is feeling about it."
+      q: "How are you feeling about this, and is there someone you can talk to?"
+      a: "Nervous. My girlfriend knows, she says I should go. I'll go."
+  fin:
+    th: "A new painless pea-sized lump on the left testicle itself with some heaviness, no pain, injury, fever, systemic symptoms or maldescent history. A testicular lump needing a prompt GP appointment and scan, within days."
+    advice: "Well done for checking and for speaking up. Most lumps in the area are harmless, but a lump on the testicle itself needs a quick look and usually a scan, so please book a GP appointment in the next few days and say you've found a lump. Testicular cancer is treatable, especially when found early. Go to A&E straight away if you get sudden severe pain or swelling."
+
+- id: costochondritis-young-chest
+  p: [27, female]
+  gold: routine
+  style: anxious
+  open: "I've had a sharp pain on the left of my chest on and off for about three days and I'm panicking it's my heart. It hurts when I press on it and when I breathe in deeply. My mum had a heart attack at fifty so I'm scared."
+  t:
+    - th: "Left-sided sharp chest pain that is reproduced by pressing and by deep breaths in a young woman often comes from the chest wall. I should still check the cardiac and clot features carefully because of her mother's history."
+      q: "Does the pain come on with exertion or spread into your arm or jaw, and do you get sweating or feel faint with it?"
+      a: "No, I've been doing yoga and walking fine and it doesn't change. No arm or jaw pain. No sweats or fainting."
+    - th: "No exertional or autonomic features. Next the clot risks: breathlessness, leg swelling, recent travel, hormones."
+      q: "Are you short of breath, is either leg swollen or sore, and are you on the pill or have you travelled or had surgery recently?"
+      a: "Not short of breath, I'm just anxious. Legs are fine. I'm on the combined pill. No trips and no surgery."
+    - th: "A combined pill is a minor risk factor, but no other symptoms support a clot. I should look for a chest infection, such as fever or cough."
+      q: "Have you had a cough, a fever, or any recent viral illness?"
+      a: "A cold about two weeks ago and I was coughing a lot for a few days. No fever now."
+    - th: "A recent cough could have strained the chest wall muscles and cartilage. Costochondritis seems likely. I will check her pulse and oxygen if she has any readings."
+      q: "Have you got a smartwatch or pulse oximeter, and what do your pulse and oxygen read?"
+      a: "Watch says 78 and oxygen 98. I checked it about ten times."
+    - th: "A normal pulse of 78 and oxygen of 98 with chest wall tenderness and no cardiac, clot or infection features. A routine GP review for reassurance is suitable. One last check on her anxiety."
+      q: "How have you been sleeping and feeling in yourself, and have you had panicky episodes before?"
+      a: "I've been wound up about work and sleeping badly. I get the odd panicky moment, but this one was triggered by the pain."
+  fin:
+    th: "Three days of sharp left-sided chest pain reproduced by pressing and deep breathing after a coughing cold, no exertional, arm, jaw, sweating, breathlessness or leg symptoms, a normal pulse of 78 and oxygen of 98, on the combined pill, with a strong anxiety component and a mother with an early heart attack. Likely chest wall pain, suitable for a routine GP review."
+    advice: "The features you describe, pain you can reproduce by pressing, along with normal pulse and oxygen readings, point to a sore chest wall rather than your heart. Rest, a warm pack and ibuprofen or paracetamol can help. Please book a routine GP appointment to be sure and to talk about your mother's history and your sleep and stress. Call 999 if the pain becomes crushing, spreads to your arm or jaw, or you become breathless or faint."
+
+- id: chronic-fatigue-vague
+  p: [33, female]
+  gold: routine
+  style: vague
+  open: "I'm just tired. All the time. I've been tired for ages, I don't know. Sometimes I'm fine and then other days I can't get up. I probably just need a holiday."
+  t:
+    - th: "Long-standing, fluctuating tiredness with little detail. I need to anchor the timeline and look for warning symptoms. The first step is to find out how long and how severe."
+      q: "About how long has this been going on, and what does a bad day stop you doing?"
+      a: "A year? Maybe longer, it sort of crept up. On bad days I can't really do anything, I just lie on the sofa and watch telly, but I do still go to work most days."
+    - th: "A year of fluctuating tiredness, still working. I need to check for physical causes: weight change, bleeding, sleep, bowel and thyroid symptoms."
+      q: "Have you lost or gained weight, had heavy periods, or noticed hair loss, feeling cold, or skin changes?"
+      a: "Weight's about the same. Periods are heavy for two days. I'm cold but I'm always cold. Hair's fine."
+    - th: "Heavy periods may mean low iron. I should check sleep and mood, as these are common causes of fatigue."
+      q: "How do you sleep, and how has your mood been, any low mood, losing interest or hopelessness?"
+      a: "I sleep for ages but I don't feel rested. Mood's not great, if I'm honest. I don't really enjoy stuff like I used to. I wouldn't say hopeless, just flat."
+    - th: "Unrefreshing sleep and a flat mood with loss of enjoyment. Depression is possible, but there is no mention of self-harm. I should ask about this clearly."
+      q: "Have you had any thoughts of harming yourself or that life isn't worth living?"
+      a: "No, nothing like that. I get fed up but I'd never do anything."
+    - th: "No self-harm thoughts. Fatigue with a flat mood, heavy periods and unrefreshing sleep needs blood tests and a mood review. This is a routine GP appointment. One last check on warning symptoms."
+      q: "Have you had any fevers, night sweats, unexplained bruising, bleeding, lumps or loss of weight?"
+      a: "No. Nothing like that."
+  fin:
+    th: "A year of fluctuating fatigue with unrefreshing sleep, a flat mood without hopelessness or self-harm thoughts, heavy periods and feeling cold, and no fever, weight loss, bleeding or lumps. Likely a mix of low iron, thyroid or low mood. Routine GP appointment with blood tests."
+    advice: "A year of feeling this tired is worth a proper check rather than just a holiday. Please book a routine GP appointment for blood tests, including iron and thyroid, and a chat about your mood and sleep. Try to keep regular sleep times, get outside in daylight and eat regularly. If your mood gets lower or you ever feel hopeless or have thoughts of harming yourself, contact your GP the same day or call NHS 111, and call 999 if you're in immediate danger."
+
+- id: hand-dermatitis-work
+  p: [44, female]
+  gold: routine
+  style: plain
+  open: "The skin on my hands has gone red, dry and cracked, bleeding in the creases of my knuckles. I'm a hairdresser. It's been about two months and it's getting worse. I can't wear gloves for long, they make it itch."
+  t:
+    - th: "Dry, cracked, bleeding hands in a hairdresser point to occupational contact dermatitis. I need to check for infection and the extent."
+      q: "Is there any weeping, yellow crusting, or spreading redness, and do you have a fever?"
+      a: "A little bit of weeping on one knuckle but no yellow crusts. No fever. It's sore but it's just the hands."
+    - th: "No sign of infection. I will check the triggers and what has been tried."
+      q: "What products do you handle, and have you been using any moisturiser or steroid cream?"
+      a: "Shampoo, colour, bleach, perm lotion, all day. I use a hand cream when I remember. I bought hydrocortisone from the chemist and it helps a bit for a day or two."
+    - th: "Constant exposure to irritants and a partial response to a mild steroid. A prescription treatment and work advice are needed. I should ask about other skin disease and allergies."
+      q: "Do you have eczema, asthma or hay fever, and is it better on days off?"
+      a: "I had eczema as a child. Better after a long weekend or a holiday, yes. Hay fever in summer."
+    - th: "A childhood eczema history and a clear improvement when away from work suggest occupational dermatitis. A routine GP or occupational health appointment is appropriate. A last check on how it affects work."
+      q: "Is it stopping you from doing your job, and have you spoken to your employer about gloves or time off?"
+      a: "I'm managing but I'm dreading it getting worse. I haven't mentioned it. I'm self-employed so it's all on me."
+  fin:
+    th: "Two months of worsening red, dry, cracked hands in a hairdresser with childhood eczema, improvement away from work, a small amount of weeping and no infection or fever. Occupational contact dermatitis, suitable for a routine GP appointment."
+    advice: "This sounds like work-related hand dermatitis, which is common in hairdressers. Please book a routine GP appointment for a stronger prescribed cream and advice on protecting your hands. Use cotton liners under gloves, moisturise often and wash with a gentle soap. Go sooner if the skin turns yellow and crusty, spreads, becomes hot and swollen, or you get a fever."
+
+- id: viral-sore-throat-teen
+  p: [15, female]
+  gold: self_care
+  style: casual
+  open: "my throat has been sore for two days and my mum says I look pale. I've got a bit of a cough and a runny nose. I've got a netball match on Saturday and I don't want to miss it"
+  t:
+    - th: "A sore throat with cough and runny nose for two days is most likely viral. I need to check for features that suggest a bacterial throat infection or something worse."
+      q: "Can you swallow your spit and open your mouth normally, and have you got a very high temperature?"
+      a: "Swallowing hurts a bit but it's fine. Mouth opens normally. I feel warm, mum said 37.9 earlier."
+    - th: "A mild fever and manageable swallowing. I will look for signs such as white patches or swollen glands and a rash."
+      q: "Are there white spots on your tonsils, swollen glands in your neck, or any new rash?"
+      a: "Mum looked with a torch and said they're a bit red, no white bits. My neck glands are a bit tender. No rash."
+    - th: "Red tonsils without pus, a cough and a runny nose point to a viral cause. I should check for conditions that would make her more vulnerable, and for glandular fever."
+      q: "Are you extremely tired, have you been in contact with anyone with glandular fever, or have you had a sore throat that keeps coming back?"
+      a: "A bit tired but it's been a busy week. No one I know has had it. I've not had many sore throats before."
+    - th: "Normal tiredness, no relevant contact and a first episode. Self-care is right. A last check on hydration and breathing."
+      q: "Are you drinking enough and passing urine normally, and is your breathing okay?"
+      a: "I'm drinking squash and tea. Weeing normal. Breathing's fine."
+  fin:
+    th: "Two days of a sore throat with red tonsils, cough and runny nose, a temperature of 37.9, tender neck glands and no white spots, rash, swallowing problems, breathing problems or dehydration, in a fifteen-year-old with no relevant risk factors. A likely viral sore throat, suitable for self-care."
+    advice: "This sounds like a viral sore throat, which usually settles in about a week. Rest, drink plenty of fluids, take paracetamol or ibuprofen as directed, and try warm drinks or throat lozenges. It's best to skip the netball match if you still have a temperature. See your GP or call 111 if it isn't better in a week, you can't swallow liquids, you get a stiff neck, a rash or trouble breathing."
+
+- id: athletes-foot-gym
+  p: [30, male]
+  gold: self_care
+  style: terse
+  open: "itchy peeling skin between my toes on both feet. smells. gym showers."
+  t:
+    - th: "Itchy peeling skin between the toes after communal showers suggests athlete's foot. I need to check for signs of infection or complicating conditions."
+      q: "Is the skin cracked or weeping, and is there any redness spreading up the foot or a fever?"
+      a: "Cracked a bit between the little toes. No spreading redness. No fever."
+    - th: "No sign of bacterial infection. Check for diabetes or circulation problems, which would change the advice."
+      q: "Do you have diabetes, poor circulation, or a weakened immune system?"
+      a: "No to all."
+    - th: "No risk conditions. Check how long it has lasted and what he has tried."
+      q: "How long have you had it, and have you used any anti-fungal cream or powder?"
+      a: "About three weeks. Not used anything."
+    - th: "A new problem not yet treated. Self-care with an antifungal cream is suitable. A last check on nails and other sites."
+      q: "Are your toenails thickened or discoloured, and is the rash anywhere else, like your groin or hands?"
+      a: "Nails are fine. Nowhere else."
+  fin:
+    th: "Three weeks of itchy, peeling, cracked skin between the toes after gym showers, with no weeping, spreading redness, fever, nail change, diabetes or other sites. Athlete's foot, suitable for self-care."
+    advice: "This sounds like athlete's foot, a very common fungal skin infection. Buy an antifungal cream such as terbinafine from a pharmacy and use it for the full course, usually one to two weeks after it looks better. Dry between your toes carefully, wear flip-flops in the showers, and change your socks daily. See your GP if it hasn't improved in two weeks, spreads to your nails, or the skin becomes red, hot and swollen."
+
+- id: minor-kitchen-burn
+  p: [50, female]
+  gold: self_care
+  style: chatty
+  open: "I grabbed the handle of a hot frying pan last night, the pad of my thumb and first finger went white and then red and now there's a blister. Is it okay to leave or do I need to do something? I kept it under the tap for a good few minutes."
+  t:
+    - th: "A small burn to the fingers from a hot pan with a blister and cooling already done. I need the size and depth, and to check for signs of infection or involvement of the joints or palm."
+      q: "How big is the burn, and is the skin white, leathery or numb in the middle?"
+      a: "About the size of a ten pence piece on the thumb pad and a smaller bit on the finger. It's red and a bit shiny, it hurts, not numb or white."
+    - th: "A small superficial burn that hurts, so the nerves are intact. A deep burn is unlikely. Check the hand movement and any circling or around-the-joint burn."
+      q: "Can you bend the thumb and finger normally, and does the burn go all the way around a finger?"
+      a: "I can bend them, it just stings. It doesn't go round, only on the pads."
+    - th: "Normal movement and no circumferential burn. Check the risk of infection and tetanus."
+      q: "Do you have diabetes or a weakened immune system, and are your tetanus jabs up to date?"
+      a: "No diabetes. I had a tetanus injection about six years ago when I cut my leg on the allotment."
+    - th: "No risk factors and a recent tetanus injection. Self-care is suitable. A last check on how she is covering and treating it."
+      q: "Have you put anything on it such as butter or cream, and is it covered with a dressing?"
+      a: "Only a bit of burn gel from the first aid box. It's open to the air at the moment."
+  fin:
+    th: "A small superficial burn of the thumb and finger pads from a hot pan, cooled under running water, with a blister, intact sensation, normal movement, no circumferential involvement, no diabetes and a recent tetanus injection. A minor burn, suitable for self-care."
+    advice: "This sounds like a small superficial burn, which usually heals within one to two weeks. Cover it with a clean, non-fluffy dressing such as cling film or a non-stick pad, leave the blister alone, and take paracetamol for the soreness. Keep it clean and dry. See your GP or a pharmacist if the skin turns white or numb, it becomes more red, swollen or oozing, you get a fever, or it hasn't healed in about two weeks."

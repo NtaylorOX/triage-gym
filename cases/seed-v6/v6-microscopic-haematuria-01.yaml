@@ -1,0 +1,89 @@
+id: v6-microscopic-haematuria-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: Hi. The nurse said there is blood in my urine on the dipstick, but my urine
+  looks normal.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have no pain and no burning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I smoked for 20 years before stopping.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 71, blood pressure 129/70, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s3
+  text: I cannot see any blood, my urine is the usual colour, and I have passed no
+    clots.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: exam
+  text: A soft, non-tender tummy and no lumps in the loins.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s5
+  text: No fever, no loin pain and no weight loss.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+- id: s1
+  text: I had no symptoms at all, only the dipstick result this week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: tests
+  text: The urine dipstick showed blood 1+ with no protein or nitrites; kidney function
+    and the blood count are normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
+  observable: true
+- id: hist
+  text: Ex-smoker; no medicines; no kidney stones.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+rationale: Blood found only on a dipstick with normal kidney tests needs a GP review
+  and repeat urine in the next few days to decide on further checks. [Written by Claude,
+  not clinician-reviewed.]

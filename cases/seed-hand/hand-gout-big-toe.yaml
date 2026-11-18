@@ -1,0 +1,48 @@
+id: hand-gout-big-toe
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: male
+opening: my big toe has blown up overnight, red and boiling and I can't bear the duvet
+  touching it. had steak and a good few pints at my mate's birthday. I think it's
+  gout, had it before
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Temperature was 37.6 this morning. I can hobble on my heel. It's mostly just
+    the toe, no other joints.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a fever or the shivers, and can you put any weight on the
+    foot?
+  observable: true
+- id: f2
+  text: Bendroflumethiazide for blood pressure. No kidney or stomach problems that
+    I know of.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you take any regular tablets like water tablets or aspirin, and
+    do you have kidney problems or a stomach ulcer?
+  observable: true
+- id: f3
+  text: Maybe four in six years. I've got a pack of naproxen at home from the last
+    one. Never been on allopurinol.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many attacks have you had before, and do you have any colchicine,
+    naproxen or other tablets from last time?
+  observable: true
+- id: f4
+  text: No injury. No wounds. Just the toe, it's the right one, same as before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has there been any injury to the toe, a wound, or any other swollen
+    joints or rash?
+  observable: true
+rationale: Overnight onset of a hot red painful right big toe after steak and beer,
+  with a temperature of 37.6, four earlier attacks, a thiazide water tablet and no
+  injury or other joints. Probable acute gout, suitable for a routine appointment
+  on the day or tomorrow. [Written by Claude, not clinician-reviewed.]

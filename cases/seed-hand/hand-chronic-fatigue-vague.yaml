@@ -1,0 +1,54 @@
+id: hand-chronic-fatigue-vague
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 33
+  sex: female
+opening: I'm just tired. All the time. I've been tired for ages, I don't know. Sometimes
+  I'm fine and then other days I can't get up. I probably just need a holiday.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: A year? Maybe longer, it sort of crept up. On bad days I can't really do anything,
+    I just lie on the sofa and watch telly, but I do still go to work most days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: About how long has this been going on, and what does a bad day stop
+    you doing?
+  observable: true
+- id: f2
+  text: Weight's about the same. Periods are heavy for two days. I'm cold but I'm
+    always cold. Hair's fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you lost or gained weight, had heavy periods, or noticed hair
+    loss, feeling cold, or skin changes?
+  observable: true
+- id: f3
+  text: I sleep for ages but I don't feel rested. Mood's not great, if I'm honest.
+    I don't really enjoy stuff like I used to. I wouldn't say hopeless, just flat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How do you sleep, and how has your mood been, any low mood, losing
+    interest or hopelessness?
+  observable: true
+- id: f4
+  text: No, nothing like that. I get fed up but I'd never do anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or that life isn't worth
+    living?
+  observable: true
+- id: f5
+  text: No. Nothing like that.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any fevers, night sweats, unexplained bruising, bleeding,
+    lumps or loss of weight?
+  observable: true
+rationale: A year of fluctuating fatigue with unrefreshing sleep, a flat mood without
+  hopelessness or self-harm thoughts, heavy periods and feeling cold, and no fever,
+  weight loss, bleeding or lumps. Likely a mix of low iron, thyroid or low mood. Routine
+  GP appointment with blood tests. [Written by Claude, not clinician-reviewed.]

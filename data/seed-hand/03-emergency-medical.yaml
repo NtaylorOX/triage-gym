@@ -1,0 +1,276 @@
+- id: stroke-face-droop
+  p: [71, female]
+  gold: emergency
+  style: panicked_relative
+  open: "Hello? Hello, it's my wife, Maureen, something's wrong with her face, it's gone all down on one side and she's slurring, we were just doing the crossword. I don't know what to do."
+  t:
+    - th: "A drooping face with slurred speech starting suddenly is a stroke until proven otherwise, and minutes matter. I need the exact time it began and whether she can use her arms."
+      q: "What time did you first notice it, and can she lift both arms up in front of her?"
+      a: "Ten past four, it was on the clock, she dropped her pen. No, her right arm just flops, she's trying but it won't come up. She keeps saying a word that isn't a word."
+      rf: true
+    - th: "Face droop, a weak right arm and abnormal speech that began within the last hour is a stroke with a treatment window. One more check on safety before I send help."
+      q: "Is she awake and breathing normally, and is she on any blood thinners?"
+      a: "Awake, looking at me, she's frightened. Breathing's okay I think. She takes warfarin for her heart, yes, has done for years."
+      rf: true
+  fin:
+    th: "Sudden facial droop, right arm weakness and garbled speech, onset at ten past four, on warfarin. This is an acute stroke. The treatment window is short, so the only safe route is an ambulance now."
+    advice: "This looks like a stroke, so please call 999 right now and say 'stroke, face droop and arm weakness, started at ten past four'. Don't give her food or drink, sit her up and keep her comfortable, and tell the crew she takes warfarin. Don't drive her yourself, the ambulance will pre-alert the hospital."
+
+- id: aortic-dissection-tearing
+  p: [54, male]
+  gold: emergency
+  style: stoic
+  open: "Sudden pain between my shoulder blades about forty minutes ago, felt like something ripped. Gone a bit sweaty. I'm a roofer, I don't usually call anyone about aches."
+  t:
+    - th: "A sudden tearing pain between the shoulder blades with sweating needs a vascular emergency considered. I want to know how it started and where it travels."
+      q: "Did it come on instantly at full strength, and has it moved anywhere, such as your chest, belly or down your back?"
+      a: "Instant, like a switch. Started between the shoulders, now it's creeping down towards my lower back. Worst pain I've ever had and I broke my leg off a ladder once."
+      rf: true
+    - th: "Instant onset, maximal pain, moving down the back. This fits aortic dissection. I need to look for pulse or blood pressure differences and other symptoms."
+      q: "Have you had any blood pressure readings today, and do either arm or leg feel weak, cold or numb?"
+      a: "Pharmacy cuff at work last week was high, 170 over 100 or something. My left leg's gone a bit dead and cold, and I felt faint standing up just now."
+      rf: true
+    - th: "A background of high blood pressure, a numb cold leg and faintness with instant tearing pain. That is a probable dissection with limb involvement."
+      q: "Do you have a history of high blood pressure, heart problems or anyone in the family with an aortic problem?"
+      a: "Never been on tablets. My brother had something with his aorta, an aneurysm I think, he's had an op."
+  fin:
+    th: "Instant tearing interscapular pain moving downward, a cold numb left leg, faintness, raised blood pressure on a recent check and a brother with an aortic aneurysm. This is a suspected aortic dissection and needs an ambulance now."
+    advice: "This sounds like a tear in the main blood vessel from your heart, which is life-threatening and treated in hospital with scans and possibly an emergency operation. Call 999 now, lie down or sit however is most comfortable, and don't eat or drink. Tell them the pain came on instantly, your leg feels numb and cold, and your brother had an aortic aneurysm."
+
+- id: torsion-teen-embarrassed
+  p: [15, male]
+  gold: emergency
+  style: embarrassed
+  open: "umm my stomach hurts really bad and I threw up. its a bit weird to say but its kind of down low too. I dont want to say more"
+  t:
+    - th: "A teenage boy with lower abdominal pain and vomiting who is reluctant to say more. Testicular torsion has to be considered, and he may be too embarrassed to say so. I will ask gently and plainly."
+      q: "It's okay, this is private and I'm here to help. Is the pain in or near your testicles, and did it start suddenly?"
+      a: "...yeah. left one. It woke me up at like 3am, it was just suddenly really sore and now it's hard to walk"
+      rf: true
+    - th: "Sudden severe pain in the left testicle that woke him, with vomiting. This is torsion until proven otherwise, and the testicle can be lost within hours. Check for swelling or position changes."
+      q: "Is the testicle higher up than the other one, swollen or red, and does it hurt to touch?"
+      a: "its kind of up higher and sits sideways. a bit red. I cant touch it its horrible"
+      rf: true
+    - th: "A high, horizontal, tender testicle with sudden onset is classic. He has not had injury or infection symptoms yet. A final question on time and trauma."
+      q: "Did you have any injury, kick or fever beforehand, and what time did the pain start?"
+      a: "no injury. no fever. started about three, now its seven I think. I dont want to tell my mum"
+  fin:
+    th: "Sudden severe left testicular pain, a high horizontal tender testicle and vomiting in a teenager, about four hours in. This is a testicular torsion, a surgical emergency where minutes count."
+    advice: "I'm really glad you told me, and you've done nothing wrong. This could be a twisted testicle, which cuts off blood supply and needs an operation within a few hours to save it. You need to go to A&E right now, and it's okay for a parent or someone you trust to take you. Please don't eat or drink anything, and call 999 if no one can take you straight away."
+
+- id: meningococcal-student
+  p: [19, female]
+  gold: emergency
+  style: casual
+  open: "hey so I think I've got flu? been rough since last night, banging head, fever, flatmates say I look rough. I've also got a few spots on my legs that I think are bug bites"
+  t:
+    - th: "Fever, headache and new spots in a student in halls. I need to test whether the spots blanch, because a rash that does not fade is meningococcal sepsis until proven otherwise."
+      q: "If you press a clear glass or the side of a cup firmly onto the spots, do they fade or stay the same colour?"
+      a: "um hold on. ...they don't really go. one of them looks like a bruise actually. there's a few more on my tummy now, they look like tiny blood spots"
+      rf: true
+    - th: "A non-blanching rash that is spreading with fever and headache. I need neck stiffness and light sensitivity, and how she is thinking."
+      q: "Does it hurt to bend your neck forward, do bright lights hurt your eyes, and are you feeling confused or very sleepy?"
+      a: "neck's super stiff, the light from my phone is killing me. I'm kinda foggy and cold even in my duvet. my hands feel icy"
+      rf: true
+    - th: "Stiff neck, photophobia, fogginess and cold hands with a spreading non-blanching rash. This is suspected meningococcal sepsis and meningitis. She needs an ambulance and antibiotics straight away."
+      q: "Have you had your meningitis vaccines, and is anyone with you now?"
+      a: "had something at school but I never got the uni one. Jess is next door, she's here"
+  fin:
+    th: "Fever, severe headache, neck stiffness, photophobia, confusion, cold hands and a spreading non-blanching rash. This is suspected meningococcal disease, which kills within hours without antibiotics. Ambulance now."
+    advice: "These are warning signs of meningitis and blood poisoning, and this can get worse very quickly. Call 999 now or have Jess do it, tell them you have a rash that doesn't fade under a glass, a stiff neck and cold hands. Don't wait for the rash to spread further, and stay with someone until the ambulance arrives."
+
+- id: first-seizure-not-waking
+  p: [28, male]
+  gold: emergency
+  style: panicked_relative
+  open: "My boyfriend just had a fit I think, shaking all over on the kitchen floor, it stopped a minute ago but he isn't really waking up properly. He's never had anything like this."
+  t:
+    - th: "A first seizure with ongoing poor responsiveness. Briefly postictal is normal, but a long time without waking is a worry. I need the duration and how he is now."
+      q: "How long did the shaking last, and is he breathing and making any response to your voice?"
+      a: "I don't know, felt like ages, maybe five or six minutes? He's breathing, snoring sort of, and he groaned when I said his name but his eyes keep rolling."
+      rf: true
+    - th: "A first fit lasting more than five minutes with slow recovery. I want to know about injury, diabetes or alcohol, and whether anything else could cause it."
+      q: "Did he hit his head, does he have diabetes or take any drugs or alcohol, and has he had a fever or headache lately?"
+      a: "He banged his head on the cupboard when he went down, there's a bit of blood. No diabetes. He's been off work with a headache and a temperature for two days, he thought it was flu."
+      rf: true
+  fin:
+    th: "A first seizure of about five or six minutes with slow recovery, a head injury, and two days of fever and headache beforehand. This could be a brain infection or a bleed and needs an ambulance now."
+    advice: "Please call 999 now, a first seizure that lasted this long with a head injury and recent fever needs hospital straight away. Put him on his side in the recovery position, keep his airway clear, don't put anything in his mouth, and stay with him. Tell them about the fever and headache for two days."
+
+- id: tension-pneumothorax-tall
+  p: [22, male]
+  gold: emergency
+  style: casual
+  open: "I've got this sharp pain on the left side of my chest and I can't get a full breath. Came on while I was playing Xbox, bit odd. I'm 6'3 and thin if that matters."
+  t:
+    - th: "A tall, thin young man with sudden one-sided pleuritic pain and breathlessness fits a spontaneous pneumothorax. I need to know how breathless he is and whether it is worsening."
+      q: "How is your breathing right now, can you speak a full sentence without stopping, and is it getting worse?"
+      a: "I'm doing okay talking but I have to stop every few words. It's a lot worse than an hour ago. I feel kind of tight and my heart's going fast."
+      rf: true
+    - th: "Worsening breathlessness and a fast heart rate. A tension pneumothorax would make him much sicker, so I need to check a pulse and oxygen reading if there is one."
+      q: "Do you have a pulse oximeter or smartwatch, and what does it say for your pulse and oxygen?"
+      a: "Watch says 128 for heart rate. Oxygen it says 89 which seems low. My lips feel tingly."
+      rf: true
+    - th: "A pulse of 128 and oxygen of 89 with sudden chest pain in a tall thin young man. This is likely a large pneumothorax, possibly tension. Smoking and previous episodes are less important than speed."
+      q: "Do you smoke or vape, and has this ever happened before?"
+      a: "I vape a lot. Never happened before. Please just tell me what to do."
+  fin:
+    th: "Sudden left chest pain with progressive breathlessness, a heart rate of 128 and oxygen of 89 in a tall thin young vaper. This is a probable large or tension pneumothorax, which is a life-threatening emergency."
+    advice: "This sounds like a collapsed lung, and your oxygen reading is low, so I need you to call 999 now. Sit upright, don't lie flat, stay as calm as you can, and don't go anywhere on your own. Tell them your oxygen was 89 and your heart rate was 128."
+
+- id: neutropenic-sepsis-chemo
+  p: [63, female]
+  gold: emergency
+  style: apologetic
+  open: "I'm so sorry to ring, I had my second chemo ten days ago and I just feel hot and shivery. I know you probably get lots of calls. It's probably nothing and I don't want to waste anyone's time."
+  t:
+    - th: "A fever in a patient ten days after chemotherapy is neutropenic sepsis until proven otherwise. This is time-critical even if she feels only a little unwell. I need her temperature."
+      q: "Have you taken your temperature, and what was it?"
+      a: "I did it twice because I didn't believe it. 38.4 both times. I took paracetamol and it came down a little but the shivering came back."
+      rf: true
+    - th: "A temperature of 38.4 after chemotherapy. I need to know how she is feeling and whether she has any signs of shock."
+      q: "Are you dizzy when you stand, passing less urine than normal, or feeling confused or breathless?"
+      a: "A bit light-headed, and I haven't been to the loo for hours, but I put that down to not drinking much. Not breathless. I'm a bit foggy but that might be the chemo."
+      rf: true
+    - th: "A fever, light-headedness, low urine output and fogginess ten days after chemotherapy. This is probable neutropenic sepsis, which needs IV antibiotics within an hour. A last check on her oncology contact and access."
+      q: "Do you have a chemotherapy emergency number card, and is someone with you at home?"
+      a: "I have a card, it says to ring if over 37.5. I didn't want to bother them. My husband is downstairs."
+  fin:
+    th: "A temperature of 38.4 with rigors, light-headedness and low urine output ten days after chemotherapy. This is suspected neutropenic sepsis, a time-critical emergency needing intravenous antibiotics immediately."
+    advice: "You are not wasting anyone's time, this is exactly what the chemo card is for. Your fever and dizziness could be a serious infection, so call 999 now or ring your oncology emergency line while someone else calls 999. Tell them you had chemo ten days ago and your temperature was 38.4. Take your card with you, and don't wait to see if the paracetamol works."
+
+- id: epiglottitis-drooling-toddler
+  p: [3, male]
+  gold: emergency
+  style: panicked_parent
+  open: "My little boy has gone really quiet and he's drooling everywhere, he's sitting forward and won't lie down, and his breathing sounds weird. He had a temperature this morning."
+  t:
+    - th: "A toddler who is drooling, upright and leaning forward, with noisy breathing and a fever, could have a swollen upper airway. This is an airway emergency, and I should not ask for an examination of the throat. I need to check his breathing effort."
+      q: "Is he struggling to breathe, making a high-pitched noise when he breathes in, or going pale or blue around his lips?"
+      a: "He's pulling in at his neck and under his ribs, it's a horrible squeaky sound every breath, and his lips look a bit grey. He won't swallow his own spit."
+      rf: true
+    - th: "Severe respiratory distress with stridor, grey lips and drooling. This is a possible epiglottitis or severe croup. No further questions are safe. Help must be called now."
+      q: "Is he awake and responding to you, and is there another adult who can call for help while you stay with him?"
+      a: "He's awake but floppy, he's looking at me but he doesn't cry. My partner is here, I'll shout to them."
+      rf: true
+  fin:
+    th: "A toddler with drooling, tripod posture, stridor, chest and neck indrawing, grey lips and a recent fever. This is an upper airway emergency. Ambulance now, and nothing in the mouth."
+    advice: "Call 999 right now, or have your partner do it, and say your son has a blocked airway, is drooling and has grey lips. Keep him sitting upright in the position he's chosen, stay calm and close, and don't look in his throat, give him anything to drink or lie him flat. Unlock the front door for the crew."
+
+- id: hypoglycaemia-confused-diabetic
+  p: [45, male]
+  gold: emergency
+  style: panicked_relative
+  open: "It's my husband, he's type 1, he's been sweating and saying silly things and now he's looking right through me. He took his insulin an hour ago and we were having a late lunch but I don't think he ate much."
+  t:
+    - th: "A person with type 1 diabetes who is sweaty and confused after insulin with poor intake is likely hypoglycaemic. Whether he can safely swallow decides what the next step is. I need to know how alert he is."
+      q: "Can he sit up, follow what you say and swallow something, and has he got a glucose meter you can use now?"
+      a: "He can sit up but he's pushing me away and he won't drink anything. I tried the meter, it says 1.9. That's way too low isn't it?"
+      rf: true
+    - th: "A glucose of 1.9 with refusal of drink and confusion is severe hypoglycaemia with impaired safety. He may deteriorate to unconsciousness. Check whether he has glucagon."
+      q: "Do you have a glucagon pen in the house, and has he been drinking alcohol or doing extra exercise today?"
+      a: "There's a red box in the fridge, I think that's it, I've never used it. He did a long bike ride this morning and had two beers with lunch."
+      rf: true
+  fin:
+    th: "Type 1 diabetes, insulin an hour ago, little food, a long bike ride, alcohol, confusion and refusal to drink, with a meter reading of 1.9. Severe hypoglycaemia that he cannot treat himself. Ambulance now, glucagon if she can."
+    advice: "Please call 999 now. His sugar is dangerously low and he can't safely swallow. Use the glucagon from the red box if you know how, the kit has step-by-step instructions, and the call handler can talk you through it. Don't put food or drink in his mouth, put him on his side if he becomes drowsy, and recheck his sugar every few minutes."
+
+- id: carbon-monoxide-family
+  p: [34, female]
+  gold: emergency
+  style: vague
+  open: "Is it normal for everyone in the house to have a headache? Me, my husband and our two kids have been feeling grotty since the weekend. I feel a bit sick and dizzy this morning and the dog's been sleepy too."
+  t:
+    - th: "Several people and a pet unwell with headaches, nausea and dizziness in one house is a pattern for carbon monoxide poisoning. I need to know when it started and whether the symptoms ease away from home."
+      q: "Do you all feel better when you're out of the house, like at work or school?"
+      a: "Now you say it, yes. My husband says his is gone by lunchtime at work and the kids are fine at school but bad by teatime. Worse in the mornings in the bedrooms."
+      rf: true
+    - th: "A pattern that eases away from home strongly points to carbon monoxide. Next I need to check for a source and any alarm."
+      q: "Do you have a gas boiler or fire or a wood burner, and is there a carbon monoxide alarm that has gone off or been flat?"
+      a: "Gas boiler in the cupboard on the landing, never been serviced since we moved in about two years ago. I don't think we've got a CO alarm, the one on the ceiling is just a smoke one. The boiler flame's been yellow lately, I mentioned it to my husband."
+      rf: true
+    - th: "An unserviced boiler with a yellow flame and a household with a morning-worse headache pattern. This is probable carbon monoxide exposure. Everyone, including the sleepy dog, needs fresh air and assessment now. Check how she is at this moment."
+      q: "Is anyone confused, drowsy, vomiting, or having chest pain or fits right now?"
+      a: "The youngest, she's four, is very floppy and sleepy on the sofa and didn't want breakfast. I feel a bit sick and my head is pounding, but I'm okay to talk."
+      rf: true
+  fin:
+    th: "A whole household and the dog unwell with headaches, dizziness and nausea that clear away from home, an unserviced boiler with a yellow flame, no carbon monoxide alarm, and one child floppy and drowsy. Probable carbon monoxide poisoning with a child at risk."
+    advice: "Please get everyone out into fresh air now, including the dog, and leave the doors and windows open as you go. Call 999 from outside, say you suspect carbon monoxide poisoning and that your four-year-old is drowsy. Don't turn the boiler on again or go back in until the gas emergency service says it's safe. Everyone needs to be checked in hospital, even those who feel okay."
+
+- id: severe-preeclampsia
+  p: [32, female]
+  gold: emergency
+  style: rambling
+  open: "I'm thirty-four weeks and I've had a thumping headache all day that paracetamol hasn't touched, and my vision's gone a bit weird like I've got sparkly bits at the edge. And now my hands and face look puffy. The midwife said just to put my feet up."
+  t:
+    - th: "A pregnant woman at thirty-four weeks with a severe headache, visual disturbance and swelling. Pre-eclampsia must be excluded urgently. I need her blood pressure and whether there is upper abdominal pain."
+      q: "Have you had your blood pressure taken today, and do you have pain under your ribs on the right or in the top of your tummy?"
+      a: "The community midwife did it yesterday, it was one forty over ninety, she said that's borderline. Today I have this pain just under my ribs on the right and I thought it was heartburn, I've had Gaviscon twice and it did nothing."
+      rf: true
+    - th: "A borderline blood pressure yesterday and now headache, visual symptoms and right upper abdominal pain. This is a probable severe pre-eclampsia. Check on the baby and any warning signs of eclampsia."
+      q: "Is the baby moving as normal, and have you had any fits, bleeding, or fluid leaking?"
+      a: "Baby's quieter than usual, I think. No fits, no bleeding. I did feel a bit twitchy, my hands are shaky, but I put it down to worry."
+      rf: true
+  fin:
+    th: "Thirty-four weeks pregnant with a severe unrelieved headache, visual disturbance, right upper abdominal pain, facial swelling, a borderline blood pressure yesterday and reduced baby movements. This is suspected severe pre-eclampsia, an emergency for mother and baby."
+    advice: "These symptoms together could be severe pre-eclampsia, which can be dangerous for you and the baby, so please call 999 now. Don't drive, and lie on your left side while you wait. Tell them you're thirty-four weeks, your headache and vision changes, the pain under your ribs, and that the baby is quieter than usual. Bring your hand-held pregnancy notes."
+
+- id: acute-limb-ischaemia
+  p: [76, male]
+  gold: emergency
+  style: minimising
+  open: "My right foot's gone cold and a funny white colour, been like that since breakfast. Hurts like billy-o. It's probably my circulation, I've always had cold feet, but not this bad."
+  t:
+    - th: "A cold white painful foot of sudden onset is an acutely ischaemic limb, which needs treatment within hours. I need the timing and whether he can feel and move the foot."
+      q: "Did it come on suddenly, and can you feel your toes and move them?"
+      a: "Pretty sudden, I was putting my socks on and thought, that doesn't feel right. Toes are numb as anything. I can wiggle them but only a bit, they feel like they're not mine."
+      rf: true
+    - th: "Sudden onset with pain, numbness, reduced movement and pallor. This fits acute limb ischaemia. I should ask for the heart rhythm and vascular risk."
+      q: "Have you got an irregular heartbeat, had a stent or bypass, or smoked or had diabetes?"
+      a: "I've got AF, was told to take the blood thinner and I stopped it last month because of nosebleeds. Smoked fifty years. No sugar problems."
+    - th: "Atrial fibrillation off anticoagulation makes an embolus the likely cause. Last check on the other leg and pulse."
+      q: "Is the other foot normal and warm, and can you feel a pulse at the ankle or behind your knee on that side?"
+      a: "Left one's fine, warm. I've never been able to find a pulse in my ankles to be honest, but the right is ice cold up to the shin now."
+      rf: true
+  fin:
+    th: "A sudden cold, pale, painful, numb and weak right foot with spreading coldness to the shin, in a heavy smoker with atrial fibrillation who stopped anticoagulation. This is acute limb ischaemia and a time-critical emergency."
+    advice: "This sounds like a blockage in the artery to your leg, which can lose the limb within hours, so please call 999 now. Don't rub or heat the foot, keep it hanging gently over the edge of the bed or chair, and don't eat or drink in case you need an operation. Tell the crew you have atrial fibrillation and stopped your blood thinner."
+
+- id: ruptured-aaa
+  p: [72, male]
+  gold: emergency
+  style: stoic
+  open: "My husband's gone really grey and clammy, he's got a terrible pain in his back and tummy and he nearly passed out in the bathroom. He's 72. He doesn't complain about anything."
+  t:
+    - th: "An older man with severe back and abdominal pain and near-collapse, grey and clammy. A ruptured abdominal aortic aneurysm is possible. Shock is the key problem. I need to know about the pain and any known aneurysm."
+      q: "Has he been told he has an aneurysm or been scanned for one, and is the pain constant or coming and going?"
+      a: "He had a scan at the GP, there was a letter, said the artery was slightly wide and to recheck in a year. The pain's been constant since about an hour ago, spreading across his back."
+      rf: true
+    - th: "A known widened aorta with constant severe back pain and near-collapse. This is a ruptured aneurysm until proven otherwise. Check his responsiveness and pulse."
+      q: "Is he awake and talking sensibly, and what does his pulse feel like?"
+      a: "He's awake but very quiet. His wrist feels fast and thready. His skin's cold, like damp."
+      rf: true
+  fin:
+    th: "A known widened aorta, constant severe back and abdominal pain, near-collapse, grey, cold, clammy skin and a fast thready pulse. This is a suspected ruptured abdominal aortic aneurysm and is fatal without surgery within minutes to hours."
+    advice: "This could be a ruptured aneurysm, which is a life-threatening emergency, so call 999 now and tell them 'known aortic aneurysm, collapsed, severe back pain'. Lay him flat if he feels faint, don't let him eat or drink, and stay with him. Unlock the front door for the crew and tell them about his scan letter."
+
+- id: copd-exacerbation-drowsy
+  p: [69, female]
+  gold: emergency
+  style: low_literacy
+  open: "me chest has been bad 3 days, got me green phlegm and i cant get me breath. my inhalers are doing nothing. tonight im that tired I keep dropping off"
+  t:
+    - th: "Three days of worsening breathlessness and green sputum in a person with a chest problem, and now drowsy. Drowsiness in COPD can signal carbon dioxide retention. I need to find out how bad her breathing is now."
+      q: "Can you speak a full sentence in one breath, and have your lips or fingers gone blue or grey?"
+      a: "i can say a few words then i need to stop. me lips look a bit purple in the mirror. i sat up in the chair all night cant lie flat"
+      rf: true
+    - th: "Short of breath at rest, purple lips and sleepiness. This is a severe exacerbation with possible respiratory failure. I want to know if she has an oxygen reading."
+      q: "Have you got a finger clip oxygen meter, and what number does it show?"
+      a: "my daughter got me one off the internet. it says 84 and then 82. my usual is about 90 she said"
+      rf: true
+    - th: "An oxygen level of 82 to 84 when her usual is about 90, with drowsiness and purple lips. This is life-threatening. She needs an ambulance. Keep advice simple."
+      q: "Is anyone with you, and have you got any oxygen at home or a steroid rescue pack?"
+      a: "no im on me own, daughter lives in Leeds. i have rescue tablets in the drawer but i havent took them yet"
+  fin:
+    th: "Three days of worsening breathlessness with green sputum, unable to speak full sentences, purple lips, drowsy, and oxygen readings of 82 to 84 against a usual of about 90. Severe COPD exacerbation with possible respiratory failure. Ambulance now."
+    advice: "Your oxygen is much too low and your breathing is in trouble, so I want you to ring 999 now. Sit up leaning forward, take your blue inhaler, and unlock the door if you can. Tell them you have COPD and your oxygen reading was 82 to 84. Don't take any more sleepy medicines and ask the crew about the rescue tablets once they arrive."

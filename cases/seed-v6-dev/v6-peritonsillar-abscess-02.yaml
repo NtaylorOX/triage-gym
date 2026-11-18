@@ -1,0 +1,84 @@
+id: v6-peritonsillar-abscess-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: female
+opening: 'Quick question: I have a sore throat on one side and it hurts to open my
+  mouth.'
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have been drooling a bit because swallowing hurts.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I started penicillin two days ago for tonsillitis.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: exam
+  text: The left tonsil is swollen and pushed to the middle, the uvula is deviated,
+    and the jaw opens poorly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: hist
+  text: No regular medicines; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s2
+  text: No chest pain or breathlessness, but swallowing is very painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: tests
+  text: Strep swab positive; white cells 19 HIGH, CRP 122 HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: s5
+  text: Temperature 38.8, muffled voice, and I can only open my mouth a finger-width.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: vitals
+  text: Temperature 38.5 C, pulse 102, oxygen 98%, no stridor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s1
+  text: Four days of sore throat, much worse on the left side in the last day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+rationale: A one-sided sore throat with a muffled voice, trouble opening the mouth
+  and a pushed-over tonsil suggests a quinsy that needs same-day drainage and antibiotics.
+  [Written by Claude, not clinician-reviewed.]

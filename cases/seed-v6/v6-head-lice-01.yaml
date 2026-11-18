@@ -1,0 +1,81 @@
+id: v6-head-lice-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: Hello, I found tiny insects in my hair.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: The school sent a note home.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: exam
+  text: Live lice and eggs near the scalp, mild scratch marks, no infection.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: vitals
+  text: Pulse 64, blood pressure 117/72, temperature 36.9, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a reading for your pulse, blood pressure, oxygen or temperature?
+  observable: true
+- id: s1
+  text: About a week, and it is itchy at night.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s5
+  text: No sores or discharge on the scalp, no fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+rationale: This is head lice. Use a wet-combing method every few days for two weeks
+  or an over-the-counter lotion, and check the family. Seek help if the scalp becomes
+  infected. [Written by Claude, not clinician-reviewed.]

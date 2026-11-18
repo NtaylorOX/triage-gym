@@ -1,0 +1,69 @@
+id: v6-mh-generalised-anxiety-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: female
+opening: I feel tense all the time and I cannot relax.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I get tension headaches and my shoulders ache.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: No conditions and no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+- id: subst
+  text: Four or five coffees a day and a glass of wine most evenings.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me about alcohol, cannabis or any other substances or medicines
+    you are taking.
+  observable: true
+- id: s2
+  text: No chest pain; sometimes my heart races when I am anxious but it settles when
+    I sit down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
+- id: s1
+  text: It has been like this for about eight months and is no worse than before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: mood
+  text: Mostly anxious rather than sad, and I still enjoy things when I can relax.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how you have been feeling in yourself, including sleep
+    and appetite?
+  observable: true
+- id: si
+  text: No thoughts of harming myself or not wanting to be here.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you safe right now, and have you had thoughts of self-harm or suicide?
+  observable: true
+- id: psych
+  text: No voices or strange beliefs, it is just ordinary worries going round and
+    round.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you troubled by voices, odd beliefs or a sense of being followed?
+  observable: true
+rationale: This sounds like generalised anxiety, which is treatable. Book a GP appointment
+  in the next few days to talk about talking therapies and options, and cut back on
+  caffeine in the meantime. [Written by Claude, not clinician-reviewed.]

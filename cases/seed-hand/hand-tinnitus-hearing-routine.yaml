@@ -1,0 +1,55 @@
+id: hand-tinnitus-hearing-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: male
+opening: I've had a ringing in my left ear for about two months, and it feels a bit
+  blocked, and I think I don't hear as well on that side. It's mostly when it's quiet
+  at night. It's annoying.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: It came on slowly over a week. No dizziness. No facial weakness, no pain,
+    no discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it come on suddenly overnight, and do you have any dizziness, facial
+    weakness, ear pain or discharge?
+  observable: true
+- id: f2
+  text: Cotton buds every day. I work in a factory with ear plugs, mostly. I take
+    ibuprofen a lot for my back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you use cotton buds, work around loud noise, or take aspirin, water
+    tablets or other medicines that can affect hearing?
+  observable: true
+- id: f3
+  text: No, it's a steady hiss. No headaches or vision changes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the ringing in time with your heartbeat, and have you had any headaches
+    or changes in your vision?
+  observable: true
+- id: f4
+  text: I find it hard to get to sleep with it. I'm a bit fed up but not low. No dark
+    thoughts.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does it affect your sleep or mood, and have you felt low or worried
+    about it?
+  observable: true
+- id: f5
+  text: Headphones on the bus, quite loud. No gigs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you use headphones at high volume or go to loud gigs?
+  observable: true
+rationale: Two months of steady hissing and a blocked feeling with reduced hearing
+  in the left ear, gradual onset, no dizziness, facial weakness, pain or discharge,
+  daily cotton bud use, regular ibuprofen, loud headphones and mild sleep disruption.
+  Probable wax or noise-related tinnitus, suitable for a routine GP appointment. [Written
+  by Claude, not clinician-reviewed.]

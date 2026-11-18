@@ -1,0 +1,53 @@
+id: hand-mh-arfid-teen-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 14
+  sex: male
+opening: Our son has always been fussy but it's got worse. He only eats about six
+  foods now, plain pasta, chips, certain biscuits, and he gags if we try anything
+  else. He's not trying to be thin, he just says the textures make him sick. He's
+  very small for his age and he's been tired.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: No fainting. He's dizzy now and then if he stands quickly. The school nurse
+    said he's dropped across his growth curve, he was average and now he's on the
+    bottom line.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he fainted, had palpitations, or been very dizzy, and how much
+    has he lost or failed to gain, if you know?
+  observable: true
+- id: f2
+  text: He drinks squash and milk. Wees normally. Some days it's only chips and a
+    biscuit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he drinking enough, passing urine normally, and are there days when
+    he has almost nothing to eat?
+  observable: true
+- id: f3
+  text: He's anxious about food and new places. He's not said anything about hurting
+    himself. He's not low, just worried he'll be made to eat things.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is his mood and anxiety, and has he said anything about hurting
+    himself or hating himself?
+  observable: true
+- id: f4
+  text: No. He's been checked for allergies before and they said none. He had a bad
+    choking episode when he was five.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he had vomiting, diarrhoea, tummy pain, a rash after certain foods,
+    or any other health problems?
+  observable: true
+rationale: A fourteen-year-old with years of fussy eating now limited to about six
+  foods because of textures and gagging, growth faltering to the bottom of the chart,
+  tiredness, occasional dizziness on standing, adequate fluids, anxiety about food,
+  a choking episode at age five and no fainting, self-harm talk or body image concerns.
+  Probable ARFID, suitable for a prompt routine GP appointment and specialist referral.
+  [Written by Claude, not clinician-reviewed.]

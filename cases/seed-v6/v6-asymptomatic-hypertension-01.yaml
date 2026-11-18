@@ -1,0 +1,81 @@
+id: v6-asymptomatic-hypertension-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: male
+opening: Sorry to bother you, I took my blood pressure at home and the numbers are
+  high, but I feel fine.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My father had high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: tests
+  text: The kidney tests and urine dipstick were normal and the ECG was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s2
+  text: No chest pain, no breathlessness, no sweating and no faintness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: s1
+  text: I only noticed it this week; I have had no symptoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: exam
+  text: Normal heart sounds, a clear chest, and no swelling of the ankles; the eyes
+    were healthy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: s4
+  text: No headache, no vision changes, no weakness and no confusion.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: hist
+  text: No regular medicines; I smoke occasionally.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Blood pressure 168/99 on three readings, pulse 71, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+rationale: A blood pressure of about 165/100 without symptoms, with a normal ECG and
+  kidney tests, needs a GP review in the next few days and not an emergency. [Written
+  by Claude, not clinician-reviewed.]

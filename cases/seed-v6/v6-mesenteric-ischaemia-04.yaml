@@ -1,0 +1,92 @@
+id: v6-mesenteric-ischaemia-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 77
+  sex: female
+opening: 'Quick question: I have had a griping tummy since this morning and I have
+  gone off my food.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had one loose motion today.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have an irregular heartbeat and I am on a blood thinner, though I missed
+    some doses this week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: Lactate 4.3 mmol/L (0.5-2.0) HIGH, white cells 24 (4-11) HIGH, bicarbonate
+    15 (22-29) LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: hist
+  text: I have atrial fibrillation and I stopped my warfarin by mistake about a week
+    ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s3
+  text: I was sick once and my last stool was loose with a little blood in it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s1
+  text: It came on suddenly about six hours ago and the pain keeps getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: vitals
+  text: Pulse 132 and irregular, blood pressure 100/59, temperature 37.7 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a reading for your pulse, blood pressure, oxygen or temperature?
+  observable: true
+- id: exam
+  text: Very severe pain but the tummy is soft with little tenderness, which they
+    said is out of proportion.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
+rationale: Sudden severe tummy pain with atrial fibrillation off anticoagulation and
+  a high lactate suggests bowel ischaemia from a blocked artery, which needs 999 and
+  emergency surgery. [Written by Claude, not clinician-reviewed.]

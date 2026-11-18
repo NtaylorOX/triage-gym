@@ -1,0 +1,79 @@
+id: v6-head-injury-anticoagulated-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 78
+  sex: female
+opening: Hello, I slipped in the garden and knocked my head, no big deal.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I did not lose consciousness.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: I take apixaban twice a day for atrial fibrillation.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: tests
+  text: No tests yet; my last INR a week ago was 3.7.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s1
+  text: It happened four hours ago and I have a mild headache that is getting a little
+    worse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: exam
+  text: A 4 cm swelling on the forehead, alert and orientated, no neurological problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: vitals
+  text: Blood pressure 152/89, pulse 77, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s3
+  text: I felt sick once, but no vomiting and no bleeding from the ears or nose.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+rationale: A head injury while on a blood thinner with a growing headache can cause
+  a delayed bleed inside the head, so you need a same-day scan even if you feel well.
+  [Written by Claude, not clinician-reviewed.]

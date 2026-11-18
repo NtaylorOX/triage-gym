@@ -1,0 +1,40 @@
+id: hand-chemical-eye-splash
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: I was cleaning the oven with a strong cleaner and it splashed into my right
+  eye about five minutes ago. It's burning like mad and I can't open it. I washed
+  it for a few seconds with the tap.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: I'm doing it at the kitchen tap. It's agony but I'm holding it open.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you hold your eye open under running water now, and keep flushing
+    it, with your head tilted so the water runs away from the other eye?
+  observable: true
+- id: f2
+  text: It says oven cleaner, contains sodium hydroxide. A bit on my cheek. The other
+    eye is okay.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What was the product name or what does the bottle say, and has any
+    got into the other eye or on your face?
+  observable: true
+- id: f3
+  text: Blurry, like through a fog. Very red.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you see anything out of that eye, and is the white of the eye going
+    white or very red?
+  observable: true
+rationale: A splash of a sodium hydroxide oven cleaner into the right eye five minutes
+  ago, with burning, inability to open the eye, blurred vision and redness, irrigation
+  just started. A chemical eye burn with an alkali, needing continued irrigation and
+  emergency eye assessment. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,83 @@
+id: v6-minor-kitchen-burn-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: female
+opening: Sorry to bother you, I caught my finger on the oven door and it has gone
+  red.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I ran it under the cold tap for ten minutes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: An hour ago, and it's stinging less now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
+  observable: true
+- id: exam
+  text: A small red area of about 2 cm with no blister or charring, normal feeling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me about any recent labs, imaging or other test results?
+  observable: true
+- id: s5
+  text: No blisters bigger than a coin, no numbness, and it's not on my face, hands
+    joints or genitals.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 76, blood pressure 115/76, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+rationale: A small first-degree burn heals in a few days. Cool it under running water,
+  keep it clean, use a non-stick dressing and take paracetamol. Seek help if it blisters,
+  is bigger than your palm, or turns white or numb. [Written by Claude, not clinician-reviewed.]

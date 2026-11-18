@@ -1,0 +1,83 @@
+id: v6-acute-cholecystitis-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 47
+  sex: female
+opening: 'Quick question: I feel sick and have a dull ache in my upper tummy after
+  dinner.'
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had two big takeaway meals this week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started after a fatty meal 18 hours ago and has not eased, getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: s3
+  text: I vomited twice, no blood, and my stools are paler than usual.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: tests
+  text: White cells 15 HIGH, CRP 116 HIGH, bilirubin normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: s5
+  text: A temperature of 38.4, and a sharp pain under the right ribs that catches
+    my breath when I breathe in.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: exam
+  text: Tender in the right upper tummy, and I stop breathing in when the doctor presses
+    there (Murphy's sign).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: vitals
+  text: Temperature 38.2 C, pulse 96, blood pressure 122/84.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+rationale: Right upper tummy pain with fever, vomiting and a positive Murphy's sign
+  suggests acute cholecystitis that needs same-day assessment and antibiotics. [Written
+  by Claude, not clinician-reviewed.]

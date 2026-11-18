@@ -1,0 +1,92 @@
+id: v6-acute-stroke-wakeup-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: female
+opening: Sorry to bother you, I have been a bit slurry when I talk since I woke, probably
+  just tired.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have atrial fibrillation and high blood pressure.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I woke up at 7 and was fine at 11 the night before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: Atrial fibrillation and high blood pressure; I take apixaban but I missed
+    a few doses.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: exam
+  text: Right facial droop, right arm drift, slurred speech, and reduced power in
+    the right hand.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s5
+  text: No fever and no rash, no headache, but I dropped my cup.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s1
+  text: I found it when I woke up three hours ago; it has not changed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: The right side of my face droops, my right arm drifts down and my speech is
+    slurred.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: vitals
+  text: Blood pressure 179/100, pulse 100 irregular, glucose 5.3 mmol/L.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+rationale: Facial droop, arm weakness and slurred speech are the signs of a stroke,
+  and 999 is needed now because clot-busting treatment works only in the first hours.
+  [Written by Claude, not clinician-reviewed.]

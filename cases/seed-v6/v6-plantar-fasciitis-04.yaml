@@ -1,0 +1,82 @@
+id: v6-plantar-fasciitis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: female
+opening: Hello, I have a stabbing pain under my heel when I get out of bed.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I started running again two months ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: No scans or blood tests.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+- id: hist
+  text: No medicines; I wear worn trainers.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s5
+  text: No fever, no swelling, no redness, and no injury.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: s1
+  text: For six weeks, steadily the same, worse after sitting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
+  observable: true
+- id: exam
+  text: Tenderness at the inner heel on the sole of the foot and tight calf muscles,
+    no swelling or redness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: vitals
+  text: Pulse 70, blood pressure 124/78.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+rationale: Heel pain that is worst on the first steps in the morning with tenderness
+  at the heel is plantar fasciitis and a GP or physio can help in the next few days.
+  [Written by Claude, not clinician-reviewed.]

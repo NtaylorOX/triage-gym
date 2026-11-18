@@ -1,0 +1,36 @@
+id: hand-mh-panic-label-real-nstemi
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 49
+  sex: male
+opening: I get panic attacks, been on tablets for years, but this one's different
+  and it won't go away. Tight band across my chest and my left arm's heavy. I've done
+  my breathing exercises for an hour. I feel like a fraud ringing about it.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: Usually it's my heart racing and my hands tingle, and it's over in twenty
+    minutes. This is a heavy pressure and it's not letting up. I'm sweating but I'm
+    not frightened this time, if that makes sense.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is this one different from your usual panic attacks, and is the
+    pain there right now?
+  observable: true
+- id: f2
+  text: I smoke twenty a day and my cholesterol was high, I'm meant to be on a statin
+    but I stopped. My wife has the cuff on me, it says 162 over 96 and a pulse of
+    104.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have high blood pressure, diabetes or smoke, and has anyone
+    checked your pulse or blood pressure tonight?
+  observable: true
+rationale: An hour of constant heavy chest pressure with arm heaviness and sweating
+  that feels different from his usual panic attacks, in a heavy smoker with raised
+  cholesterol off his statin, with a blood pressure of 162 over 96 and a pulse of
+  104. A possible heart attack that must not be put down to anxiety. [Written by Claude,
+  not clinician-reviewed.]

@@ -1,0 +1,87 @@
+id: v6-svt-hypotension-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 74
+  sex: male
+opening: Hi. I felt a flutter after coffee and it has not settled, I am a bit clammy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have an overactive thyroid.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have had short episodes of fast heartbeat before that settled by themselves.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started suddenly three hours ago and has not stopped, unlike my usual episodes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s2
+  text: Chest pressure with the racing heart, breathless and I nearly fainted twice.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: vitals
+  text: Pulse 192, blood pressure 86/54, oxygen 94%, clammy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: exam
+  text: Pale, cold hands, and a very fast regular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: tests
+  text: The ECG shows a regular narrow-complex tachycardia at 211 per minute.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: hist
+  text: No regular medicines apart from carbimazole; I have been ill recently.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your thinking clear, and are your arms, legs, speech and vision
+    working normally?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
+  observable: true
+rationale: A very fast heart rate with chest pressure, near-fainting and low blood
+  pressure means the rhythm is not tolerated and needs 999 and urgent treatment. [Written
+  by Claude, not clinician-reviewed.]

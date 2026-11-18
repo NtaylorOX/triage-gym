@@ -1,0 +1,84 @@
+id: v6-septic-arthritis-knee-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I did something to my knee but I cannot remember what, and now it is huge.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have rheumatoid arthritis and take a drug that lowers my immunity.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: exam
+  text: A hot, red, swollen knee with a large effusion, painful on any movement, and
+    unable to bear weight.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: s1
+  text: Overnight my knee became hot and red, and it is much worse this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: vitals
+  text: Temperature 38.6 C, pulse 102, blood pressure 119/67.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: hist
+  text: Rheumatoid arthritis on methotrexate; had a knee injection recently.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s5
+  text: Temperature of 38.5 with chills, and the knee is hot, red and swollen with
+    a lot of pain on any movement.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: tests
+  text: White cells 14 HIGH, CRP 156 HIGH; joint fluid not yet taken.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+rationale: A hot, swollen, very painful knee with fever, especially after a recent
+  injection, may be septic arthritis and needs same-day joint aspiration and antibiotics.
+  [Written by Claude, not clinician-reviewed.]

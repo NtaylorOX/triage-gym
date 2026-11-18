@@ -1,0 +1,66 @@
+id: v6-mh-eating-disorder-early-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: female
+opening: 'Quick question: My mum thinks I am not eating enough but I think I am fine.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I weigh myself every morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: si
+  text: No thoughts of harming myself or ending my life.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have things ever got so bad that you thought about suicide or self-harm?
+  observable: true
+- id: s1
+  text: It started about five months ago and I have lost about six kilos.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: vitals
+  text: Pulse 58, blood pressure 109/65, BMI 17.8, no dizziness on standing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: hist
+  text: My periods have become irregular but I take no medicines and have no conditions.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: tests
+  text: Bloods normal, including potassium 4.1 (3.5-5.0) and sodium 141.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: mood
+  text: I feel anxious around meals and irritable, but I am not sad.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me about your mood and how you have been managing day to day.
+  observable: true
+- id: s2
+  text: No chest pain, fainting or palpitations.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+rationale: Early weight loss with worry about eating needs attention before it gets
+  worse. Book a GP appointment in the next few days and, if your family is worried,
+  bring them along. Seek urgent help sooner if you faint, have chest pain or stop
+  being able to eat or drink. [Written by Claude, not clinician-reviewed.]

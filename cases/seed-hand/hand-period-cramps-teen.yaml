@@ -1,0 +1,45 @@
+id: hand-period-cramps-teen
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 16
+  sex: female
+opening: bad cramps on my period today. worse than usual. mum said to ask. exam tomorrow
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: On time. Same as always. maybe a bit heavy on day two.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the period on time and similar in amount to usual, or is the bleeding
+    heavier or lighter than normal?
+  observable: true
+- id: f2
+  text: No pain other times. No fever. No discharge. Not had sex.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have pain between periods, a fever, a smelly discharge, or pain
+    during sex?
+  observable: true
+- id: f3
+  text: I can do things, it's just a dull ache across the bottom of my tummy and my
+    back. A bit sick with it sometimes. Not faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you do normal things like walk and eat, and are you feeling faint
+    or sick?
+  observable: true
+- id: f4
+  text: Only a hot water bottle. No asthma or stomach problems. I've not taken any
+    tablets.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you taken anything so far, and do you have asthma or any stomach
+    problems that stop you taking ibuprofen?
+  observable: true
+rationale: Period cramps on a regular cycle with normal flow, a dull lower abdominal
+  and back ache with mild nausea, no pain between periods, no fever, discharge or
+  sexual activity, and no contraindication to ibuprofen. Primary dysmenorrhoea, suitable
+  for self-care. [Written by Claude, not clinician-reviewed.]

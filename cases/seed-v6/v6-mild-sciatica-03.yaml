@@ -1,0 +1,83 @@
+id: v6-mild-sciatica-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 37
+  sex: male
+opening: I have had a shooting pain down the back of my leg for a week.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: It started after I lifted a heavy box.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: About a week ago, a bit better in the past two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: hist
+  text: No cancer or steroids; no fevers.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: exam
+  text: Positive straight leg raise at 50 degrees, normal strength and reflexes, normal
+    sensation in the saddle area.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: tests
+  text: No scans or blood tests needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
+  observable: true
+- id: s3
+  text: No trouble with my waterworks or bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: vitals
+  text: Pulse 74, blood pressure 120/78.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: s4
+  text: Tingling down the outside of the calf, no weakness in the foot, and no numbness
+    around my bottom.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+rationale: Pain down one leg after lifting with normal strength, bladder and bowel
+  function is mild sciatica; keep active, take painkillers and see a GP in the next
+  few days if it is not improving. [Written by Claude, not clinician-reviewed.]

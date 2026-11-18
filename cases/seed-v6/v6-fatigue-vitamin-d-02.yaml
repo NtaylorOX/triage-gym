@@ -1,0 +1,81 @@
+id: v6-fatigue-vitamin-d-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: female
+opening: 'Quick question: I feel run down and I get no pleasure out of anything lately.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I follow a vegan diet.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: Vitamin D 18 nmol/L (below 30) LOW, haemoglobin and thyroid tests normal,
+    glucose normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: vitals
+  text: Pulse 77, blood pressure 119/73, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+- id: hist
+  text: Vegan diet; no medicines; not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: exam
+  text: Generally well, a normal examination, with mild tenderness in the shins.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: s1
+  text: Over several months, with no sudden change.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever, no night sweats, no weight loss, and no rash.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+rationale: Months of tiredness and aching with a low vitamin D and otherwise normal
+  tests is common and a GP can recommend supplements in the next few days. [Written
+  by Claude, not clinician-reviewed.]

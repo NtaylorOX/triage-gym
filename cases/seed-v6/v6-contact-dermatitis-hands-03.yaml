@@ -1,0 +1,77 @@
+id: v6-contact-dermatitis-hands-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 50
+  sex: female
+opening: Hello, I have an itchy rash on my fingers that has not gone for a month.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I wash my hands a lot at work and I wear latex gloves.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: I had mild eczema as a child and I take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: vitals
+  text: Pulse 63, blood pressure 121/80, temperature 36.8, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: s5
+  text: No fever, no spreading redness and no pus; it just itches and cracks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: s1
+  text: It started about five weeks ago and gets worse after shifts.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: exam
+  text: Dry red scaly skin on the backs of the fingers with a few cracks and no sign
+    of infection.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: A dry cracked itchy rash linked to washing and gloves is contact dermatitis;
+  use a thick moisturiser and see your GP in the next few days for a stronger cream
+  if it persists. [Written by Claude, not clinician-reviewed.]

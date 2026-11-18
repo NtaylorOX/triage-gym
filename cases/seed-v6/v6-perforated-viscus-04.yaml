@@ -1,0 +1,82 @@
+id: v6-perforated-viscus-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 63
+  sex: female
+opening: Hi. I feel a bit bloated and the pain has spread across my tummy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take diclofenac for arthritis and I have had a bit of indigestion lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have vomited once; no blood, but I have not passed wind.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s5
+  text: Fever of 38.2 and the pain is severe; every bump in the car made it worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: vitals
+  text: Pulse 122, blood pressure 94/57, temperature 38.6 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s1
+  text: It began suddenly three hours ago in the upper tummy and it is spread all
+    over now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: tests
+  text: Air under the diaphragm on the chest X-ray and white cells 20 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: exam
+  text: The tummy is rigid and board-like, with tenderness all over and no bowel sounds.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+rationale: Sudden severe tummy pain with a rigid abdomen and free air under the diaphragm
+  is a perforation with peritonitis and needs 999 for emergency surgery. [Written
+  by Claude, not clinician-reviewed.]

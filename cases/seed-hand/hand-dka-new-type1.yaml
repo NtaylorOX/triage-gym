@@ -1,0 +1,49 @@
+id: hand-dka-new-type1
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 19
+  sex: male
+opening: I think I've got a stomach bug, I've been throwing up since last night and
+  I feel really weak. Been really thirsty too but I think that's just the being sick.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: Dunno, maybe a few weeks I've been tired and drinking loads, like litres,
+    and going to the loo all the time. I thought it was the gym. The sick started
+    last night.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How long have you actually been feeling off, and did anything change
+    before the sickness started?
+  observable: true
+- id: f2
+  text: Kind of, yeah. I feel like I can't catch my breath properly but I'm not running
+    about. My mate says I smell weird, like pear drops or nail varnish.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed your breathing being fast or deep, or feeling sleepy
+    or confused?
+  observable: true
+- id: f3
+  text: My dad's got diabetes so I used his meter, it just said HIGH. My watch says
+    my heart rate is 124.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone checked your blood sugar or pulse, even with a home meter
+    or a smartwatch?
+  observable: true
+- id: f4
+  text: Yeah I've lost about six kilos since the summer, I thought it was from lifting.
+    Just my dad, he's type 1.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you lost weight without trying, and does diabetes run in your
+    family apart from your dad?
+  observable: true
+rationale: Weeks of thirst, urine and weight loss, now vomiting, deep fast breathing,
+  pear-drop breath, a meter reading HIGH and a pulse of 124. This is diabetic ketoacidosis
+  in probable new type 1 diabetes, which is life-threatening. [Written by Claude,
+  not clinician-reviewed.]

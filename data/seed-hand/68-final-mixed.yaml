@@ -1,0 +1,316 @@
+- id: infant-first-food-anaphylaxis
+  p: [1, female]
+  gold: emergency
+  style: panicked_parent
+  open: "I just gave my seven-month-old her first taste of scrambled egg and her face has swollen up, she's got hives all over, she's been sick and now she's gone very quiet and floppy. I don't know what to do."
+  t:
+    - th: "A baby with facial swelling, hives, vomiting and now floppiness after a first egg taste. This is anaphylaxis. A floppy baby means low blood pressure. I need to know about breathing."
+      q: "Is she breathing normally, are her lips blue or grey, and does she respond when you pick her up?"
+      a: "She's breathing fast with a wheezy noise. Lips look pale. She barely responds, she's like a rag doll."
+      rf: true
+    - th: "Wheeze, pallor and floppiness are signs of severe anaphylaxis. She needs an ambulance and, if available, an adrenaline injection. Check for an adrenaline pen."
+      q: "Do you have an adrenaline pen in the house for her, and is someone with you?"
+      a: "No pen. My husband's here, he's getting the phone."
+      rf: true
+  fin:
+    th: "A seven-month-old minutes after first egg with facial swelling, widespread hives, vomiting, wheeze, pallor and floppiness. Anaphylaxis needing an ambulance immediately."
+    advice: "Call 999 now and say 'anaphylaxis in a seven-month-old, floppy, wheezy'. Lay her flat with her legs raised, or hold her lying across your lap, and don't sit her upright if she's floppy. Don't give her anything to eat or drink. Keep the egg to show the crew. If she stops breathing, the call handler will guide you through infant CPR."
+
+- id: newborn-fever-two-weeks
+  p: [0, male]
+  gold: emergency
+  style: panicked_parent
+  open: "My baby is sixteen days old, and he feels really hot, I took his temperature and it's thirty-eight point three. He's sleepier than usual and not feeding well. We had to take him out to the shops yesterday. Is it just a cold?"
+  t:
+    - th: "A fever of thirty-eight point three in a newborn under twenty-eight days is an emergency, because of the risk of serious infection, however well he seems. I need to check his state."
+      q: "Is he rousable and feeding at all, and is he breathing normally with a good colour?"
+      a: "He wakes if I undress him but falls back asleep. He took only half a feed. Breathing's a bit fast. He looks a bit mottled."
+      rf: true
+    - th: "A sleepy baby, poor feeding, fast breathing and mottled skin. This is a possible sepsis picture. He needs emergency care. I will check for wet nappies and any rash."
+      q: "How many wet nappies has he had today, and is there any rash that doesn't fade under a glass?"
+      a: "Two, which is fewer than usual. A few spots on his tummy, I haven't tried the glass."
+      rf: true
+  fin:
+    th: "A sixteen-day-old with a temperature of thirty-eight point three, sleepiness, half-feeds, fast breathing, mottled skin, fewer wet nappies and a possible rash. A febrile neonate with possible sepsis, needing an ambulance now."
+    advice: "A fever in a baby under four weeks is always an emergency, so please call 999 now. Keep him lightly dressed, don't give him paracetamol before he's been assessed, and press a glass on the spots to see if they fade, and tell the crew what you see. Don't feed him if he's very drowsy."
+
+- id: button-battery-toddler
+  p: [2, male]
+  gold: emergency
+  style: panicked_parent
+  open: "I think my son swallowed a button battery from a remote control, the back's off the remote and one battery is missing. I saw him chewing something shiny about twenty minutes ago. He's coughing a bit and drooling. He's acting okay otherwise."
+  t:
+    - th: "A toddler who may have swallowed a button battery, now coughing and drooling. This is a medical emergency, as a battery in the oesophagus can burn through tissue within hours. I need to check breathing and swallowing."
+      q: "Is he having trouble swallowing or breathing, is he vomiting or holding his chest or throat, and when did it happen?"
+      a: "He's drooling and keeps gagging, he won't swallow his juice. Breathing's fine. About twenty minutes ago."
+      rf: true
+    - th: "Gagging and refusing to swallow after a possible battery ingestion. Time matters. Give first aid instructions: honey if over a year old, and an ambulance."
+      q: "Is he over a year old, do you have honey in the house, and has he had anything to eat or drink since?"
+      a: "He's two. We've got honey. He tried to drink juice and brought it back."
+  fin:
+    th: "A two-year-old who probably swallowed a button battery twenty minutes ago, with drooling, gagging and refusal to swallow. A possible oesophageal button battery needing an urgent ambulance and X-ray."
+    advice: "Call 999 now and say 'toddler swallowed a button battery'. If he's over one year old and awake, give two teaspoons of honey every ten minutes on the way, up to six doses, as it can protect the throat. Don't give anything else to eat or drink, don't make him sick, and take the remote and the battery packet with you."
+
+- id: antepartum-haemorrhage-painless
+  p: [33, female]
+  gold: emergency
+  style: anxious
+  open: "I'm thirty-four weeks pregnant and I've just had a sudden gush of bright red blood in the toilet, it's soaked my pyjama bottoms. It doesn't hurt. The baby's moving but I'm so scared."
+  t:
+    - th: "A late-pregnancy bright red painless bleed which soaked clothing. This could be placenta praevia, which can be life-threatening for both. I need to check the amount and her state."
+      q: "Is it still bleeding heavily, do you feel faint, and do you have any tummy pain or tightenings?"
+      a: "It's still coming, a pad's already soaked. I'm light-headed. No pain really, no tightenings."
+      rf: true
+    - th: "Ongoing heavy bleeding with light-headedness. She needs an ambulance now and should not have any internal examination. Check for any previous placenta problem."
+      q: "Have you been told you have a low-lying placenta, and when did you last feel the baby move?"
+      a: "Yes, they said at the twenty-week scan it was low and they'd recheck. The baby kicked just now, a few minutes ago."
+      rf: true
+  fin:
+    th: "Thirty-four weeks pregnant with sudden painless heavy bright red bleeding soaking her clothes, light-headedness and a known low-lying placenta. Probable placenta praevia haemorrhage, needing an ambulance now."
+    advice: "Please call 999 now and say 'thirty-four weeks pregnant, heavy painless bleeding, known low placenta'. Lie down on your left side with your legs slightly raised, don't put anything inside the vagina, and don't have a bath or examine yourself. Keep a pad to show the crew and bring your pregnancy notes."
+
+- id: sudden-hearing-loss
+  p: [46, male]
+  gold: urgent
+  style: casual
+  open: "I woke up this morning and I can't hear out of my left ear at all, it feels like it's full of cotton wool. There's a bit of a ringing too. No pain. I thought it was wax but the earwax drops did nothing."
+  t:
+    - th: "Sudden hearing loss in one ear on waking with ringing. This could be sudden sensorineural hearing loss, which is time-critical for treatment with steroids, ideally within days. I need to check for other neurological symptoms."
+      q: "Are you dizzy or off balance, do you have facial weakness, double vision, or a severe headache?"
+      a: "A little unsteady on my feet this morning, not spinning. No facial droop, no double vision. No headache."
+      rf: true
+    - th: "Imbalance with sudden hearing loss. This should be seen the same day. Check recent illness and ear symptoms."
+      q: "Have you had a recent cold, ear infection, head injury or loud noise, and any ear pain or discharge?"
+      a: "A cold last week. No injury or loud noise. No pain or discharge."
+    - th: "A viral prodrome is possible. Check medicines that affect hearing."
+      q: "Do you take any medicines such as aspirin in large amounts, water tablets or certain antibiotics?"
+      a: "No, nothing regular."
+    - th: "Sudden unilateral hearing loss needs same-day ENT or hospital assessment. A last check on the other ear."
+      q: "Is your right ear hearing normal, and can you get to the hospital today?"
+      a: "The right is fine. My wife can drive me."
+  fin:
+    th: "Sudden complete hearing loss in the left ear on waking with tinnitus and mild unsteadiness after a recent cold, no pain, discharge, facial weakness, double vision or headache. Probable sudden sensorineural hearing loss, needing same-day ENT assessment."
+    advice: "Sudden loss of hearing in one ear can often be treated, but treatment works best if started within a few days, so you need to be seen today. Please go to A&E or an urgent ENT clinic now, with your wife driving, and tell them it came on overnight. Call 999 if you develop a facial droop, double vision, severe dizziness, weakness or a severe headache."
+
+- id: contact-lens-red-painful-eye
+  p: [25, female]
+  gold: urgent
+  style: casual
+  open: "My right eye has gone really red and painful since yesterday, it's watering like mad and the light hurts. I slept in my contact lenses a few times this week and swam in them on holiday. Vision's a bit blurry."
+  t:
+    - th: "A painful red watering eye with light sensitivity and blurring in a contact lens wearer who slept and swam in the lenses. This is a possible microbial keratitis, which can damage the eye quickly. I need to check the details."
+      q: "Is there a white or grey spot on the clear part of the eye, any discharge, and did you take the lens out?"
+      a: "There's a whitish blur in the middle of the eye in the mirror. Sticky yellow-green discharge this morning. I took the lens out."
+      rf: true
+    - th: "A visible white spot with discharge makes keratitis likely. She needs same-day eye casualty. Check vision and any pain severity."
+      q: "How is your vision compared with the other eye, and how bad is the pain out of ten?"
+      a: "Very blurry, like a smear. Pain's a seven."
+      rf: true
+    - th: "Significant vision loss and pain. Advise no further lens use and urgent attendance. A last check on whether she has the lens case."
+      q: "Do you still have the lens and case, and can someone drive you?"
+      a: "Yes, both. My housemate can drive me."
+  fin:
+    th: "A contact lens wearer who slept and swam in her lenses with a day of a painful red watering right eye, a white spot in the cornea, purulent discharge, marked blurring and a pain score of seven. Probable contact lens keratitis, needing same-day eye casualty."
+    advice: "This sounds like a serious eye infection of the clear front of the eye, and it needs treatment today to protect your sight. Please go to an eye casualty or A&E now with your housemate driving. Don't wear your lenses again, bring the lens and case with you, and don't use leftover eye drops. If you can't get there quickly, call NHS 111."
+
+- id: post-op-wound-infection
+  p: [51, female]
+  gold: urgent
+  style: plain
+  open: "I had my gallbladder out by keyhole five days ago and was fine. Since yesterday the wound near my tummy button has gone red, hot and puffy with a yellow ooze, and I've got a fever. It's more painful, not less."
+  t:
+    - th: "Five days after keyhole surgery with a red, hot, oozing wound and fever. A surgical wound infection is likely, and a deeper problem like a bile leak or collection is possible. I need the temperature and tummy pain."
+      q: "What's your temperature, and is the pain only at the wound or deeper in your tummy?"
+      a: "Thirty-eight point five. Mostly the wound but there's a deeper ache in the right side too."
+      rf: true
+    - th: "A fever and deeper pain after gallbladder surgery needs same-day surgical review. Check for jaundice, vomiting and bowel."
+      q: "Have you vomited, noticed yellow eyes or dark urine, or are you unable to pass wind or stool?"
+      a: "A bit sick. No yellow eyes. Urine is normal. Bowels went yesterday."
+    - th: "Some nausea but no obstruction or jaundice. She needs the surgical team to review today. Check spreading redness and general state."
+      q: "Is the redness spreading beyond the wound, and are you dizzy, shaky or breathless?"
+      a: "About three inches around now. I'm a bit shivery. Not dizzy or breathless."
+    - th: "A spreading wound redness and shivers. A final check on allergies and diabetes."
+      q: "Do you have diabetes or any antibiotic allergy, and can someone take you to the hospital that did your surgery?"
+      a: "No diabetes. No allergies. My son can drive me."
+  fin:
+    th: "Five days after laparoscopic cholecystectomy with a hot red oozing umbilical wound, redness spreading three inches, a temperature of thirty-eight point five, rigors, nausea and a deeper right-sided ache. A surgical site infection with a possible deeper collection, needing same-day surgical review."
+    advice: "This looks like an infection in your wound and possibly deeper, which needs checking by the surgical team today. Please go to the A&E at the hospital where you had your surgery, with your son driving, and take your discharge paperwork. Take paracetamol for the fever. Call 999 if you become very breathless, faint or confused, or the pain suddenly worsens."
+
+- id: child-moderate-asthma-attack
+  p: [7, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: anxious
+  open: "My daughter's asthma's flared up with a cold, she's wheezing and coughing, she's used her blue inhaler six puffs about forty minutes ago and she's a bit better but then it comes back. She can talk but in short sentences."
+  t:
+    - th: "A child with a wheeze after six puffs of reliever that wore off, talking in short sentences. This is a moderate attack that needs careful management. I need to check for severe features."
+      q: "Is her chest sucking in under the ribs, are her lips pale or blue, and is she able to eat, drink or play?"
+      a: "A bit of sucking in at the neck. Lips are normal colour. She doesn't want to play, she's sitting still."
+      rf: true
+    - th: "Some chest recession and reduced activity. Repeat doses and review are needed, with a low threshold for hospital. Check the response to the inhaler."
+      q: "How long did the relief last after the puffs, and have you got any steroid tablets at home?"
+      a: "About twenty minutes then it came back. We have steroid tablets from last winter, I haven't given any yet."
+    - th: "A short-lived response. She needs same-day review and probably steroids, so same-day urgent care or A&E is right. Check her usual control."
+      q: "How often does she use her reliever normally, and has she ever been admitted with asthma?"
+      a: "Hardly ever, she's on a preventer. One overnight stay two years ago."
+  fin:
+    th: "A seven-year-old with a cold-triggered asthma attack, wheeze returning twenty minutes after six puffs, short sentences, recession at the neck, reduced play, no cyanosis, a past admission and steroid tablets at home. A moderate attack with a poor response, needing same-day hospital assessment."
+    advice: "Because the relief isn't lasting, she needs to be seen today, so please take her to A&E now, or call 999 if she gets worse on the way. Give another ten puffs through her spacer, one at a time, on the journey and bring the steroid tablets. Call 999 straight away if her lips turn blue, she can't speak, or her chest sucks in deeply."
+
+- id: snoring-sleep-apnoea-routine
+  p: [52, male]
+  gold: routine
+  style: chatty
+  open: "My wife says I snore like a tractor and stop breathing at night, she nudges me. I'm exhausted in the day, I nodded off at a red light last month. I'm overweight and my blood pressure is high. I've been putting off coming."
+  t:
+    - th: "Loud snoring, witnessed pauses in breathing and daytime sleepiness with a near-miss at the wheel. This is likely obstructive sleep apnoea. The driving risk needs immediate advice. I will ask about driving."
+      q: "Do you drive for work or often, and how close have you come to falling asleep at the wheel?"
+      a: "I drive about twenty miles a day to work. The red light thing, and once I jerked awake on the dual carriageway. Scared me."
+    - th: "Recurrent near-falling asleep while driving is a safety risk. He should be advised to avoid driving when drowsy and to be assessed promptly. Check other features."
+      q: "Do you wake with headaches or a dry mouth, wake gasping or choking, or have chest pain or palpitations at night?"
+      a: "Morning headaches, dry mouth. Gasping a couple of times. No chest pain."
+    - th: "Typical features. Check risk factors and alcohol."
+      q: "How much do you weigh, how much do you drink, and do you take sleeping tablets?"
+      a: "About twenty-two stone. A few pints on weekends. No sleeping tablets."
+    - th: "Obesity is a major factor. Routine GP appointment and sleep clinic referral are right. A final check on mood and other conditions."
+      q: "Do you have diabetes, heart problems or low mood, and has anyone checked your blood pressure lately?"
+      a: "Blood pressure was one sixty over a hundred last month. No diabetes diagnosed. Mood's okay, a bit fed up with being tired."
+    - th: "He is not in an emergency but needs prompt advice. Final check about what he will do about driving."
+      q: "Would you be willing not to drive when you feel sleepy until you've been seen?"
+      a: "Yes. I'll get the wife to take me if needed. I'll ring the surgery today."
+  fin:
+    th: "A fifty-two-year-old with loud snoring, witnessed apnoeas, morning headaches, daytime sleepiness with near-miss episodes while driving, obesity, raised blood pressure, no heart problems or low mood. Probable obstructive sleep apnoea, suitable for a prompt routine GP appointment and sleep clinic referral, with driving advice."
+    advice: "This sounds like obstructive sleep apnoea, which is very treatable. Please book a GP appointment this week and ask for a sleep study referral and a blood pressure check. Don't drive if you feel drowsy, pull over and rest if you do, and tell your GP about the near-misses. Losing weight and cutting back alcohol will help. Seek urgent care if you have chest pain, collapse or fall asleep at the wheel again."
+
+- id: child-adhd-routine
+  p: [8, male]
+  gold: routine
+  style: rambling
+  open: "His teacher says he can't sit still, he calls out, loses everything, never finishes work. At home it's a battle every morning. He's bright, he reads brilliantly when it's what he wants. We wonder about ADHD. He's eight."
+  t:
+    - th: "An eight-year-old with inattention, impulsivity and hyperactivity at school and home. A routine GP referral for assessment is appropriate. I will first check for safety concerns and physical causes."
+      q: "Has he had any head injury, fits, hearing or vision problems, or snoring and poor sleep?"
+      a: "No injuries or fits. His hearing was fine at school. He sleeps badly and snores a bit."
+    - th: "Poor sleep and snoring could worsen attention. Check his mood and any worrying behaviour."
+      q: "How is his mood, does he get very sad or angry, and has he said anything about hurting himself or not wanting to be here?"
+      a: "He's got a short fuse but he's not sad. Nothing about hurting himself."
+    - th: "No safety concerns. Check friendships and the effect on learning."
+      q: "How is he with friends, and is he falling behind in school?"
+      a: "Friends are okay, he's popular. His writing is behind and he gets sent out of class."
+    - th: "A functional effect in more than one place. The teacher's report and a GP referral to paediatrics are appropriate. A last check on family history and anything at home."
+      q: "Does anyone in the family have ADHD, and have there been big changes at home like a move or a family problem?"
+      a: "His dad has ADHD, diagnosed as an adult. No big changes."
+    - th: "Family history supports referral. Parents may want strategies in the meantime."
+      q: "Would you like practical strategies while you wait, such as routines and school support?"
+      a: "Yes please, that would help."
+  fin:
+    th: "An eight-year-old with inattention, impulsivity, hyperactivity and call-outs at school and home, a father with ADHD, poor sleep and snoring, no safety concerns, normal mood and good friendships. Possible ADHD, suitable for a routine GP appointment and referral to paediatrics, with a sleep and ENT check."
+    advice: "This is worth an assessment, and a GP referral to a paediatrician is the first step. Please book a routine GP appointment, bring the teacher's comments and ask about his snoring and sleep. In the meantime, use clear routines, short tasks with rewards, and speak to his school's special educational needs lead about support. Contact your GP sooner if he becomes very low or angry, or says anything about harming himself."
+
+- id: travellers-diarrhoea-selfcare
+  p: [32, male]
+  gold: self_care
+  style: casual
+  open: "Got back from Thailand two days ago and I've had loose watery poo about six times a day since yesterday with cramps. No sick. I've been drinking water. Is it just travellers' tummy?"
+  t:
+    - th: "Watery diarrhoea and cramps starting just after travel. Travellers' diarrhoea is likely. I will check for blood, fever and dehydration."
+      q: "Is there any blood or mucus in the stool, a fever, or severe tummy pain?"
+      a: "No blood. A slight temperature maybe. Just crampy."
+    - th: "No blood and a mild temperature. Check dehydration."
+      q: "Are you passing urine normally, dizzy on standing, or very thirsty?"
+      a: "Wee's a bit darker. Not dizzy. I'm okay."
+    - th: "Mild dehydration only. Check whether he has any immune problems or ongoing symptoms from his trip, such as a fever pattern."
+      q: "Did you have any fevers, rash, jaundice or mosquito bites while away, and do you have any immune or bowel problems?"
+      a: "No fevers away. A few bites. No health conditions."
+    - th: "A low-risk case. Advice with a safety net. A last check on how long and whether he works with food or in care."
+      q: "Do you work with food or look after vulnerable people?"
+      a: "I'm a desk worker. No."
+  fin:
+    th: "Two days of watery diarrhoea and cramps starting after travel to Thailand, with no blood, vomiting, high fever, jaundice or immune problem, mildly dark urine and no dizziness. Likely travellers' diarrhoea, suitable for self-care."
+    advice: "This sounds like travellers' diarrhoea, which usually settles within a few days. Drink plenty of fluids, ideally with oral rehydration sachets, eat bland foods as you feel able, and wash your hands carefully. Avoid anti-diarrhoea tablets if you have a fever or blood. See your GP or call 111 if it lasts longer than a week, you see blood, have a high fever, feel very dizzy, or you can't keep fluids down."
+
+- id: nappy-rash-selfcare
+  p: [1, female]
+  gold: self_care
+  style: anxious
+  open: "My baby's got a sore red bottom, it's raw in the creases and it looks angry. She's nine months. She's been teething and had a lot of loose nappies. She cries when I change her."
+  t:
+    - th: "A baby with a red sore bottom after teething and looser stools. Nappy rash is likely. I'll check for signs that it is infected or something else."
+      q: "Are there any blisters, weeping sores, yellow crusts, or bright red patches with spots outside the main rash?"
+      a: "No blisters. A few red spots round the edges, I think. No crusts."
+    - th: "Satellite red spots can mean thrush. Check on general health and the baby's feeding."
+      q: "Does she have a fever, is she feeding and drinking normally, and is she otherwise well?"
+      a: "No fever. She's feeding fine and happy between changes."
+    - th: "A well baby. Check her routine and products."
+      q: "How often do you change her, what do you use to clean her, and have you used any creams?"
+      a: "Every three or four hours, with baby wipes. I haven't put anything on."
+    - th: "Wipes and long gaps worsen it. Self-care is suitable, with a pharmacist suggesting an antifungal if spots persist. A last check on antibiotics or other medicines."
+      q: "Has she had antibiotics recently, and does she have any other skin problems like eczema?"
+      a: "No antibiotics. A little dry skin on her cheeks, nothing major."
+  fin:
+    th: "A well nine-month-old with a red sore nappy area in the creases, a few satellite spots and loose stools while teething, with no fever, blisters, crusts, weeping or recent antibiotics. Likely nappy rash, possibly with mild thrush, suitable for self-care."
+    advice: "This sounds like nappy rash, which is very common. Change her more often, clean gently with water and cotton wool instead of wipes, let her bottom air-dry, and use a thick barrier cream such as zinc at each change. If the spots persist for a week, ask a pharmacist about an antifungal cream. See your GP or health visitor if it spreads, blisters, weeps, or she gets a fever."
+
+- id: mh-roof-ledge-phone
+  p: [29, male]
+  gold: emergency
+  style: flat
+  open: "I'm on the roof of a car park. I've been here for an hour. I just wanted someone to know. I lost everything this year, I can't see anything getting better. I don't know why I called."
+  t:
+    - th: "A man on a roof at height, hopeless, who has called. This is an immediate danger. I need to keep him talking, avoid pressure, and get emergency help to his location. I will ask where he is and how he feels right now."
+      q: "I'm really glad you called, and I'm staying with you. Can you tell me which car park you're in and which level, and are you thinking of ending your life?"
+      a: "The multi-storey on Mill Lane, the top level. Yes. I've been thinking about it for weeks and tonight I came up here."
+      rf: true
+    - th: "A clear intent with the means at hand, and his location. This is an emergency. I need him to stay on the line, move away from the edge if he can, and I need to send help. I will ask whether he can move back."
+      q: "Are you near the edge right now, and could you move back and sit down somewhere against a wall while we talk?"
+      a: "I'm sat on the ledge. I... I could sit against the wall, I suppose. Hang on. Okay, I'm sat down against it."
+      rf: true
+  fin:
+    th: "A twenty-nine-year-old on the top level of a car park on Mill Lane for an hour with active suicidal intent after a year of losses, who has now moved back from the ledge and agreed to stay on the line. An immediate risk to life needing emergency services at his location now."
+    advice: "Thank you for calling and for moving back, that was brave. Please stay where you are, sitting against the wall, and stay on the phone with me. I'm sending 999 services to the top level of the multi-storey on Mill Lane now, and I'd like you to stay put until they arrive. You don't have to do anything else tonight. If you can, tell me one person who matters to you and we can call them together. Samaritans are also free on 116 123."
+
+- id: mh-winter-low-mood-selfcare
+  p: [35, female]
+  gold: self_care
+  style: chatty
+  open: "Every winter I get a bit down, sleep more, crave carbs, I'm sluggish and I don't want to go out. It comes every year when the clocks go back and lifts in spring. This year it's a bit worse. I wondered if there's anything I can do rather than medicine."
+  t:
+    - th: "A seasonal pattern of low mood, oversleeping and carbohydrate craving each winter. This suggests seasonal affective pattern. I should ask about safety and severity first."
+      q: "Have you had any thoughts of harming yourself or that life isn't worth living, even briefly?"
+      a: "No. It's more like a grey flatness. I don't think that way."
+    - th: "No suicidal thoughts. Check how it affects her day-to-day."
+      q: "Are you still going to work, seeing friends and looking after yourself, and how does your mood compare to the rest of the year?"
+      a: "I'm working, a bit slower. I see my friends less. The rest of the year I'm fine, bubbly even."
+    - th: "A functional effect that is mild to moderate with clear seasonality. Check alcohol and other substances."
+      q: "Are you drinking more than usual or using anything to cope, and how is your sleep?"
+      a: "A bit more wine in winter. I sleep about ten hours and still feel tired."
+    - th: "Mild self-care measures are appropriate: light, outdoors, exercise. A last check on any red flags and when to seek help."
+      q: "Have you had any periods of unusually high energy, or has your low mood ever gone on past the spring?"
+      a: "No highs that I'd call that. It always lifts by April."
+  fin:
+    th: "A thirty-five-year-old with a yearly winter pattern of low mood, oversleeping, carbohydrate craving and sluggishness lifting in spring, still working, mildly worse this year, a little more wine, no suicidal thoughts and no history of highs. A seasonal low mood, suitable for self-care."
+    advice: "This sounds like a seasonal pattern, which is common and often helped without medicine. Get outside in daylight every day, ideally in the morning, exercise, keep regular sleep times, and try a light therapy box from a reputable supplier, which many people find helpful. Cut back on the wine. Book a routine GP appointment if it's affecting your work, doesn't ease with these steps, or lasts into spring, and contact your GP the same day or call 111 if you start to feel hopeless."
+
+- id: mh-teen-plan-teacher-call
+  p: [15, female]
+  gold: emergency
+  style: unreliable_historian
+  open: "I'm a teacher at the school. One of my pupils told me at the end of the day that she's going to kill herself tonight, she said she's got a plan and she's got what she needs at home. She's gone off with her friend and she wasn't answering the school nurse. I don't know what to do."
+  t:
+    - th: "A teacher reporting a pupil's clear statement of a plan and means for tonight. This is an emergency and the right action is to contact emergency services and her parents, not to wait. I need her details and where she is."
+      q: "You've done the right thing by calling. What is her name, address and age, and do you know where she is now?"
+      a: "Ella Morgan, fifteen, she lives on Linden Road, number twenty-two. She walked home with her friend about twenty minutes ago, I think."
+      rf: true
+    - th: "Her name, age, address and likely whereabouts. Next risk factors and the immediate safety steps."
+      q: "Has she tried to harm herself before, is anything going on, and have you been able to contact her parents?"
+      a: "She self-harmed last year. There's been bullying and her parents are splitting up. I've rung her mum, no answer, I left a message. Her dad's number is out of date."
+      rf: true
+    - th: "A previous history and current stressors, with parents unreachable. Emergency services must go now. I will check whether the school has told the pupil's friend and whether the friend can reach her."
+      q: "Do you have the friend's number or the name of an adult near Ella's home, and is a school safeguarding lead with you?"
+      a: "The friend's called Priya, I have her mum's number. Our safeguarding lead is here with me."
+    - th: "The safeguarding lead is present, and the friend may be reachable. Both should be used while emergency services are called. A final check on a message from Ella."
+      q: "Has Ella sent any message or posted anything since she left, and does she have a phone she's likely to answer?"
+      a: "Not that I know of. She has a phone, she often ignores calls but answers messages."
+  fin:
+    th: "A fifteen-year-old pupil Ella Morgan of twenty-two Linden Road who told a teacher she will kill herself tonight with a plan and means at home, with previous self-harm, bullying, parental separation, unreachable parents and a safeguarding lead present. A high immediate risk to life, needing police and ambulance now."
+    advice: "Thank you for acting straight away. Please call 999 now and give Ella Morgan's name, age and address, twenty-two Linden Road, say she told you she plans to kill herself tonight with means at home, and ask for police and an ambulance. Then ask the safeguarding lead to ring Priya's mum and keep trying Ella's mum, and send Ella a kind message saying you care and want to talk. Don't wait for her parents to answer. Make a note of exactly what she said and the time."

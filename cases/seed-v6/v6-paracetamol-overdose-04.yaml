@@ -1,0 +1,90 @@
+id: v6-paracetamol-overdose-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 31
+  sex: female
+opening: Sorry to bother you, I have had an upset stomach and I just wanted to check
+  that I am OK.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had a bad argument yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have been very low in mood recently.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It started last night and I have been sick a few times since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: hist
+  text: I took about 30 paracetamol tablets last night after an argument, and I did
+    not tell anyone.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: exam
+  text: Tender in the upper right tummy but otherwise well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 98, blood pressure 118/72, temperature 37.2 C, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: Paracetamol level 295 mg/L at 14 hours, well above the treatment line; ALT
+    112 (rising) and INR 1.8.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Taking a large amount of paracetamol can cause fatal liver failure even
+  when you feel well at first; this needs 999 and treatment with acetylcysteine today,
+  and a mental health assessment. [Written by Claude, not clinician-reviewed.]

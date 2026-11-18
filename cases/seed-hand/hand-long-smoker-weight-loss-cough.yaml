@@ -1,0 +1,67 @@
+id: hand-long-smoker-weight-loss-cough
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 68
+  sex: male
+opening: The wife's sent me. I've had a cough since the spring and I'm a bit tired
+  and I've dropped some weight, but I put it down to the heat and not eating as much
+  since I retired. I'm a smoker, been one for fifty years, I know, I know.
+disposition: routine
+acceptable:
+- routine
+- urgent
+facts:
+- id: f1
+  text: It's a smoker's cough, but it's different now, deeper. Once or twice there
+    was a bit of pink in the phlegm. No chest pain. My voice goes a bit croaky by
+    the evening.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has the cough changed, and have you coughed up any blood or had any
+    chest pain or hoarseness?
+  observable: true
+- id: f2
+  text: About a stone and a half since March. I'm puffed on the hill but fine on the
+    flat. Not at rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much weight have you lost, over what time, and are you short of
+    breath at rest or on small efforts?
+  observable: true
+- id: f3
+  text: Some sweats, the sheets are damp a couple of times a week. Appetite's poor,
+    I just don't fancy things.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any night sweats or fevers, and how is your appetite?
+  observable: true
+- id: f4
+  text: Back pain on and off, I put it down to age. No headaches, no lumps. My face
+    is fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any bone pain, new headaches, confusion, or swelling or
+    lumps in your neck or face?
+  observable: true
+- id: f5
+  text: My last X-ray was years ago for a chest infection. I have a puffer for breathing,
+    my COPD I suppose. No blood thinners.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you ever had a chest X-ray, and do you take any blood thinners
+    or have lung problems like COPD?
+  observable: true
+- id: f6
+  text: I'm managing. She knows about the weight. I haven't told her about the pink
+    bit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you managing at home, eating and drinking, and does the wife know
+    about the blood in the phlegm?
+  observable: true
+rationale: A fifty-year smoker with a changed deeper cough since spring, a few blood-streaked
+  sputum episodes, evening hoarseness, a stone and a half of weight loss, night sweats,
+  poor appetite, back pain, breathlessness only on hills, stable and managing at home.
+  Suspicious for lung cancer, needing a prompt GP appointment this week and an urgent
+  chest X-ray and referral. [Written by Claude, not clinician-reviewed.]

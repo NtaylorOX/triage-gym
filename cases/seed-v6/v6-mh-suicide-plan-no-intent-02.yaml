@@ -1,0 +1,75 @@
+id: v6-mh-suicide-plan-no-intent-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 65
+  sex: female
+opening: Sorry to bother you, I have been having really dark thoughts and I thought
+  I should tell someone.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: My relationship ended last month and I live alone.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have a sister I speak to most days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: subst
+  text: A couple of glasses of wine at the weekend, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any alcohol, recreational drugs or unusual medicines in the last day
+    or two?
+  observable: true
+- id: si
+  text: Yes, I think about ending my life most days.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any thoughts of suicide or of hurting yourself in any way?
+  observable: true
+- id: hist
+  text: Mild depression last year, no medicines now.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s1
+  text: It has been building for about three weeks and is worse in the evenings.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: psych
+  text: No voices or strange beliefs, I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you ever hear voices, see things, or feel people are watching or
+    talking about you?
+  observable: true
+- id: plan
+  text: I have thought about taking an overdose but I have not got anything in the
+    house and I do not intend to do anything; I just wanted to say it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you planning to do anything, and have you got what you would need?
+  observable: true
+- id: mood
+  text: I feel flat and hopeless most of the day and I am not enjoying anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has your mood, energy and sleep been like?
+  observable: true
+rationale: Thank you for telling me. Thoughts like these need a proper assessment
+  today, so call 111 and choose the mental health option, or ask your GP for an urgent
+  same-day appointment. If the thoughts become a plan to act, call 999. Keep your
+  sister close tonight and call Samaritans on 116 123 any time. [Written by Claude,
+  not clinician-reviewed.]

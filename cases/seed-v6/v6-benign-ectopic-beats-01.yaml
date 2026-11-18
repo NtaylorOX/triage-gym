@@ -1,0 +1,86 @@
+id: v6-benign-ectopic-beats-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 54
+  sex: male
+opening: I think something is wrong with my heart, I can feel it missing beats.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My dad died of a heart attack at 61.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I drink four coffees a day and I have been stressed at work.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 75 and regular on checking, blood pressure 125/72, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: hist
+  text: Fit and well; my father died of a heart attack at 61; I drink lots of coffee.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: exam
+  text: Normal heart sounds and a regular pulse, with no murmur.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+- id: tests
+  text: The 24-hour ECG showed occasional ectopic beats with a normal rhythm otherwise;
+    thyroid tests and bloods were normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s2
+  text: The odd thud when I am sitting still, but no chest pain, no breathlessness,
+    and I have never fainted.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: s1
+  text: For about three weeks, mostly when I lie down, and no change recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+rationale: Occasional extra beats with a normal ECG, normal bloods and no chest pain,
+  breathlessness or fainting are benign ectopics and can be reviewed by a GP in the
+  next few days. [Written by Claude, not clinician-reviewed.]

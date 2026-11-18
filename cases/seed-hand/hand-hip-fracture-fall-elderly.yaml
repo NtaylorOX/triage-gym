@@ -1,0 +1,33 @@
+id: hand-hip-fracture-fall-elderly
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 86
+  sex: female
+opening: I had a tumble in the kitchen about an hour ago, I'm sitting on the floor
+  and I can't get up. My left leg feels all wrong and the foot's turned out. I didn't
+  want to call my neighbour.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: No, I didn't hit my head. I tried to stand and it was agony in the groin,
+    I can't put anything through it. I can wiggle my toes.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did you hit your head or lose consciousness, and can you move the leg
+    or take any weight?
+  observable: true
+- id: f2
+  text: I take apixaban for my heart. I'm a bit chilly on the lino. I have my pendant
+    on, and my phone is on the side.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you on blood thinners, are you cold or shaky, and is there a phone
+    with you now?
+  observable: true
+rationale: A fall with a shortened externally rotated left leg, severe groin pain
+  and no weight-bearing, on apixaban, lying on a cold floor. A probable hip fracture
+  needing an ambulance and orthopaedic surgery. [Written by Claude, not clinician-reviewed.]

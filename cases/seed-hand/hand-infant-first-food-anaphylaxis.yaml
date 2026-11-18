@@ -1,0 +1,31 @@
+id: hand-infant-first-food-anaphylaxis
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 1
+  sex: female
+opening: I just gave my seven-month-old her first taste of scrambled egg and her face
+  has swollen up, she's got hives all over, she's been sick and now she's gone very
+  quiet and floppy. I don't know what to do.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: She's breathing fast with a wheezy noise. Lips look pale. She barely responds,
+    she's like a rag doll.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is she breathing normally, are her lips blue or grey, and does she
+    respond when you pick her up?
+  observable: true
+- id: f2
+  text: No pen. My husband's here, he's getting the phone.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have an adrenaline pen in the house for her, and is someone
+    with you?
+  observable: true
+rationale: A seven-month-old minutes after first egg with facial swelling, widespread
+  hives, vomiting, wheeze, pallor and floppiness. Anaphylaxis needing an ambulance
+  immediately. [Written by Claude, not clinician-reviewed.]

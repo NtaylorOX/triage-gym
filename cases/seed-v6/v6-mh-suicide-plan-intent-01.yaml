@@ -1,0 +1,62 @@
+id: v6-mh-suicide-plan-intent-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: male
+opening: I do not really know why I am writing, I just cannot do this any more.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: Things fell apart at work and at home this month.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: subst
+  text: I have had most of a bottle of wine tonight.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much have you had to drink or take today and over the past week?
+  observable: true
+- id: hist
+  text: I was treated for depression a few years ago and I stopped my tablets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+- id: s1
+  text: It has been getting worse for about two months and tonight it feels final.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: si
+  text: Yes, I want to end my life, I think about it all the time now.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: 'I have to ask directly: have you had thoughts of killing yourself
+    or harming yourself?'
+  observable: true
+- id: plan
+  text: I have decided to take all my tablets tonight, I have them on the table in
+    front of me and I do not want to be stopped.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you thought about how or when, and is there anything with you
+    that you could use?
+  observable: true
+- id: mood
+  text: I feel completely empty and hopeless, nothing matters and I have stopped eating.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you still enjoying the things you usually like, and how are you
+    sleeping?
+  observable: true
+rationale: I am very worried about your safety. Please call 999 now or go to A&E,
+  and do not stay alone. Put the tablets out of reach and ask someone to stay with
+  you. You can also call Samaritans on 116 123 at any time. [Written by Claude, not
+  clinician-reviewed.]

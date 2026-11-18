@@ -1,0 +1,88 @@
+id: v6-acute-pulmonary-oedema-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 63
+  sex: male
+opening: I am a bit breathless today and my ankles are puffy, I think I need a water
+  tablet adjustment.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I ran out of my water tablets three days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have heart failure and I take a water tablet and a couple of others.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s2
+  text: I am too breathless to finish a sentence, I have a wet cough with pink frothy
+    spit and I feel clammy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: s3
+  text: No bleeding and no vomiting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+- id: tests
+  text: BNP 3974 (<100) HIGH and a chest X-ray showing fluid on both lungs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
+  observable: true
+- id: s1
+  text: Over three days the breathing has got steadily worse, and last night I had
+    to sit up in the chair.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: exam
+  text: Crackles up to the middle of both lungs, swollen legs and a raised neck vein.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: vitals
+  text: Oxygen 86% on air, pulse 119, blood pressure 164/99, breathing 34 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: Heart failure and a previous heart attack; I take ramipril and bisoprolol.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+rationale: Severe breathlessness with low oxygen, frothy spit and fluid on both lungs
+  is acute pulmonary oedema, which needs 999 and oxygen and treatment in hospital
+  now. [Written by Claude, not clinician-reviewed.]

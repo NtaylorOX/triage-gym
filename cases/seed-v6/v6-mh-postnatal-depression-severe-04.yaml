@@ -1,0 +1,63 @@
+id: v6-mh-postnatal-depression-severe-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 27
+  sex: female
+opening: Sorry to bother you, I had a baby seven weeks ago and I am not coping at
+  all.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: My partner works long hours and my mum lives abroad.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: mood
+  text: I feel like a terrible mother, I feel numb towards the baby and nothing gives
+    me joy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How would you describe your mood over the last few weeks?
+  observable: true
+- id: s1
+  text: I felt fine for the first two weeks, then things have got steadily worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: si
+  text: I sometimes think the baby would be better off without me, and that I should
+    not be here, but I would not hurt the baby.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you safe right now, and have you had thoughts of self-harm or suicide?
+  observable: true
+- id: psych
+  text: No voices and no strange beliefs, I know it is not real.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you heard or seen anything others do not, or felt that people
+    are against you?
+  observable: true
+- id: plan
+  text: No plan and I am not going to act, but the thoughts frighten me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you thought about how you might do it, and do you have the means
+    to hand?
+  observable: true
+- id: hist
+  text: I had anxiety as a teenager, nothing since, and the pregnancy was straightforward.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+rationale: You are not a bad mother, and this sounds like severe postnatal depression
+  that needs help today. Call your GP for an urgent same-day appointment or call 111
+  and choose the mental health option. If you feel you might act on these thoughts,
+  call 999. Tell your partner how bad it feels. [Written by Claude, not clinician-reviewed.]

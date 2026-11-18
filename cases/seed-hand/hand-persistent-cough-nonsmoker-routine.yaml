@@ -1,0 +1,49 @@
+id: hand-persistent-cough-nonsmoker-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I've had this dry tickly cough for about five weeks, since I had a cold at
+  the start of October. Everyone at work is sick of it. I've had no fever or anything,
+  I just can't shake it. I'm worried it's something nasty.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: No blood. Weight's the same. No sweats. I'm not short of breath, I did a parkrun
+    on Saturday and it was fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you coughed up any blood, lost weight, had night sweats, or noticed
+    breathlessness?
+  observable: true
+- id: f2
+  text: Worse when I lie down, and in the morning. There's a drip down the back of
+    my throat a lot. No wheeze. I do get a bit of heartburn after curry.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the cough worse at night, after meals or with exercise, and do you
+    get wheeze or a lot of nose or throat mucus?
+  observable: true
+- id: f3
+  text: Non-smoker. I vape a bit socially, maybe weekends. No tablets. No one with
+    TB that I know of, I was in Spain in the summer but that's it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you smoke or vape, take blood pressure tablets, or have you been
+    around anyone with a long-standing cough or tuberculosis?
+  observable: true
+- id: f4
+  text: Slowly better, I'd say, the first two weeks were worse. No temperature.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the cough getting better, the same, or worse over the last two weeks,
+    and have you had any temperature at all?
+  observable: true
+rationale: Five weeks of dry cough after a cold, slowly improving, worse lying down
+  with a throat drip and heartburn, in a non-smoker with normal exercise tolerance
+  and no blood, weight loss, fever or night sweats. Likely post-viral cough with reflux
+  or nasal drip. Routine GP review if it lasts past eight weeks. [Written by Claude,
+  not clinician-reviewed.]

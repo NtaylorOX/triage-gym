@@ -1,0 +1,82 @@
+id: v6-mild-gastroenteritis-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: female
+opening: Hello, I have had the runs and been sick since last night.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I ate a takeaway two days ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No blood in the stool, I have passed urine today, and I can keep fluids down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: s1
+  text: Started yesterday and it is slowing down today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: tests
+  text: Nothing has been done recently, no bloods or scans.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: exam
+  text: Temperature 36.8, dry lips but passing urine, soft tummy with mild tenderness,
+    no guarding.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: vitals
+  text: Pulse 71, blood pressure 126/76, temperature 36.8, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+rationale: This looks like a viral stomach bug. Sip fluids often, use oral rehydration
+  sachets, eat when you feel able, and rest. Seek help if you have blood in the stool,
+  cannot keep fluids down, or stop passing urine. [Written by Claude, not clinician-reviewed.]

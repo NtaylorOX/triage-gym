@@ -1,0 +1,77 @@
+id: v6-persistent-rhinitis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 31
+  sex: female
+opening: 'Quick question: I sneeze constantly and my eyes itch every day.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have a cat at home.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: exam
+  text: Pale swollen nasal lining and clear discharge, and clear lungs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the doctor or nurse find when they examined you?
+  observable: true
+- id: hist
+  text: Mild eczema as a child; no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: tests
+  text: No tests done so far.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s5
+  text: No fever, no facial pain, and no discoloured discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+- id: s2
+  text: A bit of a wheeze at night, but no breathlessness and no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s1
+  text: Over three months, a little worse in the last few weeks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: vitals
+  text: Pulse 78, blood pressure 114/75, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: Months of blocked, streaming nose and itchy eyes without fever is allergic
+  rhinitis; a GP can review the treatment in the next few days. [Written by Claude,
+  not clinician-reviewed.]

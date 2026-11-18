@@ -1,0 +1,85 @@
+id: v6-stemi-atypical-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: male
+opening: Hello, there is an odd ache in my jaw and my left arm feels a bit tired,
+  nothing dramatic.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have diabetes and high cholesterol.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began an hour and a half ago and has not eased with antacids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: s2
+  text: A heavy pressure in the middle of my chest spreading to my jaw, with a cold
+    sweat and some breathlessness.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: hist
+  text: Type 2 diabetes, high blood pressure, ex-smoker, taking metformin and a statin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: exam
+  text: Pale and sweaty, clammy skin, and a normal chest sound.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: vitals
+  text: Pulse 57, blood pressure 99/61, oxygen 95%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: tests
+  text: The ECG shows ST elevation in the inferior leads and the troponin is 2211
+    ng/L (below 14) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+rationale: Jaw and arm discomfort with a cold sweat, ST elevation on the ECG and a
+  raised troponin is a heart attack and needs 999 now. [Written by Claude, not clinician-reviewed.]

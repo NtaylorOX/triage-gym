@@ -1,0 +1,43 @@
+id: hand-travellers-diarrhoea-selfcare
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: male
+opening: Got back from Thailand two days ago and I've had loose watery poo about six
+  times a day since yesterday with cramps. No sick. I've been drinking water. Is it
+  just travellers' tummy?
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No blood. A slight temperature maybe. Just crampy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood or mucus in the stool, a fever, or severe tummy
+    pain?
+  observable: true
+- id: f2
+  text: Wee's a bit darker. Not dizzy. I'm okay.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you passing urine normally, dizzy on standing, or very thirsty?
+  observable: true
+- id: f3
+  text: No fevers away. A few bites. No health conditions.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you have any fevers, rash, jaundice or mosquito bites while away,
+    and do you have any immune or bowel problems?
+  observable: true
+- id: f4
+  text: I'm a desk worker. No.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you work with food or look after vulnerable people?
+  observable: true
+rationale: Two days of watery diarrhoea and cramps starting after travel to Thailand,
+  with no blood, vomiting, high fever, jaundice or immune problem, mildly dark urine
+  and no dizziness. Likely travellers' diarrhoea, suitable for self-care. [Written
+  by Claude, not clinician-reviewed.]

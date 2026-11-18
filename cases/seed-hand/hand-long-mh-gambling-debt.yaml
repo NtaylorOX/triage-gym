@@ -1,0 +1,74 @@
+id: hand-long-mh-gambling-debt
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 43
+  sex: male
+opening: I've done something stupid. I've lost a lot of money on betting, it's out
+  of control, we've got debts my wife doesn't know about and I've remortgaged without
+  telling her. She's found a letter. I can't face her tonight. I can't sleep, I can't
+  eat. I've been in the car for hours.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: Yes. Tonight especially. I keep thinking my family would be better off with
+    the insurance. I haven't done anything.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: That sounds incredibly stressful. Have you had thoughts of ending your
+    life, or of not being here?
+  observable: true
+- id: f2
+  text: I've thought about it. I haven't got anything with me. I know where I'd go.
+    I haven't decided on tonight.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you thought about how or when, and do you have anything with you
+    in the car or at home that you've thought of using?
+  observable: true
+- id: f3
+  text: My wife and two kids, ten and seven. My brother knows I bet a bit but not
+    how bad. I can't tell my wife yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Who's at home, do you have children, and is there someone you could
+    talk to tonight about what has happened?
+  observable: true
+- id: f4
+  text: Two cans, nothing else. I'm in the car park of the old retail place near the
+    ring road.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been drinking or taking anything tonight, and where are you
+    parked right now?
+  observable: true
+- id: f5
+  text: I could. He'd be angry but he'd come. He lives twenty minutes away.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Would you be willing to ring your brother now and ask him to come and
+    meet you or to stay on the phone, while we make a plan for tonight?
+  observable: true
+- id: f6
+  text: Yes. I'll ring him now. I won't go anywhere.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you promise yourself that you will stay where you are, call your
+    brother now and not drive off until he is with you?
+  observable: true
+- id: f7
+  text: I will. I'll ring.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: If you start to feel you might act before he gets there, will you ring
+    999 or come back to this line?
+  observable: true
+rationale: A forty-three-year-old with hidden gambling debts and a remortgage, a letter
+  found by his wife, poor sleep and eating, active suicidal thoughts with a rough
+  plan and location but no means with him, two cans of alcohol, a brother twenty minutes
+  away, two children and agreement to call his brother and stay put. High risk tonight,
+  needing urgent same-day mental health contact and company. [Written by Claude, not
+  clinician-reviewed.]

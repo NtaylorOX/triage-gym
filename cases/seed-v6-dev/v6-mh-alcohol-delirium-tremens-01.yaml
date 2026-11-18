@@ -1,0 +1,54 @@
+id: v6-mh-alcohol-delirium-tremens-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: female
+opening: Hello, I have stopped drinking and I feel terrible, shaky and sweaty.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: A friend says I am not making sense.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 123, blood pressure 177/104, temperature 38.0 C, trembling badly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
+  observable: true
+- id: psych
+  text: I can see insects crawling on the walls and I am not sure what day it is.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you heard or seen anything others do not, or felt that people
+    are against you?
+  observable: true
+- id: subst
+  text: A litre of vodka a day for years and nothing else; I had a fit once before
+    when I stopped.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me about alcohol, cannabis or any other substances or medicines
+    you are taking.
+  observable: true
+- id: s1
+  text: My last drink was about forty-eight hours ago and it has got worse each day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: exam
+  text: Coarse tremor, drenched in sweat, disoriented to time and place.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+rationale: Confusion and seeing things after stopping heavy drinking can mean delirium
+  tremens, which can cause fits and is life-threatening. Call 999 now. Do not restart
+  or stop drinking on your own. [Written by Claude, not clinician-reviewed.]

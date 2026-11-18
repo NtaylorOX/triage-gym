@@ -1,0 +1,85 @@
+id: v6-subarachnoid-haemorrhage-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: I had a headache come on while I was out running, I have taken paracetamol.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I rarely get headaches.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am a smoker and my mother had a brain aneurysm.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s1
+  text: It hit me within a second, like being struck on the back of the head, about
+    three hours ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s4
+  text: I felt sick, I was briefly confused, and light hurts my eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: vitals
+  text: Blood pressure 171/107, pulse 58, temperature 37.0 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: exam
+  text: Neck stiffness and the pupils were not quite equal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s5
+  text: My neck is stiff and I vomited twice, but no rash and no temperature.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: tests
+  text: The CT head scan done within six hours showed blood around the brain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+rationale: A sudden worst-ever headache that peaks within seconds, with vomiting,
+  neck stiffness and light sensitivity, may be a subarachnoid haemorrhage and needs
+  999. [Written by Claude, not clinician-reviewed.]

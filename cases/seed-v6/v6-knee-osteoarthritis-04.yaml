@@ -1,0 +1,88 @@
+id: v6-knee-osteoarthritis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: male
+opening: Hello, my knee has been sore for months and it is stiff in the morning.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I am overweight and walking has become harder.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: The pain is worse when it rains.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Crepitus and bony swelling at the knee, mild stiffness, no heat, redness or
+    effusion.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s5
+  text: No fever, the knee is not hot or red, and I have not had a fall.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: hist
+  text: I take paracetamol and occasional ibuprofen; no blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s1
+  text: Gradual over a year, and worse in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: vitals
+  text: Pulse 73, blood pressure 142/84, temperature 36.7 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: tests
+  text: An X-ray showed narrowing of the joint space consistent with osteoarthritis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt muddled or sleepy, or noticed trouble speaking, seeing
+    or moving a limb?
+  observable: true
+rationale: Gradual knee pain and stiffness with crepitus and joint-space narrowing
+  is osteoarthritis and needs a routine GP review of pain relief, exercise and physio.
+  [Written by Claude, not clinician-reviewed.]
