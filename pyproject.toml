@@ -39,6 +39,7 @@ packages = ["src/triage_gym"]
 
 [tool.ruff]
 line-length = 110
+extend-exclude = ["notebooks"]  # generated notebook and its builder (long prose lines)
 target-version = "py311"
 
 [tool.ruff.lint]
