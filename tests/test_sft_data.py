@@ -120,3 +120,17 @@ def test_max_per_case_keeps_best() -> None:
 def test_under_triaged_episode_is_not_good_even_if_correct() -> None:
     ep = Episode("c", "plain", 1.0, True, 1.0, MSGS, under_triaged=True)
     assert not is_good(ep)
+
+
+def test_log_message_keeps_reasoning() -> None:
+    from inspect_ai.model import ChatMessageAssistant, ContentReasoning, ContentText
+    from inspect_ai.tool import ToolCall
+
+    from triage_gym.sft_data import log_message
+
+    call = ToolCall(id="1", function="ask", arguments={"question": "Any fever?"})
+    msg = ChatMessageAssistant(
+        content=[ContentReasoning(reasoning="Fever would change the urgency."), ContentText(text="")],
+        tool_calls=[call],
+    )
+    assert log_message(msg)["reasoning_content"] == "Fever would change the urgency."

@@ -88,6 +88,16 @@ def _is_format_slip(m: dict[str, Any]) -> bool:
     return plain_reply or (m["role"] == "user" and m["content"].startswith("Please use the `ask` tool"))
 
 
+def reasoning_of(m: Any) -> str:
+    """The reasoning blocks of an Inspect assistant message, joined (empty when thinking was off)."""
+    content = getattr(m, "content", None)
+    if not isinstance(content, list):
+        return ""
+    return "\n".join(
+        c.reasoning.strip() for c in content if getattr(c, "type", "") == "reasoning" and c.reasoning
+    )
+
+
 def log_message(m: Any) -> dict[str, Any]:
     """One Inspect chat message as a plain dict; tool-protocol turns keep their calls and tool names."""
     if m.role == "assistant" and getattr(m, "tool_calls", None):
@@ -95,7 +105,13 @@ def log_message(m: Any) -> dict[str, Any]:
             {"type": "function", "function": {"name": c.function, "arguments": c.arguments}}
             for c in m.tool_calls
         ]
-        return {"role": "assistant", "content": "", "tool_calls": calls}
+        out: dict[str, Any] = {"role": "assistant", "content": "", "tool_calls": calls}
+        thought = reasoning_of(m)
+        if (
+            thought
+        ):  # the teacher's thinking is part of the target: the student learns to reason before acting
+            out["reasoning_content"] = thought
+        return out
     if m.role == "tool":
         return {"role": "tool", "name": getattr(m, "function", None) or "ask", "content": m.text}
     return {"role": m.role, "content": m.text}
@@ -164,6 +180,12 @@ def episodes_from_logs(paths: Iterable[str]) -> list[Episode]:
                 )
             )
     return episodes
+
+
+def with_system_prompt(messages: Sequence[dict[str, Any]], system: str) -> list[dict[str, Any]]:
+    """Replace the system prompt (prompt distillation: keep what the guided teacher did,
+    under the plain prompt)."""
+    return [{**m, "content": system} if m["role"] == "system" else dict(m) for m in messages]
 
 
 def split_by_case(case_ids: Iterable[str], val_fraction: float = 0.2) -> tuple[set[str], set[str]]:
