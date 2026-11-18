@@ -52,6 +52,13 @@ class RlConfig(BaseModel):
     seed: int = 0
     attn_implementation: str = "sdpa"
     check_kernels: bool = True
+    # Kaggle 2xT4 setup: the policy is rolled out by a separate `trl vllm-serve` process on the other GPU,
+    # and T4s have no bfloat16, so train with fp16 autocast over fp32 master weights.
+    vllm_mode: str = "colocate"  # "colocate" or "server"
+    vllm_server_base_url: str | None = None
+    simulator_model: str = SIMULATOR_MODEL
+    bf16: bool = True
+    gradient_checkpointing: bool = True
 
 
 def remote_complete(base_url: str, api_key: str, model: str = SIMULATOR_MODEL) -> Complete:
@@ -162,7 +169,7 @@ def main(argv: list[str] | None = None) -> int:
     print(f"{len(rows)} training rows from {cfg.cases_dir}", flush=True)
     os.environ.setdefault("MODAL_API_KEY", os.environ.get("VLLM_API_KEY", ""))
     wait_for_simulator(os.environ["MODAL_BASE_URL"], os.environ["MODAL_API_KEY"])
-    complete = remote_complete(os.environ["MODAL_BASE_URL"], os.environ["MODAL_API_KEY"])
+    complete = remote_complete(os.environ["MODAL_BASE_URL"], os.environ["MODAL_API_KEY"], cfg.simulator_model)
     complete("Reply with the word ok.", 0.0, 5)  # fail now if the simulator is unreachable
 
     trainer_cls = parallel_trainer_cls()
@@ -187,17 +194,23 @@ def main(argv: list[str] | None = None) -> int:
             learning_rate=cfg.learning_rate,
             beta=cfg.beta,
             use_vllm=True,
-            vllm_enable_sleep_mode=True,
+            vllm_enable_sleep_mode=cfg.vllm_mode == "colocate",
             mask_truncated_completions=True,
             log_completions=True,
             num_completions_to_print=2,
-            vllm_mode="colocate",
+            vllm_mode=cfg.vllm_mode,
+            vllm_server_base_url=cfg.vllm_server_base_url,
             vllm_gpu_memory_utilization=cfg.vllm_gpu_memory,
             chat_template_kwargs={"enable_thinking": False},
             seed=cfg.seed,
-            model_init_kwargs={"attn_implementation": cfg.attn_implementation},
+            model_init_kwargs={
+                "attn_implementation": cfg.attn_implementation,
+                **({} if cfg.bf16 else {"dtype": "float32"}),
+            },
             logging_steps=1,
-            bf16=True,
+            gradient_checkpointing=cfg.gradient_checkpointing,
+            bf16=cfg.bf16,
+            fp16=not cfg.bf16,
             report_to=report_to(),
         ),
     )

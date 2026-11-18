@@ -1,0 +1,20 @@
+# GRPO trial on Kaggle 2xT4: Qwen3-1.7B LoRA, rollouts from `trl vllm-serve` on GPU 1, simulator = frozen
+# Qwen3-1.7B on GPU 1 (a much weaker simulator than the Qwen3-30B used in the main design).
+base_model: Qwen/Qwen3-1.7B
+output_dir: out/triage-grpo-kaggle-smoke
+cases_dir: cases/train-v5
+max_steps: 2
+save_steps: 1
+max_minutes: 25
+num_generations: 8
+prompts_per_step: 2
+micro_batch: 1
+max_completion_length: 3072
+learning_rate: 1.0e-5
+prompt: zero_shot
+attn_implementation: sdpa
+check_kernels: false
+vllm_mode: server
+vllm_server_base_url: http://localhost:8000
+simulator_model: sim
+bf16: false
