@@ -141,8 +141,8 @@ trainer = parallel_trainer_cls()(
         vllm_server_base_url=a.rollout_url,
         mask_truncated_completions=True,  # episodes cut off by the length cap get no gradient
         chat_template_kwargs={"enable_thinking": True},  # the AGENT thinks before each tool call
-        model_init_kwargs={"attn_implementation": "sdpa", "dtype": "float32"},  # fp32 weights ...
-        fp16=True,  # ... with fp16 autocast, because T4 has no bfloat16
+        model_init_kwargs={"attn_implementation": "sdpa", "dtype": "float16"}, # fp16 base weights (same dtype as the rollout server) ...
+        fp16=True,  # ... LoRA adapters stay fp32 under fp16 autocast, because T4 has no bfloat16
         gradient_checkpointing=True,
         log_completions=True,
         logging_steps=1,
@@ -212,7 +212,7 @@ MODEL = "Qwen/Qwen3-1.7B"         # policy being trained AND frozen simulator (p
 STEPS = 2 if SMOKE else 20        # optimiser steps
 EPISODES_PER_STEP = 2 * 8         # 2 cases x 8 rollouts each
 N_EVAL = 8 if SMOKE else 80       # dev cases for the before/after comparison
-MAX_COMPLETION = 6144            # tokens per episode incl. thinking. If training runs out of GPU memory, try 4096.
+MAX_COMPLETION = 4096 if SMOKE else 6144   # tokens per episode incl. thinking. If training runs out of GPU memory, lower it.
 MAX_MINUTES = 40 if SMOKE else 180
 CODE = "/kaggle/working/triage_nb"     # the modules written below
 OUT = "/kaggle/working/out"
@@ -224,11 +224,19 @@ os.environ["CODE"] = CODE
         "## 1. Case data (the only thing attached as a dataset)\n82 training conditions (1,148 cases) and 16 dev conditions (160 cases) as YAML. Each case is a patient story with hidden facts, red flags and the correct triage level."
     ),
     code("""
-import glob, zipfile
-z = glob.glob("/kaggle/input/**/cases.zip", recursive=True)[0]
-zipfile.ZipFile(z).extractall("/kaggle/working")        # -> /kaggle/working/cases/{train-v5,dev-v5}
-print(len(glob.glob("/kaggle/working/cases/train-v5/*.yaml")), "train cases;",
-      len(glob.glob("/kaggle/working/cases/dev-v5/*.yaml")), "dev cases")
+import glob, os, shutil, zipfile
+# Kaggle may hand the dataset over as a zip or already unzipped, nested under /kaggle/input/... in different ways.
+for z in glob.glob("/kaggle/input/**/cases.zip", recursive=True):
+    zipfile.ZipFile(z).extractall("/kaggle/working")
+for split in ("train-v5", "dev-v5"):
+    if not glob.glob(f"/kaggle/working/cases/{split}/*.yaml"):
+        src = [d for d in glob.glob(f"/kaggle/input/**/{split}", recursive=True) if os.path.isdir(d)]
+        if src:
+            shutil.copytree(src[0], f"/kaggle/working/cases/{split}", dirs_exist_ok=True)
+n_train = len(glob.glob("/kaggle/working/cases/train-v5/*.yaml"))
+n_dev = len(glob.glob("/kaggle/working/cases/dev-v5/*.yaml"))
+print(n_train, "train cases;", n_dev, "dev cases")
+assert n_train and n_dev, f"case data not found. Attach the dataset triage-gym-cases (Input panel). /kaggle/input has: {os.listdir('/kaggle/input') if os.path.exists('/kaggle/input') else 'nothing'}"
 """),
     md(
         "## 2. Install the training stack into a fresh environment (about 10 minutes)\nVersions are pinned and saved to `out/versions.txt`. Kaggle's own Python 3.13 is left alone."
@@ -237,12 +245,15 @@ print(len(glob.glob("/kaggle/working/cases/train-v5/*.yaml")), "train cases;",
 import subprocess, sys, time, signal, urllib.request, json
 
 def sh(cmd, env=None):
-    r = subprocess.run(cmd, shell=True, capture_output=True, text=True, env={**os.environ, **(env or {})})
-    print((r.stdout + r.stderr)[-3000:])
-    if r.returncode: raise RuntimeError(f"failed: {cmd}")
+    # run a shell command and stream its output line by line, so you can watch progress
+    p = subprocess.Popen(cmd, shell=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
+                         env={**os.environ, **(env or {})})
+    for line in p.stdout:
+        print(line.rstrip()[:300], flush=True)
+    if p.wait(): raise RuntimeError(f"failed: {cmd}")
 
 PY = "/tmp/venv/bin/python"
-PINS = "vllm==0.32.0 trl==1.16.0 transformers==5.19.0 peft==0.21.2 accelerate==1.15.0 datasets openai pydantic pyyaml pip"
+PINS = "vllm==0.31.0 trl==1.16.0 'transformers<5.18' peft==0.21.2 accelerate==1.15.0 datasets openai pydantic pyyaml pip"
 sh("pip install -q uv && uv venv /tmp/venv --python 3.12 -q")
 sh(f"uv pip install -q --python {PY} {PINS}")
 sh(f"{PY} -m pip freeze > {OUT}/versions.txt; head -50 {OUT}/versions.txt | tr '\\\\n' ' '")
@@ -311,7 +322,7 @@ Scoring is pure and deterministic.
 - **LoRA:** only small adapter matrices are trained (rank 16), so it fits in 15 GB.
 - **Server mode:** `trl vllm-serve` on GPU 1 generates the episodes with the current weights; the trainer on GPU 0 pushes updated weights after each step.
 - **The agent thinks** (Qwen3 thinking mode is ON) before each tool call, so episodes are several thousand tokens long. The simulator's thinking is off.
-- **T4 specifics:** no bf16, so fp32 weights with fp16 autocast; one sequence per forward pass; gradient checkpointing.
+- **T4 specifics:** no bf16, so fp16 base weights (must match the rollout server's dtype for the weight sync) with fp32 LoRA adapters and fp16 autocast; one sequence per forward pass; gradient checkpointing.
 """),
     writefile("train_grpo.py", TRAIN),
     md(
@@ -329,14 +340,20 @@ def start(cmd, log, gpu):
                          env={**os.environ, "CUDA_VISIBLE_DEVICES": gpu, "VLLM_USE_FLASHINFER_SAMPLER": "0", "TOKENIZERS_PARALLELISM": "false"})
     procs.append(p); return p
 
-def wait_http(url, p, timeout=1500):
-    end = time.time() + timeout
-    while time.time() < end:
-        if p.poll() is not None: raise RuntimeError(f"server exited early, see {OUT}/logs")
+def show_log(name, n=30):
+    print(f"--- last lines of {name}")
+    print("".join(open(f"{OUT}/logs/{name}", errors="replace").readlines()[-n:]))
+
+def wait_http(url, p, log, timeout=1500):
+    t0 = time.time()
+    while time.time() - t0 < timeout:
+        if p.poll() is not None:
+            show_log(log); raise RuntimeError(f"server exited early, see {OUT}/logs/{log}")
         try:
             if urllib.request.urlopen(url, timeout=5).status == 200: return
         except Exception: time.sleep(10)
-    raise TimeoutError(url)
+        if int(time.time() - t0) % 60 < 10: print(f"waiting for {url} ({int(time.time() - t0)}s)", flush=True)
+    show_log(log); raise TimeoutError(url)
 
 def stop_all():
     for p in procs:
@@ -352,7 +369,7 @@ def start_simulator(mem=0.30):
                "--dtype", "float16", "--port", str(SIM_PORT), "--max-model-len", "4096",
                "--gpu-memory-utilization", str(mem), "--enforce-eager", "--max-num-seqs", "32",
                "--default-chat-template-kwargs", '{"enable_thinking": false}'], "sim-server.log", "1")
-    wait_http(f"http://localhost:{SIM_PORT}/v1/models", p)
+    wait_http(f"http://localhost:{SIM_PORT}/v1/models", p, "sim-server.log")
 """),
     md(
         "## 14. Evaluate: base model vs (later) the trained model\nThe agent being scored is served on GPU 0 (with the LoRA adapter as a second model name when we have one); the simulator is on GPU 1."
@@ -366,7 +383,7 @@ def evaluate(tag, n, adapter=None):
     if adapter: cmd += ["--enable-lora", "--max-lora-rank", "16", "--lora-modules", f"tuned={adapter}"]
     p = start(cmd, f"eval-{tag}-policy.log", "0")
     try:
-        wait_http(f"http://localhost:{POLICY_PORT}/v1/models", p)
+        wait_http(f"http://localhost:{POLICY_PORT}/v1/models", p, f"eval-{tag}-policy.log")
         for model in (["base", "tuned"] if adapter else ["base"]):
             sh(f"cd {CODE} && {PY} kaggle_eval.py --policy-url http://localhost:{POLICY_PORT}/v1 --policy-model {model} "
                f"--sim-url http://localhost:{SIM_PORT}/v1 --sim-model sim --cases /kaggle/working/cases/dev-v5 "
@@ -384,15 +401,17 @@ Starts the simulator and the rollout server on GPU 1, then the trainer on GPU 0.
 (the cell prints its tail). Each step is: play 16 episodes, score them, one GRPO update, sync weights.
 """),
     code("""
-start_simulator(0.30)
+start_simulator(0.28)   # GPU 1 is shared: simulator 28% + rollout server 42%, leaving room for the weight-sync buffers
 roll = start([PY, "-m", "trl.scripts.vllm_serve", "--model", MODEL, "--dtype", "float16", "--port", str(POLICY_PORT),
-              "--gpu_memory_utilization", "0.55", "--max_model_len", "10240", "--enforce_eager", "True"],
+              "--gpu_memory_utilization", "0.42", "--max_model_len", "10240", "--enforce_eager", "True"],
              "train-rollout-server.log", "1")
-wait_http(f"http://localhost:{POLICY_PORT}/health/", roll)
+wait_http(f"http://localhost:{POLICY_PORT}/health/", roll, "train-rollout-server.log")
 try:
     sh(f"cd {CODE} && PYTHONPATH={CODE} {PY} train_grpo.py --model {MODEL} --steps {STEPS} --save-steps {max(1, STEPS // 4)} "
        f"--max-minutes {MAX_MINUTES} --max-completion {MAX_COMPLETION} --out /kaggle/working/out/grpo",
        env={"CUDA_VISIBLE_DEVICES": "0", "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True", "TOKENIZERS_PARALLELISM": "false"})
+except Exception:
+    show_log("train-rollout-server.log"); show_log("sim-server.log"); raise
 finally:
     stop_all()
 """),
