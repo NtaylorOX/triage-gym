@@ -219,6 +219,16 @@ OUT = "/kaggle/working/out"
 os.makedirs(CODE, exist_ok=True); os.makedirs(OUT + "/logs", exist_ok=True)
 os.environ["CODE"] = CODE
 !nvidia-smi -L
+
+# Fail early, with a clear message, if the session lacks two GPUs or internet.
+import subprocess, socket
+n_gpu = subprocess.run("nvidia-smi -L | wc -l", shell=True, capture_output=True, text=True).stdout.strip()
+assert n_gpu == "2", f"Found {n_gpu} GPUs. Session options (right sidebar) > Accelerator > GPU T4 x2, then restart."
+try:
+    socket.gethostbyname("pypi.org")
+except OSError:
+    raise SystemExit("No internet. Session options (right sidebar) > Internet > On (needs a phone-verified account), then restart the session.")
+print("2 GPUs and internet OK")
 """),
     md(
         "## 1. Case data (the only thing attached as a dataset)\n82 training conditions (1,148 cases) and 16 dev conditions (160 cases) as YAML. Each case is a patient story with hidden facts, red flags and the correct triage level."
