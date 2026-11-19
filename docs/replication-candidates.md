@@ -29,7 +29,7 @@ we replicate a published multi-turn result and compare against its numbers.
 | Model | Qwen2.5-7B-Instruct doctor, Qwen2.5-7B-Instruct patient | Qwen3-8B doctor, Qwen3-8B patient | none trained | about 7B `(unverified)` |
 | Compute | 8x A100 80GB, GPU hours not reported | 7x A100 80GB, about 4,000 s per step for the full method, 1 epoch | n/a | not stated |
 | Headline | Diagnosis avg 58.9 vs GPT-4o 52.6 and Qwen2.5-7B base 47.3. Recommendation avg 48.9 vs GPT-4o 46.3. Ablation: removing RL costs 6.5%, removing SFT costs 5.5% | HealthBench 36.29 vs 33.16 best open 32B+ model. MAQuE accuracy 60.0 | Asking questions without calibration lowers accuracy 11.3% relative. Confidence estimation recovers it | +11.2% diagnostic accuracy, +17.6% exam-recommendation F1 (v2 abstract) |
-| Conversation framing | **Plain text with tags.** Each turn is `<think>…</think>` then an answer block holding either `Question: …` or `Diagnosis: … Recommendation: …`. Wrong format costs -2 reward. Patient uses the same think/answer tags | **Plain utterances** per the paper, no tags or tools described. Repo not checked for the exact parser `(unverified)` | **Plain text.** Expert either generates one atomic question or a final answer, the choice is implicit in the text. Variants add a separate yes/no or 1 to 5 confidence prompt | Plain turns: action is an exam request or a final diagnosis `(unverified, paper only)` |
+| Conversation framing | **Plain text with tags, inconsistent in the code.** Checked in [`ragen/env/medical_consultation/env.py`](https://github.com/JarvisUSTC/DoctorAgent-RL/blob/main/ragen/env/medical_consultation/env.py) (no line numbers available to me): format-error message `Please strictly follow the format: <think>[Thinking]</think><answer>[Question]</answer>`, so a question goes inside `<answer>`. Diagnosis is parsed by regex `Diagnosis[:：](.*?)(?=Recommendation[:：]|$)`, and `step()` separately expects `<diagnosis>` tags. No `ask` tool | **Not determined.** README says nothing about format; the paper (Sec. 3.1, via a fetch summary) calls the action "an utterance". Prompts and parser in `verl/interactions` were not opened | **Not confirmed.** Paper says the model generates "an atomic question" or an answer, with the choice implicit. Prompt format (appendix B.2) and code not opened | Not confirmed (paper abstract only) |
 | Reproduce at 1.7B on T4s or a 5090? | **Medium to hard.** Recipe is simple (small F1-based reward, random 2 to 10 turn budget, GRPO lr 1e-6, group size 8, KL 0.001), but their stack is verl/RAGEN, not TRL. We would port the environment to TRL and swap both models to Qwen3-1.7B. Absolute numbers will not match, only the shape (SFT-only vs SFT+RL) | **Not feasible.** 8B, 7 A100s, heavy experience-retrieval module | Not RL. Useful later as an *evaluation* set for question asking | Not feasible (no code, restricted data) |
 
 Other works surfaced by search but **not opened or verified**: a psychiatric-intake GRPO paper (arXiv 2610.40476), ResidencyRL
@@ -41,24 +41,26 @@ scores are LLM-judged similarity (Qwen2.5-32B judge). A small model with a diffe
 
 ## How is the conversation framed: chat, `ask` tool, or tags?
 
-None of the clinical papers use a native tool call for asking. They use plain text, with tags in DoctorAgent-RL's case.
-Our `ask` tool framing is the norm in the *general* agent RL libraries instead (TRL, verl and ART expose actions as
-function calls), so we sit between the two camps.
+What was actually checked, and how:
 
-- **Clinical, plain chat or tags:** DoctorAgent-RL (tags, above), Doctor-R1 (plain utterances), MediQ (plain text).
-- **General, tool calls:** TRL Wordle uses a `guess` tool. [MUA-RL](https://www.emergentmind.com/topics/mua-rl) (leads only,
-  not opened) gives the agent a choice per turn between a free-text message to a simulated user and a JSON database tool call,
-  trained with GRPO. That is the closest published match to a tool-using agent that also talks to a simulated user.
-- **General, tags:** ARTIST (Microsoft) uses plain tags rather than a native tool schema `(unverified, from a search snippet)`.
-- **Has anyone compared the framings head to head?** Not that I could find. DoctorAgent-RL's ablations vary training
-  strategy (SFT, RL, turn budget), not output format. MediQ compares *decision* framings (implicit, binary, 1 to 5 scale,
-  with rationale) but all as text; the best (scale + rationale + self-consistency) beat the basic one by 22.3% relative, with
-  no RL involved. One search for a direct tool-versus-tags study found none, so this is a gap, not a settled question.
-- **Why it matters for us.** A tool framing makes the decision to ask vs. diagnose unambiguous to parse and lets TRL mask
-  tool outputs automatically, but it adds a schema the 1.7B model must learn. Tags need a strict parser and a format penalty.
-  When replicating DoctorAgent-RL we would be moving it from tags to `ask`/`decide` tools, which is a change in the
-  setup. Run one arm in its original tag format first if we want a clean comparison, and treat tags vs tools as our own small
-  ablation afterwards (cheap, and a possible blog result since nobody seems to have published it).
+| Claim | Evidence | Status |
+|---|---|---|
+| DoctorAgent-RL asks inside `<answer>` tags after `<think>` | `env.py` in the repo, error string `Please strictly follow the format: <think>[Thinking]</think><answer>[Question]</answer>` | Read in the code (via a fetch tool, not line-cited) |
+| DoctorAgent-RL diagnosis is `Diagnosis:` / `Recommendation:` text | Same file, regex `Diagnosis[:：](.*?)(?=Recommendation[:：]|$)`. The code also has a `<diagnosis>` tag path in `step()`, so the repo is internally inconsistent | Read in the code |
+| Paper's Figure 11 prompt uses `Question:` labels | A fetch-tool summary of the paper's HTML, not quoted by me from the figure | Unverified, and the code contradicts it for questions |
+| Doctor-R1 uses plain utterances | Only the paper phrase "an utterance" (Sec. 3.1, via summary). README has nothing on format. Prompts in `verl/interactions` not opened | **Inferred, unconfirmed** |
+| MediQ uses plain text | Paper says the model produces "an atomic question" or an answer. Appendix prompts and code not opened | **Partly unconfirmed** |
+| MUA-RL mixes user text and tool calls | Secondary summary at [emergentmind](https://www.emergentmind.com/topics/mua-rl): "Emit a textual message" to the user, or "Invoke a DB tool" with JSON arguments. Paper is [arXiv 2508.18669](https://arxiv.org/abs/2508.18669), not opened | Secondary source only |
+| ARTIST uses plain tags | A search-result snippet only | Unverified |
+| TRL Wordle uses a `guess` tool | TRL docs page, read directly | Verified |
+| "Nobody has compared tool vs tags" | Absence of results from one search plus the papers' ablations I read. DoctorAgent-RL's ablations vary SFT, RL and turn budget, not format. MediQ compares *decision prompts* (implicit, binary, scale, rationale) | **Absence of evidence, not proof** |
+
+So the earlier line that "none of the clinical works use an `ask` tool" was an inference from not finding one, and
+only DoctorAgent-RL's code was checked. Open Doctor-R1's `verl/interactions` and MediQ's code before relying on it.
+
+**Why it matters for us.** A tool framing makes ask vs. diagnose unambiguous to parse and lets TRL mask tool output, but
+the 1.7B model must learn a schema. Tags need a strict parser and a format penalty. Porting DoctorAgent-RL to `ask`/`decide`
+tools changes its setup, so run one arm in its original format first if we want a clean comparison.
 
 ## General multi-turn tool-RL recipes with public code
 
