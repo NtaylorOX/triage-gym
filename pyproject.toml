@@ -14,7 +14,8 @@ dependencies = [
 
 [project.optional-dependencies]
 gpu = ["modal[api-proxy-support]"]
-train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard"]
+train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard", "trackio"]
+sanity = ["vllm", "datasets", "flash-linear-attention", "liger-kernel"]
 tracking = [
     "mlflow>=3.1",
 ]
@@ -38,6 +39,7 @@ packages = ["src/triage_gym"]
 
 [tool.ruff]
 line-length = 110
+extend-exclude = ["notebooks"]  # generated notebook and its builder (long prose lines)
 target-version = "py311"
 
 [tool.ruff.lint]
@@ -53,5 +55,5 @@ markers = ["gpu: needs a GPU", "slow: slow test", "api: calls a paid or remote m
 addopts = "-m 'not gpu and not api'"
 
 [[tool.mypy.overrides]]
-module = ["transformers", "datasets", "peft", "trl", "mlflow"]
+module = ["transformers", "datasets", "peft", "trl", "trl.*", "transformers.*", "peft.*", "mlflow", "torch"]
 ignore_missing_imports = true  # optional `train` extra, not installed for local checks

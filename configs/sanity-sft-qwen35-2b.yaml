@@ -1,0 +1,14 @@
+# Sanity check: LoRA SFT on rejection-sampled GSM8K tool episodes (data/sanity-rft.jsonl, built by sanity.serve_eval).
+base_model: Qwen/Qwen3.5-2B
+data: data/sanity-rft.jsonl
+output_dir: out/sanity-sft
+epochs: 2
+save_steps: 50
+per_device_batch_size: 4
+grad_accum: 4
+learning_rate: 1.0e-4
+max_length: 2048
+lora_r: 16
+lora_alpha: 32
+seed: 0
+logging_steps: 5

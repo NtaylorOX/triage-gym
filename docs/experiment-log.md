@@ -219,3 +219,30 @@ plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing 
 - **Tells us:** the earlier tables understated the base model, and reasoning removes the no-decision episodes, but the student inherits the teacher's short questioning and under-triages the held-out emergencies. Not verified that this is the cause.
 - **Next:** gate on minimum questions and on asking for tests, vitals and exam; a stronger or differently prompted teacher; train further (dev loss still falling); consider RL on the environment reward once SFT is stable. Another thread's audit (`docs/data-audit.md`) lists the data-side gaps.
 - **Cost notes:** teacher generation about $8 of L40S by my estimate, training about $4 (A10), scoring about $1 in the final one-container design; two-server scoring on Modal looped on cold starts and wasted about $2.7. Modal's own billing summary read $27.93 afterwards. Modal accounting: use `modal billing summary`, the local ledger misses other threads.
+
+## 24. Sanity check on GSM8K with tools: SFT works, GRPO did not (2026-11-02)
+- **Tried:** the whole stack on a known task (`docs/sanity-gsm8k.md`): Qwen3.5-2B, calculator + submit tools, 500 test problems.
+- **Result:** base 34.8%, after SFT on 1,121 self-sampled correct episodes 45.6%, after 60 GRPO steps 35.2% (SE about 2.2). Train reward 0.49 to 0.56, flat.
+- **Tells us:** SFT, vLLM LoRA serving, Inspect eval and trace upload all work on Qwen3.5-2B. Our GRPO setup runs but does not yet learn; about half of training episodes were truncated.
+- **Not verified:** why. No training transcripts were kept. Learning rate, truncation and the evaluated checkpoint are the suspects.
+- **Next:** one more GRPO attempt only after saving rollouts and fixing truncation; do not start triage RL before RL improves on this task.
+
+## 25. Correction to entry 24: forced tool calls had crippled the GSM8K baseline (2026-11-03)
+- **Tried:** re-scored base, SFT v1 and SFT v2 on 300 test problems with `tool_choice=auto` instead of `any`.
+- **Result:** base 70.9% (±2.7), SFT v1 43.7%, SFT v2 44.3% (stop turn works: 298 of 298). The 34.8% to 45.6% "gain" in entry 24 came from comparing against a no-reasoning baseline; the SFT data were tool-call-only, so SFT removed reasoning.
+- **Tells us:** the stack runs end to end, but nothing is yet shown to *improve* a model. The eval and the data must use the same decoding as the RL rollouts. Kernels used: SFT v2 ran with SDPA + flash-linear-attention + Liger on an A10 (3.9 s/step vs 8 s/step on L4 with the fallback path); the `KERNELS` line was not captured in the Modal log window.
+- **Next:** GRPO from the base model with `tool_choice=auto`, scored against 70.9%.
+
+## 26. GRPO from base improves GSM8K 70.9% to 80.0% (2026-11-03)
+- **Tried:** GRPO from the base model, `tool_choice=auto`, mixed-pass-rate problem filter, 50 steps planned (see `docs/sanity-gsm8k.md`).
+- **Result:** checkpoint-40 scores 80.0% (±2.4, 285 scored, 15 errored) vs base 70.9% (±2.7) on the same 300 test problems. Train reward about 0.5 to about 0.55 to 0.83.
+- **Tells us:** the stack (TRL GRPO + vLLM colocate + LoRA + Inspect eval) can improve a small model on a known task, so RL on the triage environment is worth trying. One seed, not the final checkpoint.
+- **Not verified:** the same gain with thinking on; seed variance; why 15 episodes errored.
+- **Live tracking:** Trackio needs a Gradio Space, which needs HF PRO (402 on free). The `TRACKIO_SPACE_ID` hook is in `triage_gym.live` for when a server exists.
+
+## 27. Triage GRPO built; base Qwen3.5-2B re-scored with auto tool choice (2026-11-03)
+- **Built:** `triage_gym.rl` (GRPO from base, LoRA, simulator and matcher on a remote Qwen3-30B-A3B vLLM), `rl_tools.py` (TRL 1.17.1 runs tool calls one episode at a time; our `ask` makes two network LLM calls, so the loop is patched to run a round in a thread pool, asserting the exact TRL source), `gpu/triage_eval.py` (held-out eval, `tool_choice=auto`).
+- **Smoke:** 2 GRPO steps on 16 cases ran end to end (simulator reached, tool calls made after step 1, checkpoint saved). Step times 77 s and 211 s for 8 episodes, so the real step time is unmeasured.
+- **Result:** base on the 60 held-out cases, auto tool choice, zero-shot prompt, plain persona, one episode each (59 scored): reward -0.14 (SE 0.17), correct 47.5%, under 17%, over 25%, red-flag recall 0.81, 6.1 questions, 10% no decision. Logs: run `triage-base-auto`.
+  Not comparable with entry 17's base (0.03 reward, 62% correct): that used forced tool calls, the checklist prompt and the older matcher.
+- **Not run:** the full GRPO. Modal metered spend was $23.19 of the $25 cap, so it waits for a budget decision.

@@ -1,0 +1,13 @@
+# Sanity check: GRPO on GSM8K train with the calculator/submit tool environment, from the SFT adapter.
+base_model: Qwen/Qwen3.5-2B
+init_adapter: sanity-sft2
+output_dir: out/sanity-grpo
+n_problems: 1000
+problem_offset: 1500
+max_steps: 60
+save_steps: 20
+num_generations: 8
+prompts_per_step: 4
+max_completion_length: 1536
+learning_rate: 5.0e-6
+micro_batch: 8

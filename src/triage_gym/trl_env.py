@@ -30,6 +30,7 @@ def build_rl_rows(
     fmt: str = "free_text",
     seed: int = 0,
     max_questions: int = 11,
+    prompt: str = "zero_shot",
 ) -> list[dict[str, Any]]:
     """One dataset row per (case, persona, pressure). Extra columns reach `reset()` as keyword arguments."""
     rows = []
@@ -41,7 +42,7 @@ def build_rl_rows(
                         "prompt": [
                             {
                                 "role": "system",
-                                "content": tool_prompt(max_questions),
+                                "content": tool_prompt(max_questions, prompt),
                             },
                             {"role": "user", "content": first_message(case, wording, fmt, seed)},
                         ],
