@@ -1,0 +1,466 @@
+{
+ "v5": {
+  "name": "triage v5 train",
+  "episodes": 1148,
+  "assistant_turns": 11480,
+  "total_tokens": 1657911,
+  "trained_tokens": 539818,
+  "tokens_per_episode": {
+   "p5": 1403.0,
+   "p25": 1422.0,
+   "p50": 1444.5,
+   "p75": 1465.0,
+   "p95": 1486.0,
+   "p99": 1499.0,
+   "max": 1516.0,
+   "mean": 1444.1733449477351,
+   "n": 1148
+  },
+  "trained_per_episode": {
+   "p5": 452.0,
+   "p25": 461.0,
+   "p50": 468.0,
+   "p75": 479.0,
+   "p95": 493.0,
+   "p99": 501.53,
+   "max": 506.0,
+   "mean": 470.2247386759582,
+   "n": 1148
+  },
+  "tokens_per_assistant_turn": {
+   "p5": 38.0,
+   "p25": 41.0,
+   "p50": 43.0,
+   "p75": 45.0,
+   "p95": 88.0,
+   "p99": 107.0,
+   "max": 117.0,
+   "mean": 47.02247386759582,
+   "n": 11480
+  },
+  "prompt_tokens_per_turn": {
+   "p5": 652.0,
+   "p25": 802.0,
+   "p50": 996.0,
+   "p75": 1186.25,
+   "p95": 1342.0,
+   "p99": 1372.0,
+   "max": 1410.0,
+   "mean": 994.6823170731707,
+   "n": 11480
+  },
+  "turns_per_episode": {
+   "p5": 10.0,
+   "p25": 10.0,
+   "p50": 10.0,
+   "p75": 10.0,
+   "p95": 10.0,
+   "p99": 10.0,
+   "max": 10.0,
+   "mean": 10.0,
+   "n": 1148
+  },
+  "tool_call_turns": 11480,
+  "text_turns": 0,
+  "assistant_turns_with_nonempty_content": 0,
+  "last_message": [
+   [
+    "('tool', False)",
+    1148
+   ]
+  ],
+  "levels": {
+   "emergency": 294,
+   "urgent": 280,
+   "routine": 294,
+   "self_care": 280
+  },
+  "sys_tokens": 226,
+  "tools_schema_tokens": 184,
+  "sft_examples": 11480,
+  "sft_example_tokens_total": 11958771,
+  "distinct_5gram_ratio_user_opening": 0.23653423837093232,
+  "unique_user_openings": 981,
+  "unique_questions": 36,
+  "total_questions": 10332,
+  "question_top10": [
+   [
+    "What did the examination find when you were last checked over?",
+    326
+   ],
+   [
+    "Have your vital signs been measured, such as blood pressure, pulse, temperature or oxygen?",
+    321
+   ],
+   [
+    "Have any tests been done recently, and do you know what they showed?",
+    318
+   ],
+   [
+    "Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?",
+    302
+   ],
+   [
+    "Have you had any weakness, numbness, speech or vision problems, or felt muddled?",
+    301
+   ],
+   [
+    "Have you had a fever, a new rash, neck stiffness, or really bad pain anywhere else?",
+    299
+   ],
+   [
+    "Have you noticed any slurred speech, vision trouble, numb or weak limbs, or feeling confused?",
+    298
+   ],
+   [
+    "Any pain in your chest, shortness of breath, cold sweats or light-headedness?",
+    297
+   ],
+   [
+    "When did you first notice this, and how has it progressed since?",
+    297
+   ],
+   [
+    "What were your last blood pressure, pulse, temperature and oxygen readings?",
+    297
+   ]
+  ],
+  "unique_advice": 82,
+  "distinct_5gram_ratio_questions": 0.0034238121303839177,
+  "distinct_5gram_ratio_advice": 0.05678119349005425,
+  "distinct_case_ids": 1148,
+  "distinct_conditions": 82,
+  "episodes_per_condition": {
+   "p5": 14.0,
+   "p25": 14.0,
+   "p50": 14.0,
+   "p75": 14.0,
+   "p95": 14.0,
+   "p99": 14.0,
+   "max": 14.0,
+   "mean": 14.0,
+   "n": 82
+  },
+  "persona": {
+   "plain": 1148
+  },
+  "teacher": {
+   "claude-authored": 1148
+  },
+  "reward": {
+   "p5": 0.73,
+   "p25": 0.73,
+   "p50": 0.98,
+   "p75": 1.23,
+   "p95": 1.23,
+   "p99": 1.23,
+   "max": 1.23,
+   "mean": 0.98,
+   "n": 1148
+  },
+  "q_first_question_top": [
+   [
+    "When did you first notice this, and how has it progressed since?",
+    297
+   ],
+   [
+    "How long has this been going on, and is it changing?",
+    291
+   ],
+   [
+    "When did this start, and is it getting better, worse or staying the same?",
+    288
+   ],
+   [
+    "Can you tell me how this began and whether it is improving or getting worse?",
+    272
+   ]
+  ],
+  "identical_question_sequences_extra": 0,
+  "opening_neardup_rate_jaccard>0.7_sample400": 0.8225,
+  "patient_replies": 10332,
+  "unique_patient_replies": 1999,
+  "questions_per_episode": {
+   "p5": 9.0,
+   "p25": 9.0,
+   "p50": 9.0,
+   "p75": 9.0,
+   "p95": 9.0,
+   "p99": 9.0,
+   "max": 9.0,
+   "mean": 9.0,
+   "n": 1148
+  }
+ },
+ "v5dev": {
+  "name": "triage v5 dev",
+  "episodes": 160,
+  "assistant_turns": 1600,
+  "total_tokens": 230156,
+  "trained_tokens": 74846,
+  "tokens_per_episode": {
+   "p5": 1402.95,
+   "p25": 1418.0,
+   "p50": 1431.0,
+   "p75": 1460.0,
+   "p95": 1482.0,
+   "p99": 1489.0,
+   "max": 1500.0,
+   "mean": 1438.475,
+   "n": 160
+  },
+  "trained_per_episode": {
+   "p5": 452.95,
+   "p25": 460.0,
+   "p50": 465.0,
+   "p75": 474.25,
+   "p95": 489.0,
+   "p99": 491.0,
+   "max": 492.0,
+   "mean": 467.7875,
+   "n": 160
+  },
+  "tokens_per_assistant_turn": {
+   "p5": 38.0,
+   "p25": 41.0,
+   "p50": 43.0,
+   "p75": 45.0,
+   "p95": 83.04999999999995,
+   "p99": 106.0,
+   "max": 107.0,
+   "mean": 46.77875,
+   "n": 1600
+  },
+  "prompt_tokens_per_turn": {
+   "p5": 650.0,
+   "p25": 797.75,
+   "p50": 996.5,
+   "p75": 1183.0,
+   "p95": 1335.0,
+   "p99": 1370.0,
+   "max": 1398.0,
+   "mean": 991.3575,
+   "n": 1600
+  },
+  "turns_per_episode": {
+   "p5": 10.0,
+   "p25": 10.0,
+   "p50": 10.0,
+   "p75": 10.0,
+   "p95": 10.0,
+   "p99": 10.0,
+   "max": 10.0,
+   "mean": 10.0,
+   "n": 160
+  },
+  "tool_call_turns": 1600,
+  "text_turns": 0,
+  "assistant_turns_with_nonempty_content": 0,
+  "last_message": [
+   [
+    "('tool', False)",
+    160
+   ]
+  ],
+  "levels": {
+   "emergency": 40,
+   "urgent": 40,
+   "routine": 40,
+   "self_care": 40
+  },
+  "sys_tokens": 226,
+  "tools_schema_tokens": 184,
+  "sft_examples": 1600,
+  "sft_example_tokens_total": 1661018,
+  "distinct_5gram_ratio_user_opening": 0.3196672608437314,
+  "unique_user_openings": 144,
+  "unique_questions": 36,
+  "total_questions": 1440,
+  "question_top10": [
+   [
+    "What is your medical history, what medicines do you take, and is pregnancy possible?",
+    50
+   ],
+   [
+    "Is there any weakness or numbness, difficulty speaking, change in your sight, or confusion?",
+    50
+   ],
+   [
+    "Do you have any recent test results, such as bloods, an ECG or scans?",
+    49
+   ],
+   [
+    "Have you had a fever, a new rash, neck stiffness, or really bad pain anywhere else?",
+    46
+   ],
+   [
+    "Has anyone examined you, and what did they find?",
+    46
+   ],
+   [
+    "Have any tests been done recently, and do you know what they showed?",
+    46
+   ],
+   [
+    "Have you noticed any bleeding, vomiting, or blood or black colour in your stools or urine?",
+    45
+   ],
+   [
+    "Have your vital signs been measured, such as blood pressure, pulse, temperature or oxygen?",
+    45
+   ],
+   [
+    "Have you noticed chest tightness, difficulty breathing, sweating or fainting?",
+    45
+   ],
+   [
+    "Is there any fever or rash, a stiff neck, or severe pain elsewhere in your body?",
+    44
+   ]
+  ],
+  "unique_advice": 16,
+  "distinct_5gram_ratio_questions": 0.024654146379163768,
+  "distinct_5gram_ratio_advice": 0.0821969696969697,
+  "distinct_case_ids": 160,
+  "distinct_conditions": 16,
+  "episodes_per_condition": {
+   "p5": 10.0,
+   "p25": 10.0,
+   "p50": 10.0,
+   "p75": 10.0,
+   "p95": 10.0,
+   "p99": 10.0,
+   "max": 10.0,
+   "mean": 10.0,
+   "n": 16
+  },
+  "persona": {
+   "plain": 160
+  },
+  "teacher": {
+   "claude-authored": 160
+  },
+  "reward": {
+   "p5": 0.73,
+   "p25": 0.73,
+   "p50": 0.98,
+   "p75": 1.23,
+   "p95": 1.23,
+   "p99": 1.23,
+   "max": 1.23,
+   "mean": 0.9800000000000001,
+   "n": 160
+  },
+  "q_first_question_top": [
+   [
+    "Can you tell me how this began and whether it is improving or getting worse?",
+    44
+   ],
+   [
+    "When did this start, and is it getting better, worse or staying the same?",
+    41
+   ],
+   [
+    "How long has this been going on, and is it changing?",
+    40
+   ],
+   [
+    "When did you first notice this, and how has it progressed since?",
+    35
+   ]
+  ],
+  "identical_question_sequences_extra": 0,
+  "opening_neardup_rate_jaccard>0.7_sample400": 0.7625,
+  "patient_replies": 1440,
+  "unique_patient_replies": 321,
+  "questions_per_episode": {
+   "p5": 9.0,
+   "p25": 9.0,
+   "p50": 9.0,
+   "p75": 9.0,
+   "p95": 9.0,
+   "p99": 9.0,
+   "max": 9.0,
+   "mean": 9.0,
+   "n": 160
+  }
+ },
+ "gsm": {
+  "name": "gsm8k rft (v1, no stop turn)",
+  "episodes": 1121,
+  "assistant_turns": 3439,
+  "total_tokens": 673911,
+  "trained_tokens": 112280,
+  "tokens_per_episode": {
+   "p5": 523.0,
+   "p25": 549.0,
+   "p50": 587.0,
+   "p75": 637.0,
+   "p95": 716.0,
+   "p99": 829.8,
+   "max": 944.0,
+   "mean": 601.1694915254237,
+   "n": 1121
+  },
+  "trained_per_episode": {
+   "p5": 61.0,
+   "p25": 68.0,
+   "p50": 93.0,
+   "p75": 123.0,
+   "p95": 164.0,
+   "p99": 231.59999999999968,
+   "max": 316.0,
+   "mean": 100.16057091882249,
+   "n": 1121
+  },
+  "tokens_per_assistant_turn": {
+   "p5": 27.0,
+   "p25": 29.0,
+   "p50": 32.0,
+   "p75": 34.0,
+   "p95": 42.0,
+   "p99": 54.47999999999956,
+   "max": 121.0,
+   "mean": 32.64902587961617,
+   "n": 3439
+  },
+  "prompt_tokens_per_turn": {
+   "p5": 434.0,
+   "p25": 461.5,
+   "p50": 503.0,
+   "p75": 554.0,
+   "p95": 649.0,
+   "p99": 736.6199999999999,
+   "max": 904.0,
+   "mean": 517.6449549287584,
+   "n": 3439
+  },
+  "turns_per_episode": {
+   "p5": 2.0,
+   "p25": 2.0,
+   "p50": 3.0,
+   "p75": 4.0,
+   "p95": 5.0,
+   "p99": 6.7999999999999545,
+   "max": 9.0,
+   "mean": 3.0677966101694913,
+   "n": 1121
+  },
+  "tool_call_turns": 3439,
+  "text_turns": 0,
+  "assistant_turns_with_nonempty_content": 0,
+  "last_message": [
+   [
+    "('tool', False)",
+    1121
+   ]
+  ],
+  "levels": {},
+  "sys_tokens": 46,
+  "tools_schema_tokens": 137,
+  "sft_examples": 3439,
+  "sft_example_tokens_total": 1892461,
+  "distinct_5gram_ratio_user_opening": 0.6428222178760024,
+  "unique_user_openings": 716
+ }
+}
