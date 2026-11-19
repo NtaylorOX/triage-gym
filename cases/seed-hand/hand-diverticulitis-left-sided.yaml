@@ -1,0 +1,41 @@
+id: hand-diverticulitis-left-sided
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: female
+opening: I'm a bit mortified but I've had pain low on the left side of my tummy for
+  three days, getting worse, and my bowels have been all over the place. Had a chicken
+  burger Saturday, wondered if that's it.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: I felt hot and cold last night. Didn't take it. The pain is there all the
+    time now, a dull ache with sharp bits if I walk, and it hurts to press.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature or the shivers, and is the pain constant
+    or colicky?
+  observable: true
+- id: f2
+  text: A little red blood last night, just on the paper. I was sick once this morning.
+    Tummy is a bit bloated but not hard. I'm very embarrassed to be telling you this.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood in your stool, vomited, or has your tummy become
+    swollen or rock hard?
+  observable: true
+- id: f3
+  text: I found the thermometer, it's 38.0. I can't keep much down. I had a sip of
+    tea and felt sick again.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone checked your temperature or pulse today, and have you been
+    drinking normally?
+  observable: true
+rationale: Three days of worsening constant left lower abdominal pain, a temperature
+  of 38.0, vomiting, some blood on the paper and poor intake. Probable complicated
+  diverticulitis, needing same-day assessment, blood tests and possibly a scan. [Written
+  by Claude, not clinician-reviewed.]

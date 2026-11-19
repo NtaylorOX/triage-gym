@@ -1,0 +1,87 @@
+id: v6-stemi-atypical-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 51
+  sex: female
+opening: Sorry to bother you, there is an odd ache in my jaw and my left arm feels
+  a bit tired, nothing dramatic.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have diabetes and high cholesterol.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: My father had a heart attack at 58.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It began an hour and a half ago and has not eased with antacids.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: exam
+  text: Pale and sweaty, clammy skin, and a normal chest sound.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Pulse 56, blood pressure 92/57, oxygen 95%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: tests
+  text: The ECG shows ST elevation in the inferior leads and the troponin is 1745
+    ng/L (below 14) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: hist
+  text: Type 2 diabetes, high blood pressure, ex-smoker, taking metformin and a statin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s2
+  text: A heavy pressure in the middle of my chest spreading to my jaw, with a cold
+    sweat and some breathlessness.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+rationale: Jaw and arm discomfort with a cold sweat, ST elevation on the ECG and a
+  raised troponin is a heart attack and needs 999 now. [Written by Claude, not clinician-reviewed.]

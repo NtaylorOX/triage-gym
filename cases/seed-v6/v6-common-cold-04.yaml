@@ -1,0 +1,81 @@
+id: v6-common-cold-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: male
+opening: Hello, my nose is streaming and I have a bit of a cough.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I am drinking plenty and resting.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Temperature 37.2, a runny nose, red throat but no white patches, chest clear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: s2
+  text: No chest pain or breathlessness; just a blocked nose and a tickly cough.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 79, blood pressure 126/80, oxygen 97%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s1
+  text: Two days, getting a little better today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+rationale: A cold usually clears in about a week. Rest, drink fluids and take paracetamol
+  if you need it. Seek help if you get breathless, have a high fever for several days
+  or feel much worse. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,47 @@
+id: hand-mh-situational-stress-exam
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 17
+  sex: female
+opening: my a-levels start in two weeks and I'm freaking out. I can't sleep properly,
+  I feel sick when I look at my notes, my head feels like it's going to explode. everyone
+  says I'll be fine but I don't believe them
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No no. I just really want to do well. I'm not going to do anything silly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or that you can't go
+    on?
+  observable: true
+- id: f2
+  text: Once in the library, I felt hot and my heart thumped, it passed after five
+    minutes. Mostly it's just a tight feeling.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any sudden attacks of panic with chest tightness or a
+    feeling you can't breathe?
+  observable: true
+- id: f3
+  text: I'm skipping lunch to revise. I haven't been out in days, I told my friends
+    I'm busy. I feel a bit grumpy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you eating regularly, getting outside, and still enjoying seeing
+    your friends?
+  observable: true
+- id: f4
+  text: About five hours. Two energy drinks a day, they help me stay up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many hours are you sleeping, and do you drink energy drinks or
+    coffee?
+  observable: true
+rationale: Two weeks before her exams, poor sleep, nausea and tension headaches with
+  a single brief panic-like episode, skipped meals, isolation and two energy drinks
+  daily, but no low mood, hopelessness or self-harm thoughts. Situational exam stress,
+  suitable for self-care. [Written by Claude, not clinician-reviewed.]

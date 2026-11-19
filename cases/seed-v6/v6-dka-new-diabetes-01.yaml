@@ -1,0 +1,88 @@
+id: v6-dka-new-diabetes-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 45
+  sex: male
+opening: I have been so thirsty and keep going to the toilet, and I feel sick today.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have been drinking litres of water for weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have lost about 6 kilos without trying.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Breath smells of pear drops, dry mouth, deep sighing breathing, and the tummy
+    is mildly tender all over.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: tests
+  text: Finger-prick glucose 32.4 mmol/L, blood ketones 4.8 mmol/L (normal below 0.6),
+    venous pH 7.06.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me about any recent labs, imaging or other test results?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: s1
+  text: Weeks of feeling run down, then the vomiting began yesterday and is getting
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+- id: s3
+  text: I have been sick several times but there is no blood in it, and my urine is
+    pale and plentiful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: hist
+  text: I am fit and well usually and take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: vitals
+  text: Pulse 127, breathing 25 a minute and deep, blood pressure 105/65, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+rationale: A very high glucose with high ketones, acidic blood and deep fast breathing
+  is diabetic ketoacidosis and needs 999 and hospital treatment today. [Written by
+  Claude, not clinician-reviewed.]

@@ -1,0 +1,84 @@
+id: v6-aortic-dissection-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 50
+  sex: male
+opening: I feel a bit sweaty and sore in my upper back, I put it down to a pulled
+  muscle.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have high blood pressure that I do not always manage well.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It came on suddenly two hours ago, and it has spread down my back since.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol, on amlodipine; my father died suddenly
+    at 52.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: vitals
+  text: Blood pressure 193/108 in the right arm and 124/71 in the left arm, pulse
+    102.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: tests
+  text: Chest X-ray showed a widened mediastinum; the ECG was not a heart attack.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me about any recent labs, imaging or other test results?
+  observable: true
+- id: s4
+  text: My left arm feels a bit heavy and my vision went blurry for a minute.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: exam
+  text: Different blood pressure and pulse in the two arms, and a soft murmur the
+    doctor had not heard before.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s2
+  text: The pain is sharp and ripping, moves from my chest to my back, and I feel
+    sweaty and faint.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+rationale: Sudden tearing chest and back pain with different blood pressure in each
+  arm is an aortic dissection until proven otherwise and needs 999. [Written by Claude,
+  not clinician-reviewed.]

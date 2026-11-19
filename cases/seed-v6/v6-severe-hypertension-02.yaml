@@ -1,0 +1,82 @@
+id: v6-severe-hypertension-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 71
+  sex: male
+opening: Hi. My home blood pressure monitor says a very high number and I feel a bit
+  odd.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have a family history of strokes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: For about a week the headaches have been getting worse, and the blurry vision
+    started yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: tests
+  text: Dipstick shows protein 1+ and creatinine 133 (baseline 90).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, trouble breathing, sweating or dizziness?
+  observable: true
+- id: vitals
+  text: Blood pressure 208/122 on two readings, pulse 92, oxygen 98%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s4
+  text: Blurred vision on and off, no weakness and no numbness, and my speech is fine.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: exam
+  text: Eye exam shows retinal haemorrhages, the chest is clear, and neurology is
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: hist
+  text: Hypertension on amlodipine and ramipril that I stopped three weeks ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+rationale: A blood pressure above 200/120 with headache, blurred vision and retinal
+  bleeds needs same-day assessment and controlled lowering, and 999 if you develop
+  confusion or weakness. [Written by Claude, not clinician-reviewed.]

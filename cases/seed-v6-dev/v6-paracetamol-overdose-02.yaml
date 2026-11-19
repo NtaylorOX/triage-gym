@@ -1,0 +1,90 @@
+id: v6-paracetamol-overdose-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 46
+  sex: male
+opening: I did something silly last night but I feel fine now, just a bit queasy.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had a bad argument yesterday.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I have been very low in mood recently.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 104, blood pressure 117/78, temperature 37.2 C, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: s1
+  text: It started last night and I have been sick a few times since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: exam
+  text: Tender in the upper right tummy but otherwise well.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: Paracetamol level 263 mg/L at 14 hours, well above the treatment line; ALT
+    91 (rising) and INR 1.8.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: I took about 30 paracetamol tablets last night after an argument, and I did
+    not tell anyone.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any medical conditions, take regular medicines, or could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+rationale: Taking a large amount of paracetamol can cause fatal liver failure even
+  when you feel well at first; this needs 999 and treatment with acetylcysteine today,
+  and a mental health assessment. [Written by Claude, not clinician-reviewed.]

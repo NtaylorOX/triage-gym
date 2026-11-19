@@ -1,0 +1,47 @@
+id: hand-mh-mania-not-sleeping
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: female
+opening: I feel amazing honestly, I haven't needed sleep in about four days, I've
+  got so many ideas, I've started three businesses and booked flights to Lisbon for
+  next week. My sister says I'm talking too fast and she's worried but she doesn't
+  get it. I just wanted to ask a quick thing about whether I can order some more of
+  my tablets
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: Lithium. I stopped it about three weeks ago, I felt so flat on it, I didn't
+    want to be like a zombie. I know I'm bipolar, I'm not an idiot.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: It sounds like your energy is very high. Which tablets do you take,
+    and have you been taking them regularly?
+  observable: true
+- id: f2
+  text: I've put about nine grand on the credit card for the business stuff. I went
+    out last night and didn't come home until morning, met some interesting people.
+    Irritable, yes, with my sister. No special powers. Maybe I feel a bit chosen,
+    like it's all coming together.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you spent a lot of money, been getting into any risky situations,
+    or have you felt irritable, or had unusual beliefs about yourself or special powers?
+  observable: true
+- id: f3
+  text: No, I've never felt better, honestly. No thoughts like that. Sister's here,
+    she's sat next to me looking worried.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself, and is your sister with
+    you now?
+  observable: true
+rationale: Four days without sleep, fast speech, major spending, a night of risky
+  behaviour, a sense of being chosen and irritability, after stopping lithium three
+  weeks ago, with no self-harm thoughts and her sister present. A manic relapse of
+  bipolar disorder needing a same-day mental health assessment. [Written by Claude,
+  not clinician-reviewed.]

@@ -1,0 +1,71 @@
+id: v6-mh-passive-ideation-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 44
+  sex: male
+opening: I am not really sure it is worth going on, but I am not going to do anything.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: My husband died six months ago and I have been alone since.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: psych
+  text: No voices or strange beliefs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you heard or seen anything others do not, or felt that people
+    are against you?
+  observable: true
+- id: s1
+  text: It has been getting heavier over four months and I am sleeping badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: mood
+  text: I feel hopeless, I cry most days and I have lost interest in everything.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How would you describe your mood over the last few weeks?
+  observable: true
+- id: hist
+  text: Under-active thyroid, on levothyroxine; no past mental illness.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: subst
+  text: A glass of sherry in the evening, no other drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much alcohol do you drink, and do you use any drugs or take anything
+    else?
+  observable: true
+- id: plan
+  text: No plan and no tablets saved; I would never do that to my daughter.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any plan or intention to act, and what is within reach
+    right now?
+  observable: true
+- id: si
+  text: Sometimes I wish I would go to sleep and not wake up, but I do not think about
+    doing anything about it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you having any thoughts about not wanting to be here or about hurting
+    yourself?
+  observable: true
+rationale: Thank you for telling me honestly. Because you have been having thoughts
+  of not wanting to be here, please ring your GP today for an urgent appointment,
+  or call 111 and choose the mental health option. If the thoughts grow stronger or
+  you think of acting on them, call 999. Samaritans are on 116 123. [Written by Claude,
+  not clinician-reviewed.]

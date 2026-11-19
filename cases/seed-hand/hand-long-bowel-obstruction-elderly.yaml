@@ -1,0 +1,58 @@
+id: hand-long-bowel-obstruction-elderly
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 81
+  sex: male
+opening: He's my dad, he's eighty-one, he's had a bad tummy for two days. Swollen
+  up like a drum, hasn't been to the toilet properly and now he's being sick, it's
+  brownish and it smells awful. He had an operation on his bowel years ago. He won't
+  go to hospital, he hates it.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: Nothing at all since Saturday, not even wind. The pain comes in waves, he
+    groans and curls up, then it eases a bit.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has he passed any wind or stool in the last day, and is the pain constant
+    or in waves?
+  observable: true
+- id: f2
+  text: It's tender all over but not rock hard. The pain's stayed more constant since
+    this morning. He felt warm. He's quite dizzy when he sits up.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the tummy tender and hard, is the pain now constant, and has he
+    had a fever or been dizzy?
+  observable: true
+- id: f3
+  text: A water tablet and blood pressure tablets, the aspirin. A bit of kidney trouble.
+    His heart's okay.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What medicines does he take, particularly blood thinners, and does
+    he have heart or kidney problems?
+  observable: true
+- id: f4
+  text: He's had a few sips and brought it up. He's passed a small amount, very dark.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he been drinking, and has he passed urine today?
+  observable: true
+- id: f5
+  text: He's sharp as a tack. He doesn't want to be kept alive on machines but he's
+    never said anything about an operation. He just hates the noise and the food.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does he understand what's happening, and has he said he'd refuse treatment,
+    or has he got a plan about his wishes?
+  observable: true
+rationale: An eighty-one-year-old with previous bowel surgery, two days of colicky
+  then constant abdominal pain, a swollen tender abdomen, brown foul vomiting, no
+  stool or wind, fever, dizziness, dark scanty urine and kidney trouble on a diuretic.
+  A probable bowel obstruction with risk of strangulation and dehydration, needing
+  urgent hospital care. [Written by Claude, not clinician-reviewed.]

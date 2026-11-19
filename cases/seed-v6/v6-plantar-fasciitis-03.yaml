@@ -1,0 +1,79 @@
+id: v6-plantar-fasciitis-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 43
+  sex: male
+opening: My foot hurts when I stand after sitting for a long time.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I started running again two months ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: tests
+  text: No scans or blood tests.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s5
+  text: No fever, no swelling, no redness, and no injury.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: hist
+  text: No medicines; I wear worn trainers.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: s1
+  text: For six weeks, steadily the same, worse after sitting.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: exam
+  text: Tenderness at the inner heel on the sole of the foot and tight calf muscles,
+    no swelling or redness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: vitals
+  text: Pulse 77, blood pressure 127/77.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+rationale: Heel pain that is worst on the first steps in the morning with tenderness
+  at the heel is plantar fasciitis and a GP or physio can help in the next few days.
+  [Written by Claude, not clinician-reviewed.]

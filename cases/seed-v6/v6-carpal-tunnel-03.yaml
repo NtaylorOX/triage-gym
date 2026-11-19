@@ -1,0 +1,79 @@
+id: v6-carpal-tunnel-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: female
+opening: Hi. My hand goes numb at night and I have to shake it to wake it up.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I am 30 weeks pregnant.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: tests
+  text: No nerve conduction tests yet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me about any recent labs, imaging or other test results?
+  observable: true
+- id: s1
+  text: Over about three months, and it is not getting worse quickly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: hist
+  text: No diabetes or thyroid disease known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: vitals
+  text: Pulse 78, blood pressure 113/73.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: exam
+  text: Reduced feeling in the thumb, index and middle fingers, a positive Phalen
+    test, and a slightly weak thumb.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+- id: s4
+  text: Tingling in the thumb, index and middle fingers, no weakness of the face or
+    leg, and no speech problems.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+rationale: Night-time numbness in the thumb and first two fingers with a positive
+  Phalen test is carpal tunnel syndrome; a GP can discuss splints and referral in
+  the next few days. [Written by Claude, not clinician-reviewed.]

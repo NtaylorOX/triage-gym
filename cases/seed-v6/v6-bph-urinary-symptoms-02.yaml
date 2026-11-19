@@ -1,0 +1,80 @@
+id: v6-bph-urinary-symptoms-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 69
+  sex: male
+opening: 'Quick question: I have to rush to the toilet and I dribble afterwards.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I drink a few cups of coffee a day.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: No fever, no burning when I pass water and no back pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: hist
+  text: No conditions and no regular medicines; my father had prostate trouble.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s1
+  text: It has crept up slowly over a year and has not changed in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: tests
+  text: Urine dipstick normal; PSA 2.8 ng/mL (<4).
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed bleeding, sickness, or a change in the colour of your
+    stools or urine?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: exam
+  text: The prostate felt smooth and mildly enlarged and the bladder was not palpable.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the doctor or nurse find when they examined you?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 67, blood pressure 120/73, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+rationale: These are typical prostate enlargement symptoms with no sign of retention
+  or infection; book a GP review in the next few days or weeks for tests and options.
+  [Written by Claude, not clinician-reviewed.]

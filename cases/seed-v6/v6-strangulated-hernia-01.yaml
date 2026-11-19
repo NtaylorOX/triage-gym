@@ -1,0 +1,85 @@
+id: v6-strangulated-hernia-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: female
+opening: I have a bit of a stomach ache and I have not opened my bowels for a day.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a hernia on the right for years.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: No rash, but the area over the lump is red and the pain is severe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: s3
+  text: I have been vomiting green fluid, and I have not passed wind or stool since
+    yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: s1
+  text: The lump became painful 12 hours ago and does not go back in, and the pain
+    is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: tests
+  text: Lactate 3.0 mmol/L HIGH and white cells 17 HIGH on arrival.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any test result I can look at, such as a blood count, glucose
+    or kidney test?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: exam
+  text: A firm, tender, red lump in the right groin that cannot be pushed back, and
+    a swollen tummy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: vitals
+  text: Pulse 113, temperature 37.9 C, blood pressure 119/68.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
+  observable: true
+rationale: A painful, red hernia that will not go back in with green vomiting and
+  a swollen tummy is a strangulated hernia with bowel obstruction and needs 999 for
+  emergency surgery. [Written by Claude, not clinician-reviewed.]

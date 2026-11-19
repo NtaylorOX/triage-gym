@@ -1,0 +1,69 @@
+id: v6-mh-suicide-plan-no-intent-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 25
+  sex: male
+opening: Hi. I have been having really dark thoughts and I thought I should tell someone.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have a sister I speak to most days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: Mild depression last year, no medicines now.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: plan
+  text: I have thought about taking an overdose but I have not got anything in the
+    house and I do not intend to do anything; I just wanted to say it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you made any plans or got anything ready, and how close do you
+    feel to acting?
+  observable: true
+- id: si
+  text: Yes, I think about ending my life most days.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you safe right now, and have you had thoughts of self-harm or suicide?
+  observable: true
+- id: mood
+  text: I feel flat and hopeless most of the day and I am not enjoying anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has your mood been lately, and how are you sleeping, eating and
+    enjoying things?
+  observable: true
+- id: s1
+  text: It has been building for about three weeks and is worse in the evenings.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: subst
+  text: A couple of glasses of wine at the weekend, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do you drink or take in a typical day, and when was the last time?
+  observable: true
+- id: psych
+  text: No voices or strange beliefs, I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or suspicious of people, or hear voices when you
+    are alone?
+  observable: true
+rationale: Thank you for telling me. Thoughts like these need a proper assessment
+  today, so call 111 and choose the mental health option, or ask your GP for an urgent
+  same-day appointment. If the thoughts become a plan to act, call 999. Keep your
+  sister close tonight and call Samaritans on 116 123 any time. [Written by Claude,
+  not clinician-reviewed.]

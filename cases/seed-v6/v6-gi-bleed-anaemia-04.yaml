@@ -1,0 +1,80 @@
+id: v6-gi-bleed-anaemia-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 55
+  sex: female
+opening: Sorry to bother you, I have felt tired and a bit dizzy when I stand up for
+  the last few days.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take ibuprofen most days for my knees.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any fever or sweats, rash, neck stiffness, or severe pain somewhere?
+  observable: true
+- id: tests
+  text: Haemoglobin 72 g/L (130-170) LOW, urea 19 mmol/L HIGH, from my GP bloods yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: s3
+  text: Yes, I have passed black tarry stools twice today and they smell terrible.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: s1
+  text: Over about a week, worse in the last two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: exam
+  text: Pale, tender in the upper tummy, and black stool on the rectal examination.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the doctor or nurse find when they examined you?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: vitals
+  text: Sitting pulse 112, lying blood pressure 111/60, standing 78/50, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: hist
+  text: I take ibuprofen for arthritis and low-dose aspirin for my heart.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+rationale: Black tarry stools, a haemoglobin around 60 and a fast pulse with a falling
+  blood pressure mean a significant upper gastrointestinal bleed, which needs 999.
+  [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,69 @@
+id: hand-long-dementia-carer-fall-retention
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 86
+  sex: male
+opening: It's my husband Ken, he's eighty-six, he has the memory problems. He's not
+  himself since Sunday, he's got very grumpy and he keeps holding his tummy and his
+  hip. He had a tumble in the night I think, but he says he didn't. He won't let me
+  near him.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: I found him on the bathroom floor Monday at about four in the morning, he
+    said he was just resting. He's been walking but he winces and he's sort of dragging
+    the left leg. He says it's fine.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did you see him fall or find him on the floor, and can he walk on that
+    leg today?
+  observable: true
+- id: f2
+  text: He's been up and down to the toilet all night but nothing seems to come, just
+    dribbles. His tummy is big and tight, like a football low down, he flinches if
+    I touch it. He's wet himself twice, which he never does.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did he last pass urine, and has his tummy got bigger or hard?
+  observable: true
+- id: f3
+  text: I can't remember, Thursday maybe. He won't eat, he's been picking at things,
+    and he hardly drinks.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did his bowels last open, and is he eating and drinking?
+  observable: true
+- id: f4
+  text: He felt warm yesterday and shivery in the night. He's much more muddled, he
+    called me by his sister's name, and he thinks he's at his old work.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he hot or shivery, and is he more muddled than usual, such as not
+    knowing you?
+  observable: true
+- id: f5
+  text: The thermometer said 38.4. I don't have the clip thing. He's not breathless
+    but he's very sleepy this afternoon, he keeps shutting his eyes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you any thermometer or oxygen reading, and does he seem breathless
+    or very drowsy?
+  observable: true
+- id: f6
+  text: A water tablet, something for his prostate, and the memory tablet. And a blood
+    thinner for his heart, apixaban. And a night-time tablet to help him sleep, the
+    doctor gave it in the summer.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What tablets does he take, and is he on any blood thinners or sleeping
+    tablets?
+  observable: true
+rationale: An eighty-six-year-old with dementia found on the floor, with a limp and
+  hip pain, a swollen tender bladder with dribbling and wetting, no bowel action for
+  days, a temperature of 38.4, new confusion and increasing sleepiness, on apixaban
+  and a sedative. Probable urinary retention and infection with delirium and a possible
+  hip injury. Same-day hospital care. [Written by Claude, not clinician-reviewed.]

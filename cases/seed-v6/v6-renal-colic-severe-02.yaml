@@ -1,0 +1,82 @@
+id: v6-renal-colic-severe-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 59
+  sex: male
+opening: Sorry to bother you, I think I have a kidney problem, I have had a side pain
+  since last night and some pink urine.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had kidney stones a few years ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Temperature 36.9 C, pulse 98, blood pressure 148/88, pain 9/10.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: s5
+  text: No fever, but waves of severe pain that make me writhe.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+- id: s1
+  text: It began suddenly 8 hours ago, comes in waves, and the pain moves down toward
+    my groin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s3
+  text: Pink urine, I vomited once, and no problems passing water but it is painful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: exam
+  text: Tender in the right loin and groin, with no signs of infection or peritonitis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: tests
+  text: Urine blood 3+, no nitrites; creatinine slightly up at 122, CT shows a 5 mm
+    stone at the right ureter.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+rationale: Severe colicky loin pain with blood in the urine and a ureteric stone needs
+  same-day assessment for pain relief and checks of kidney function. [Written by Claude,
+  not clinician-reviewed.]

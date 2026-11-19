@@ -1,0 +1,49 @@
+id: hand-asymptomatic-high-bp-reading
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 56
+  sex: male
+opening: I had my blood pressure done at the pharmacy and it was 162 over 98. They
+  said to see my GP. I feel fine, no symptoms, I just wondered if it's something I
+  need to worry about today.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: None of that. I do get a little thump-thump in the head after a big night
+    out but nothing today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain, severe headache, blurred vision, breathlessness,
+    or weakness on one side of your body?
+  observable: true
+- id: f2
+  text: Last time was years ago, I think it was a bit up then. My dad had a stroke
+    at seventy and my brother is on tablets.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had it checked before, and do you have any family history
+    of high blood pressure, heart disease, or diabetes?
+  observable: true
+- id: f3
+  text: Stopped smoking three years ago. I have about twenty pints a week if I'm honest,
+    maybe a bit more. Ibuprofen now and then for my shoulder. Nothing else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you smoke, how much alcohol do you drink, and do you take any anti-inflammatories,
+    decongestants or other medicines?
+  observable: true
+- id: f4
+  text: Thirsty sometimes but I put it down to the beer. Passing water a lot at night.
+    Weight's going up if anything.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been very thirsty, passing lots of urine, or losing weight
+    without trying?
+  observable: true
+rationale: A pharmacy reading of 162 over 98 with no symptoms, a family history of
+  stroke, heavy alcohol use, occasional ibuprofen, an ex-smoker, and some thirst and
+  nocturia. Possible hypertension, with a check for diabetes. Routine GP appointment
+  within a week or two. [Written by Claude, not clinician-reviewed.]

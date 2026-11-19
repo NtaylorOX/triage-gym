@@ -1,0 +1,32 @@
+id: hand-mh-alcohol-poisoning-friend
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 19
+  sex: male
+opening: My mate drank loads at pre-drinks, like most of a bottle of vodka, and he's
+  passed out on the floor of the flat. He won't wake up properly, he's just groaning.
+  He was sick on himself. I don't know if he's okay.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: He groans but his eyes don't open. His breathing's really slow, there's a
+    long gap between breaths and he's snoring. His lips look a bit blue.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does he respond if you shake his shoulders and shout his name, and
+    is he breathing normally, not slow or noisy?
+  observable: true
+- id: f2
+  text: I'm doing it now. I'm calling you now, no one else did.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you roll him onto his side with his head tilted back and top knee
+    bent, and has anyone else called 999?
+  observable: true
+rationale: A nineteen-year-old who drank most of a bottle of vodka, is unrousable
+  apart from groaning, vomited, has slow irregular snoring breathing and bluish lips.
+  Alcohol poisoning with a falling conscious level and airway risk, needing an ambulance
+  now. [Written by Claude, not clinician-reviewed.]

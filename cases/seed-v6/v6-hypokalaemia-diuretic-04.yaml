@@ -1,0 +1,81 @@
+id: v6-hypokalaemia-diuretic-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 76
+  sex: male
+opening: My legs feel weak and heavy and I keep getting cramps.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have had loose stools for a few days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: High blood pressure and heart failure; I take furosemide and bisoprolol.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: s2
+  text: My heart skips and flutters a few times an hour, but no chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s1
+  text: It has been coming on over about five days and I feel weaker each day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: tests
+  text: Potassium 2.4 mmol/L (3.5-5.0) LOW and magnesium 0.59 (0.7-1.0) LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: exam
+  text: Muscle weakness in both thighs and an ECG with flattened T waves and extra
+    beats.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Pulse 76 with extra beats, blood pressure 113/69.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any high temperature, chills, spots on the skin or intense pain?
+  observable: true
+rationale: A very low potassium with extra heart beats and muscle weakness can trigger
+  a dangerous heart rhythm, so you need blood tests and treatment today. [Written
+  by Claude, not clinician-reviewed.]

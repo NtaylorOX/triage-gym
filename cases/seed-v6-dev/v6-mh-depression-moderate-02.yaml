@@ -1,0 +1,63 @@
+id: v6-mh-depression-moderate-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 23
+  sex: female
+opening: Hi. I am struggling with motivation and I just feel flat.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have lost a bit of weight without trying.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: It has been creeping on over about two months, up and down but not getting
+    dramatically worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: mood
+  text: Low most days, poor sleep and concentration, and not enjoying things I used
+    to like.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How has your mood been lately, and how are you sleeping, eating and
+    enjoying things?
+  observable: true
+- id: hist
+  text: No past mental illness, no regular medicines, and my mother had depression.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: subst
+  text: Two or three drinks a week, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any alcohol, recreational drugs or unusual medicines in the last day
+    or two?
+  observable: true
+- id: psych
+  text: No voices, no odd beliefs, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed strange experiences, like voices, visions or beliefs
+    others find odd?
+  observable: true
+- id: si
+  text: No thoughts of harming myself or ending my life at all.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or of ending your life?
+  observable: true
+rationale: This sounds like moderate depression, which is common and treatable. Book
+  a GP appointment in the next few days to talk about talking therapy and treatment,
+  and ring 111 or 999 if you ever think about harming yourself. [Written by Claude,
+  not clinician-reviewed.]

@@ -1,0 +1,84 @@
+id: v6-first-panic-attack-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 26
+  sex: male
+opening: Hello, I had a rush of fear and chest tightness at work.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I've had a lot of stress and drink a lot of coffee.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: ECG and troponin normal, pulse back to normal, blood pressure normal, clear
+    chest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s1
+  text: It started ten minutes into a stressful meeting, peaked and settled in 20
+    minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: s2
+  text: The pain was a tightness, no radiation, no sweating, and I'm now back to normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: tests
+  text: No recent tests or scans, as far as I know.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 69, blood pressure 117/71, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+rationale: 'This looks like a panic attack: frightening but not dangerous. Slow breathing,
+  reduce caffeine, and book a GP appointment if it recurs. Seek urgent help if you
+  get exertional chest pain, sweating, or pain spreading to the arm or jaw. [Written
+  by Claude, not clinician-reviewed.]'

@@ -1,0 +1,54 @@
+id: hand-long-dka-teen-vague
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 17
+  sex: male
+opening: i'm a type one. i've felt crap since the weekend, tired, sick, tummy hurts.
+  my sugars have been high all week, like HI on the meter, i think my pump's playing
+  up. dont wanna go to hospital, i have mocks
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: I did a urine strip this morning, it was dark purple, like the highest colour.
+    I haven't done a blood one.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you checked ketones in your blood or urine, and what did it show?
+  observable: true
+- id: f2
+  text: I've been sick four times today. I feel like I can't catch my breath, I'm
+    huffing. My mum says my breath smells like nail polish.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are you being sick, breathing deeply or fast, and does your breath
+    smell fruity?
+  observable: true
+- id: f3
+  text: Pump set's been in about five days, it's probably blocked, I haven't changed
+    it. I haven't done a pen injection. I'm tired but I know where I am.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last change your pump set, are you giving injections with
+    a pen as a backup, and are you drowsy or confused?
+  observable: true
+- id: f4
+  text: Not really, water comes back up. Mum's here, she's been telling me to go for
+    hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you keep any fluids down, and is a parent with you?
+  observable: true
+- id: f5
+  text: The pain's bad, an eight out of ten. I went dizzy when I stood up in the bathroom.
+    I think I nearly went down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the tummy pain severe, and have you fainted or nearly fainted?
+  observable: true
+rationale: A teenager with type one diabetes and a probably blocked pump set for five
+  days, with large urine ketones, repeated vomiting, deep fast breathing, ketone breath,
+  severe abdominal pain and near-fainting. Diabetic ketoacidosis, needing hospital
+  now, by ambulance given the near-faint. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,83 @@
+id: v6-angle-closure-glaucoma-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 78
+  sex: male
+opening: Sorry to bother you, my right eye is sore and red, and I think I have a migraine
+  coming.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I am long-sighted and I was in a dim cinema just before it started.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: tests
+  text: Eye pressure 59 mmHg on the right (normal below 21).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can you tell me about any recent labs, imaging or other test results?
+  observable: true
+- id: vitals
+  text: Blood pressure 145/86, pulse 84.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s5
+  text: Severe pain around the right eye, redness, and haloes round the lights; no
+    fever.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: hist
+  text: Long-sighted; no glaucoma known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s1
+  text: It began three hours ago and the pain in the eye is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: exam
+  text: The right pupil is mid-dilated and fixed, the cornea looks cloudy, and the
+    eye feels hard to the touch.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: s3
+  text: I have been sick twice, which is not like a migraine for me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+rationale: A painful red eye with haloes, vomiting and a hard cloudy cornea is acute
+  angle-closure glaucoma, which needs same-day eye casualty treatment to save the
+  sight. [Written by Claude, not clinician-reviewed.]

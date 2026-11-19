@@ -1,0 +1,39 @@
+id: hand-child-wrist-fracture
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 10
+  sex: female
+opening: My daughter fell off her scooter about two hours ago and landed on her outstretched
+  hand. Her wrist is swollen and she says it really hurts when she moves it, and she's
+  holding it against her body. Her friend's mum said it's just a sprain.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: It's a bit of a bump on the back of the wrist, kind of like a step. Fingers
+    are pink and warm, she can wiggle them but it hurts.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does the wrist look bent or an odd shape, and are her fingers warm,
+    pink and able to move normally?
+  observable: true
+- id: f2
+  text: She says her fingers feel a bit pins and needles. She had a helmet on and
+    didn't hit her head. Just a grazed knee.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does she have any tingling or numbness in her fingers, and did she
+    hit her head or hurt anything else?
+  observable: true
+- id: f3
+  text: She had a sandwich at one o'clock. I gave her some Calpol an hour ago and
+    it's helped a bit.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did she last eat or drink, and has she had any painkiller?
+  observable: true
+rationale: A fall from a scooter onto an outstretched hand with a swollen, deformed
+  wrist, pins and needles in her fingers and a helmet worn. A probable wrist fracture
+  needing an X-ray today. [Written by Claude, not clinician-reviewed.]

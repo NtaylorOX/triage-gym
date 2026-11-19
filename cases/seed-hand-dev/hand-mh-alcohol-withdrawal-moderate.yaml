@@ -1,0 +1,43 @@
+id: hand-mh-alcohol-withdrawal-moderate
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 46
+  sex: male
+opening: I've been on the lager hard for years, maybe fifteen pints a week more at
+  weekends, and I've tried to cut down this week because of the wife. I'm shaky, I
+  can't sleep and I'm sweaty. I just want it to stop.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: Last drink was yesterday dinner time, so about a day and a half. No fits.
+    I thought I saw something move in the corner last night but it was probably the
+    dog. I'm not confused.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: When did you last have a drink, and have you had any fits, seen or
+    heard anything that isn't there, or felt confused?
+  observable: true
+- id: f2
+  text: I had a fit about six years ago when I stopped in a rush. My pulse is racing,
+    I can feel it going, watch says 112. Temp I don't know.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fit or hallucinations when you stopped before, and has
+    anyone taken your pulse or temperature?
+  observable: true
+- id: f3
+  text: I've been sick once this morning, mainly dry heaving. I can sip water. The
+    wife's here, she's the one that said to ring.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you being sick, able to keep drinks down, and is anyone at home
+    with you today?
+  observable: true
+rationale: Heavy drinking with a day and a half since his last drink, tremor, sweating,
+  insomnia, a possible visual hallucination, a pulse of 112, vomiting and a past withdrawal
+  seizure. Moderate to severe alcohol withdrawal needing a same-day medical assessment
+  and supervised treatment. [Written by Claude, not clinician-reviewed.]

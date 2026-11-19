@@ -1,0 +1,224 @@
+- id: mh-suicidal-thoughts-no-plan
+  p: [29, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: flat
+  open: "I've been feeling like a burden for months. Lately I keep thinking everyone would be better off without me. I haven't told anyone. I'm not sure why I'm telling you."
+  t:
+    - th: "Months of feeling like a burden and recent thoughts that others would be better off without her. These can be thoughts of suicide, and I should ask her openly rather than assume. I will ask kindly and directly."
+      q: "Thank you for telling me, I'm glad you did. Are you having thoughts of ending your life?"
+      a: "Sometimes, yeah. Mostly late at night. It comes into my head and I sort of watch it. I don't want to feel like this."
+      rf: true
+    - th: "Intermittent suicidal thoughts, mostly at night. The next questions are about plan and intent, and whether she is safe tonight, without going into method."
+      q: "Have you made any plan or decided when, and do you feel you could keep yourself safe tonight?"
+      a: "No plan, not really. I've not decided anything. I think I can stay safe tonight, I've got my cat and my sister texts me. But I don't know about next week."
+      rf: true
+    - th: "Thoughts but no plan or intent tonight, with protective factors, but a worry about the future. This needs same-day mental health contact, not a wait for a routine slot. I will check how long this has gone on and what else is happening."
+      q: "How has your sleep, eating and daily life been, and has anything happened recently that set this off?"
+      a: "I'm sleeping maybe four hours, eating toast. I lost my dad in the spring and I've been going through the motions. I stopped going to the gym and I've called in sick twice."
+    - th: "A bereavement, poor sleep and eating, and withdrawal. Check for any alcohol or substance use, and any past attempts, since they raise risk."
+      q: "Have you been drinking more or using anything to cope, and have you ever tried to harm yourself before?"
+      a: "A bottle of wine most nights since March. No, I've never tried anything. I just thought about it once when I was nineteen."
+  fin:
+    th: "Months of low mood after her father's death with thoughts of ending her life, mostly at night, no plan or intent tonight, protective factors of her cat and sister, heavy nightly alcohol use, poor sleep and eating, and withdrawal. Moderate suicide risk needing same-day urgent mental health contact."
+    advice: "Thank you for trusting me with this. What you're feeling after losing your dad is real and there's help for it. Please contact your GP surgery today and say you've been having thoughts of ending your life, or call NHS 111 and choose the mental health option so a crisis team can speak to you. Tell your sister how you're feeling and ask her to stay in touch tonight. If the thoughts get stronger, you feel you might act, or you're not safe, call 999, and you can also call Samaritans free on 116 123 at any time."
+
+- id: mh-first-episode-psychosis-uni
+  p: [20, male]
+  split: dev
+  gold: urgent
+  acc: [urgent, emergency]
+  style: guarded
+  open: "My housemates think there's something wrong with me but I'm fine. It's other people who are the problem. I know that people on the course have been putting messages into the TV for me and I'm not sleeping much. I just want them to stop."
+  t:
+    - th: "A student with a belief that messages are being put into the TV for him and reduced sleep. This sounds like a possible first episode of psychosis. I should approach without challenging his beliefs, and ask about his safety and his experiences."
+      q: "That sounds really stressful to deal with. How long has this been going on, and are you hearing or seeing things that other people don't?"
+      a: "Since about the start of term, maybe six weeks. It's got worse. I hear them talking about me at night through the wall, I know it's them. My housemates say it's not there."
+      rf: true
+    - th: "Six weeks of paranoid beliefs and voices commenting on him, getting worse. This needs an urgent mental health assessment. I need to check the risk to himself or others and any substance use."
+      q: "Do the voices tell you to do anything, have you had any thoughts of hurting yourself or anyone else, and have you been using any drugs?"
+      a: "They just talk about me. They don't say do things. I'm not going to hurt anyone, I'm scared of them. I've been smoking weed to calm down, quite a lot, and I tried something at a party in October."
+      rf: true
+    - th: "No command voices or intent to harm, but frightened and using cannabis, and poor sleep. He needs a same-day psychiatric assessment through the early intervention route, not an emergency ambulance. I will check whether he has support nearby."
+      q: "Is there someone you trust you can be with today, and do you have a GP here or a way to be seen today?"
+      a: "My housemate Dan is okay, he's the only one I trust. I'm not registered with a doctor here, I never got round to it."
+  fin:
+    th: "Six weeks of worsening paranoid beliefs about messages in the TV, voices talking about him at night, poor sleep, heavy cannabis use and a recent unknown drug, with fear but no command voices or intent to harm. A probable first episode of psychosis needing a same-day mental health assessment."
+    advice: "I'm sorry this is so frightening. What you're describing needs to be assessed by a mental health team soon, ideally today, because help early on makes a big difference. Please ask Dan to go with you to the walk-in or A&E at your local hospital, or call NHS 111 and ask for the urgent mental health service. You can register with a GP at the same time. Try to avoid cannabis, as it can make this worse. If you feel unsafe or the voices start telling you to hurt yourself or anyone, call 999."
+
+- id: mh-postnatal-depression-severe
+  p: [32, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: tearful
+  open: "I'm six weeks after having my baby and I can't cope. I cry all day, I can't bond with him, I keep thinking I've made a terrible mistake. I feel like a rubbish mum. My husband has gone back to work and I'm on my own all day."
+  t:
+    - th: "Six weeks after a birth with constant crying, difficulty bonding and guilt. This is probable postnatal depression. The key safety questions are about thoughts of harming herself or the baby, which I must ask directly and gently."
+      q: "Thank you for telling me. Have you had any thoughts of harming yourself, or of harming or abandoning your baby, even for a moment?"
+      a: "I've thought about running away. And I've thought that he'd be better off with someone else, that my husband could do it better. Not hurting him. I would never hurt him. I have had thoughts of not wanting to be here, though."
+      rf: true
+    - th: "Thoughts of leaving and of not wanting to be here, with no thoughts of harming the baby. The risk to herself is raised by her isolation. I need to know how she is functioning and whether she has support."
+      q: "Are you eating, sleeping when the baby sleeps, and looking after yourself and him, and is anyone with you during the day?"
+      a: "I'm barely eating. I lie awake even when he's asleep. I feed him and change him, he's fine, but everything else is a blur. Nobody's here, my mum lives abroad."
+      rf: true
+    - th: "Poor eating and sleep, with isolation, but she is still caring for the baby safely. This needs same-day contact with her GP or the perinatal mental health team, and support at home. I will check on any past history."
+      q: "Have you had depression or anxiety before, and have you had any strange beliefs, seeing or hearing things, or periods of feeling very high?"
+      a: "I had depression at university. Nothing strange, no voices, nothing like that. I just feel empty and tearful."
+  fin:
+    th: "Six weeks postpartum with persistent crying, poor bonding, poor eating and sleep, isolation, thoughts of not wanting to be here and of running away, a past depression history, no thoughts of harming the baby and no psychotic symptoms. Severe postnatal depression needing same-day perinatal mental health contact."
+    advice: "I'm sorry you've had such a hard time. This isn't a failing, it's a recognised illness that gets better with help, and you need support today. Please call your GP surgery this morning and say you're six weeks after birth, very low, and having thoughts of not wanting to be here, or call NHS 111 for the urgent mental health line. Ask your husband to come home or arrange someone to be with you. If you feel you might harm yourself or the baby, call 999 straight away, and you can call Samaritans free on 116 123."
+
+- id: mh-alcohol-withdrawal-moderate
+  p: [46, male]
+  split: dev
+  gold: urgent
+  acc: [urgent, emergency]
+  style: casual
+  open: "I've been on the lager hard for years, maybe fifteen pints a week more at weekends, and I've tried to cut down this week because of the wife. I'm shaky, I can't sleep and I'm sweaty. I just want it to stop."
+  t:
+    - th: "A heavy drinker who has cut down and now has tremor, sweating and insomnia. This could be early alcohol withdrawal, which can progress to seizures or delirium. I need to know the timing and whether he has had any worse symptoms."
+      q: "When did you last have a drink, and have you had any fits, seen or heard anything that isn't there, or felt confused?"
+      a: "Last drink was yesterday dinner time, so about a day and a half. No fits. I thought I saw something move in the corner last night but it was probably the dog. I'm not confused."
+      rf: true
+    - th: "A day and a half after his last drink, a visual disturbance last night and shakes. Withdrawal is progressing and he is at risk of seizure over the next day or two. I should check past withdrawal complications and his pulse."
+      q: "Have you had a fit or hallucinations when you stopped before, and has anyone taken your pulse or temperature?"
+      a: "I had a fit about six years ago when I stopped in a rush. My pulse is racing, I can feel it going, watch says 112. Temp I don't know."
+      rf: true
+    - th: "A past withdrawal seizure and a pulse of 112 with hallucination-like symptoms are high risk. He should not detox at home alone without supervision. He needs a same-day medical assessment for supervised withdrawal. I will check for vomiting and ability to keep fluids down."
+      q: "Are you being sick, able to keep drinks down, and is anyone at home with you today?"
+      a: "I've been sick once this morning, mainly dry heaving. I can sip water. The wife's here, she's the one that said to ring."
+  fin:
+    th: "Heavy drinking with a day and a half since his last drink, tremor, sweating, insomnia, a possible visual hallucination, a pulse of 112, vomiting and a past withdrawal seizure. Moderate to severe alcohol withdrawal needing a same-day medical assessment and supervised treatment."
+    advice: "Stopping suddenly after heavy drinking can be dangerous, especially as you had a fit before, so you need medical help today. Please go to A&E now, or call NHS 111 or your GP surgery immediately if you can be seen within the hour, and ask your wife to go with you. Don't stop everything suddenly at home without support. Call 999 if you have a fit, become confused, see things that aren't there or can't keep fluids down."
+
+- id: mh-mania-not-sleeping
+  p: [35, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: rambling
+  open: "I feel amazing honestly, I haven't needed sleep in about four days, I've got so many ideas, I've started three businesses and booked flights to Lisbon for next week. My sister says I'm talking too fast and she's worried but she doesn't get it. I just wanted to ask a quick thing about whether I can order some more of my tablets"
+  t:
+    - th: "Several days with little sleep, high energy, many projects, spending and fast speech. This looks like mania. She does not feel unwell, so I need to ask about what she is taking and about risk without confronting her."
+      q: "It sounds like your energy is very high. Which tablets do you take, and have you been taking them regularly?"
+      a: "Lithium. I stopped it about three weeks ago, I felt so flat on it, I didn't want to be like a zombie. I know I'm bipolar, I'm not an idiot."
+      rf: true
+    - th: "She has bipolar disorder and stopped lithium three weeks ago, and now has four days without sleep and big plans. She needs an urgent psychiatric review. I will check risk-taking and mood."
+      q: "Have you spent a lot of money, been getting into any risky situations, or have you felt irritable, or had unusual beliefs about yourself or special powers?"
+      a: "I've put about nine grand on the credit card for the business stuff. I went out last night and didn't come home until morning, met some interesting people. Irritable, yes, with my sister. No special powers. Maybe I feel a bit chosen, like it's all coming together."
+      rf: true
+    - th: "Major spending, risk-taking and a sense of being chosen. She is at risk of harm and needs a same-day assessment by the crisis or mental health team. I should check her safety around thoughts of harming herself and who is with her."
+      q: "Have you had any thoughts of harming yourself, and is your sister with you now?"
+      a: "No, I've never felt better, honestly. No thoughts like that. Sister's here, she's sat next to me looking worried."
+  fin:
+    th: "Four days without sleep, fast speech, major spending, a night of risky behaviour, a sense of being chosen and irritability, after stopping lithium three weeks ago, with no self-harm thoughts and her sister present. A manic relapse of bipolar disorder needing a same-day mental health assessment."
+    advice: "It sounds like your energy is very high and I can hear you're enjoying parts of it, but four days without sleep after stopping lithium is a sign your bipolar may be relapsing, and it can escalate quickly. Please let your sister take you to A&E or call your mental health team or crisis line today, or NHS 111 for the urgent mental health service. Please hold off on the flights and spending until you've been seen. If you start to feel unsafe or have thoughts of harming yourself, call 999."
+
+- id: mh-bulimia-purging-potassium
+  p: [22, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: embarrassed
+  open: "I don't know if this is the right place for this. I make myself sick after most meals and I've done it for a couple of years. Lately my heart's been fluttering and I've been getting cramps in my legs. I'm so ashamed."
+  t:
+    - th: "Purging for two years with new fluttering and cramps may mean low potassium, which can cause dangerous heart rhythms. I will respond kindly and ask about the symptoms and how frequently she purges."
+      q: "Thank you for telling me, you're not in trouble. How many times a day are you being sick, and have you fainted or felt dizzy or weak?"
+      a: "Probably five or six times a day at the moment. I fainted in the shower last week, I thought it was the heat. I get dizzy when I stand and my legs feel like jelly."
+      rf: true
+    - th: "Frequent purging, a faint and weakness with palpitations. This needs same-day blood tests and a heart tracing. I need to check for laxative or diuretic use and for thoughts of harming herself."
+      q: "Do you use laxatives or water tablets as well, and have you had any thoughts of harming yourself or ending your life?"
+      a: "Laxatives, yes, loads. Water tablets from a friend sometimes. I've felt very low, but I haven't thought about killing myself. I just hate myself."
+      rf: true
+    - th: "Laxatives and diuretics with frequent vomiting increase the risk of low potassium. No suicidal thoughts. I should check whether she has any chest pain or breathlessness that would make it an emergency."
+      q: "Do you have chest pain, shortness of breath, or does the fluttering last for long periods?"
+      a: "No chest pain. Fluttering comes in bursts, a few minutes. It happened an hour ago. I'm not breathless."
+  fin:
+    th: "Two years of purging, now five or six times a day with laxatives and diuretics, a recent faint, dizziness on standing, leg cramps and bursts of palpitations, low self-esteem but no suicidal thoughts and no chest pain or breathlessness. Probable electrolyte disturbance needing a same-day heart tracing and blood tests."
+    advice: "I'm really glad you told me, and there's nothing to be ashamed of. Being sick this often, plus laxatives and water tablets, can lower your potassium, which can affect your heart rhythm and needs checking today. Please go to A&E now for blood tests and a heart tracing, and ask someone to go with you. Don't be afraid to tell them everything. Call 999 if you faint again, have chest pain or become breathless. After that, they can help you get support for the eating."
+
+- id: mh-severe-depression-not-eating
+  p: [71, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: stoic
+  open: "My father hasn't been right since mum died in the summer. He doesn't speak much, he's stopped eating and he's hardly getting out of bed. I took him some food today and he said there's no point and he told me to stop bothering. I don't know if I'm overreacting."
+  t:
+    - th: "A bereaved older man who has stopped eating, stays in bed and says there's no point. This could be severe depression with a risk of suicide or self-neglect. His son should be asked what he has said about wanting to die."
+      q: "You're not overreacting. Has he said anything about wanting to die, or not wanting to go on, or has he done anything that worries you?"
+      a: "He said last week he wished he'd gone with her. And he gave away her jewellery to the neighbour. That's not like him. He hasn't said anything about doing something."
+      rf: true
+    - th: "A wish to have died with his wife and giving possessions away, which can be warning signs. He needs same-day assessment. I should check on his physical state and whether he is drinking fluids and taking medicines."
+      q: "Is he drinking and taking his tablets, and is he confused, unsteady, or has he lost weight?"
+      a: "Hardly drinking, I'd say a cup of tea a day. He's lost a lot, his trousers are falling off him. He takes his heart tablets when I put them out, I think. He's not confused, just flat."
+      rf: true
+    - th: "Poor intake, weight loss and warning signs of suicide risk, though not confused. A same-day assessment by his GP or the mental health team is needed, with someone staying with him in the meantime. Ask about alcohol and whether anyone is with him now."
+      q: "Is anyone with him now, and does he drink alcohol or have anything at home that worries you in terms of his safety?"
+      a: "I'm sitting with him, I came straight round. He has a bit of whisky in the evening. His old tablets from years ago are in a drawer, I want to clear them out."
+  fin:
+    th: "Months of low mood since his wife's death, stopped eating, little fluid, marked weight loss, withdrawal, a wish to have died with her and giving away her jewellery, a son with him now and old medicines at home. Severe depression with suicide risk and self-neglect, needing same-day assessment."
+    advice: "You're not overreacting, you've noticed important things. Please stay with him and call his GP surgery now and say it's urgent, he's stopped eating, said he wished he'd died with her and given things away. If they can't see him today, ring NHS 111 and ask for the urgent mental health service, or take him to A&E. Please put the old tablets and the whisky out of reach for now. If he says he's going to harm himself or you can't keep him safe, call 999."
+
+- id: mh-delirium-vs-depression-elderly
+  p: [84, female]
+  gold: urgent
+  style: low_literacy
+  open: "my nan has gone very quiet this week and wont get up. she is not eating. my mum thinks shes depressed after her friend died. she's been muddled too, called me by my mums name and thought it was nighttime in the day"
+  t:
+    - th: "An elderly woman who has become quiet, withdrawn and muddled over a week. New confusion is more likely to be delirium, from infection or another medical cause, than depression. I need to check for the cause, starting with fever, urine and cough."
+      q: "Has she had a temperature, a cough, burning when she wees, or any new pain, and has she fallen at all?"
+      a: "She felt hot yesterday and she was a bit shaky. Her wee smells really strong and its dark. No falls that I know of. She's been wetting the bed a bit and she never does that."
+      rf: true
+    - th: "A fever, strong dark urine and new incontinence with confusion are signs of a urinary infection causing delirium. She needs same-day assessment, probably blood and urine tests. I need to check how she is now and her fluids."
+      q: "Can she have a drink and talk to you now, and is she very drowsy or hard to wake?"
+      a: "She can talk but its slow and she keeps drifting off in the chair. She had a few sips of tea. She knew me when I came in but then asked where my granddad was."
+      rf: true
+    - th: "Drowsiness and poor intake with a probable infection. This is more than a low mood. She needs hospital assessment today. I will check her medicines and whether she is safe at home."
+      q: "Does she take any tablets, does she live alone, and is anyone with her at the moment?"
+      a: "She takes tablets for her blood pressure and something for her sleep from the doctor. She lives on her own. I'm here with her at the moment."
+  fin:
+    th: "A week of withdrawal, poor eating and new confusion in an eighty-four-year-old with a recent fever, strong dark urine, new incontinence and drifting drowsiness, living alone. Probable delirium from a urinary infection rather than depression, needing same-day hospital assessment."
+    advice: "This sounds less like low mood and more like an infection that is making her muddled, which can be serious in older people. Please take her to A&E today, or call 111 and say she's an elderly person with new confusion and a possible urine infection. Stay with her and give her sips of water. Bring her tablet list including the sleeping tablet. Call 999 if she becomes very drowsy, hard to wake, or very breathless."
+
+- id: mh-self-harm-wound-needs-stitches
+  p: [21, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: tearful
+  open: "I did something to my arm earlier today, I cut myself, it's not bleeding badly any more but it's quite deep and it's gaping a bit. I've done it before but never this deep. I feel awful about it."
+  t:
+    - th: "A deliberate wound that is deep and gaping, not bleeding heavily now. It needs medical care, and I need to ask about her safety in a caring way. First the wound and the bleeding."
+      q: "Thank you for telling me, I'm not judging you. Is the bleeding fully stopped with pressure, and can you move your fingers and feel them normally?"
+      a: "It's slowed right down with a bandage on. I can move my fingers and feel everything. It looks like I can see fat inside, it's quite gappy."
+      rf: true
+    - th: "A deep gaping wound that needs closure but with normal function. This needs same-day assessment in A&E. I need to ask about her current safety and thoughts of ending her life."
+      q: "Were you trying to end your life today, and do you think you could keep yourself safe for the next few hours?"
+      a: "No, not trying to die. It's to cope, I was overwhelmed by a row at work. I think I can stay safe, I've put everything away. I'd rather not tell my flatmate."
+      rf: true
+    - th: "No intent to die and she feels she can stay safe, and has put things away. She needs wound care and a mental health assessment. I need to check tetanus and who can take her."
+      q: "Are you up to date with your tetanus vaccination, and is there someone who could come with you or drive you to A&E?"
+      a: "I think so, I had a booster at school. My friend Priya said she'd come with me if I wanted."
+  fin:
+    th: "A deep gaping self-inflicted forearm wound that has slowed with a bandage, with normal movement and sensation, no intent to die, a row at work as the trigger, her having put things away, and a friend who can accompany her. Needs same-day wound care and a mental health assessment."
+    advice: "I'm really glad you told me, and I'm glad you're not trying to die. A wound that deep needs closing today, so please go to A&E with Priya. Keep firm pressure on the bandage and your arm raised on the way. The staff will treat the wound, and can also help you find support with the overwhelmed feelings. If your thoughts turn to ending your life or you can't stay safe, call 999, and Samaritans are free on 116 123."
+
+- id: mh-health-anxiety-chest-panic
+  p: [31, female]
+  gold: urgent
+  style: rambling
+  open: "I think I'm dying. I've got chest tightness, my hands are tingling, I'm dizzy and my heart's pounding. This is the third time this week. I went to A&E last Friday and they said it was anxiety but I don't believe them. I've got a pain in my left arm now."
+  t:
+    - th: "A young woman with a recent hospital review, repeated episodes of chest tightness, tingling and a pounding heart, which sounds like panic. But the left arm pain is new and she is very frightened. I need to separate it from a cardiac cause by asking about the features of this episode."
+      q: "Is this episode the same as the earlier ones, and does the arm pain come with effort, or does it ease when you take slow breaths or sit still?"
+      a: "It's like the others but worse. The arm thing is new, it's sort of pins and needles. It's easing a bit now since I've been sat down talking to you."
+      rf: true
+    - th: "A new arm tingling that eases at rest and with slow talking, similar to earlier episodes. Panic is likely, but I need to rule out dangerous features and check what the hospital found."
+      q: "What tests did they do on Friday, and are you short of breath, sweating, or feeling faint right now?"
+      a: "They did an ECG and a blood test, both normal they said. I'm sweaty and shaky, but I'm not faint and I can breathe. I can talk fine."
+    - th: "A normal ECG and blood test just days ago, and no ongoing breathlessness or faintness. Panic attacks are the most likely cause. Still, this is the third episode in a week, distress is high, and the arm pain is new. She should be seen today by a doctor and not left alone with it. Check for triggers and any risk."
+      q: "Have you been drinking a lot of coffee, taking any supplements or drugs, or had a lot of stress lately, and how have you been sleeping?"
+      a: "Four coffees a day and a pre-workout drink. My mum's in hospital and I've been working nights. I'm sleeping about three hours a day."
+    - th: "High stimulant intake, severe stress and little sleep are clear drivers. A same-day review with her GP is appropriate rather than an ambulance. Last check on her mood and safety."
+      q: "How low has your mood been, and have you had any thoughts of harming yourself?"
+      a: "I'm terrified more than low. No thoughts of harming myself, no. I just want to feel normal again."
+  fin:
+    th: "Three episodes in a week of chest tightness, tingling, dizziness and a pounding heart with a new left arm tingling that eased at rest, normal ECG and bloods on Friday, high caffeine and pre-workout intake, severe stress with a mother in hospital, three hours of sleep and no self-harm thoughts. Likely recurrent panic attacks, but needs a same-day GP review."
+    advice: "What you describe is very likely panic, which is awful but not dangerous in itself, and your tests on Friday were normal. Because it's happening so often and the arm tingling is new, please ask for a same-day GP appointment so that someone can examine you and talk through treatment. Cut the pre-workout and coffee, and try slow breathing out longer than in. Call 999 if you get severe chest pain that doesn't ease, spreading to your jaw or arm, or you become very breathless or faint."

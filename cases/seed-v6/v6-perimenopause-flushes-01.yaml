@@ -1,0 +1,86 @@
+id: v6-perimenopause-flushes-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 50
+  sex: female
+opening: I feel on edge and I am not sleeping, I think it might be my age.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My mother had an early menopause.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: My periods have been every five to seven weeks lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: vitals
+  text: Pulse 74, blood pressure 116/79, temperature 36.7.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
+- id: hist
+  text: No conditions, no regular medicines, and I am not on the pill.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: tests
+  text: FSH 46 IU/L (high in the menopause transition); thyroid test normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: exam
+  text: Nothing worrying was found on examination.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: s3
+  text: No heavy bleeding or bleeding between periods or after sex.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s1
+  text: It has built up over about eight months and is no worse than a month ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+rationale: Flushes, night sweats and irregular periods around this age are typical
+  of the menopause transition; book a GP appointment in the next few days to talk
+  about treatment. [Written by Claude, not clinician-reviewed.]

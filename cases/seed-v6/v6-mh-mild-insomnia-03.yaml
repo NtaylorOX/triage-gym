@@ -1,0 +1,53 @@
+id: v6-mh-mild-insomnia-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: female
+opening: Hello, I have not been sleeping well and I wake at three every morning.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I use my phone in bed.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: mood
+  text: My mood is generally fine, just tired and a bit snappy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been feeling low or anxious, and has it affected your sleep,
+    eating or interest in things?
+  observable: true
+- id: subst
+  text: Four coffees a day, one beer in the evening, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do you drink or take in a typical day, and when was the last time?
+  observable: true
+- id: hist
+  text: No conditions and no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about any health conditions and regular medicines, and whether
+    you might be pregnant?
+  observable: true
+- id: si
+  text: No, nothing like that.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or of ending your life?
+  observable: true
+- id: s1
+  text: It has been about three weeks and it is much the same each night.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+rationale: Short-term poor sleep is common. Keep a fixed wake time, avoid caffeine
+  after lunchtime, put screens away an hour before bed, and see your GP if it goes
+  on for more than a month. [Written by Claude, not clinician-reviewed.]

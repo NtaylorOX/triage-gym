@@ -1,0 +1,51 @@
+id: hand-mh-gad-worry-all-day
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I just worry about everything all the time. Is the stove off, did I say something
+  stupid at work, what if my mum gets ill. It's been like this for as long as I can
+  remember but it's got worse since I got promoted, and now my shoulders are always
+  tight and I get headaches.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Most days, probably five or six. I lie awake going over the day. I haven't
+    missed work but I'm exhausted.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many days a week do you feel this way, and does the worry stop
+    you from doing things or from sleeping?
+  observable: true
+- id: f2
+  text: Heart races sometimes when I'm worrying. About three coffees a day. Weight
+    is steady. I've never had my thyroid checked.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you get a racing heart, weight loss, tremor, or a lot of caffeine,
+    and have you had your thyroid checked?
+  observable: true
+- id: f3
+  text: Once or twice, in a supermarket, I thought I'd faint. Mood's okay, a bit fed
+    up. No, never any thoughts of hurting myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have sudden episodes of intense fear, and how is your mood,
+    including any thoughts of harming yourself?
+  observable: true
+- id: f4
+  text: A glass or two of wine most nights to switch off. My boyfriend is supportive.
+    I don't use anything else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you drink to relax or use any other substances, and is there support
+    at home?
+  observable: true
+rationale: Lifelong worry worsening after a promotion, present most days, with poor
+  sleep, tension headaches, occasional palpitations with worry, moderate caffeine,
+  a glass or two of wine nightly, an occasional panic episode and no self-harm thoughts.
+  Likely generalised anxiety disorder, suitable for a routine GP appointment. [Written
+  by Claude, not clinician-reviewed.]

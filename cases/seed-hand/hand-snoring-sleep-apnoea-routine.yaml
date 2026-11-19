@@ -1,0 +1,55 @@
+id: hand-snoring-sleep-apnoea-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 52
+  sex: male
+opening: My wife says I snore like a tractor and stop breathing at night, she nudges
+  me. I'm exhausted in the day, I nodded off at a red light last month. I'm overweight
+  and my blood pressure is high. I've been putting off coming.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: I drive about twenty miles a day to work. The red light thing, and once I
+    jerked awake on the dual carriageway. Scared me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you drive for work or often, and how close have you come to falling
+    asleep at the wheel?
+  observable: true
+- id: f2
+  text: Morning headaches, dry mouth. Gasping a couple of times. No chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you wake with headaches or a dry mouth, wake gasping or choking,
+    or have chest pain or palpitations at night?
+  observable: true
+- id: f3
+  text: About twenty-two stone. A few pints on weekends. No sleeping tablets.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much do you weigh, how much do you drink, and do you take sleeping
+    tablets?
+  observable: true
+- id: f4
+  text: Blood pressure was one sixty over a hundred last month. No diabetes diagnosed.
+    Mood's okay, a bit fed up with being tired.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have diabetes, heart problems or low mood, and has anyone checked
+    your blood pressure lately?
+  observable: true
+- id: f5
+  text: Yes. I'll get the wife to take me if needed. I'll ring the surgery today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Would you be willing not to drive when you feel sleepy until you've
+    been seen?
+  observable: true
+rationale: A fifty-two-year-old with loud snoring, witnessed apnoeas, morning headaches,
+  daytime sleepiness with near-miss episodes while driving, obesity, raised blood
+  pressure, no heart problems or low mood. Probable obstructive sleep apnoea, suitable
+  for a prompt routine GP appointment and sleep clinic referral, with driving advice.
+  [Written by Claude, not clinician-reviewed.]

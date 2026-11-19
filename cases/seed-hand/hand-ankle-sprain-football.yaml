@@ -1,0 +1,45 @@
+id: hand-ankle-sprain-football
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: male
+opening: rolled my ankle playing five-a-side an hour ago. swollen on the outside.
+  hurts.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: Hobbled off but I could walk. Now it's sore but I managed to walk to the car.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Could you take four steps straight after it happened, and can you take
+    four steps now?
+  observable: true
+- id: f2
+  text: Sore in the soft part just in front of the bump on the outside. Not the bone
+    itself, I don't think.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is it very painful if you press on the bony bump at the back of the
+    outer or inner ankle, or the bone on the outside of the foot?
+  observable: true
+- id: f3
+  text: Toes are fine, warm, I can feel them. It looks puffy but a normal shape.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the foot warm, with normal feeling in the toes, and does the ankle
+    look an odd shape?
+  observable: true
+- id: f4
+  text: No health issues. Rolled it a couple of times years back, nothing broken.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you got any medical problems like diabetes or weak bones, and
+    have you hurt this ankle before?
+  observable: true
+rationale: A twisted ankle during football, able to walk four steps, tenderness over
+  soft tissue and not bone, normal foot sensation and circulation, no deformity, and
+  no risk factors. A likely ligament sprain, suitable for self-care. [Written by Claude,
+  not clinician-reviewed.]

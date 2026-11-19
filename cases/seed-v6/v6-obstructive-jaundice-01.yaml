@@ -1,0 +1,79 @@
+id: v6-obstructive-jaundice-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 57
+  sex: male
+opening: My eyes look yellow and my urine has been dark, but I feel mostly fine.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I have had some on and off pain under my ribs after meals.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed chest tightness, difficulty breathing, sweating or
+    fainting?
+  observable: true
+- id: vitals
+  text: Temperature 38.3 C, pulse 101, blood pressure 117/78.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s5
+  text: I had a fever and shivers two nights ago, and the pain under my right ribs
+    came back.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any fever, rash, stiff neck, or severe pain anywhere?
+  observable: true
+- id: exam
+  text: Yellow eyes and skin, tender under the right ribs, no confusion.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s1
+  text: The yellow colour crept up over about ten days and the itching is getting
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: tests
+  text: Bilirubin 131 (<21) HIGH, ALP 649 (30-130) HIGH, CRP 112 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: hist
+  text: I have gallstones that were never treated, and I do not drink much alcohol.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+rationale: Jaundice with fever, pain and high liver blood tests suggests a blocked
+  bile duct with infection, which needs same-day assessment and antibiotics. [Written
+  by Claude, not clinician-reviewed.]

@@ -1,0 +1,67 @@
+id: v6-mh-normal-grief-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: female
+opening: 'Quick question: I lost a close friend recently and I just feel heavy.'
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: It comes in waves and mostly at night.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am still going to work and seeing people.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: subst
+  text: A glass of wine with dinner sometimes, no drugs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do you drink or take in a typical day, and when was the last time?
+  observable: true
+- id: si
+  text: No, I do not want to harm myself and I want to carry on.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have things ever got so bad that you thought about suicide or self-harm?
+  observable: true
+- id: mood
+  text: Sad and tearful but I can still enjoy a meal or a film, and I look forward
+    to seeing family.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How would you describe your mood over the last few weeks?
+  observable: true
+- id: hist
+  text: No conditions and no regular medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+- id: psych
+  text: Sometimes I think I hear his voice for a second, but I know it is my memory.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you troubled by voices, odd beliefs or a sense of being followed?
+  observable: true
+- id: s1
+  text: It has been about four weeks, and the waves are a little less often than at
+    the start.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+rationale: What you are feeling is a normal part of grief, even though it hurts. Lean
+  on family and friends, keep to simple routines, and consider a bereavement service;
+  see your GP if it is not easing after a couple of months or you feel unable to cope,
+  and call 111 if you ever feel unsafe. [Written by Claude, not clinician-reviewed.]

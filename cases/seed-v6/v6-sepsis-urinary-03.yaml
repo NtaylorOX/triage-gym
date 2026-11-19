@@ -1,0 +1,84 @@
+id: v6-sepsis-urinary-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 82
+  sex: male
+opening: My mum seems a bit off today, probably just tired. She is not herself.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a bit of burning when I pass water for a couple of days.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: exam
+  text: Tender over the bladder and the right loin, confused about the date, and skin
+    cold and clammy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: vitals
+  text: Pulse 134, blood pressure 88/55, temperature 39.0 C, oxygen 94%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: hist
+  text: I take blood pressure tablets and had a urine infection last year.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: tests
+  text: Blood tests show white cells 25 (4-11) HIGH and CRP 242 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s1
+  text: Slowly worse over three days, but much worse since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+rationale: Low blood pressure, a fast pulse, fever and a high lactate with a urinary
+  infection mean urosepsis, which needs 999 and hospital treatment within the hour.
+  [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,33 @@
+id: hand-retinal-detachment-curtain
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: Probably a silly one. I've had loads of floaters in my right eye since yesterday
+  morning, like a swarm of gnats, and now there's a sort of grey shadow coming in
+  from the side. I'm short-sighted, always have been.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: It's grown since last night, it's now covering about a third of what I can
+    see with that eye, the outer side. Yes, flashes too, like a camera going off at
+    the corner.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the shadow growing, like a curtain across your vision, and have
+    you seen flashing lights?
+  observable: true
+- id: f2
+  text: I can read the large print but the middle is a bit wavy. No knocks. I had
+    my cataracts done on both eyes two years ago. Not that I know of in the family.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you still read with that eye, and have you had any knock to it,
+    eye surgery or a family history of detached retina?
+  observable: true
+rationale: A sudden shower of floaters, flashes and a growing outer curtain in a short-sighted
+  man with cataract surgery, with wavy central vision. Probable retinal detachment,
+  needing same-day eye specialist assessment. [Written by Claude, not clinician-reviewed.]

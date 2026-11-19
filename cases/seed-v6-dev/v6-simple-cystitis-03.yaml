@@ -1,0 +1,80 @@
+id: v6-simple-cystitis-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 18
+  sex: female
+opening: It burns when I pee and I need to go all the time.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have a new partner.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: No kidney problems, I am not pregnant, no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: s3
+  text: No blood that I can see; no vomiting; no discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
+- id: vitals
+  text: Temperature 36.7 C, pulse 82, blood pressure 118/72.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: tests
+  text: The urine dipstick was positive for leucocytes and nitrites; no bloods done.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a dipstick, blood test or scan done for this?
+  observable: true
+- id: s1
+  text: Since yesterday morning, a bit worse today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: s5
+  text: No fever, no back pain, no shaking chills.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: exam
+  text: Mild tenderness above the pubic bone, no loin tenderness.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+rationale: Burning and frequency without fever or back pain is a simple bladder infection;
+  see a GP or pharmacist in the next day or two for treatment, and sooner if you get
+  a fever or loin pain. [Written by Claude, not clinician-reviewed.]

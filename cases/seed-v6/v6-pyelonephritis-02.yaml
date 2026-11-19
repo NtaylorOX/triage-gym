@@ -1,0 +1,85 @@
+id: v6-pyelonephritis-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: female
+opening: Hi. My cystitis has not settled and I feel shivery.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a urine infection last month and finished the antibiotics.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: Three days of burning and, since yesterday, a pain in my right loin and a
+    fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and is it changing?
+  observable: true
+- id: exam
+  text: Tender over the right loin, no tenderness in the lower tummy, and the rest
+    of the examination was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt short of breath, had any chest pain, or felt dizzy or
+    clammy?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything changed with your vision, speech, balance or awareness?
+  observable: true
+- id: vitals
+  text: Temperature 38.5 C, pulse 106, blood pressure 112/68, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: s3
+  text: I have been sick once and my urine is cloudy and smells strong; no blood that
+    I can see.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: s5
+  text: Temperature 38.7 last night with shaking chills, and a sharp pain in my right
+    loin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: tests
+  text: Urine dipstick showed leucocytes 3+ and nitrites positive; white cells 14
+    HIGH, CRP 120 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+rationale: A urine infection with fever, loin pain and vomiting suggests pyelonephritis
+  that needs same-day assessment and probably antibiotics, bloods and a sample. [Written
+  by Claude, not clinician-reviewed.]

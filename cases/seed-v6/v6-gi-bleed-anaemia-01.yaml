@@ -1,0 +1,79 @@
+id: v6-gi-bleed-anaemia-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 73
+  sex: male
+opening: 'Quick question: I have had some indigestion and I feel washed out.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have had a sore stomach on and off for months.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: tests
+  text: Haemoglobin 58 g/L (130-170) LOW, urea 17 mmol/L HIGH, from my GP bloods yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s3
+  text: My stools have been black and sticky like tar for three days, and I vomited
+    some dark brown stuff this morning.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: vitals
+  text: Sitting pulse 107, lying blood pressure 105/60, standing 84/50, oxygen 96%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s1
+  text: Over about a week, worse in the last two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: hist
+  text: I take ibuprofen for arthritis and low-dose aspirin for my heart.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: exam
+  text: Pale, tender in the upper tummy, and black stool on the rectal examination.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+rationale: Black tarry stools, a haemoglobin around 60 and a fast pulse with a falling
+  blood pressure mean a significant upper gastrointestinal bleed, which needs 999.
+  [Written by Claude, not clinician-reviewed.]

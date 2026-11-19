@@ -1,0 +1,46 @@
+id: hand-ace-cough-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 61
+  sex: male
+opening: I've had a dry tickly cough for about four months, wakes me at night. I've
+  had a chest x-ray, it was clear. I started on my blood pressure tablets in the spring.
+  I keep being told it's post-viral.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: No blood, no weight loss, no sweats. I'm not breathless, I play bowls.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you coughed up blood, lost weight, had night sweats, or become
+    breathless?
+  observable: true
+- id: f2
+  text: Ramipril. I'd say it began about a month after I started it.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Which blood pressure tablet is it, and did the cough start within a
+    few weeks of starting it?
+  observable: true
+- id: f3
+  text: Ex-smoker for ten years. A bit of heartburn now and then. No wheeze.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you smoke, have heartburn, a postnasal drip, or wheeze?
+  observable: true
+- id: f4
+  text: Never any swelling. It was one thirty-four over eighty at the nurse's last
+    month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you ever had swelling of your lips, face or tongue, and what was
+    your last blood pressure?
+  observable: true
+rationale: Four months of dry tickly cough that began about a month after starting
+  ramipril, clear chest X-ray, ex-smoker with occasional heartburn, no blood, weight
+  loss, night sweats, breathlessness or lip swelling, and a blood pressure of one
+  thirty-four over eighty. Probable ACE inhibitor cough, suitable for a routine GP
+  appointment to change the tablet. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,81 @@
+id: v6-diverticulitis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 54
+  sex: male
+opening: Hello, there is a tender spot on the left of my tummy and I do not feel hungry.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I know I have diverticular disease from a scan years ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Temperature 38.4 C, pulse 94, blood pressure 126/76.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
+- id: tests
+  text: White cells 16 HIGH, CRP 139 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s3
+  text: A little bit of nausea, no vomiting, and my stools are looser with some mucus;
+    no blood.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: s5
+  text: A temperature of 38.2 and a tender lump on the left lower tummy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a temperature, a rash, a stiff neck or any severe pain?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: s1
+  text: Three days of increasing pain, which has become constant and worse when I
+    move.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: exam
+  text: Left lower tummy tenderness with guarding but no rigidity.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any new weakness, tingling, difficulty with speech or sight, or confusion?
+  observable: true
+rationale: Left-sided tummy pain with fever and a high CRP suggests acute diverticulitis,
+  which needs a same-day review for antibiotics and possibly a scan. [Written by Claude,
+  not clinician-reviewed.]

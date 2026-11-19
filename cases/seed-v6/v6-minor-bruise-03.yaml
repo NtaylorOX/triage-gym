@@ -1,0 +1,79 @@
+id: v6-minor-bruise-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 33
+  sex: male
+opening: Hi. I knocked my thigh on a table and there is a big purple bruise.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: It is sore to touch but I can walk and use the arm normally.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: hist
+  text: I take nothing regularly, no blood thinners, and I have no bleeding problems.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s1
+  text: It happened two days ago and it is turning green and yellow now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: exam
+  text: I have not been examined, but nothing looks obviously wrong to me.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: s5
+  text: No fever, no spreading redness and no severe pain, just a tender patch.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+- id: s3
+  text: No bleeding from my gums or nose, and nothing odd in my stools or urine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: vitals
+  text: 'All normal when last checked: pulse 82, blood pressure 125/85, oxygen 97%.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+rationale: A bruise that changes colour over a few days after a knock is normal; rest
+  it, use a cold pack early on, and see a GP if it keeps growing or you bruise easily
+  with no cause. [Written by Claude, not clinician-reviewed.]

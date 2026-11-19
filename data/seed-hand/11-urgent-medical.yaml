@@ -1,0 +1,242 @@
+- id: acute-angle-glaucoma
+  p: [64, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: rambling
+  open: "I've got the most awful ache around my left eye and half my head, and the lights in the cinema had rainbow circles round them, then I was sick in the loo. I thought it was a migraine but I've never had one in my life."
+  t:
+    - th: "A painful red eye with halos around lights, headache and vomiting in an older woman. Acute angle-closure glaucoma is possible and can threaten sight within hours. I need to ask about the eye itself."
+      q: "Is the left eye red, and is your vision blurred or dimmer than the other eye?"
+      a: "It's bright red, yes, and everything's misty on that side, like a steamed-up window. The other eye is fine. Even the pupil looks a bit big and odd."
+      rf: true
+    - th: "A red misty eye with a fixed-looking pupil. This fits angle-closure. Now the timing and anything that might have triggered it."
+      q: "When did it start, and have you taken any new tablets or eye drops, or been in a dark room for a long time?"
+      a: "It started in the film about two hours ago. It was dark in there of course. I took a cold remedy with the decongestant in it this morning because of my nose."
+    - th: "Dark room and a decongestant are both known triggers. She needs an eye specialist today. A last check on other neurological signs to make sure it is not a stroke."
+      q: "Do you have any weakness, numbness, slurred speech or double vision?"
+      a: "No, nothing like that. It's just my eye and head, and I feel sick."
+  fin:
+    th: "A painful red left eye with halos, misty vision, a mid-dilated pupil and vomiting, triggered by a dark room and a decongestant. Probable acute angle-closure glaucoma, needing same-day eye specialist care."
+    advice: "This could be a sudden rise of pressure inside your eye, which can damage your sight permanently if it isn't treated within hours. Please go to A&E or an emergency eye department now, and don't drive yourself. Don't take any more of the cold remedy, and tell them you took a decongestant this morning. Call 999 if you get weakness, speech trouble or become very drowsy."
+
+- id: retinal-detachment-curtain
+  p: [58, male]
+  gold: urgent
+  style: minimising
+  open: "Probably a silly one. I've had loads of floaters in my right eye since yesterday morning, like a swarm of gnats, and now there's a sort of grey shadow coming in from the side. I'm short-sighted, always have been."
+  t:
+    - th: "A sudden shower of floaters followed by a spreading shadow in a short-sighted man is a retinal tear or detachment until proven otherwise, and sight depends on speed. I need to clarify the shadow."
+      q: "Is the shadow growing, like a curtain across your vision, and have you seen flashing lights?"
+      a: "It's grown since last night, it's now covering about a third of what I can see with that eye, the outer side. Yes, flashes too, like a camera going off at the corner."
+      rf: true
+    - th: "A growing curtain with flashes strongly suggests a retinal detachment. I need to know the central vision, any injury, and the history."
+      q: "Can you still read with that eye, and have you had any knock to it, eye surgery or a family history of detached retina?"
+      a: "I can read the large print but the middle is a bit wavy. No knocks. I had my cataracts done on both eyes two years ago. Not that I know of in the family."
+  fin:
+    th: "A sudden shower of floaters, flashes and a growing outer curtain in a short-sighted man with cataract surgery, with wavy central vision. Probable retinal detachment, needing same-day eye specialist assessment."
+    advice: "This sounds like the lining at the back of your eye starting to peel away, which can be fixed if it's caught quickly but can cause permanent blindness if it isn't. Please go to an emergency eye department or A&E today, now rather than tomorrow. Don't drive yourself, and don't lie flat or do heavy lifting on the way."
+
+- id: pneumonia-elderly-confused-mild
+  p: [79, male]
+  gold: urgent
+  style: low_literacy
+  open: "me dad's got a cough for a week and now he's gone hot and keeps saying he's tired. he wont eat. he is 79 and had a stroke last year"
+  t:
+    - th: "An elderly man with a week of cough, heat, tiredness and poor intake. This could be pneumonia. I need to check his breathing and how alert he is."
+      q: "Is he breathing fast or noisily, and is he awake and talking normal sense?"
+      a: "he's a bit puffy when he talks and I can hear a rattle. he knows who i am. a bit slow to answer. he said what day is it this morning"
+      rf: true
+    - th: "A rattle, breathlessness while talking and some slowness. I want the numbers if possible: temperature and oxygen."
+      q: "Have you got a thermometer, and has anyone checked his oxygen with a finger clip?"
+      a: "its 38.2. we have no clip. the district nurse came tuesday and said his oxygen was alright, 96"
+    - th: "A temperature of 38.2 and a nurse's oxygen reading of 96 earlier in the week, which may no longer apply. He has a cough, rattle and slow thinking. He needs to be assessed today. Check fluids and whether he is passing urine."
+      q: "Has he been drinking, and has he passed any urine today?"
+      a: "very little drinks since yesterday. i dont think hes been to the toilet today, his pad is dry"
+      rf: true
+  fin:
+    th: "A week of cough, a fever of 38.2, a chest rattle, breathlessness when talking, new slowness and almost no drinking or urine. Probable pneumonia with dehydration in a frail man after a stroke. Same-day hospital assessment, ambulance if he worsens."
+    advice: "This could be a chest infection that's got worse, and with so little to drink and a dry pad he needs checking at hospital today. Please take him to A&E now or call 999 if you can't get him there easily. Bring his medicine list and sit him upright. If he gets very breathless, blue, confused or hard to wake, call 999 straight away."
+
+- id: diverticulitis-left-sided
+  p: [52, female]
+  gold: urgent
+  style: embarrassed
+  open: "I'm a bit mortified but I've had pain low on the left side of my tummy for three days, getting worse, and my bowels have been all over the place. Had a chicken burger Saturday, wondered if that's it."
+  t:
+    - th: "Left lower abdominal pain worsening over three days with bowel change. Diverticulitis is possible. I need to know about fever and the pain pattern."
+      q: "Have you had a temperature or the shivers, and is the pain constant or colicky?"
+      a: "I felt hot and cold last night. Didn't take it. The pain is there all the time now, a dull ache with sharp bits if I walk, and it hurts to press."
+    - th: "Constant pain with tenderness and possible fever. I need to rule out bleeding, blockage or perforation."
+      q: "Have you seen any blood in your stool, vomited, or has your tummy become swollen or rock hard?"
+      a: "A little red blood last night, just on the paper. I was sick once this morning. Tummy is a bit bloated but not hard. I'm very embarrassed to be telling you this."
+    - th: "Some bleeding, a vomit, bloating and likely fever. Not a surgical abdomen from this description, but she needs same-day assessment with blood tests. A final check on vitals."
+      q: "Has anyone checked your temperature or pulse today, and have you been drinking normally?"
+      a: "I found the thermometer, it's 38.0. I can't keep much down. I had a sip of tea and felt sick again."
+      rf: true
+  fin:
+    th: "Three days of worsening constant left lower abdominal pain, a temperature of 38.0, vomiting, some blood on the paper and poor intake. Probable complicated diverticulitis, needing same-day assessment, blood tests and possibly a scan."
+    advice: "This could be an infected pouch in the bowel wall, which is common and treatable but needs a check today because you have a fever and can't keep fluids down. Please go to A&E or urgent care now. Please don't be embarrassed, they see this every day. Go straight to A&E by 999 if the pain suddenly becomes severe or your tummy goes hard."
+
+- id: dental-abscess-facial-swelling
+  p: [36, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: plain
+  open: "Had toothache for a week and today the left side of my face has swollen up and the eye is half shut. I can open my mouth but not very wide. No dentist will see me until Thursday."
+  t:
+    - th: "A dental abscess with spreading facial swelling and an eye closing. This can spread to the neck or orbit. I need to check for airway or swallowing problems."
+      q: "Is it difficult to swallow or breathe, or is the swelling spreading under your jaw or down your neck?"
+      a: "Swallowing's sore but I can do it. Breathing's fine. The swelling goes down under my jaw a bit now, it wasn't there this morning."
+      rf: true
+    - th: "Swelling is spreading below the jaw within hours. Now a check for fever and how far he can open his mouth."
+      q: "Have you got a temperature, and can you fit two fingers in your mouth between your teeth?"
+      a: "It was 38.6 an hour ago. I can only fit one finger. And my voice sounds a bit funny, my wife noticed."
+      rf: true
+    - th: "A fever of 38.6, a narrow mouth opening and a changed voice with a spreading neck swelling. This could be a deep neck infection, and needs hospital today. One more check on the eye."
+      q: "Is your vision normal and does it hurt when you move the eye on that side?"
+      a: "Vision's fine, I just can't open it very much because of the puffiness. Moving it is okay."
+  fin:
+    th: "A week of toothache then rapidly spreading facial and submandibular swelling, a fever of 38.6, a reduced mouth opening and a changed voice. A spreading dental infection with a threat to the airway needs hospital assessment today, ambulance if breathing changes."
+    advice: "This is an infection from the tooth spreading into your face and neck, and it can become dangerous quickly. Please go to A&E now, not a dentist on Thursday, and ask your wife to drive. Call 999 if you have any trouble breathing, can't swallow your saliva, or the swelling spreads further."
+
+- id: febrile-infant-six-months
+  p: [1, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: anxious
+  open: "My daughter is six months old and she's had a fever since this afternoon, she's grizzly and won't feed properly. First baby so I don't know what's normal. Is it just teething?"
+  t:
+    - th: "A six-month-old with a fever, irritability and poor feeding. Most causes are viral, but a baby this young needs the danger signs checked. I need the temperature and how she looks."
+      q: "What is her temperature, and is she alert and looking at you, or floppy and sleepy?"
+      a: "39.2 under her arm. She's looking at me and crying when I pick her up, but then she stares and goes limp a bit. She seems more tired than she should be."
+      rf: true
+    - th: "A high temperature with a limp, staring, tired baby is concerning. Next the skin, breathing and hydration."
+      q: "Is she breathing fast or hard, are there any spots that don't fade under a glass, and how many wet nappies has she had?"
+      a: "Breathing's quick, I think, her tummy goes in and out. No spots I can see. Just one wet nappy today and that was at lunchtime."
+      rf: true
+    - th: "Fast breathing, only one wet nappy and drowsiness in a feverish baby. She needs same-day paediatric assessment. Check the soft spot and vaccination."
+      q: "Is the soft spot on top of her head bulging or sunken, and has she had her usual injections?"
+      a: "It looks a bit flat or sunken I think. She's had her eight-week and sixteen-week jabs. She hasn't had a cold or anything."
+  fin:
+    th: "A six-month-old with a fever of 39.2, drowsy and limp episodes, fast breathing, one wet nappy and a flat or sunken fontanelle. Dehydration and a serious bacterial infection must be excluded today."
+    advice: "Because your baby is limp and tired, breathing fast and has hardly wet any nappies, she needs to be seen by children's doctors right now. Please take her to A&E straight away, or call 999 if she becomes very floppy, hard to wake, blue or develops a rash that doesn't fade under a glass. Bring her red book and don't give extra paracetamol beyond the dose on the bottle."
+
+- id: head-injury-warfarin-fall
+  p: [81, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: minimising
+  open: "Oh I'm fine, I just slipped on the mat and caught the side of my head on the radiator this morning. A bit of a bump. My son says I should ring someone because of the warfarin."
+  t:
+    - th: "A head injury in an older woman on warfarin has a high risk of delayed bleeding, even when she feels well. I need the symptoms since, and when it happened."
+      q: "Have you had any headache, sickness, drowsiness or confusion since the fall, and what time did it happen?"
+      a: "About half past eight. I've had a bit of a headache and I felt sick at lunch but I put that down to my breakfast. I did have a lie down this afternoon, that's not like me."
+      rf: true
+    - th: "A new headache, sickness and unusual sleepiness after a head injury on an anticoagulant. This is a warning for intracranial bleeding. I need to check for blackouts and any bleeding from the head."
+      q: "Did you black out at all, and is the bump bleeding, swelling or very painful?"
+      a: "I don't think so but I don't remember actually getting up off the floor. There's a lump the size of an egg and it bled a lot at first, I put a tea towel on it."
+      rf: true
+  fin:
+    th: "A fall with a head injury on warfarin, a bleeding egg-sized lump, no memory of getting up, then headache, sickness and unusual sleepiness. Intracranial bleeding must be excluded today with a head scan, and she should not drive or wait."
+    advice: "Because you take warfarin, a knock to the head can cause slow bleeding inside even if you feel okay at first, and you have a headache, sickness and sleepiness. You need a head scan today, so please go to A&E now and ask your son to take you. Call 999 if you become drowsy, confused, vomit again or have a fit. Bring your warfarin book and your latest INR."
+
+- id: new-af-palpitations
+  p: [67, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: rambling
+  open: "So I was out walking Barney and my heart just started going, like a bag of washing in a spin cycle, not regular at all, and I've felt a bit lightheaded since. It's been about three hours now. I've never had it before apart from after too much coffee."
+  t:
+    - th: "A sudden irregular fast heartbeat with light-headedness lasting three hours. This could be atrial fibrillation. The danger signs are chest pain, breathlessness or fainting. I will ask those first."
+      q: "Have you had any chest pain or pressure, trouble breathing, or fainting or nearly fainting?"
+      a: "No chest pain. I'm a bit puffed on the stairs but I put that down to being sixty-seven. I did go grey and had to sit on a wall for a minute, but I didn't pass out."
+      rf: true
+    - th: "Near-faint and some breathlessness with an irregular rapid pulse. I need the numbers if he can take them."
+      q: "Have you got a blood pressure machine or a watch that gives a pulse, and what does it say?"
+      a: "I have the cuff. It gave 104 over 68 and a pulse of 148, and an irregular heartbeat sign flashing."
+      rf: true
+    - th: "A pulse of 148 and a blood pressure of 104 over 68, with near-fainting. This is fast atrial fibrillation with borderline blood pressure. He needs same-day assessment and an ECG. Check for stroke and risk factors."
+      q: "Have you got any face, arm or speech problems, and do you have high blood pressure, diabetes or heart problems?"
+      a: "No weakness or speech problems. I'm on blood pressure tablets, ramipril. My dad had a stroke at seventy."
+  fin:
+    th: "A sudden irregular rapid pulse of 148 for three hours with a blood pressure of 104 over 68, near-fainting, breathlessness on stairs and hypertension. New fast atrial fibrillation with borderline blood pressure needs an ECG and same-day treatment."
+    advice: "Your heart is beating fast and irregularly, and your blood pressure is on the low side, so you need a heart tracing and treatment today. Please go to A&E now and ask someone to drive you or call 999 if no one is available. Sit down and rest rather than walking. Call 999 if you get chest pain, faint, get much more breathless, or notice any weakness or speech trouble."
+
+- id: cauda-equina-back-pain
+  p: [44, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: vague
+  open: "I've had a bad back for about a week, I thought I'd lifted something wrong at work. But today there's a weird thing when I sit down on the loo, I can't really feel the toilet paper, if that makes sense? Sorry that's gross."
+  t:
+    - th: "Back pain with reduced sensation around the saddle area is a warning of cauda equina syndrome, which can cause permanent paralysis and incontinence if not treated within hours. I need to explore the bladder, bowel and legs."
+      q: "Have you had any change in passing urine, like difficulty starting, not feeling when your bladder is full, or leaking?"
+      a: "Now you mention it, I had to really strain this morning and it just trickled. I didn't feel the need to go like normal. I haven't wet myself yet."
+      rf: true
+    - th: "A bladder change with saddle numbness. This strongly suggests cauda equina. I should check the bowel, the legs and the course of the back pain."
+      q: "Is there any weakness or numbness in either leg, pain shooting down the leg, or a change in your bowels?"
+      a: "Both legs feel a bit heavy and my right foot is kind of tingly. The pain runs down the back of my right leg to the heel. Bowels, I haven't been since yesterday, but I don't really feel the urge."
+      rf: true
+  fin:
+    th: "A week of back pain with new saddle numbness, reduced bladder sensation and trickling, heavy legs, a tingly right foot and no bowel urge. Probable cauda equina syndrome, which needs an emergency scan and surgical assessment today, as soon as possible."
+    advice: "These symptoms can mean the nerves at the bottom of the spine are being squeezed, and treating it quickly can prevent lasting damage to your bladder, bowel and legs. Please go to A&E now and say 'possible cauda equina syndrome', rather than booking a GP appointment. Don't drive yourself. If you can't get there quickly, call 999."
+
+- id: heart-failure-decompensating
+  p: [74, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: plain
+  open: "I have heart failure and my ankles have ballooned this week and I'm out of breath going to the toilet. I had to sleep sitting up last night. I've upped my water tablet like the nurse said before but it's not shifting."
+  t:
+    - th: "A person with known heart failure with more swelling, breathlessness on small effort and needing to sit up to sleep. This is a decompensation. I need to know how bad the breathlessness is at rest."
+      q: "Are you short of breath when sitting still or talking, and are you coughing up any pink or frothy phlegm?"
+      a: "Not too bad sitting but I run out of puff after a few words. There's a bit of a wet cough, no pink stuff though."
+      rf: true
+    - th: "Breathless when talking and a wet cough. Next, the weight and urine response, which show how much fluid is on board."
+      q: "Have you weighed yourself recently compared to your usual, and are you passing much water after the extra tablet?"
+      a: "I weigh every morning on the heart nurse's advice. I'm up 4 kilos in a week. The extra tablet only made me pass a little, I think the usual stuff is not working."
+    - th: "A gain of 4 kilos in a week and a poor response to extra diuretic. Next the vital signs and any chest pain or palpitations."
+      q: "Have you any chest pain or palpitations, and do you know your oxygen level or blood pressure from today?"
+      a: "No chest pain. Oxygen was 92 on the clip, pulse 98. I haven't done the blood pressure, battery's flat."
+  fin:
+    th: "Known heart failure with a gain of 4 kilos in a week, orthopnoea, breathlessness on talking, a wet cough, a poor response to extra diuretic and oxygen of 92 with a pulse of 98. Decompensated heart failure needing same-day treatment, probably intravenous diuretic."
+    advice: "Your heart failure has flared up and tablets at home aren't clearing the fluid, so you need treatment today, probably water tablets through a drip. Please go to A&E now or ask your heart failure nurse for an urgent same-day visit if they can see you within the hour. Sit upright while you wait. Call 999 if you get chest pain, become very breathless or your lips turn blue."
+
+- id: acute-pancreatitis-alcohol
+  p: [41, male]
+  gold: urgent
+  style: minimising
+  open: "Gut ache up in the middle that goes right through to my back since last night. I've been sick four times. Had a heavy weekend, a lot of lagers, so I reckon it's the hangover from hell. I'm a bit ashamed."
+  t:
+    - th: "Severe epigastric pain going through to the back with repeated vomiting after heavy drinking. Acute pancreatitis is likely. I need to know the severity and what eases it."
+      q: "Is the pain constant, and does leaning forward or lying curled up ease it?"
+      a: "Constant, horrible, never lets up. Curled up on my side is slightly better, lying flat is worse. Paracetamol did nothing."
+      rf: true
+    - th: "A constant pain better curled up and not helped by paracetamol. Now, signs of dehydration or severity."
+      q: "Are you able to keep any fluids down, are you passing urine, and do you feel dizzy standing up?"
+      a: "Can't keep water down. Haven't passed much since last night, it's dark orange. I went dizzy when I stood to be sick."
+      rf: true
+    - th: "Dehydration with dizziness and dark urine. Fever, yellowing or gallstone history would change the picture. One last check."
+      q: "Have you got a fever or yellow skin or eyes, and have you had gallstones or pancreas trouble before?"
+      a: "No yellow. Felt a bit hot. Never had gallstones. My dad had pancreatitis from drinking, come to think of it."
+  fin:
+    th: "Constant epigastric pain through to the back after heavy drinking, repeated vomiting, dark scanty urine, dizziness, and a father with pancreatitis. Probable acute pancreatitis, which needs same-day blood tests and intravenous fluids."
+    advice: "This sounds like inflammation of the pancreas, which is a recognised effect of heavy drinking and needs hospital treatment with fluids and pain relief. Please go to A&E now, and don't be ashamed, they will just want to help. Don't drive yourself. Call 999 if you become confused, short of breath or the pain suddenly gets worse."
+
+- id: hip-fracture-fall-elderly
+  p: [86, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: stoic
+  open: "I had a tumble in the kitchen about an hour ago, I'm sitting on the floor and I can't get up. My left leg feels all wrong and the foot's turned out. I didn't want to call my neighbour."
+  t:
+    - th: "An older woman who fell and has a turned-out leg and cannot get up. Hip fracture is likely. I need to know about injury elsewhere, and whether she hit her head."
+      q: "Did you hit your head or lose consciousness, and can you move the leg or take any weight?"
+      a: "No, I didn't hit my head. I tried to stand and it was agony in the groin, I can't put anything through it. I can wiggle my toes."
+      rf: true
+    - th: "Severe groin pain, no weight-bearing and an externally rotated leg. This is a probable hip fracture. Check that she is warm, comfortable and has what she needs."
+      q: "Are you on blood thinners, are you cold or shaky, and is there a phone with you now?"
+      a: "I take apixaban for my heart. I'm a bit chilly on the lino. I have my pendant on, and my phone is on the side."
+  fin:
+    th: "A fall with a shortened externally rotated left leg, severe groin pain and no weight-bearing, on apixaban, lying on a cold floor. A probable hip fracture needing an ambulance and orthopaedic surgery."
+    advice: "This could well be a broken hip, so please don't try to get up. Press your pendant or call 999 now and tell them you are on apixaban. Stay as still as you can, pull a blanket or coat down to cover yourself and keep warm if it's within reach, and don't eat or drink in case you need an operation."

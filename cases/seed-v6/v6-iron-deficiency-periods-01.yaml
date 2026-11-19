@@ -1,0 +1,86 @@
+id: v6-iron-deficiency-periods-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 41
+  sex: female
+opening: 'Quick question: I have been so tired for months and I get breathless on
+  the stairs.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: My periods have been very heavy for a year.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I eat very little red meat.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+- id: hist
+  text: Heavy periods, no medicines, I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Are you on any medication, have you any ongoing conditions, and is
+    pregnancy possible?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: tests
+  text: Haemoglobin 107 g/L (120-150) LOW, ferritin 9 LOW from my GP bloods; no other
+    results.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Pale inside the lower eyelids, otherwise normal, with a soft tummy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination show when someone last checked you?
+  observable: true
+- id: s1
+  text: It has crept up over four months and has not changed in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: vitals
+  text: Pulse 84, blood pressure 117/70, oxygen 98%, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: s2
+  text: A bit breathless with effort and my heart thumps on stairs, but no chest pain
+    or fainting.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Do you have any chest pain, breathlessness, sweating or feeling faint?
+  observable: true
+rationale: A mildly low haemoglobin with low iron stores is common with heavy periods
+  and is not an emergency. [Written by Claude, not clinician-reviewed.]

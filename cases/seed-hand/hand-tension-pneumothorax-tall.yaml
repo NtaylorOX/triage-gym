@@ -1,0 +1,37 @@
+id: hand-tension-pneumothorax-tall
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: male
+opening: I've got this sharp pain on the left side of my chest and I can't get a full
+  breath. Came on while I was playing Xbox, bit odd. I'm 6'3 and thin if that matters.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: I'm doing okay talking but I have to stop every few words. It's a lot worse
+    than an hour ago. I feel kind of tight and my heart's going fast.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your breathing right now, can you speak a full sentence without
+    stopping, and is it getting worse?
+  observable: true
+- id: f2
+  text: Watch says 128 for heart rate. Oxygen it says 89 which seems low. My lips
+    feel tingly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have a pulse oximeter or smartwatch, and what does it say for
+    your pulse and oxygen?
+  observable: true
+- id: f3
+  text: I vape a lot. Never happened before. Please just tell me what to do.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you smoke or vape, and has this ever happened before?
+  observable: true
+rationale: Sudden left chest pain with progressive breathlessness, a heart rate of
+  128 and oxygen of 89 in a tall thin young vaper. This is a probable large or tension
+  pneumothorax, which is a life-threatening emergency. [Written by Claude, not clinician-reviewed.]

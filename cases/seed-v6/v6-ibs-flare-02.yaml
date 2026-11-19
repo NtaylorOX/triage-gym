@@ -1,0 +1,90 @@
+id: v6-ibs-flare-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: Hello, I get stomach pains that ease after I go to the toilet, and it keeps
+  coming back.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: Dairy seems to make it worse.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: It is worse when I am stressed.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: Blood tests, coeliac screen and a stool test for calprotectin were all normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s1
+  text: On and off for over a year; worse for the past three weeks, but no change
+    this week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you last feel completely normal, and what has changed since
+    then?
+  observable: true
+- id: vitals
+  text: Pulse 76, blood pressure 121/74, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What do your observations look like, such as pulse, blood pressure,
+    temperature and oxygen?
+  observable: true
+- id: s5
+  text: No fever, no night-time symptoms, and the pain is mild to moderate.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s3
+  text: No blood in my stools and no vomiting; I have not lost any weight.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: hist
+  text: No medicines; no family history of bowel cancer.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: exam
+  text: Soft tummy with mild tenderness across the lower part, no lumps.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+rationale: Long-standing crampy pain and changing bowel habit with normal bloods and
+  a normal calprotectin is irritable bowel syndrome; book a GP appointment in a few
+  days to review diet and treatment. [Written by Claude, not clinician-reviewed.]

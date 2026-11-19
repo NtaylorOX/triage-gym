@@ -1,0 +1,78 @@
+id: v6-carbon-monoxide-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 38
+  sex: male
+opening: Hello, we have all been tired and headachy this week, I cannot work out why.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: We had the gas boiler on a lot this week during the cold snap.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s4
+  text: I feel muddled and have vision problems, and I nearly fainted this morning.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+- id: hist
+  text: No medical problems; my boiler has not been serviced for three years.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s1
+  text: It has built up over a week and it gets better when I am away from the house.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+- id: tests
+  text: The fire service meter showed carbon monoxide at 104 ppm in the kitchen; the
+    COHb on my blood gas was 34.0% (below 3 normally).
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood in what you cough, bring up, pass or wipe?
+  observable: true
+- id: s2
+  text: I have chest tightness, and my heart is racing even when I rest.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: vitals
+  text: Pulse 112, blood pressure 144/90; oxygen 100% on the finger probe, which can
+    be falsely normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: exam
+  text: Cherry-pink flushed skin, unsteady walking, and slow thinking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+rationale: Headaches, dizziness and confusion in several people at home that improve
+  away from it, with a high carboxyhaemoglobin, is carbon monoxide poisoning; leave
+  the house and call 999. [Written by Claude, not clinician-reviewed.]

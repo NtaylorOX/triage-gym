@@ -1,0 +1,85 @@
+id: v6-diabetic-foot-infection-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 78
+  sex: male
+opening: Hi. My toe looks red and puffy, I think I knocked it last week.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a blister from new shoes that burst.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I do not feel much in my feet because of my diabetes.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: I have had sweats and chills since yesterday and the foot is throbbing.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s1
+  text: It started ten days ago, with redness spreading up the foot over the last
+    two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: exam
+  text: A deep ulcer on the ball of the foot with pus, redness up past the ankle and
+    a faint pulse.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: tests
+  text: Glucose 20.5 mmol/L, white cells 15 (4-11) HIGH, CRP 139 (<5) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: vitals
+  text: Temperature 38.7 C, pulse 111, blood pressure 121/73.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
+- id: hist
+  text: Type 2 diabetes for fifteen years, on metformin and insulin, with poor numbness
+    in both feet.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+rationale: A deep infected foot ulcer with spreading redness, fever and a high glucose
+  in diabetes can threaten the limb, so you need to be seen in hospital today. [Written
+  by Claude, not clinician-reviewed.]

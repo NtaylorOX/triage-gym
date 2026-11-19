@@ -1,0 +1,81 @@
+id: v6-perforated-viscus-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: female
+opening: Hi. My stomach is a bit sore and I would rather lie still, it is probably
+  indigestion.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I take diclofenac for arthritis and I have had a bit of indigestion lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have vomited once; no blood, but I have not passed wind.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+- id: s5
+  text: Fever of 38.2 and the pain is severe; every bump in the car made it worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: No medical conditions, no regular medicines, and pregnancy is not possible.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: exam
+  text: The tummy is rigid and board-like, with tenderness all over and no bowel sounds.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: s2
+  text: 'No, nothing like that: no chest pain, no breathlessness, no fainting.'
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: tests
+  text: Air under the diaphragm on the chest X-ray and white cells 21 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: vitals
+  text: Pulse 127, blood pressure 99/62, temperature 38.5 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: s1
+  text: It began suddenly three hours ago in the upper tummy and it is spread all
+    over now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you walk me through how this started and what it has done since?
+  observable: true
+rationale: Sudden severe tummy pain with a rigid abdomen and free air under the diaphragm
+  is a perforation with peritonitis and needs 999 for emergency surgery. [Written
+  by Claude, not clinician-reviewed.]

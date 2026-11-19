@@ -1,0 +1,47 @@
+id: hand-acne-adult-scarring-worry
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 24
+  sex: female
+opening: my skin is a mess, constant spots on my chin and jaw, a few big sore ones
+  that leave marks. I've tried everything from Boots. im starting a new job and it's
+  really getting me down
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Yeah some are like hard lumps that hurt for ages, no crusting. They leave
+    dark marks and sometimes little dents.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are the sore spots deep, hard lumps under the skin, and do any of them
+    weep, crust or bleed?
+  observable: true
+- id: f2
+  text: Periods are all over the place, maybe every six weeks or more. A few hairs
+    on my chin I pluck. I'm not pregnant, we use condoms.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are your periods regular, do you have extra hair growth, and are you
+    pregnant or trying to get pregnant?
+  observable: true
+- id: f3
+  text: Pretty down about it. I've cancelled some nights out. I don't feel hopeless,
+    it's just the skin and I hate looking in the mirror.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood, and has the skin made you want to avoid people or
+    stop doing things?
+  observable: true
+- id: f4
+  text: Nothing regular apart from a protein shake and some biotin. No allergies.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What medicines or supplements do you take, and do you have any allergies?
+  observable: true
+rationale: Persistent deep jaw acne with scarring, irregular periods and chin hair
+  that suggest polycystic ovary syndrome, a low mood tied to her skin without hopelessness,
+  no pregnancy, no regular medicines other than biotin. Routine GP appointment for
+  acne treatment and a hormone check. [Written by Claude, not clinician-reviewed.]

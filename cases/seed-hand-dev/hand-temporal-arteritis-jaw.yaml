@@ -1,0 +1,42 @@
+id: hand-temporal-arteritis-jaw
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 72
+  sex: female
+opening: I wouldn't normally ring but my head has been sore for about two weeks, mostly
+  over my right temple, and even brushing my hair hurts. I've also been aching and
+  a bit off my food.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: Well, yesterday the right eye went a bit blurry for a minute or two and then
+    came back. I thought I was tired.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you noticed any change in your vision, like blurring, double vision
+    or a dark patch, in either eye?
+  observable: true
+- id: f2
+  text: My jaw does get tired when I eat toast, I've been avoiding crusts. And my
+    shoulders are stiff in the mornings, I've had a few night sweats.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does your jaw ache or tire when you chew, and have you had fever, sweats
+    or aching in your shoulders and hips?
+  observable: true
+- id: f3
+  text: The GP did bloods on Monday. She rang me and said the inflammation one was
+    very high, 98 I think she said, and to wait for an appointment next week. I'm
+    only on a blood pressure tablet.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any blood tests recently, and are you on steroids or any
+    other regular medicines?
+  observable: true
+rationale: New temple headache, scalp tenderness, a transient blurring in the right
+  eye, jaw tiredness when chewing, shoulder stiffness, sweats and an inflammatory
+  marker of 98. Giant cell arteritis is likely and she needs steroids today to protect
+  her sight. [Written by Claude, not clinician-reviewed.]

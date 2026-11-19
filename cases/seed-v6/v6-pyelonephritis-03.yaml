@@ -1,0 +1,89 @@
+id: v6-pyelonephritis-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 26
+  sex: female
+opening: Sorry to bother you, I have had a burning feeling when I pass water and now
+  I have a sore back.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a urine infection last month and finished the antibiotics.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am drinking lots but still feel rough.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s5
+  text: Temperature 38.7 last night with shaking chills, and a sharp pain in my right
+    loin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there a fever, a rash that does not fade, a stiff neck, or pain
+    that is severe?
+  observable: true
+- id: s3
+  text: I have been sick once and my urine is cloudy and smells strong; no blood that
+    I can see.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: tests
+  text: Urine dipstick showed leucocytes 3+ and nitrites positive; white cells 15
+    HIGH, CRP 132 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any recent test results, such as bloods, an ECG or scans?
+  observable: true
+- id: vitals
+  text: Temperature 38.6 C, pulse 102, blood pressure 108/64, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a recent set of vital signs or readings from a home monitor?
+  observable: true
+- id: exam
+  text: Tender over the right loin, no tenderness in the lower tummy, and the rest
+    of the examination was normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your medical history, what medicines do you take, and is pregnancy
+    possible?
+  observable: true
+- id: s1
+  text: Three days of burning and, since yesterday, a pain in my right loin and a
+    fever.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any weakness, numbness, trouble speaking, vision changes or confusion?
+  observable: true
+rationale: A urine infection with fever, loin pain and vomiting suggests pyelonephritis
+  that needs same-day assessment and probably antibiotics, bloods and a sample. [Written
+  by Claude, not clinician-reviewed.]

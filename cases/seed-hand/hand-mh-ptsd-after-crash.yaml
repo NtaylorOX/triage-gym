@@ -1,0 +1,49 @@
+id: hand-mh-ptsd-after-crash
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 37
+  sex: female
+opening: I was in a car accident in the spring. I wasn't badly hurt but since then
+  I get flashbacks, I don't sleep, I can't be in a car without gripping the door.
+  My partner says I'm not the same. I'm snappy and I jump at everything.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Nightmares three or four times a week. The flashbacks come when I hear brakes,
+    I feel like I'm there for a few seconds, sweaty and shaking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often do the flashbacks or nightmares happen, and do you ever feel
+    like you're back in the accident?
+  observable: true
+- id: f2
+  text: I've stopped driving, I take the bus. I'm working but I'm shattered and I
+    snapped at a customer last week.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you avoiding driving or other things because of it, and are you
+    managing at work?
+  observable: true
+- id: f3
+  text: No thoughts like that. A glass of wine most nights to help me drop off, more
+    at weekends.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any thoughts of harming yourself or that you'd be better
+    off dead, and how much are you drinking?
+  observable: true
+- id: f4
+  text: No head injury. Bruised ribs but they healed. My memory's okay apart from
+    being forgetful when I'm tired.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you have a head injury or other injury in the accident, and have
+    you any ongoing pain or memory problems?
+  observable: true
+rationale: Months of nightmares, flashbacks, avoidance of driving, irritability and
+  poor sleep after a car accident, still working, no suicidal thoughts, moderate nightly
+  alcohol and no head injury. Likely post-traumatic stress disorder for a routine
+  GP appointment and trauma-focused therapy. [Written by Claude, not clinician-reviewed.]

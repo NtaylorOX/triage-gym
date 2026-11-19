@@ -1,0 +1,168 @@
+- id: mh-suicide-intent-tonight
+  p: [38, male]
+  split: dev
+  gold: emergency
+  style: flat
+  open: "I'm not really sure why I'm writing. Everything fell apart this week, I lost the job, my wife has taken the kids to her mum's. I just don't see the point in carrying on. I've been sat in the car outside the house for hours."
+  t:
+    - th: "He describes losing his job and family, hopelessness and sitting alone for hours. The phrase about not carrying on needs to be asked about directly and kindly. I will ask about suicide plainly."
+      q: "I'm really sorry, that is a lot to lose in one week. When you say you don't see the point, are you thinking about ending your life?"
+      a: "Yeah. I think I am. I've thought about it a lot since Tuesday and tonight it feels like the only thing that makes sense."
+      rf: true
+    - th: "Active suicidal thoughts that are getting stronger tonight. I need to know whether he has a plan and the means, and whether he intends to act, without going into detail."
+      q: "Have you decided how or when, and do you have anything with you now that you'd use to hurt yourself?"
+      a: "I've got it worked out, yes. I'd do it tonight once it's quiet. It's with me here, I don't want to say more. I don't know why I'm telling you."
+      rf: true
+    - th: "A plan, the means at hand, intent for tonight and he is alone. This is an emergency. I want to keep him talking and get a person with him, and confirm where he is."
+      q: "Thank you for telling me, that took courage. Is there anyone who could be with you right now, and can you tell me roughly where you are?"
+      a: "My brother lives ten minutes away. I'm in the car park near the old retail park. I don't really want him to know."
+  fin:
+    th: "Hopelessness after losing his job and family, active suicidal thoughts with a plan, the means with him, intent to act tonight, and he is alone. This is immediate risk to life. He needs emergency help and a person with him now."
+    advice: "I'm really glad you told me, and I'm taking what you've said seriously. You don't have to go through tonight alone. Please call 999 now and tell them where you are and that you're thinking of ending your life, or let me help you ring your brother to come to you. Please put whatever you have with you out of reach, in the boot or away from you, until help arrives. If you can, also ring Samaritans on 116 123. Please stay on the line with someone."
+
+- id: mh-overdose-just-taken
+  p: [24, female]
+  gold: emergency
+  style: tearful
+  open: "I've done something stupid. I had a horrible row with my boyfriend and I took a load of my tablets about twenty minutes ago and now I'm scared. I don't think I want to die actually."
+  t:
+    - th: "She says she has taken too many tablets in the last twenty minutes and now feels scared. This is a medical emergency regardless of intent, and time matters. I need what she took, but without exploring details beyond what is needed for the ambulance."
+      q: "Thank you for telling me, you did the right thing. Do you know what you took, and are you feeling sick, drowsy or unwell yet?"
+      a: "It's my tablets, a mix of the ones from the bathroom and my prescription ones. I feel a bit sick and a bit dizzy. My mouth is dry."
+      rf: true
+    - th: "A mixed tablet overdose twenty minutes ago with symptoms starting. Some overdoses are silent at first and still dangerous, so she needs hospital now. Check she is not alone and whether she is still at risk."
+      q: "Are you on your own, and do you feel safe not to take anything else while we get you help?"
+      a: "My flatmate is in her room. I won't take any more, I promise. I'm really scared now."
+      rf: true
+  fin:
+    th: "A deliberate tablet overdose about twenty minutes ago after a row, now sick and dizzy, with a flatmate in the flat and regret expressed. This is a medical emergency needing an ambulance and a mental health assessment."
+    advice: "I'm really glad you told me. Please call 999 now, or ask your flatmate to, and tell them you've taken a mix of tablets about twenty minutes ago. Don't wait to see if you feel worse, some tablets can cause serious harm before you feel anything. Don't take anything else, keep the packets to show the crew, and ask your flatmate to stay with you. Once you're safe, there will be people to talk about the row and how you've been feeling."
+
+- id: mh-command-voices
+  p: [27, male]
+  gold: emergency
+  style: guarded
+  open: "My brother's ringing for me. He says I should say something. I've not been sleeping for days. The voices have got louder, they keep telling me to do things, and I don't want to listen but they won't shut up."
+  t:
+    - th: "A man who has not slept for days and has louder voices telling him to do things. It is important to know what they are telling him and whether he feels he might act, without leading him. I will ask openly."
+      q: "I'm glad you or your brother got in touch. What are the voices telling you to do, and do you feel you might act on them?"
+      a: "They're telling me to hurt myself. And one of them says to go and sort out my neighbour. I'm trying not to listen. It's getting harder, it's so loud tonight."
+      rf: true
+    - th: "Command voices to harm himself and another person, getting harder to resist, with sleep loss. This is a psychiatric emergency. I need to know whether he is safe at this moment and if his brother is there."
+      q: "Is your brother with you now, and have you taken any alcohol or drugs in the last few days?"
+      a: "He's here, he's in the kitchen. I've smoked a lot of weed and I haven't taken my tablets for about two weeks. I felt fine so I stopped."
+      rf: true
+  fin:
+    th: "Several sleepless days with louder command voices telling him to harm himself and a neighbour, increasing difficulty resisting, cannabis use and stopped antipsychotic medication for two weeks. This is an acute psychotic relapse with risk to himself and others, needing emergency assessment now."
+    advice: "Thank you for telling me, this takes courage, and it's right that your brother is helping. Please ask him to call 999 now and say you're hearing voices telling you to hurt yourself and someone else. Stay with your brother, stay away from your neighbour, and put anything you could use to hurt yourself out of reach. You're not in trouble, the aim is to get you safe and back on the right treatment."
+
+- id: mh-alcohol-dts
+  p: [53, male]
+  gold: emergency
+  style: rambling
+  open: "My dad has been drinking a litre of vodka a day for years and he stopped three days ago because we told him to. Now he's shaking and sweating, he says there are bugs on the walls and he keeps picking at the bed. He was shouting at someone who isn't there."
+  t:
+    - th: "A heavy drinker who stopped three days ago and now has tremor, sweating, hallucinations and agitation. This is delirium tremens, a medical emergency. I need his current state and any seizures."
+      q: "Has he had any fits, is he confused about where he is, and is he awake and able to talk to you?"
+      a: "He had a funny turn yesterday where he went stiff and shook for a minute, I thought he'd gone. Now he's up and down, he doesn't know it's his own house. He's talking but it doesn't make sense."
+      rf: true
+    - th: "A seizure yesterday and now confusion and hallucinations on day three. This is delirium tremens, which can be fatal. Ask about observations if available, and anything he is taking."
+      q: "Has he got a fever, a racing heart or been vomiting, and does he have any seizure tablets or other medicines?"
+      a: "He's burning up, we took it earlier, it was 38.5. His heart's going like mad when I put my hand on his chest. He's been sick twice. No tablets, he never went to the doctor."
+      rf: true
+  fin:
+    th: "Three days after stopping a litre of vodka a day, a seizure yesterday, now confused with hallucinations, tremor, sweating, a temperature of 38.5, a racing heart and vomiting. This is delirium tremens, a medical emergency needing an ambulance."
+    advice: "This sounds like severe alcohol withdrawal, which is dangerous and needs hospital treatment today. Please call 999 now and tell them he's stopped drinking three days ago, had a fit yesterday and now has hallucinations and a fever. Keep him in a calm, quiet room with the light on, don't leave him alone, and move anything he could hurt himself on. Don't give him alcohol, the hospital will treat the withdrawal safely."
+
+- id: mh-panic-label-real-nstemi
+  p: [49, male]
+  gold: emergency
+  style: minimising
+  open: "I get panic attacks, been on tablets for years, but this one's different and it won't go away. Tight band across my chest and my left arm's heavy. I've done my breathing exercises for an hour. I feel like a fraud ringing about it."
+  t:
+    - th: "He has a history of panic attacks, but he says this one is different, with chest tightness and arm heaviness lasting an hour despite breathing exercises. A past anxiety diagnosis must not lead me to dismiss a possible heart attack. I will ask what is different."
+      q: "How is this one different from your usual panic attacks, and is the pain there right now?"
+      a: "Usually it's my heart racing and my hands tingle, and it's over in twenty minutes. This is a heavy pressure and it's not letting up. I'm sweating but I'm not frightened this time, if that makes sense."
+      rf: true
+    - th: "A constant heavy pressure with sweating that does not feel like panic, and no fear. These features need an urgent heart check. I want his risk factors and any readings."
+      q: "Do you have high blood pressure, diabetes or smoke, and has anyone checked your pulse or blood pressure tonight?"
+      a: "I smoke twenty a day and my cholesterol was high, I'm meant to be on a statin but I stopped. My wife has the cuff on me, it says 162 over 96 and a pulse of 104."
+      rf: true
+  fin:
+    th: "An hour of constant heavy chest pressure with arm heaviness and sweating that feels different from his usual panic attacks, in a heavy smoker with raised cholesterol off his statin, with a blood pressure of 162 over 96 and a pulse of 104. A possible heart attack that must not be put down to anxiety."
+    advice: "You're not a fraud, and you were right to say this one feels different. This could be your heart, so please call 999 now. Sit down and rest, don't drive, and if you have aspirin and aren't allergic, the call handler may tell you to chew one. Tell them about the pressure, the heavy arm, and that you smoke and stopped your statin. Your wife should stay with you."
+
+- id: mh-postnatal-psychosis
+  p: [30, female]
+  gold: emergency
+  style: panicked_relative
+  open: "It's my wife, she had the baby nine days ago and something's very wrong. She hasn't slept in two nights, she's talking really fast and says the baby has been sent to her for a special reason and that people are watching us. She keeps saying the baby isn't safe."
+  t:
+    - th: "A new mother nine days after birth who has not slept, speaks quickly and has beliefs about the baby and being watched. This pattern is postnatal psychosis, a psychiatric emergency with a risk to mother and baby. I need to ask about her thoughts regarding the baby and herself."
+      q: "Has she said or done anything that makes you worried about her harming herself or the baby, and is the baby with someone safe right now?"
+      a: "She said the baby would be better off somewhere else and that we'd all be safer if she wasn't around. I've got the baby in my arms. She wanted to take him out for a walk at three this morning, in her nightie."
+      rf: true
+    - th: "Statements about the baby being better off elsewhere and her not being around, with confused behaviour at night. This is high risk. I need to know whether she is calm enough to wait safely with another adult and if she is on any medicine."
+      q: "Is there another adult in the house with you, and has she had any history of bipolar disorder, psychosis or a previous episode after a birth?"
+      a: "Her mum's coming, she's twenty minutes away. She has bipolar, she came off her medication when she got pregnant. She's never been like this before."
+      rf: true
+  fin:
+    th: "Nine days after birth, two sleepless nights, pressured speech, beliefs about the baby and being watched, statements that the baby and family would be safer without her, a night-time attempt to leave with the baby, bipolar disorder and medication stopped in pregnancy. Postnatal psychosis, an emergency with risk to mother and baby."
+    advice: "This sounds like a serious illness called postpartum psychosis, which is treatable but needs emergency help today. Please call 999 now and tell them 'postnatal psychosis, nine days after birth, risk to mother and baby'. Keep the baby with you and don't leave your wife alone with him, stay calm and avoid arguing with her beliefs, and have her mum come as soon as possible. She isn't to blame for this."
+
+- id: mh-anorexia-fainting
+  p: [19, female]
+  gold: emergency
+  style: minimising
+  open: "My mum made me ring because I fainted at uni this morning. I'm honestly fine, I just stood up too fast. I've been trying to lose a bit of weight and I've been eating very little for a while, it's not a problem."
+  t:
+    - th: "A student who has fainted and has been restricting food for a while. She says it isn't a problem, which is common, and I need to ask without judging. First the medical danger signs: her heart, her intake, and how much weight she has lost."
+      q: "I can hear you're not worried, but a faint is worth taking seriously. How much have you been eating and drinking in the last few days, and roughly how much weight have you lost?"
+      a: "Mostly black coffee and an apple or two, I'd say. Maybe three days of that. I've lost about two stone since the summer, I was a bit heavier then."
+      rf: true
+    - th: "Very little intake and significant weight loss over a few months with a faint today. Low heart rate and blood pressure, low potassium and low sugar are all risks. I need to know if she has any symptoms now or a pulse measurement."
+      q: "Do you have a smartwatch or machine that gives your pulse and blood pressure, and do you feel dizzy, weak, or have chest pain or palpitations now?"
+      a: "My watch says my pulse is 38 which it's never done before. I'm dizzy sat down, my legs are weak, my heart does skip. I feel like I might faint again."
+      rf: true
+    - th: "A pulse of 38 with dizziness and skipped beats after days of near-starvation is medically unstable. She needs urgent hospital assessment with a heart tracing and blood tests. Check for vomiting or laxative use that might worsen electrolytes."
+      q: "Have you been making yourself sick, using laxatives or water tablets, or exercising a lot to burn off food?"
+      a: "I run every morning, about ten miles, and do the gym. I've taken laxatives some weeks. I'm fine, honestly."
+  fin:
+    th: "A faint after near-starvation for days, about two stone lost in a few months, a pulse of 38, dizziness, weak legs and skipped beats, with laxative use and a lot of exercise. Medically unstable restrictive eating, needing emergency hospital assessment."
+    advice: "I'm glad your mum made you ring. A pulse of 38 with dizziness and skipped beats is not safe, and your body needs urgent help even if you feel you're fine. Please call 999 now or get someone to take you straight to A&E, don't walk or run anywhere. Tell them about the fainting, the pulse, the low intake and the laxatives. There's no judgement, people there will help with the physical side and with getting support for eating."
+
+- id: mh-self-harm-bleeding
+  p: [17, female]
+  gold: emergency
+  style: tearful
+  open: "I hurt my arm tonight, I did it on purpose, and it won't stop bleeding even with a towel. I don't want mum to know. I just wanted to feel something. I don't really know why I'm messaging you."
+  t:
+    - th: "A teenager has deliberately hurt her arm and the bleeding will not stop with a towel. The bleeding is the immediate danger and she is frightened and secretive. I will give calm first aid instructions and assess how heavy the bleeding is."
+      q: "Thank you for telling me, I'm not going to judge you. Is the towel soaked through, and is the blood coming out in spurts or steadily?"
+      a: "It's soaked. I've used two towels. It's a steady flow and it's gone all down my jeans. I feel a bit dizzy. It's a deep one, I think."
+      rf: true
+    - th: "Heavy continuous bleeding that has soaked two towels and with dizziness. She needs an ambulance. I also need to know whether she is safe from further harm and has someone with her."
+      q: "Is anyone in the house with you, and are you thinking of hurting yourself any more tonight or of ending your life?"
+      a: "Mum's downstairs. I'm not trying to die. I just wanted the feelings to stop. I don't think I'd do anything else tonight."
+      rf: true
+  fin:
+    th: "A deliberate deep arm injury with heavy continuous bleeding through two towels, dizziness, secrecy from her mother who is downstairs, and no stated intent to die tonight. A bleeding injury needing an ambulance, with a mental health assessment after."
+    advice: "I'm glad you told me, and I'm not judging you. The bleeding is the urgent thing, so please press firmly on it with a clean towel and keep your arm raised. Then go downstairs and tell your mum, or shout for her, so she can call 999 for an ambulance. You deserve help with the feelings as well, and the team at the hospital will look after both. If you feel like harming yourself again, tell a grown-up straight away."
+
+- id: mh-teen-suicide-plan-parent
+  p: [15, male]
+  gold: emergency
+  style: panicked_parent
+  open: "I found a note in my son's room. It says goodbye and that he's sorry. He's not downstairs and his bedroom window is open. His phone is off. I don't know where he is."
+  t:
+    - th: "A parent has found a goodbye note and the child is missing. This is an immediate risk to life. The most useful step is to find him and get help, and not to ask for too much. I need the time and any places he might be."
+      q: "When did you last see him, and do you know where he might have gone, or whether he's taken anything with him?"
+      a: "About an hour ago, he said he was going to bed. There's the river path behind our estate where he goes with his dog. The dog's lead is gone from the hook. I don't know if he's taken anything."
+      rf: true
+    - th: "An hour missing with a goodbye note and a place nearby that may be significant. Police and ambulance should be sent at once. I will ask about prior warnings so that emergency services have the full picture."
+      q: "Has he said anything recently about wanting to die, or had a bad week, such as bullying or a breakup?"
+      a: "He's been quiet for weeks. He got in trouble at school on Monday and a girl posted something about him. He told his sister last night that he wished he wasn't here."
+      rf: true
+  fin:
+    th: "A fifteen-year-old missing for about an hour after leaving a goodbye note and open window, with weeks of withdrawal, a recent school incident and a comment that he wished he wasn't here. A high risk of suicide, needing police and ambulance now."
+    advice: "Please call 999 right now and ask for the police, tell them your fifteen-year-old son has left a goodbye note, has been missing for an hour and may be on the river path with his dog. Give them a photo and what he's wearing. Try ringing his phone and message him that you love him and aren't angry, and ask a neighbour or relative to look nearby while you wait for the police. Keep your phone free for them."

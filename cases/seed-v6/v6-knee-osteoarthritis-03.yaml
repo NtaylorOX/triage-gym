@@ -1,0 +1,86 @@
+id: v6-knee-osteoarthritis-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 73
+  sex: male
+opening: 'Quick question: I have a creaky, painful knee that is worse after walking.'
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: The pain is worse when it rains.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I am overweight and walking has become harder.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel confused or drowsy, or has any part of your body gone weak
+    or numb?
+  observable: true
+- id: exam
+  text: Crepitus and bony swelling at the knee, mild stiffness, no heat, redness or
+    effusion.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: tests
+  text: An X-ray showed narrowing of the joint space consistent with osteoarthritis.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s5
+  text: No fever, the knee is not hot or red, and I have not had a fall.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: vitals
+  text: Pulse 76, blood pressure 132/78, temperature 36.7 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s1
+  text: Gradual over a year, and worse in the last month.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: hist
+  text: I take paracetamol and occasional ibuprofen; no blood thinners.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does your chest or breathing feel different at all, or have you been
+    sweaty or light-headed?
+  observable: true
+rationale: Gradual knee pain and stiffness with crepitus and joint-space narrowing
+  is osteoarthritis and needs a routine GP review of pain relief, exercise and physio.
+  [Written by Claude, not clinician-reviewed.]

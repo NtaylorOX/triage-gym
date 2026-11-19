@@ -1,0 +1,82 @@
+id: v6-tia-resolved-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 61
+  sex: female
+opening: 'Quick question: My arm went numb and heavy for a bit this morning but it
+  is fine now.'
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I feel completely normal now.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: The ECG showed atrial fibrillation; CT head showed no bleed.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: exam
+  text: Normal now, with a soft noise heard over the right neck artery.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+- id: vitals
+  text: Blood pressure 163/101, pulse 90 irregular, glucose normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: hist
+  text: High blood pressure and high cholesterol; I take a statin but no aspirin.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: s4
+  text: My right arm was weak and my speech was slurred for 15 minutes, but now all
+    normal.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: s1
+  text: It happened once about three hours ago, lasted 15 minutes and has not come
+    back.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did you first notice this, and how has it progressed since?
+  observable: true
+rationale: Temporary weakness and slurred speech that has settled is a TIA and has
+  a high early stroke risk, so it needs a same-day specialist review rather than waiting.
+  [Written by Claude, not clinician-reviewed.]

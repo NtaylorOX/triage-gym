@@ -1,0 +1,43 @@
+id: hand-eczema-herpeticum-adult
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 34
+  sex: male
+opening: I have bad eczema and had a cold sore last week. Now the eczema on my face
+  and neck has erupted into lots of little painful punched-out blisters and sores,
+  and I've got a fever and I feel shivery. It's spreading.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: A few near the corner of my left eye. Eye feels sore, a bit light-sensitive.
+    Thirty-eight point six.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are any blisters near your eyes, is your vision blurred, and what is
+    your temperature?
+  observable: true
+- id: f2
+  text: Across both cheeks, forehead and my neck, maybe a hundred sores. Not confused.
+    Drinking okay but I'm weak.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much skin is affected, do you feel faint or confused, and are you
+    drinking normally?
+  observable: true
+- id: f3
+  text: I use a strong steroid cream on my face, a lot. No other conditions.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you use steroid creams or tablets, or have any condition affecting
+    your immunity?
+  observable: true
+rationale: A man with atopic eczema and a recent cold sore with new widespread punched-out
+  painful blisters on the face and neck, a temperature of thirty-eight point six,
+  shivering, blisters near the left eye with soreness and light sensitivity, using
+  a strong steroid cream. Probable eczema herpeticum with possible eye involvement,
+  needing same-day antiviral treatment and eye assessment. [Written by Claude, not
+  clinician-reviewed.]

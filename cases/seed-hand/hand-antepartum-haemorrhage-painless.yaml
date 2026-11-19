@@ -1,0 +1,32 @@
+id: hand-antepartum-haemorrhage-painless
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 33
+  sex: female
+opening: I'm thirty-four weeks pregnant and I've just had a sudden gush of bright
+  red blood in the toilet, it's soaked my pyjama bottoms. It doesn't hurt. The baby's
+  moving but I'm so scared.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: It's still coming, a pad's already soaked. I'm light-headed. No pain really,
+    no tightenings.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is it still bleeding heavily, do you feel faint, and do you have any
+    tummy pain or tightenings?
+  observable: true
+- id: f2
+  text: Yes, they said at the twenty-week scan it was low and they'd recheck. The
+    baby kicked just now, a few minutes ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you been told you have a low-lying placenta, and when did you
+    last feel the baby move?
+  observable: true
+rationale: Thirty-four weeks pregnant with sudden painless heavy bright red bleeding
+  soaking her clothes, light-headedness and a known low-lying placenta. Probable placenta
+  praevia haemorrhage, needing an ambulance now. [Written by Claude, not clinician-reviewed.]

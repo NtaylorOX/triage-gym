@@ -1,0 +1,49 @@
+id: hand-mh-adhd-adult-adult
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 32
+  sex: male
+opening: I've always been like it, my head won't stop, I lose keys, miss deadlines,
+  can't finish things, and my mate with ADHD said it sounds just like me. I've nearly
+  been sacked twice. I just wondered where to start.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Always. Reports said 'could do better if he concentrated'. I was in trouble
+    for daydreaming. Work problems for the last ten years or so.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did you have these difficulties as a child, such as at school, and
+    how long have they been affecting your work?
+  observable: true
+- id: f2
+  text: Sleep is bad, I go to bed at three. Mood is okay, bit frustrated. I smoke
+    weed most nights to switch off, and a few pints at weekends.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your sleep and mood, and do you drink or use any drugs, including
+    cannabis?
+  observable: true
+- id: f3
+  text: Not really. I get frustrated with myself but I don't think about hurting myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you ever felt so low or fed up that you've thought of harming
+    yourself?
+  observable: true
+- id: f4
+  text: No, I don't think so. My dad has high blood pressure. Nobody dropped dead
+    young.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any heart problems, high blood pressure, or a family history
+    of heart problems or sudden death?
+  observable: true
+rationale: A lifelong pattern of inattention, disorganisation and restlessness since
+  school, with job problems for ten years, poor sleep, nightly cannabis and weekend
+  alcohol, no low mood or self-harm thoughts and no cardiac history. Possible adult
+  ADHD, for a routine GP appointment and referral for assessment. [Written by Claude,
+  not clinician-reviewed.]

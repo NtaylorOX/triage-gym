@@ -1,0 +1,84 @@
+id: v6-costochondritis-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 37
+  sex: female
+opening: I have a sharp pain in the left side of my chest that has been there since
+  yesterday.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I have had a nasty cough for a week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 68, blood pressure 122/78, oxygen 99%, temperature 36.8 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any bleeding from anywhere, or have you vomited?
+  observable: true
+- id: s2
+  text: The pain is sharp and local, worse on moving my arm or breathing in, not spreading,
+    and I am not short of breath or sweaty.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: exam
+  text: Tender over the left costochondral joint, and pressing on it reproduces the
+    pain exactly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What did the examination find when you were last checked over?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: tests
+  text: The ECG and troponin were normal at the walk-in centre, and the chest X-ray
+    was clear.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any recent blood tests, scans or other test results?
+  observable: true
+- id: s1
+  text: Two days ago after the gym, a bit better today, and unchanged since an hour
+    ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt muddled or sleepy, or noticed trouble speaking, seeing
+    or moving a limb?
+  observable: true
+- id: hist
+  text: Fit and well; I do not smoke and I take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+rationale: Sharp, local chest pain reproduced by pressing the ribs, with a normal
+  ECG and troponin, is costochondritis. Rest and painkillers help; seek help if it
+  spreads, you get sweaty or breathless. [Written by Claude, not clinician-reviewed.]

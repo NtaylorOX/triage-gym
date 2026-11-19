@@ -1,0 +1,89 @@
+id: v6-sprained-ankle-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 54
+  sex: female
+opening: My ankle rolled when I was running and now it is sore.
+disposition: self_care
+acceptable:
+- self_care
+- routine
+facts:
+- id: vol_1
+  text: I iced it for 20 minutes after it happened.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: I can put some weight on it.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: I have not had any tests recently.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: s1
+  text: Last night, and unchanged since this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When did this start, and is it getting better, worse or staying the
+    same?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+- id: vitals
+  text: My last readings were pulse 75, blood pressure 110/70, oxygen 99%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have a reading for your pulse, blood pressure, oxygen or temperature?
+  observable: true
+- id: s5
+  text: I felt no snap, I can walk four steps, no numbness, and no pain over the bone
+    at the back of the ankle.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any bleeding, vomiting, or blood or black colour in
+    your stools or urine?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any past illnesses, take any tablets, or is there a chance
+    of pregnancy?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: exam
+  text: Swelling and bruising outside the ankle, tender on the ligament not the bone,
+    can take four steps, normal foot pulse and sensation.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+rationale: 'This looks like a sprain. Follow the PRICE approach: protect, rest, ice,
+  compress, elevate, and keep gently moving. Seek help if you cannot bear weight,
+  the foot goes numb or cold, or the pain is over the bone. [Written by Claude, not
+  clinician-reviewed.]'

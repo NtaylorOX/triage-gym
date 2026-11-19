@@ -1,0 +1,48 @@
+id: hand-hypothyroid-tired-weight
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 47
+  sex: female
+opening: I'm just exhausted all the time, can't be bothered, and I've put on weight
+  even though I'm not eating more. My hair is coming out in the brush too. I wondered
+  if it's my age.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: About six months, maybe more. It's crept up. No fevers or sweats. Weight's
+    gone up about a stone, not down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long has this been going on, and have you had any fevers, night
+    sweats or unplanned weight loss at any point?
+  observable: true
+- id: f2
+  text: I'm always in a cardigan, my husband opens windows and I close them. Skin's
+    like sandpaper, yes. Bowels slow, I'd say. Voice is fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel the cold more than other people, have dry skin or constipation,
+    or notice your voice getting hoarse?
+  observable: true
+- id: f3
+  text: Flat, but not hopeless, if you know what I mean. I still enjoy my garden.
+    Periods are a bit heavier than they used to be and a bit irregular.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood, and are your periods regular or heavy?
+  observable: true
+- id: f4
+  text: I get breathless if I rush up the hill but I put that down to being unfit.
+    No chest pain. Never dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you ever have chest pain, a racing heart, breathlessness or dizziness
+    when you stand?
+  observable: true
+rationale: Six months of fatigue, weight gain, hair loss, cold intolerance, dry skin,
+  constipation and heavier periods, with a flat but not hopeless mood and no red flags.
+  Probable underactive thyroid, with a possible iron deficiency. Routine GP appointment
+  with blood tests. [Written by Claude, not clinician-reviewed.]

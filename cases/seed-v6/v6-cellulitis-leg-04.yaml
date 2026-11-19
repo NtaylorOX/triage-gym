@@ -1,0 +1,83 @@
+id: v6-cellulitis-leg-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 60
+  sex: female
+opening: I have a sore calf and a red mark that is bigger than yesterday.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I had a scratch from the garden last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s3
+  text: I have not seen any blood and I have not been sick; my stools and urine look
+    normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been sick, or seen any blood anywhere, including in your stools
+    or urine?
+  observable: true
+- id: s1
+  text: It began two days ago as a small patch and has doubled in size since yesterday.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How long have you had this, and has anything made it better or worse?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: hist
+  text: I have type 2 diabetes; no allergies.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+- id: vitals
+  text: Temperature 38.1 C, pulse 105, blood pressure 121/80, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked your temperature, pulse or blood pressure at home,
+    and what were they?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: exam
+  text: A hot, red, swollen area of about 15 cm on the shin with a clear edge, spreading
+    since the pen mark was drawn.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What did the doctor or nurse find when they examined you?
+  observable: true
+- id: tests
+  text: White cells 15 (4-11) HIGH and CRP 70 HIGH at the walk-in centre.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any investigations lately, such as blood tests, X-rays
+    or heart tracings?
+  observable: true
+- id: s5
+  text: I felt feverish last night with a temperature of 38.3, and the red area is
+    spreading up the leg.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any temperature or rash, and is the pain anywhere unusually bad?
+  observable: true
+rationale: A hot, red, spreading area with fever and a raised white cell count is
+  cellulitis that needs antibiotics today. [Written by Claude, not clinician-reviewed.]

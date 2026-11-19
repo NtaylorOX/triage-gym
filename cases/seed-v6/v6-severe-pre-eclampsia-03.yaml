@@ -1,0 +1,83 @@
+id: v6-severe-pre-eclampsia-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: female
+opening: Hello, my feet and hands are very swollen and I am seeing little flashing
+  lights.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: The midwife mentioned my blood pressure was a little high last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: Urine protein 3+ on the dipstick; platelets 92 (150-400) LOW and ALT 299 HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s2
+  text: No chest pain, but I am a bit short of breath lying flat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: exam
+  text: Swollen face and hands, brisk reflexes with clonus, and tenderness under the
+    right ribs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel feverish, and have you noticed any rash, neck pain or very
+    bad pain anywhere?
+  observable: true
+- id: vitals
+  text: Blood pressure 180/108, pulse 94, oxygen 97%.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
+  observable: true
+- id: s4
+  text: I keep seeing flashing lights, the vision is blurred, and I feel a bit muddled.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had any weakness, numbness, speech or vision problems, or
+    felt muddled?
+  observable: true
+- id: s1
+  text: The headache began yesterday and is worse today; the flashing lights started
+    this morning.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: hist
+  text: I am generally healthy and take nothing regularly, and I am not pregnant.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you passed any blood, or noticed black stools or red or brown
+    urine?
+  observable: true
+rationale: A severe headache with flashing lights, a blood pressure of 170/110 and
+  protein in the urine at 35 weeks is severe pre-eclampsia and needs 999 to prevent
+  a seizure. [Written by Claude, not clinician-reviewed.]

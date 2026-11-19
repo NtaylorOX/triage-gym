@@ -1,0 +1,85 @@
+id: v6-epistaxis-anticoagulated-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 66
+  sex: female
+opening: Sorry to bother you, my nose has been bleeding on and off since breakfast,
+  I am a bit dizzy.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I blew my nose hard this morning.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 97, blood pressure 117/67, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me your heart rate, blood pressure, temperature and breathing
+    rate if known?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a rash, or pain in your neck or elsewhere that
+    stands out?
+  observable: true
+- id: hist
+  text: Warfarin for a mechanical heart valve, and I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you felt muddled or sleepy, or noticed trouble speaking, seeing
+    or moving a limb?
+  observable: true
+- id: s3
+  text: Blood from the right nostril and running down the back of my throat, I have
+    swallowed a lot and felt sick.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pain in your chest, shortness of breath, cold sweats or light-headedness?
+  observable: true
+- id: s1
+  text: It started this morning, stopped for a bit, and restarted three times; now
+    continuous for 40 minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: tests
+  text: The INR was 6.2 (target 2.5-3.5) at the anticoagulation clinic this week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+- id: exam
+  text: Active bleeding from the right nostril that does not stop after 15 minutes
+    of firm pressure.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone examined you, and what did they find?
+  observable: true
+rationale: A nosebleed that will not stop with a high INR on warfarin needs same-day
+  packing and reversal of the blood thinner, and 999 if you faint or bleeding is heavy.
+  [Written by Claude, not clinician-reviewed.]

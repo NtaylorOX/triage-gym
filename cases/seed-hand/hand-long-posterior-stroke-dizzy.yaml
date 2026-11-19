@@ -1,0 +1,57 @@
+id: hand-long-posterior-stroke-dizzy
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 64
+  sex: male
+opening: My husband woke up with the room spinning, he's been sick, he can't walk
+  straight. He's had a few drinks last night so he says it's a hangover, but he doesn't
+  get hangovers like this. I think he's just got an ear thing.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: He went to bed fine and woke at six with it. It's constant, it doesn't change
+    much when he moves. He's been like it for hours.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Was the spinning there when he woke or did it come on suddenly, and
+    does it change when he turns his head or lies still?
+  observable: true
+- id: f2
+  text: He says everything's doubled, yes. His speech is a bit thick but he says that's
+    the drink. The left side of his face feels numb like at the dentist.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does he have double vision, slurred speech, numbness in his face, or
+    trouble swallowing?
+  observable: true
+- id: f3
+  text: He can't sit without leaning to the left, he tried to stand and nearly went
+    over. His left hand is clumsy, he couldn't hold his cup.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Can he sit up without falling, and is one arm or leg weaker or clumsier
+    than the other?
+  observable: true
+- id: f4
+  text: He was normal when we went to bed at eleven. He's on blood pressure tablets,
+    and he smokes. No blood thinners.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When was he last completely normal, and does he take any blood thinners
+    or have high blood pressure or heart rhythm problems?
+  observable: true
+- id: f5
+  text: He's sleepy but answers. He's been sick three times. He's lying on his right
+    side on the bathroom floor.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he drowsy, vomiting a lot, or having trouble breathing, and can
+    he stay on his side?
+  observable: true
+rationale: A man who woke with constant spinning, vomiting, double vision, thick speech,
+  left facial numbness, leaning to the left and a clumsy left hand, last well at eleven
+  the previous evening, with high blood pressure and smoking. A probable brainstem
+  or cerebellar stroke, needing an ambulance now. [Written by Claude, not clinician-reviewed.]

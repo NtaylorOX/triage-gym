@@ -1,0 +1,82 @@
+id: v6-thyroid-storm-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 46
+  sex: female
+opening: Hello, I have been shaky and sweaty for days and my heart feels like it is
+  racing.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I had a bad chest infection last week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s4
+  text: I feel agitated and a bit confused, and my hands are shaking badly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is there any weakness or numbness, difficulty speaking, change in your
+    sight, or confusion?
+  observable: true
+- id: s3
+  text: No bleeding, and nothing odd about my stools, urine or what I bring up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any nausea or vomiting, and any blood in stools or urine?
+  observable: true
+- id: exam
+  text: Tremor, warm moist skin, a goitre and a very fast irregular pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Were there any findings when you were examined?
+  observable: true
+- id: tests
+  text: TSH <0.01 (0.4-4.0) LOW and free T4 83 pmol/L (10-22) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: s5
+  text: I have a high temperature and I am drenched in sweat, and I have had diarrhoea.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+- id: hist
+  text: Graves disease, on carbimazole until my tablets ran out, no other conditions.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s1
+  text: It has crept up over a few weeks and became much worse over the last two days.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you tell me how this began and whether it is improving or getting
+    worse?
+  observable: true
+- id: s2
+  text: My heart is pounding, I am short of breath at rest and I feel faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: vitals
+  text: Pulse 147 irregular, temperature 39.9 C, blood pressure 141/62, breathing
+    25 a minute.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+rationale: A very fast pulse, high fever, agitation and confusion with untreated overactive
+  thyroid disease is thyroid storm, which needs 999 and intensive treatment. [Written
+  by Claude, not clinician-reviewed.]

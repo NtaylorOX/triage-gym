@@ -1,0 +1,41 @@
+id: hand-acute-limb-ischaemia
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 76
+  sex: male
+opening: My right foot's gone cold and a funny white colour, been like that since
+  breakfast. Hurts like billy-o. It's probably my circulation, I've always had cold
+  feet, but not this bad.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: Pretty sudden, I was putting my socks on and thought, that doesn't feel right.
+    Toes are numb as anything. I can wiggle them but only a bit, they feel like they're
+    not mine.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did it come on suddenly, and can you feel your toes and move them?
+  observable: true
+- id: f2
+  text: I've got AF, was told to take the blood thinner and I stopped it last month
+    because of nosebleeds. Smoked fifty years. No sugar problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you got an irregular heartbeat, had a stent or bypass, or smoked
+    or had diabetes?
+  observable: true
+- id: f3
+  text: Left one's fine, warm. I've never been able to find a pulse in my ankles to
+    be honest, but the right is ice cold up to the shin now.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is the other foot normal and warm, and can you feel a pulse at the
+    ankle or behind your knee on that side?
+  observable: true
+rationale: A sudden cold, pale, painful, numb and weak right foot with spreading coldness
+  to the shin, in a heavy smoker with atrial fibrillation who stopped anticoagulation.
+  This is acute limb ischaemia and a time-critical emergency. [Written by Claude,
+  not clinician-reviewed.]

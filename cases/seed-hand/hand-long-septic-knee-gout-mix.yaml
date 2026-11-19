@@ -1,0 +1,48 @@
+id: hand-long-septic-knee-gout-mix
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 58
+  sex: male
+opening: My right knee swelled up overnight, hot and red and I can't straighten it.
+  I get gout in my toe so I took some of my naproxen, but it's not shifting this time
+  and I've got the shakes. I had a steroid injection in it about a fortnight ago from
+  my private physio guy.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: Thirty-eight point nine this morning. I can't bend it, I can barely hop. Any
+    movement is awful, it's much worse than my toe ever was.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you taken your temperature, and can you move the knee at all or
+    put weight on it?
+  observable: true
+- id: f2
+  text: There's a little scab where the injection went in, it looks a bit crusty.
+    No diabetes. No other conditions.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any skin wounds, a cut near the knee, diabetes or any condition
+    or treatment that weakens your immune system?
+  observable: true
+- id: f3
+  text: A bit sweaty, heart's going. Not confused or breathless.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you feeling faint, breathless, confused, or is your heart racing?
+  observable: true
+- id: f4
+  text: No allergies. My neighbour can take me. Do I really need to go, can't I just
+    take more naproxen?
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are you allergic to any antibiotics, and can you get a lift, because
+    you probably shouldn't drive on that leg?
+  observable: true
+rationale: A hot red swollen immobile knee overnight with a temperature of thirty-eight
+  point nine, rigors, sweating and a fast heart rate, two weeks after a steroid injection
+  with a crusty entry site, not helped by naproxen. Probable septic arthritis, needing
+  same-day hospital assessment and joint aspiration. [Written by Claude, not clinician-reviewed.]

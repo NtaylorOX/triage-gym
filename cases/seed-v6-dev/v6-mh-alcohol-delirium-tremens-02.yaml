@@ -1,0 +1,60 @@
+id: v6-mh-alcohol-delirium-tremens-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 53
+  sex: male
+opening: Hello, I have stopped drinking and I feel terrible, shaky and sweaty.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I drink about a litre of spirits a day, usually.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: A friend says I am not making sense.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Coarse tremor, drenched in sweat, disoriented to time and place.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone looked at the affected area or listened to your chest or
+    tummy, and what did they see?
+  observable: true
+- id: vitals
+  text: Pulse 136, blood pressure 184/110, temperature 38.5 C, trembling badly.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have your vital signs been measured, such as blood pressure, pulse,
+    temperature or oxygen?
+  observable: true
+- id: psych
+  text: I can see insects crawling on the walls and I am not sure what day it is.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you heard or seen anything others do not, or felt that people
+    are against you?
+  observable: true
+- id: s1
+  text: My last drink was about forty-eight hours ago and it has got worse each day.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: subst
+  text: A litre of vodka a day for years and nothing else; I had a fit once before
+    when I stopped.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been drinking or using drugs, and when did you last?
+  observable: true
+rationale: Confusion and seeing things after stopping heavy drinking can mean delirium
+  tremens, which can cause fits and is life-threatening. Call 999 now. Do not restart
+  or stop drinking on your own. [Written by Claude, not clinician-reviewed.]

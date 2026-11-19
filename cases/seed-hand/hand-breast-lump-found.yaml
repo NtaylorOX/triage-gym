@@ -1,0 +1,50 @@
+id: hand-breast-lump-found
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 39
+  sex: female
+opening: I found a lump in my left breast in the shower three days ago and I've barely
+  slept. It's hard and about the size of a grape and it doesn't hurt. I'm terrified,
+  I've got two small kids.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: It kind of rolls about a bit. No dimpling that I can see. Nipple looks the
+    same. No discharge.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is the lump fixed or does it move under your fingers, and have you
+    noticed any dimpling, nipple change, discharge, or redness?
+  observable: true
+- id: f2
+  text: I'm not sure if it changes. My period is due in a few days so I'll watch.
+    No lumps in the armpit that I can feel.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does it change with your period, and do you feel any lumps under your
+    armpit?
+  observable: true
+- id: f3
+  text: My grandmother had breast cancer in her eighties. No lumps before. I'm breastfeeding
+    my youngest, she's fourteen months.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does anyone in your family have breast or ovarian cancer, and have
+    you had a breast lump or biopsy before?
+  observable: true
+- id: f4
+  text: Anxious, as you can tell. No weight loss, no pain, no sweats. I'm fine otherwise,
+    honestly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you coping, and have you been feeling unwell, with weight loss,
+    bone pain or night sweats?
+  observable: true
+rationale: A new, painless, mobile grape-sized left breast lump in a breastfeeding
+  woman, with no skin or nipple changes, discharge, armpit lumps or systemic symptoms,
+  and a grandmother with breast cancer in her eighties. Most likely benign but needs
+  assessment, so a prompt routine GP appointment this week. [Written by Claude, not
+  clinician-reviewed.]

@@ -1,0 +1,423 @@
+- id: long-elderly-hypoglycaemia-falls
+  p: [79, female]
+  gold: emergency
+  style: unreliable_historian
+  open: "It's my mum's neighbour, Dot. I popped round with her post and she's sat in the chair sweating and a bit giggly and she keeps saying her tea's gone cold, but she hasn't got a cup. She's been falling a lot lately, her daughter says. She's diabetic I think."
+  t:
+    - th: "A diabetic older woman who is sweaty, giggly and confused, with a recent run of falls. This could be low blood sugar. The caller is a neighbour, so I need to find out how responsive she is and whether she can swallow."
+      q: "Is she awake and able to follow what you say, and can she sit up and swallow a drink safely?"
+      a: "She's awake, she knows me, I think, she called me by her daughter's name. She can hold a cup. She's a bit slow and slurry in her speech though."
+      rf: true
+    - th: "Slurring and confusion in a person with diabetes make low sugar likely, but a stroke could also give slurred speech. I need to check her face and arms, and any blood sugar reading."
+      q: "Is one side of her face drooping or one arm weak, and is there a blood sugar meter in the house?"
+      a: "No, her face looks even, she's waving both arms about. There's a meter on the side, I'm not sure how to use it. Hang on. I've put the strip in and it says two point one."
+      rf: true
+    - th: "A reading of two point one is a dangerously low sugar. She can swallow, so sugary fluid or glucose gel is appropriate straight away, with an ambulance. I need to check what she takes."
+      q: "Can you give her a sugary drink like juice or full-sugar cola, and what tablets or insulin does she take for her diabetes?"
+      a: "She's got a glass of orange squash, I'll make it strong, I'm doing it. The box says gliclazide, and there's an insulin pen on the side too, I think her daughter said the tablets were stopped."
+      rf: true
+    - th: "Gliclazide and an insulin pen could cause prolonged and repeated low sugars, particularly if she is not eating. She needs hospital even if she recovers. I need to know whether she has been eating and about the falls."
+      q: "Has she eaten today, and how many times has she fallen recently, and has she hit her head?"
+      a: "I don't think she's eaten anything but toast, there's nothing in the bin. She fell three times this week, her daughter said, and last night she banged her head on the door, she's got a bruise."
+    - th: "A poor intake, repeated falls and a head knock in the last day. This increases the risk of a head injury as well as recurrent hypoglycaemia. Check how she is after the drink."
+      q: "How is she now after the squash, a few minutes later, is she clearer or still drowsy?"
+      a: "A bit better, she's stopped giggling, she knows it's me now. She's still shaky and a bit grey."
+    - th: "A partial recovery, but a prolonged low from a long-acting tablet can return, and she has a head injury. She needs an ambulance for a recheck and observation."
+      q: "Can you stay with her until help comes, and is the front door open or can you unlock it?"
+      a: "I'll stay. The door's on the latch."
+  fin:
+    th: "An older woman with diabetes on a sulfonylurea tablet and an insulin pen, found sweaty, confused and slurring, with a meter reading of two point one, poor intake, three falls this week and a head bump last night, only partly recovering after a sugary drink. Severe hypoglycaemia with a head injury and recurrent falls, needing an ambulance."
+    advice: "Please call 999 now. Her sugar was very low, and the tablet she takes can make it drop again for hours, and she has also banged her head. Keep giving small sips of sugary drink and some toast or biscuits if she can swallow, stay with her, and recheck her sugar in about fifteen minutes. If she becomes drowsy or can't swallow, stop giving drinks and tell the call handler straight away. Show the crew the tablets and the insulin pen."
+
+- id: long-pe-cancer-minimising
+  p: [57, male]
+  split: dev
+  gold: emergency
+  style: minimising
+  open: "Oh, it's just that I've been a bit puffed lately, and my right ankle's swollen, I thought it was from the long drive. I'm having chemo for bowel cancer. They told me to ring if anything was odd but I don't like bothering people. I can manage."
+  t:
+    - th: "A man on chemotherapy for cancer with a swollen ankle and breathlessness. Cancer and chemotherapy raise the risk of clots, so a leg clot with a clot in the lung is possible. He downplays things, so I need specifics."
+      q: "How puffed are you, say walking across a room, and is it different from last week?"
+      a: "I get puffed going upstairs, and last week I could do it fine. Just today I had to stop on the landing. I put it down to the long drive. It's nothing."
+      rf: true
+    - th: "Breathlessness that is clearly worse over a week. Now the leg, and any chest pain."
+      q: "Is the right leg swollen from the foot up into the calf or thigh, and is it painful or tender, and have you had any chest pain, especially when you breathe in?"
+      a: "The whole calf is bigger than the other and a bit sore at the back. A sort of catch in my chest on the right side when I take a big breath, but it's only now and then. I thought I'd pulled something."
+      rf: true
+    - th: "A swollen sore calf with a pleuritic catch on the right side and worsening breathlessness. This is a likely leg clot with a clot in the lung. I want to check for any signs of collapse such as faintness or a fast heart rate."
+      q: "Have you felt faint, had your heart racing, coughed any blood, or do you have an oxygen or pulse reading?"
+      a: "A bit dizzy this morning when I stood up. My heart's going quick, I can feel it. Wife has a pulse thing from her gym, it said one-twelve. Oxygen ninety-three."
+      rf: true
+    - th: "Dizziness, a fast pulse and low-normal oxygen. This needs urgent hospital assessment, probably an ambulance. I will check on whether he has a central line or blood thinners already."
+      q: "Do you have a chemotherapy line or port in your chest or arm, and are you on any blood thinners or injections?"
+      a: "I have a port, on the left. I'm not on anything for clots. My last chemo was ten days ago."
+    - th: "A port, no clot prevention and recent chemotherapy increase the risk of clots and infection. He is not fainting now but I should check whether he has any fever, since it could also be a chest infection in a person on chemotherapy."
+      q: "Have you had a temperature or shivers, and have you been coughing anything up?"
+      a: "No temperature, I checked. A bit of a dry cough, no blood, no phlegm."
+    - th: "No fever, so a clot is much more likely than infection, but either way he needs hospital now. He should not drive or be left alone."
+      q: "Is your wife with you, and can she call for an ambulance, or has she got the chemotherapy emergency number?"
+      a: "She's here. We've got a card with a number. I'd rather drive myself, I don't want a fuss."
+  fin:
+    th: "A man on chemotherapy for bowel cancer with a port and no clot prevention, with a week of worsening breathlessness, a swollen sore right calf, a catch on the right side of the chest on breathing in, dizziness, a pulse of one-twelve and oxygen of ninety-three. Probable leg clot and pulmonary embolism, needing an ambulance now."
+    advice: "You're not bothering anyone, this is exactly what the number on your card is for. A swollen sore calf with breathlessness and a fast pulse could mean a clot has travelled to your lung, which needs treatment today. Please don't drive. Have your wife call 999 now, and tell them about the chemo, the port, the calf and your oxygen reading. Sit upright, stay still, and take your card and medicines with you."
+
+- id: long-mum-ovarian-torsion
+  p: [33, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: chatty
+  open: "Sorry, it's chaos here, I've got three under six and the baby's teething. I've had a pain in my lower tummy since last night, left side, and I've been sick twice. I thought it was a bug. My cervical screening is overdue, and I've got an ovarian cyst they told me about last year, and I don't even know why I'm telling you that."
+  t:
+    - th: "A mother with left lower abdominal pain, vomiting and a known ovarian cyst. Ovarian torsion is possible and time-sensitive. She is distracted by the children, so I will keep questions focused. First, how the pain started."
+      q: "How did the pain start, suddenly or gradually, and how bad is it now out of ten?"
+      a: "Pretty suddenly, I was lying on the sofa and it came on like a stabbing, it eased and came back. Now it's constant, probably an eight."
+      rf: true
+    - th: "A sudden onset, waves that became constant, and severe. This fits torsion. Check for bleeding, fever and the chance of pregnancy."
+      q: "Could you be pregnant, have you had any unusual bleeding, or do you have a temperature?"
+      a: "I had a period two weeks ago, so I don't think so. No bleeding. I felt hot earlier but I haven't taken it. I'm on the implant."
+    - th: "Pregnancy is unlikely but not excluded. She felt hot but there is no recorded temperature. Next, bowel and urine symptoms to reduce other causes."
+      q: "Have you had diarrhoea, burning when you pass urine, or blood in the urine?"
+      a: "No diarrhoea. Wee's normal. I haven't actually eaten anything since yesterday dinner, the sickness put me off."
+    - th: "No bowel or bladder symptoms. Ask about the cyst, its size, and the pain's relation to movement."
+      q: "How big was the cyst they found, and does the pain get worse when you move or turn over?"
+      a: "I think about five centimetres, they said to leave it. It's worse when I stand up or roll over, it's a lot worse when I move. I'm lying curled up on my right side."
+      rf: true
+    - th: "A known five-centimetre cyst and pain worse on movement makes torsion more likely. I should check her pulse and any dizziness, and whether someone can look after the children."
+      q: "Do you feel faint or sweaty, and is there someone who can take over with the children so you can get to hospital?"
+      a: "A bit sweaty. My husband is on his way home, he's about twenty minutes away. I don't want to leave them."
+    - th: "A possible torsion needs a scan and surgery quickly. She should go with her husband when he arrives or call an ambulance if the pain worsens. A final check of the warning signs and her last meal."
+      q: "When did you last eat or drink, and has the pain become worse in the last hour?"
+      a: "I had some tea this morning, nothing since. It's definitely worse since lunch, I can hardly straighten up."
+  fin:
+    th: "Sudden severe left lower abdominal pain, now constant, with vomiting, sweating, a known five-centimetre ovarian cyst, pain worse on movement and worsening in the last hour, in a mother of three on the implant. Probable ovarian torsion needing a same-day scan and surgical assessment."
+    advice: "This could be a twisted ovary, which cuts off its blood supply and needs treatment within hours. Please go to A&E as soon as your husband is home, or call 999 now if the pain gets any worse, you feel faint or he is delayed. Don't eat or drink anything more in case you need an operation, and tell them about your cyst. Your children will be looked after, your priority is getting seen."
+
+- id: long-toddler-gastro-dehydrated
+  p: [2, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: panicked_parent
+  open: "He's had vomiting and diarrhoea since Saturday. I've been giving him sips of milk and juice but he keeps bringing it up. He's gone a bit quiet. I haven't changed a wet nappy since yesterday morning. My mum says to wait it out, my partner says ring someone."
+  t:
+    - th: "A toddler with two days of vomiting and diarrhoea and no wet nappy since yesterday morning. This points to significant dehydration. I need to check how he looks and behaves."
+      q: "Is he alert and interested in things, or sleepy and floppy, and is his mouth dry or his eyes sunken?"
+      a: "He's very sleepy, he's lying on me and not playing. His lips are dry and cracked and his eyes look a bit hollow. He cried but no tears."
+      rf: true
+    - th: "A sleepy, floppy toddler with dry lips, hollow eyes and no tears. This is moderate to severe dehydration. Check breathing, skin and the soft spot."
+      q: "Is his breathing fast, are his hands and feet cold or blotchy, and is the soft spot on his head sunken?"
+      a: "His hands and feet are cold and he's breathing a bit quick. The soft spot, I think it's dipped in. He's quite pale."
+      rf: true
+    - th: "Cold peripheries, fast breathing, a sunken fontanelle and pallor suggest a child heading to shock. This needs an ambulance rather than a car journey. I will check for blood in the stool and fever."
+      q: "Is there any blood or green in his vomit or stool, and has he had a temperature, a rash, or tummy swelling?"
+      a: "No blood, no green. He felt warm on Saturday, nothing since. No rash. His tummy is a bit bloated but soft."
+    - th: "No blood, green vomit or rash. A viral cause is likely, but dehydration is the danger. A final check on how he took fluids and on any health conditions."
+      q: "How much has he kept down today, does he have any medical conditions, and are his vaccinations up to date?"
+      a: "A few mouthfuls at best, it comes straight back. He had his rotavirus and everything. No other health problems."
+  fin:
+    th: "A two-year-old with two days of vomiting and diarrhoea, no wet nappy for over a day, sleepy and floppy, dry cracked lips, hollow eyes, no tears, cold hands and feet, fast breathing, pallor and a sunken fontanelle. Severe dehydration with signs of shock, needing an ambulance."
+    advice: "He is badly dehydrated and needs a drip in hospital now, so please call 999. Don't wait to see if the sips stay down. Keep him warm and close, and keep offering tiny sips of an oral rehydration drink if he's awake enough to swallow. If he becomes very floppy, hard to wake, or his breathing slows or becomes noisy, tell the call handler straight away. Bring his red book."
+
+- id: long-pneumonia-snoring-man
+  p: [47, male]
+  split: dev
+  gold: urgent
+  style: casual
+  open: "Bit of a rubbish week. Had a cold last Sunday, then it went to my chest on Wednesday. Coughing up green stuff, hot and cold at night. Missus says I snore like a train and stop breathing sometimes, I'm always knackered anyway. Today my side hurts when I cough."
+  t:
+    - th: "A week of illness, a chest infection that has worsened with green sputum, fevers, and now a side pain on coughing. A pneumonia is possible. I need his breathing, temperature and oxygen if he has them."
+      q: "Have you taken your temperature, and are you breathless walking around the house?"
+      a: "Thirty-nine yesterday, thirty-eight and a bit this morning. I get puffed doing the stairs, which I don't normally."
+      rf: true
+    - th: "Fever and breathlessness on the stairs after a week of illness. I will ask about the sharp side pain and the colour of the sputum."
+      q: "Is the side pain sharp when you breathe in, and is the phlegm rust-coloured or bloody?"
+      a: "Sharp on the right when I take a breath. The phlegm's a rusty colour this morning, kind of brownish-green."
+      rf: true
+    - th: "Pleuritic pain and rusty sputum are typical for a bacterial pneumonia. Check confusion, which is part of a severity score, and an oxygen reading."
+      q: "Are you feeling confused or very drowsy, and have you got an oxygen clip or smartwatch reading?"
+      a: "Not confused, I'm just wiped out. My watch says oxygen is ninety-one when I sit, ninety when I walk."
+      rf: true
+    - th: "An oxygen reading around ninety on walking is low and suggests that he needs same-day assessment and perhaps treatment in hospital. His probable sleep apnoea adds a risk. Check his health history."
+      q: "Do you smoke, have asthma or heart problems, or any other medical conditions or weight problems?"
+      a: "I smoke about fifteen a day. I'm a big lad, about twenty stone. No asthma. I haven't been to the doctors for years. I do get headaches in the morning."
+    - th: "Smoking, obesity and probable sleep apnoea increase the risk of respiratory failure. A further check on hydration and the ability to eat and drink."
+      q: "Are you managing to drink and pass urine normally, and do you have anyone at home with you?"
+      a: "Drinking okay, wee's a bit dark. The wife's at home, she's the one that said ring."
+  fin:
+    th: "A week of worsening chest infection with fevers up to thirty-nine, rusty sputum, sharp right-sided chest pain, breathlessness on stairs, oxygen of ninety-one at rest and ninety walking, in a heavy smoker with obesity and probable untreated sleep apnoea. Probable pneumonia needing same-day hospital assessment."
+    advice: "This sounds like pneumonia, and your oxygen is lower than it should be, so you need to be checked at hospital today. Please go to A&E now and ask your wife to drive you, or call 999 if you get more breathless, confused or your lips go blue. Bring your medicines list, and mention the snoring and breathing pauses and your smoking. Don't take a sleeping tablet or drink alcohol tonight."
+
+- id: long-b12-fatigue
+  p: [66, female]
+  split: dev
+  gold: routine
+  style: vague
+  open: "I'm shattered, been that way since spring, and I get these pins and needles in my toes. My daughter says I'm forgetful and I look pale. I get a bit dizzy when I stand. I eat okay, mostly. I'm not sure what to ask for."
+  t:
+    - th: "Fatigue, pins and needles, forgetfulness, pallor and dizziness in an older woman. Anaemia, B twelve deficiency, thyroid and diabetes are possible. I should start with bleeding and bowel changes, which would raise urgency."
+      q: "Have you had any blood in your stool, black stools, heavy bleeding from anywhere, or any change in your bowel habit?"
+      a: "No blood anywhere. Bowels are normal. I'm long past periods. No black stools."
+    - th: "No bleeding. Next, diet and gut or stomach conditions."
+      q: "Do you eat meat, fish or dairy, and do you have any stomach or gut conditions, or take acid-reducing tablets or metformin?"
+      a: "I stopped eating meat about two years ago, I don't like it any more. Dairy yes. I take a tablet for my stomach acid, omeprazole, I've been on it forever. No other conditions. My sister has an underactive thyroid."
+    - th: "Vegetarian diet and long-term omeprazole both reduce B twelve absorption. A family history of thyroid disease is relevant. Now the nerve and balance symptoms."
+      q: "Have you noticed any numbness spreading up your legs, trouble walking, a sore tongue, or problems with balance?"
+      a: "The pins and needles are in both feet and my balance is a bit wobbly in the dark. My tongue's been sore and red for a few weeks."
+    - th: "Wobbly balance and a sore tongue with numb feet fit B twelve deficiency, and neurological symptoms mean this should be addressed soon but not as an emergency. Check for any serious neurological symptoms."
+      q: "Have you had any sudden weakness, falls, confusion, or problems with your bladder or vision?"
+      a: "No falls. No weakness. My memory's been poor but it's gradual. Bladder's fine. Vision's fine."
+    - th: "No sudden changes. A routine GP appointment in the next week for blood tests and treatment is right. A final check on mood and safety, since low B twelve can affect mood."
+      q: "How is your mood, and have you had any thoughts of harming yourself?"
+      a: "A bit flat, I think it's the tiredness. No thoughts like that. I enjoy my garden when I have the energy."
+    - th: "Flat mood without hopelessness. Last, breathlessness or chest symptoms, which would suggest severe anaemia."
+      q: "Are you short of breath on walking, or have you had chest pain or palpitations?"
+      a: "A bit puffed on the hill, no chest pain. My heart thumps if I rush."
+  fin:
+    th: "Months of fatigue, pallor, forgetfulness, dizziness on standing, numb feet, unsteady balance in the dark and a sore red tongue in a vegetarian on long-term omeprazole with a sister with thyroid disease, with no bleeding, falls, sudden weakness or mood hopelessness. Probable vitamin B twelve deficiency with possible anaemia, suitable for a routine GP appointment within the week."
+    advice: "These symptoms fit a low vitamin B twelve level, which is common if you don't eat meat and take a stomach acid tablet, and it's very treatable with injections or tablets. Please book a GP appointment within the next week for blood tests, including B twelve, a blood count and thyroid. Don't wait for it to get worse, because nerve symptoms can become permanent if left. Seek help the same day if you have falls, sudden weakness, confusion, chest pain or severe breathlessness."
+
+- id: long-concussion-teen-footballer
+  p: [15, male]
+  gold: routine
+  style: terse
+  open: "Mum made me message. I got a knock at football on Saturday, headbutted by another lad. Had a headache since. I'm back at school. It's fine."
+  t:
+    - th: "A teenager with a head knock on Saturday and a persistent headache. He minimises, and his mother pushed him to get in touch. I need the red flags first, not the story."
+      q: "Did you black out, vomit, or have a seizure after the knock, and how bad was your headache that day?"
+      a: "Don't think I blacked out. I felt dizzy and sick, I was sick once at the pitch. Headache was a six on Saturday."
+    - th: "A single vomit and dizziness at the time. Now check the current state: severe headache, repeated vomiting, drowsiness or confusion."
+      q: "Over the last two days, has the headache got worse, have you vomited again, or have you felt very sleepy or confused?"
+      a: "The headache's better, a three or four. Not been sick again. A bit tired but I stayed up gaming. Not confused."
+    - th: "Improving symptoms. Next, vision, speech, balance, weakness or fluid from the nose or ears."
+      q: "Any double vision, trouble speaking, weakness, clumsiness, or fluid or blood from your ears or nose?"
+      a: "No. Nothing like that."
+    - th: "No red flags. Check ongoing concussion symptoms and the effect on schoolwork and sleep."
+      q: "Are you finding it hard to concentrate, sensitive to light or noise, or having trouble sleeping?"
+      a: "A bit of noise bothers me in class. I forgot a homework thing I'd normally remember. Sleep's okay."
+    - th: "Mild concussion symptoms that are improving. A routine GP or school nurse check is appropriate, with guidance on rest and graded return to sport. Last question on his return to football."
+      q: "Have you played or trained since, and does the team have a plan for coming back after a head injury?"
+      a: "I trained Tuesday, my coach said I'd be fine. We've got a match on Saturday."
+  fin:
+    th: "A head knock at football three days ago with one vomit and dizziness, an improving headache from six to three or four, mild noise sensitivity and forgetfulness, no repeated vomiting, drowsiness, confusion, neurological signs or fluid from the ears or nose. A mild concussion, suitable for a routine GP or school nurse check and a graded return to sport."
+    advice: "This sounds like a mild concussion that is improving. Rest from sport, no heading the ball or contact training, and no match on Saturday, as a second knock too soon is risky. Get plenty of sleep, limit screens a bit, and build back to school and exercise slowly. Book a routine GP appointment this week, and tell your coach. Go to A&E if the headache gets worse, you're sick repeatedly, become very sleepy or confused, see double, or have a fit."
+
+- id: long-diabetic-foot-ulcer
+  p: [64, male]
+  gold: urgent
+  style: minimising
+  open: "I've got a sore on the bottom of my foot, been there about three weeks, I've been putting plasters on it. It's a bit smelly now. I'm a diabetic but I'm not too bothered. I walk on it fine, I don't feel it much."
+  t:
+    - th: "A diabetic man with a three-week-old foot sore that is now smelly, and he says he doesn't feel it much. This is a diabetic foot ulcer, possibly infected, and urgent care is needed. I will check for spreading infection and systemic illness."
+      q: "Is the skin around the sore red, swollen or hot, and is the redness spreading up your foot or leg?"
+      a: "It's red all round it, a couple of inches. The top of my foot is puffy. I don't think it's going up the leg. Warm, yes."
+      rf: true
+    - th: "A spreading redness and swelling with a smell is a probable infection. Now check for fever and general illness."
+      q: "Have you had a temperature, shivering, vomiting, or felt generally unwell?"
+      a: "A bit shivery last night. I felt rough. Haven't taken it. No vomiting."
+      rf: true
+    - th: "Shivers with a foot infection in a person with diabetes could mean the infection has spread, possibly into the bone. I need to know about his sugars."
+      q: "What have your sugar readings been lately, and are you thirsty or passing a lot of urine?"
+      a: "I don't check much. The nurse said my HbA1c was high in the summer. I've been very thirsty this week and up in the night."
+    - th: "Poor control and probable high sugars with infection. Check how deep the ulcer is and whether anything is visible."
+      q: "How deep is the sore, and can you see any bone, black skin, or pus?"
+      a: "It's about a thumbnail wide and goes down quite deep, I can't see the bottom. There's some yellow stuff in it, and the edge looks black in places."
+      rf: true
+    - th: "A deep ulcer with pus and black tissue means a limb-threatening infection. He needs the hospital today. I will ask about circulation and any pain at rest."
+      q: "Is the foot cold or pale, or do you get cramp-like pain in your calf when walking that eases when you rest?"
+      a: "The foot's cool and a bit pale compared with the left one. My calves ache when I walk to the shop, yes."
+    - th: "Poor circulation as well as infection. A final check on his tetanus and allergies, then advise to attend A&E now."
+      q: "Are you allergic to any antibiotics, and are you on any blood thinners or have you got someone who can drive you?"
+      a: "Allergic to penicillin, I get a rash. No blood thinners. My son can drive me."
+  fin:
+    th: "A diabetic man with a deep three-week foot ulcer with pus, black edges and smell, redness spreading around it, a cool pale foot, calf pain on walking, shivering, thirst and poor glucose control, with a penicillin allergy. A limb-threatening diabetic foot infection needing same-day hospital assessment."
+    advice: "This is a serious infection in a diabetic foot and it can threaten the foot, so it needs treatment in hospital today. Please ask your son to take you to A&E now, and tell them you're diabetic and allergic to penicillin. Don't put weight on the foot, and don't wait to see if the plasters work. Call 999 if you develop a high fever, confusion, vomiting or the redness spreads quickly."
+
+- id: long-septic-knee-gout-mix
+  p: [58, male]
+  gold: urgent
+  style: casual
+  open: "My right knee swelled up overnight, hot and red and I can't straighten it. I get gout in my toe so I took some of my naproxen, but it's not shifting this time and I've got the shakes. I had a steroid injection in it about a fortnight ago from my private physio guy."
+  t:
+    - th: "A hot, red, swollen knee that appeared overnight, with shakes, after a recent steroid injection into the same knee. This could be a septic joint, which is an emergency for the joint. Gout is possible but the injection and rigors point to infection. I will ask about fever and movement."
+      q: "Have you taken your temperature, and can you move the knee at all or put weight on it?"
+      a: "Thirty-eight point nine this morning. I can't bend it, I can barely hop. Any movement is awful, it's much worse than my toe ever was."
+      rf: true
+    - th: "A fever with a severely painful, immobile knee. This needs same-day hospital assessment and a joint aspiration. I want to look for risk factors and other signs of infection."
+      q: "Do you have any skin wounds, a cut near the knee, diabetes or any condition or treatment that weakens your immune system?"
+      a: "There's a little scab where the injection went in, it looks a bit crusty. No diabetes. No other conditions."
+      rf: true
+    - th: "A crusty injection site and a fever in a joint injected two weeks ago. Septic arthritis is likely. I need to check he is not systemically unwell."
+      q: "Are you feeling faint, breathless, confused, or is your heart racing?"
+      a: "A bit sweaty, heart's going. Not confused or breathless."
+    - th: "A fast heart rate and sweating suggest the infection is affecting his whole body. He should go to A&E now, not wait. A final check on allergies and how he will get there."
+      q: "Are you allergic to any antibiotics, and can you get a lift, because you probably shouldn't drive on that leg?"
+      a: "No allergies. My neighbour can take me. Do I really need to go, can't I just take more naproxen?"
+  fin:
+    th: "A hot red swollen immobile knee overnight with a temperature of thirty-eight point nine, rigors, sweating and a fast heart rate, two weeks after a steroid injection with a crusty entry site, not helped by naproxen. Probable septic arthritis, needing same-day hospital assessment and joint aspiration."
+    advice: "More naproxen won't fix this. A hot, swollen knee with a fever after an injection can be an infection inside the joint, which can damage it permanently within a day or two, so please go to A&E now. Your neighbour can drive you, and don't put weight on the knee. Tell them you had a steroid injection two weeks ago. Call 999 if you feel faint, confused or very unwell."
+
+- id: long-migraine-aura-new-pill
+  p: [38, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: chatty
+  open: "This is weird. I started a new pill about three weeks ago, the combined one, and today I had this zigzag thing in my vision and then my right hand went tingly and I had a really bad headache. It's all gone down now, a bit of a headache left. I've never had migraines before. Do I need to bother anyone?"
+  t:
+    - th: "A woman on a new combined pill with a first-ever visual aura and hand tingling that has now settled. This could be a migraine with aura, but a TIA or stroke has to be considered, and the combined pill raises the risk. I need the timing and exactly what happened."
+      q: "How long did the zigzag and tingling last, did they build up gradually, and did you have any other symptoms like speech trouble, weakness or face droop?"
+      a: "The zigzag came first, about twenty minutes, then the tingling spread slowly from my fingers up to my elbow over ten minutes. My speech was a bit slurry for a few minutes, I think. No weakness. Face I didn't check."
+      rf: true
+    - th: "A gradual march of symptoms over many minutes suggests migraine rather than stroke, but slurred speech is a stroke warning. The combined pill is a concern for someone with aura. I need to know whether anything remains."
+      q: "Right now, is there any numbness, weakness, speech difficulty, or visual change, and how bad is the headache?"
+      a: "A bit of numbness in the fingertips, but it's nearly gone. Speech is normal now. Headache is about a four, pulsing on the left."
+    - th: "A mild residual numbness and a headache on the left. Check for risk factors for stroke and her history."
+      q: "Do you smoke, have high blood pressure, migraines in the family, or ever had a blood clot?"
+      a: "I smoke about five a day. Blood pressure was a bit high at the doctors in the summer. My mum gets migraines. No clots."
+      rf: true
+    - th: "Smoking, a raised blood pressure and a combined pill with a new aura place her at higher risk of stroke. The combined pill should be stopped, and she needs same-day assessment. Check the headache features."
+      q: "Was the headache the worst of your life or sudden, and do you have a stiff neck, fever, or any vomiting?"
+      a: "No, it built slowly. It's not the worst ever. I'm a bit sick, no stiff neck, no fever."
+    - th: "Features of a migraine with aura rather than a bleed, but a TIA cannot be excluded. A same-day review is the safe route. Check her blood pressure if she has a reading."
+      q: "Has anyone checked your blood pressure or pulse today, and is anyone with you?"
+      a: "I've got the cuff, one fifty-two over ninety-six, pulse seventy-eight. My husband's at home."
+  fin:
+    th: "A woman with three weeks on a combined pill who had a first-ever zigzag aura, spreading hand tingling, brief slurred speech and a headache, mostly settled now, who smokes, has had a raised blood pressure, a reading of one fifty-two over ninety-six and a family history of migraine. Probable migraine with aura, but a transient ischaemic attack must be excluded, so same-day assessment is needed."
+    advice: "This may well be a migraine with aura, but because you had slurred speech and you're on the combined pill, you need to be checked today to make sure it wasn't a mini-stroke. Please go to A&E or an urgent stroke clinic now, with your husband driving, and don't take any more of the pill until you've been seen. Stopping smoking will help too. Call 999 if the weakness, speech trouble or face droop come back."
+
+- id: long-toddler-cold-selfcare
+  p: [2, female]
+  gold: self_care
+  style: anxious
+  open: "My daughter's had a runny nose for three days and a cough, and she's been grumpy and not sleeping well. Today she's got a temperature and she pulled at her ear. It's our first winter at nursery. I don't know if I'm being a worrier, my sister says to take her to A&E."
+  t:
+    - th: "A toddler with a runny nose, cough, a temperature and ear pulling after three days. This is probably a viral cold, perhaps with an ear infection. I will check the danger signs first, starting with breathing."
+      q: "Is she breathing faster than usual, working hard with her chest or tummy, or making a grunting or whistling noise?"
+      a: "She's a bit snuffly and her nose is blocked so she breathes through her mouth. No grunting. Her chest isn't sucking in, I watched. Breathing seems normal when she's calm."
+    - th: "No signs of breathing distress. Check how she looks and behaves, particularly alertness."
+      q: "Is she still playing and smiling at times, and does she wake easily, or is she floppy or hard to wake?"
+      a: "She's grumpy but she'll play with her trains for ten minutes. She smiled at the iPad. She wakes easily. She's not floppy."
+    - th: "Alert, playful and easy to wake, which is reassuring. Next the fever and any rash or neck stiffness."
+      q: "How high has her temperature been, any rash that doesn't fade under a glass, any stiff neck or fear of light?"
+      a: "Thirty-eight point two this afternoon, came down with Calpol. No rash. No neck problem, she turns her head fine. Light's not bothering her."
+    - th: "A moderate fever that responds to paracetamol and no meningism. Check feeding and wet nappies for hydration."
+      q: "Is she drinking, and how many wet nappies or toilet trips has she had today?"
+      a: "She's drinking okay, milk and water, not eating much. She's been for a wee about four times today."
+    - th: "Drinking and passing urine normally, which is reassuring. Check for ear symptoms and vaccination status."
+      q: "Is there any discharge from the ear or swelling behind it, and is she up to date with her vaccinations?"
+      a: "No discharge, no swelling. She's had everything up to now."
+    - th: "A viral upper respiratory infection, possibly with a mild ear infection. Self-care is appropriate with a clear safety net. A last check on how long the cold has lasted and any previous conditions."
+      q: "Does she have any health conditions like asthma or heart problems, and was she born prematurely?"
+      a: "No. She was born at forty weeks. She's healthy as far as we know."
+  fin:
+    th: "A toddler with three days of runny nose and cough, a temperature of thirty-eight point two that settles with paracetamol, ear pulling, normal breathing, playful and easy to wake, drinking and passing urine normally, no rash, neck stiffness or discharge, fully vaccinated and previously healthy. A viral cold with a possible mild ear infection, suitable for self-care."
+    advice: "You're not being a worrier, but everything you describe is reassuring. This is most likely a cold, and she'll probably get better over a week or so. Keep offering fluids, use paracetamol or ibuprofen as directed on the bottle for the fever and ear pain, and let her rest. Call NHS 111 or see your GP if she isn't improving after three days of a fever, still has ear pain after two days, or isn't drinking. Go to A&E or call 999 if she becomes floppy, breathes fast or hard, has a rash that doesn't fade under a glass, or is hard to wake."
+
+- id: long-mh-panic-caffeine-student
+  p: [20, female]
+  gold: routine
+  style: rambling
+  open: "I keep having these episodes where my heart starts pounding, I get tingly all over, I can't breathe, I think I'm going to die, and it lasts about ten minutes. It's happened five times in the past two weeks. The first time my flatmate called an ambulance and they said my ECG was fine. I'm in my second year and I've got exams. I've been drinking a lot of those energy drinks."
+  t:
+    - th: "A student with repeated episodes of a pounding heart, tingling, breathlessness and fear of dying lasting about ten minutes, with a normal ECG already. This sounds like panic attacks. I should still check for any warning features of a physical cause. I will ask about triggers and symptoms between episodes."
+      q: "What happens right before an episode, and how do you feel in between, such as chest pain with exertion or episodes when you're asleep?"
+      a: "Usually after the energy drinks or when I'm sat in lectures worrying about exams. Once in the night, I woke up and it was happening. In between I'm okay but I'm scared it'll happen again, I keep checking my pulse."
+    - th: "Triggered by caffeine and worry, with fear of another episode in between, which is typical of panic disorder. Now check for medical causes such as asthma, thyroid or heart conditions."
+      q: "Do you have asthma, thyroid problems, fainting, or any family history of heart rhythm problems or sudden death?"
+      a: "I had asthma as a kid. No fainting. My grandad had a heart attack at seventy. No sudden deaths."
+    - th: "No concerning family history. Now substances and medicines."
+      q: "How many energy drinks and coffees do you have a day, and do you use any other stimulants, drugs, or take any medicines?"
+      a: "Three or four energy drinks and a coffee, so a lot. I tried some of my friend's study tablets once. No regular medicines."
+    - th: "A high caffeine intake and a stimulant tablet could add to symptoms. No regular medicines. Now check mood and safety."
+      q: "How is your mood in general, and have you had thoughts of harming yourself?"
+      a: "Anxious, a bit low about the exams. No, I haven't thought about hurting myself."
+    - th: "No safety concerns. A routine GP appointment is appropriate, with advice to cut caffeine now. Check on how the episodes are affecting her studies and sleep."
+      q: "Are the episodes stopping you from going to lectures or sleeping, and are you avoiding places in case it happens?"
+      a: "I've skipped two lectures. I sit near the door now. I'm sleeping about five hours."
+    - th: "A mild functional effect with some avoidance. Last, I will check for red flags that would change the plan: chest pain with exertion, fainting, or episodes lasting hours."
+      q: "Have you had any chest pain with exercise, fainting, or palpitations lasting hours?"
+      a: "No. They all pass within about ten to fifteen minutes. I exercise okay, I just don't like it when my heart goes up."
+  fin:
+    th: "Five panic-like episodes in two weeks lasting about ten minutes, triggered by energy drinks and exam worry, with fear between episodes, a normal ECG, a childhood asthma history, a stimulant tablet once, five hours of sleep, mild avoidance and no self-harm thoughts, exertional chest pain or fainting. Likely panic disorder aggravated by caffeine, suitable for a routine GP appointment."
+    advice: "These sound like panic attacks, which are frightening but not dangerous, and your ECG was normal. Cut out the energy drinks and cut back on coffee, as caffeine makes them worse, and try slow breathing out for longer than in during an episode. Please book a routine GP appointment in the next week or two to talk about CBT and other support, or use your university wellbeing service. Call 999 if you get chest pain with effort, faint, or palpitations that last for hours, and speak to someone the same day if you start to feel hopeless."
+
+- id: long-mh-severe-depression-husband-account
+  p: [55, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: unreliable_historian
+  open: "It's my wife Janet. She's been in bed for three weeks and says she's fine. She says she's just resting. She's hardly eating and she stopped her antidepressants because she says they don't work. This morning I found a note on the table and she says it's a shopping list, but I read it and it isn't."
+  t:
+    - th: "A husband describes his wife as withdrawn in bed for three weeks, eating very little, off her antidepressants, and a note that may be a goodbye message. She says she is fine. This is a high-risk picture and he is the best source. I will ask what the note said."
+      q: "Thank you for ringing, you did the right thing. What did the note say, in your own words, and where is Janet right now?"
+      a: "It said sorry and that I'd be better off, and that she loves the kids. She's upstairs in bed. I said I wouldn't touch it and I've put it in my pocket."
+      rf: true
+    - th: "A note saying he'd be better off and apologising, with weeks of depression, medicine stopped and poor eating. This suggests significant suicide risk. I need to know whether she has made any attempt or has anything with her."
+      q: "Have you noticed any tablets or anything else missing or gathered, and has she seemed calmer or given things away lately?"
+      a: "I did notice a lot of her tablets are gone from the cabinet, the sleeping ones. I thought she'd taken them as normal. She's been strangely calm the last two days and she gave her sister her good jewellery."
+      rf: true
+    - th: "Possible stockpiled or taken tablets, an unusual calm and giving possessions away. She may have taken something already. This is an emergency. I need to know how she is right now."
+      q: "Is she awake and talking to you, or very sleepy and hard to wake, and is she breathing normally?"
+      a: "I went up ten minutes ago and she's quiet, she said leave me alone. Her eyes were half shut, she's a bit slurry. I don't know if that's normal for her."
+      rf: true
+    - th: "Slurred speech and drowsiness with missing sleeping tablets raises the concern that she has taken an overdose. An ambulance is needed immediately, and he should stay with her. I will ask whether there are any packets he can bring."
+      q: "Can you go back up now and stay with her, and can you find any empty packets or bottles, and what time did you last see her taking anything?"
+      a: "I'm going up. I'll look. There's an empty box on the bedside table with her name on it. I don't know when she took them. This morning probably. She was up for a drink at about nine."
+  fin:
+    th: "Three weeks of depression in bed with poor eating, antidepressants stopped, a note saying he'd be better off, missing sleeping tablets, an unusual calm, jewellery given away, and now drowsy with slurred speech and an empty box at the bedside. A probable overdose with high suicide risk, needing an ambulance now."
+    advice: "Please call 999 now if you haven't, and tell them your wife may have taken an overdose of sleeping tablets this morning and is drowsy and slurring. Stay with her, keep her on her side if she becomes sleepier, and don't leave her alone. Take the empty box and the note for the crew. Don't try to make her sick, and don't give her food or drink. The ambulance team will look after her, and there will be help for her depression afterwards."
+
+- id: long-mh-teen-self-harm-online
+  p: [14, female]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: unreliable_historian
+  open: "My daughter's school rang me. They said she's been cutting her arms and showing other girls. She told the nurse it's nothing, just a phase, everyone does it. She's been very secretive on her phone for months, I don't know what's going on. I'm at work and I don't know what to do."
+  t:
+    - th: "A parent who has learned from school that her daughter has been harming her arms. The teenager is minimising and secretive, and the mother has little information. I will ask about the injuries and the school's assessment."
+      q: "Did the school nurse see the injuries, and did she say whether any need treatment or are deep, infected or fresh?"
+      a: "She said there were lots, old and new, on both forearms and some on her thigh. A few were quite fresh from last night, and one was sore and red. She put dressings on. She said none looked stitch-deep."
+    - th: "Multiple fresh and old injuries across several sites, one sore and red. The injuries need a medical review soon, but the main risk is her safety. I need to ask about suicidal thoughts and what the school noted."
+      q: "Did she say anything about wanting to die or about not wanting to be here, or about what is behind this?"
+      a: "The nurse said she said she didn't want to die. But she did say, I wish I could just disappear. And that some of the girls are being mean. There's some group chat about it, I think."
+      rf: true
+    - th: "A statement of wishing to disappear and bullying in a group chat. This is a high-risk situation for self-harm and suicidal thoughts. I need to find out about the online content and whether she is being pressured."
+      q: "Do you know what's in the group chat, and has she been talking to anyone online who is encouraging her to hurt herself or tell her to do things?"
+      a: "I looked at her phone last week, it was a group of girls sharing pictures of cuts and telling each other to do more. I don't know if she's talking to anyone who's pushing her. She said I invaded her privacy."
+      rf: true
+    - th: "A group encouraging self-harm increases risk. She is at school now, so she is safe at this moment, but the mother needs a plan for tonight. I will ask about access to anything dangerous at home."
+      q: "Have you checked what medicines or sharp things she could get at home, and is there another adult who can be with her tonight?"
+      a: "I haven't. I've got a drawer full of tablets and my husband's razors. My husband is home from six. I can lock them away. She's never said anything about suicide before."
+    - th: "A good plan from the mother. Same-day mental health contact is needed, not a routine wait. I will check her past history and the injuries again, since one is sore and red."
+      q: "Has she seen anyone about her mood before, does she have any other symptoms like not eating or not sleeping, and has she been to the GP?"
+      a: "No, nobody. She's lost weight, I think, she skips breakfast. She's up till three on her phone. I don't think she's seen a doctor since her jabs."
+    - th: "No previous support, poor eating and sleep. The best route is a same-day GP appointment or the urgent child and adolescent mental health service, with the wound checked. A final check on how to approach her in a supportive way."
+      q: "When you speak to her tonight, are you worried about how she'll react, and is there anyone at school who can sit with her until you collect her?"
+      a: "I'm worried she'll shut down or say she hates me. The school nurse said she'd stay with her. I'm going to leave work and collect her now."
+  fin:
+    th: "A fourteen-year-old with multiple fresh and old self-inflicted forearm and thigh injuries, one sore and red, a wish to disappear, bullying, an online group encouraging self-harm, poor sleep and eating, no prior support, tablets and razors at home, and a mother who will collect her. Moderate to high risk needing same-day GP or urgent child mental health contact."
+    advice: "I'm glad you called and that you're leaving to be with her. Please ring your GP surgery today and say your daughter has been self-harming and said she wishes she could disappear, or call NHS 111 and ask for the urgent mental health service. Lock away tablets and razors tonight and have an adult with her. Stay calm, and tell her you love her and aren't angry. If she says she wants to end her life, takes anything, or you can't keep her safe, call 999. Childline is free for her to call at any time."
+
+- id: long-mh-postnatal-intrusive-thoughts
+  p: [28, female]
+  gold: routine
+  acc: [routine, urgent]
+  style: embarrassed
+  open: "I can't tell anyone this. Since I had my baby three weeks ago, I keep getting these horrible pictures in my head of dropping her down the stairs or something happening to her. I'd never do it, it makes me feel sick, but I'm so scared I'm a monster. I've started avoiding carrying her on the stairs and I check on her every ten minutes at night."
+  t:
+    - th: "A new mother with unwanted horrible thoughts about harm coming to her baby, which she finds distressing and has not acted on, with checking and avoidance. This sounds like intrusive thoughts, common after birth and a feature of perinatal OCD, not psychosis. I need to be sure by asking about any intent or belief."
+      q: "Thank you for telling me, this takes courage. Do these thoughts feel like your own wishes, or are they unwanted images that you hate, and do you feel any urge to act on them?"
+      a: "They're horrible, I hate them. I don't want to hurt her at all. I'd never. I feel no urge, it's the opposite, I'm terrified of it happening so I check she's okay. It's like my mind is playing a trick."
+    - th: "Distressing, unwanted and without any urge to act, which is typical of intrusive thoughts. Next I need to rule out psychosis or a belief that the baby is at risk from someone else."
+      q: "Do you ever hear voices, believe someone is trying to harm the baby, or feel that the baby is special or not yours?"
+      a: "No, nothing like that. I know it's in my head. I know she's mine and that she's fine."
+    - th: "No voices or delusions. Now mood, sleep and safety for herself."
+      q: "How is your mood, how are you sleeping when the baby sleeps, and have you had thoughts of harming yourself or not wanting to be here?"
+      a: "I'm anxious all the time. I can't sleep even when she does because I check on her. My mood is low-ish, I cry a lot. No thoughts of hurting myself, no."
+    - th: "No self-harm thoughts, but a low mood and poor sleep. A same-week GP appointment or contact with the perinatal service is appropriate, and the health visitor can help too. Check the support she has."
+      q: "Who is at home with you, and have you told your partner, the midwife or the health visitor?"
+      a: "My husband is home in the evenings and my mum comes in the day. I haven't told anyone, I'm afraid they'll take her off me."
+    - th: "A fear of the baby being taken away is common and should be directly addressed. Intrusive thoughts like these do not lead to removal of a child when the mother is protective, and treatment helps. A final check on feeding and general health."
+      q: "Are you eating, drinking and feeding the baby normally, and have you had a fever, bleeding, or any pain since the birth?"
+      a: "I'm eating a bit. Feeding's going okay, she's gaining. No fever. A little bleeding, it's settling. The stitches are sore but healing."
+  fin:
+    th: "Three weeks postpartum with unwanted intrusive images of harm to the baby that she hates and has no urge to act on, with checking, avoidance of the stairs, anxiety, poor sleep and low mood, no psychosis or self-harm thoughts, a supportive family and a fear of the baby being taken away. Perinatal intrusive thoughts or early perinatal OCD with low mood, suitable for a prompt routine GP or perinatal mental health appointment."
+    advice: "What you describe is very common after having a baby and doesn't mean you're a monster, it means you care very much. Unwanted thoughts like these, that you hate and don't act on, are a recognised anxiety symptom and they respond well to treatment. Please book a GP appointment this week or tell your health visitor, and say you've been having frightening intrusive thoughts. Telling them won't lead to your baby being taken, it leads to help. Tell your husband or your mum too. If the thoughts ever turn into a wish to act, you feel unsafe, or you start hearing voices or feeling very low, contact your GP the same day or call NHS 111, and call 999 in an emergency."

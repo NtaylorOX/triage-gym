@@ -1,0 +1,39 @@
+id: hand-toddler-limp-fever
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 3
+  sex: female
+opening: My daughter's refusing to walk since this morning, she's holding her right
+  leg and cries if I touch her hip or knee. She had a temperature last night and was
+  fine two days ago. I thought she'd fallen at nursery but they said no.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: She screams if I bend the hip, she holds it a bit bent. Thirty-eight point
+    four a minute ago.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does she cry if you gently move the hip or knee, and does she have
+    a fever now?
+  observable: true
+- id: f2
+  text: A cold last week. No rash. No fall that we know of. She's a bit grizzly and
+    off her food.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has she had a recent cold or sore throat, any rash, or any injury or
+    fall, and is she otherwise acting like herself?
+  observable: true
+- id: f3
+  text: She's drinking juice. She's weed twice today. Not drowsy, she's clingy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is she drinking and passing urine, and is she very drowsy?
+  observable: true
+rationale: A three-year-old with a fever of thirty-eight point four, refusal to weight-bear,
+  a painful hip held bent and cries on movement after a recent cold, still drinking
+  and passing urine. A possible septic arthritis or other bone or joint infection,
+  needing same-day hospital assessment. [Written by Claude, not clinician-reviewed.]

@@ -1,0 +1,49 @@
+id: hand-eczema-flare-infant-mother
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 1
+  sex: male
+opening: My baby has got these red scratchy patches on his cheeks and in the creases
+  of his elbows and knees. He's seven months, he's been waking up scratching. I've
+  tried baby lotion but it doesn't seem to touch it.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: He's feeding fine and still cheerful during the day. No temperature I think.
+    A bit of weeping on one cheek but no crusts. It looks raw there.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is he feeding and acting normally, and does he have a temperature,
+    any weeping or yellow crusts on the skin?
+  observable: true
+- id: f2
+  text: We started purées about two weeks ago, carrot and then banana, nothing odd.
+    I changed to a different washing powder a month back. My husband has hay fever
+    and my sister's little girl has eczema.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you started new foods recently, changed washing powders or soaps,
+    and does anyone in the family have eczema, asthma or allergies?
+  observable: true
+- id: f3
+  text: No, nothing like that. He's fine after eating.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has he had any swelling of the lips, hives, vomiting or loose stools
+    after any food?
+  observable: true
+- id: f4
+  text: I put baby lotion on after his bath. He wakes twice a night scratching, which
+    is new. He's not stopped feeding.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often do you use creams, and is the scratching stopping him from
+    sleeping or feeding?
+  observable: true
+rationale: Red itchy patches on the cheeks and skin creases in a seven-month-old with
+  some weeping, a family history of allergy, a new washing powder, normal feeding
+  and no fever, crusting or food reaction. Likely infant eczema, for a routine GP
+  or health visitor appointment. [Written by Claude, not clinician-reviewed.]

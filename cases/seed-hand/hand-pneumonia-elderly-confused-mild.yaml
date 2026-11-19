@@ -1,0 +1,39 @@
+id: hand-pneumonia-elderly-confused-mild
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 79
+  sex: male
+opening: me dad's got a cough for a week and now he's gone hot and keeps saying he's
+  tired. he wont eat. he is 79 and had a stroke last year
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: f1
+  text: he's a bit puffy when he talks and I can hear a rattle. he knows who i am.
+    a bit slow to answer. he said what day is it this morning
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he breathing fast or noisily, and is he awake and talking normal
+    sense?
+  observable: true
+- id: f2
+  text: its 38.2. we have no clip. the district nurse came tuesday and said his oxygen
+    was alright, 96
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you got a thermometer, and has anyone checked his oxygen with
+    a finger clip?
+  observable: true
+- id: f3
+  text: very little drinks since yesterday. i dont think hes been to the toilet today,
+    his pad is dry
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has he been drinking, and has he passed any urine today?
+  observable: true
+rationale: A week of cough, a fever of 38.2, a chest rattle, breathlessness when talking,
+  new slowness and almost no drinking or urine. Probable pneumonia with dehydration
+  in a frail man after a stroke. Same-day hospital assessment, ambulance if he worsens.
+  [Written by Claude, not clinician-reviewed.]

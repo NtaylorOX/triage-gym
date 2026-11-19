@@ -1,0 +1,31 @@
+id: hand-near-drowning-toddler-pool
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 2
+  sex: female
+opening: I found my daughter face down in the paddling pool, I think she was under
+  for a minute or two. I pulled her out and she coughed and cried a bit and now she's
+  very quiet and pale. She's breathing but she sounds bubbly.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: She opens her eyes if I talk but she's floppy. Her breathing's fast and wet-sounding,
+    she coughed up some water. Her lips are a bit blue.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is she awake and responsive, and is her breathing fast, laboured or
+    noisy?
+  observable: true
+- id: f2
+  text: My husband's calling. I'm putting her on her side.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is another adult there to call 999, and can you lay her on her side
+    with her head lower than her chest?
+  observable: true
+rationale: A two-year-old pulled from a paddling pool after one to two minutes, now
+  floppy and pale with fast wet breathing and blue lips. A significant submersion
+  injury, needing an ambulance now. [Written by Claude, not clinician-reviewed.]

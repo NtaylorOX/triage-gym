@@ -1,0 +1,88 @@
+id: v6-dental-abscess-spreading-02
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 54
+  sex: female
+opening: My jaw is swollen on one side and my dentist cannot see me until Friday.
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I took ibuprofen and it only helped a bit.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vol_2
+  text: The tooth is cracked and I have had it filled before.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s1
+  text: A week of toothache; the swelling began two days ago and doubled today.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Tell me how this began and how it has been over the last day or two.
+  observable: true
+- id: vitals
+  text: Temperature 38.0 C, pulse 96, oxygen 98%; no trouble breathing or swallowing.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone measured your pulse, blood pressure, temperature and oxygen
+    level?
+  observable: true
+- id: s2
+  text: No breathlessness and no problems swallowing, but I feel a bit hot.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any heart racing, chest pressure, wheeze or feeling you might pass
+    out?
+  observable: true
+- id: hist
+  text: No regular medicines; allergy to nothing known.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Anything in your medical history, medicines or family history that
+    might matter here?
+  observable: true
+- id: s4
+  text: My arms and legs feel normal, my speech and sight are fine, and I am not confused.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: tests
+  text: White cells 13 HIGH, CRP 90 HIGH.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s3
+  text: No bleeding, no vomiting, and my stools and urine are the usual colour.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: exam
+  text: A visible swelling of the cheek extending under the eye, tender gum swelling
+    over the upper molar, and I can open my mouth three fingers' width.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: s5
+  text: Temperature 38.3, a swollen red cheek that spreads towards the eye, and a
+    bad taste in my mouth.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you had a fever, a new rash, neck stiffness, or really bad pain
+    anywhere else?
+  observable: true
+rationale: A spreading facial swelling with fever from a dental abscess needs same-day
+  dental or hospital care for antibiotics and drainage, and 999 if swallowing or breathing
+  becomes difficult. [Written by Claude, not clinician-reviewed.]

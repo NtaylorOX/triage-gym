@@ -1,0 +1,44 @@
+id: hand-common-cold-adult
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 35
+  sex: female
+opening: I've got a streaming nose and a sore throat and I feel rubbish. It started
+  two days ago after my daughter brought something home from nursery. Is there anything
+  I should be doing? I've got a presentation Friday.
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: Just a bit warm, nothing mad. My breathing is fine, just a blocked nose. No
+    chest pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a high temperature, trouble breathing, or any chest pain?
+  observable: true
+- id: f2
+  text: It's scratchy and a bit sore when I swallow but I can eat soup. Mouth opens
+    fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is it difficult to swallow your saliva, and can you open your mouth
+    fully?
+  observable: true
+- id: f3
+  text: A bit of pressure across my cheeks from the blocked nose. No ear pain. Headache
+    is dull. Neck is fine.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have face or ear pain, a severe headache, or a stiff neck?
+  observable: true
+- id: f4
+  text: No to all. I'm quite healthy, honestly, just run down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have asthma, a weak immune system, or are you pregnant?
+  observable: true
+rationale: Two days of runny nose, sore throat and cheek pressure with a low temperature,
+  normal breathing and swallowing, no neck stiffness and no risk factors. A common
+  cold, suitable for self-care. [Written by Claude, not clinician-reviewed.]

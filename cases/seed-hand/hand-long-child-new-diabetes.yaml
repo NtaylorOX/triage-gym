@@ -1,0 +1,49 @@
+id: hand-long-child-new-diabetes
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 6
+  sex: female
+opening: She's been a bit off for about two weeks, sleepy, going to the toilet loads,
+  wet the bed which she hasn't done since she was three. I thought maybe a growth
+  spurt. Tonight she's been sick and her breath smells funny, like nail polish remover.
+  Not sure it's anything.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: f1
+  text: She's awake, she's lying on the sofa and she's very floppy, her eyes keep
+    closing. She's breathing deep and sort of fast, like she's puffing, even when
+    she's lying still.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is she awake and responding normally right now, and is she breathing
+    fast or deeply?
+  observable: true
+- id: f2
+  text: Drinking like a fish, she was drinking from the bath tap. She's lost weight,
+    her school trousers are falling off. My mum said she looks thin.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has she been drinking a lot, and has she lost weight lately?
+  observable: true
+- id: f3
+  text: She said her tummy hurts. My dad is type two diabetic, he has a meter, I tried
+    it and it just says HI.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Does she have tummy pain, and has anyone checked her sugar, for example
+    with a meter at home or from a relative with diabetes?
+  observable: true
+- id: f4
+  text: She answers if I shout but then she's gone again. My husband's here.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is she able to sit up and answer questions or has she gone unresponsive,
+    and who is with you?
+  observable: true
+rationale: Two weeks of tiredness, thirst, bedwetting and weight loss in a six-year-old,
+  now vomiting, with ketone breath, deep fast breathing, floppiness, abdominal pain
+  and a meter reading of HI. Diabetic ketoacidosis with a falling conscious level,
+  needing an ambulance now. [Written by Claude, not clinician-reviewed.]

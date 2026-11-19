@@ -1,0 +1,83 @@
+id: v6-mechanical-low-back-pain-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: male
+opening: Sorry to bother you, my lower back is stiff and painful since I did some
+  gardening.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: vol_1
+  text: I lifted a heavy pot a week ago.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: exam
+  text: Tender muscles on both sides of the lower back, normal leg strength and reflexes,
+    and a straight leg raise is negative.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has a clinician examined you, and what did they find?
+  observable: true
+- id: hist
+  text: No cancer, no steroids, no previous back surgery.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Tell me about your medical background, including medicines, thinners
+    and pregnancy.
+  observable: true
+- id: s4
+  text: No numbness, no leg weakness, and no tingling in the saddle area.
+  kind: distractor
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+- id: s3
+  text: No trouble passing water or opening my bowels.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you seen any blood, been sick, or noticed black stools or dark
+    or bloody urine?
+  observable: true
+- id: vitals
+  text: Pulse 71, blood pressure 128/71, temperature normal.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your blood pressure, pulse, oxygen level and temperature
+    right now?
+  observable: true
+- id: s1
+  text: A sudden twinge during lifting ten days ago, slowly improving but still sore.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did it start gradually or all at once, and is it settling?
+  observable: true
+- id: s5
+  text: I have not had a temperature or a rash, my neck is fine, and I have no other
+    bad pain.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+- id: tests
+  text: No scans; none needed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have access to any recent results, like bloods, a dipstick or
+    a scan?
+  observable: true
+rationale: Back pain after lifting with normal strength, normal bladder and bowel
+  function and no numbness is a mechanical strain; keep moving, use painkillers and
+  book a GP review if it is not better in a few days. [Written by Claude, not clinician-reviewed.]

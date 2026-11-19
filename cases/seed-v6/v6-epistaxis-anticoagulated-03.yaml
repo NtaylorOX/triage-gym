@@ -1,0 +1,83 @@
+id: v6-epistaxis-anticoagulated-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 87
+  sex: male
+opening: 'Quick question: I have been bleeding from my nose for over an hour and it
+  will not stop.'
+disposition: urgent
+acceptable:
+- urgent
+facts:
+- id: vol_1
+  text: I take warfarin for a heart valve.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any pins and needles, weakness on one side, or difficulty finding words?
+  observable: true
+- id: s1
+  text: It started this morning, stopped for a bit, and restarted three times; now
+    continuous for 40 minutes.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is this new, or has it happened before, and how is it behaving today?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: vitals
+  text: Pulse 105, blood pressure 122/69, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: hist
+  text: Warfarin for a mechanical heart valve, and I have high blood pressure.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you have any long-term conditions or take any tablets, and could
+    you be pregnant?
+  observable: true
+- id: tests
+  text: The INR was 5.8 (target 2.5-3.5) at the anticoagulation clinic this week.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have any tests been done recently, and do you know what they showed?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any tightness in the chest, breathlessness on the move, or a racing
+    heart?
+  observable: true
+- id: s3
+  text: Blood from the right nostril and running down the back of my throat, I have
+    swallowed a lot and felt sick.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: exam
+  text: Active bleeding from the right nostril that does not stop after 15 minutes
+    of firm pressure.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a hands-on examination, and were any signs noted?
+  observable: true
+rationale: A nosebleed that will not stop with a high INR on warfarin needs same-day
+  packing and reversal of the blood thinner, and 999 if you faint or bleeding is heavy.
+  [Written by Claude, not clinician-reviewed.]

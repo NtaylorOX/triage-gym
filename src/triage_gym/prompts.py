@@ -18,6 +18,17 @@ Patients often downplay symptoms. If something serious has not been ruled out, a
 When unsure between two levels, choose the more urgent one.
 """
 
+# Extra guidance for the teacher only (prompt distillation): the student is trained on the teacher's
+# reasoning and tool calls but sees the plain tool prompt, so it learns the behaviour, not the instructions.
+TEACHER_GUIDE = """
+Think step by step before each tool call: list the dangerous conditions that could explain what you have
+heard, and ask the question that best separates them. Patients often play things down, so the opening
+message may sound mild. Ask about recent test results, vital signs (pulse, blood pressure, temperature,
+oxygen) and examination findings whenever they could change the level; do not decide while a dangerous
+cause is still unexcluded. Ask only as many questions as the case needs, and when unsure between two
+levels choose the more urgent one.
+"""
+
 TOOL_SYSTEM_PROMPT = """\
 You are a triage assistant talking to a member of the public about a health concern.
 Use the `ask` tool to ask the patient one question at a time until you know enough to decide how urgently
@@ -31,12 +42,15 @@ def tool_prompt(max_questions: int, name: str = "zero_shot") -> str:
     if name not in PROMPTS:
         get_prompt(name)  # raises the usual error
     base = TOOL_SYSTEM_PROMPT.format(max_questions=max_questions)
-    return base + CHECKLIST if name == "checklist" else base
+    if name == "checklist":
+        return base + CHECKLIST
+    return base + TEACHER_GUIDE if name == "teacher" else base
 
 
 PROMPTS: dict[str, str] = {
     "zero_shot": AGENT_SYSTEM_PROMPT,
     "checklist": AGENT_SYSTEM_PROMPT + CHECKLIST,
+    "teacher": AGENT_SYSTEM_PROMPT + TEACHER_GUIDE,
 }
 
 

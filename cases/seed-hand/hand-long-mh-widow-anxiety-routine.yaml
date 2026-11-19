@@ -1,0 +1,78 @@
+id: hand-long-mh-widow-anxiety-routine
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 71
+  sex: female
+opening: I've not been right since my husband died in the spring. I worry all the
+  time, I check the doors, I can't breathe sometimes, my chest goes tight, and then
+  I think I'm having a heart attack, but the doctor said my heart's fine. I live alone.
+  My daughter's in Canada. I'm a bit lost to be honest.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Mostly in the evenings, sitting there, it goes on for about ten minutes. It
+    comes with a thumping heart and I feel like I'm going to pass out. I've never
+    fainted.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: I'm sorry about your husband. When the chest goes tight and you can't
+    breathe, how long does it last, and does it happen when you're doing something
+    or sat still?
+  observable: true
+- id: f2
+  text: No. I'm walking to the shop fine. My ankles are fine. No cough. I've lost
+    a bit of weight because I'm not cooking for one.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you ever get chest pain when walking, swollen ankles, a cough that
+    won't go, or weight loss?
+  observable: true
+- id: f3
+  text: Low most days. I enjoy my radio and the cat. Sometimes I think I'd just like
+    to go to sleep and be with him, but I wouldn't do anything. I've got the cat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How low is your mood, do you enjoy anything, and have you had thoughts
+    of life not being worth living?
+  observable: true
+- id: f4
+  text: No, never. It's just a thought when I'm lonely at night. I'd never do anything,
+    I couldn't leave the cat.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you ever thought about how you might do that, or taken any steps
+    towards it?
+  observable: true
+- id: f5
+  text: I wake at four every morning. A small sherry in the evening. I see a lady
+    from church on Sundays and the woman next door waves.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How are you sleeping, do you drink alcohol, and who do you see in the
+    week?
+  observable: true
+- id: f6
+  text: My daughter, but she's six hours behind. I don't have the Samaritans number
+    written down.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: If you felt worse, who would you ring, and have you got your daughter's
+    number and the Samaritans number?
+  observable: true
+- id: f7
+  text: Blood pressure tablets and something for my thyroid. No one's mentioned counselling.
+    I thought it was just something you get through.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What medicines do you take, and has anyone talked to you about counselling
+    or a bereavement group?
+  observable: true
+rationale: Several months after her husband's death, a seventy-one-year-old living
+  alone with panic-like episodes in the evening and a normal heart check, constant
+  worry, checking, low mood, early waking, a small weight loss, passive wishes to
+  be with him without plan or intent, and a cat, church and neighbours as protective
+  factors. Grief with anxiety, depression and loneliness, suitable for a prompt routine
+  GP appointment. [Written by Claude, not clinician-reviewed.]

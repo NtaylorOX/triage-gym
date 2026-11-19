@@ -1,0 +1,51 @@
+id: hand-long-toddler-gastro-dehydrated
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 2
+  sex: male
+opening: He's had vomiting and diarrhoea since Saturday. I've been giving him sips
+  of milk and juice but he keeps bringing it up. He's gone a bit quiet. I haven't
+  changed a wet nappy since yesterday morning. My mum says to wait it out, my partner
+  says ring someone.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: He's very sleepy, he's lying on me and not playing. His lips are dry and cracked
+    and his eyes look a bit hollow. He cried but no tears.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he alert and interested in things, or sleepy and floppy, and is
+    his mouth dry or his eyes sunken?
+  observable: true
+- id: f2
+  text: His hands and feet are cold and he's breathing a bit quick. The soft spot,
+    I think it's dipped in. He's quite pale.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is his breathing fast, are his hands and feet cold or blotchy, and
+    is the soft spot on his head sunken?
+  observable: true
+- id: f3
+  text: No blood, no green. He felt warm on Saturday, nothing since. No rash. His
+    tummy is a bit bloated but soft.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any blood or green in his vomit or stool, and has he had a
+    temperature, a rash, or tummy swelling?
+  observable: true
+- id: f4
+  text: A few mouthfuls at best, it comes straight back. He had his rotavirus and
+    everything. No other health problems.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How much has he kept down today, does he have any medical conditions,
+    and are his vaccinations up to date?
+  observable: true
+rationale: A two-year-old with two days of vomiting and diarrhoea, no wet nappy for
+  over a day, sleepy and floppy, dry cracked lips, hollow eyes, no tears, cold hands
+  and feet, fast breathing, pallor and a sunken fontanelle. Severe dehydration with
+  signs of shock, needing an ambulance. [Written by Claude, not clinician-reviewed.]

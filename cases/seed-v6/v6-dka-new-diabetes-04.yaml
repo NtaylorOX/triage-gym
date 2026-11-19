@@ -1,0 +1,83 @@
+id: v6-dka-new-diabetes-04
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 36
+  sex: female
+opening: 'Quick question: I have lost some weight lately and now I feel unwell with
+  tummy ache.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have lost about 6 kilos without trying.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 120, breathing 26 a minute and deep, blood pressure 101/60, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have any readings of your blood pressure, heart rate, temperature
+    or oxygen saturation?
+  observable: true
+- id: hist
+  text: I am fit and well usually and take no medicines.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What is your past medical history, and what are you taking at the moment?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is your breathing normal, and have you had any chest discomfort, sweating
+    or near-fainting?
+  observable: true
+- id: s3
+  text: I have been sick several times but there is no blood in it, and my urine is
+    pale and plentiful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any bleeding, vomiting or change in the colour of your stools
+    or urine?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had a temperature, shivers, a new rash or a stiff neck?
+  observable: true
+- id: exam
+  text: Breath smells of pear drops, dry mouth, deep sighing breathing, and the tummy
+    is mildly tender all over.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone check you over physically, and was anything abnormal?
+  observable: true
+- id: s1
+  text: Weeks of feeling run down, then the vomiting began yesterday and is getting
+    worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What has the timeline been so far, and are you getting better or worse?
+  observable: true
+- id: tests
+  text: Glucose 30.2 mmol/L on the pharmacy meter, ketones 5.8, bicarbonate 11 (22-29)
+    LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has anyone taken bloods or done a scan, and do you know the results?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any drooping of the face, slurred words, double vision or loss of strength?
+  observable: true
+rationale: A very high glucose with high ketones, acidic blood and deep fast breathing
+  is diabetic ketoacidosis and needs 999 and hospital treatment today. [Written by
+  Claude, not clinician-reviewed.]

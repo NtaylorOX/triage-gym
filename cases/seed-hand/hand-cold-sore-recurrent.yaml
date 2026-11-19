@@ -1,0 +1,47 @@
+id: hand-cold-sore-recurrent
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 29
+  sex: male
+opening: I've got that tingly thing on my lip again and there's a blister coming.
+  Always get them when I'm stressed. Is there anything I can do before it gets massive?
+  I've got a date on Saturday
+disposition: self_care
+acceptable:
+- self_care
+facts:
+- id: f1
+  text: No, it's just on the edge of my top lip. Eyes are fine. Nothing anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is any of it near or in your eye, do you have eye pain or blurred vision,
+    or is the rash anywhere else?
+  observable: true
+- id: f2
+  text: Not unwell, just stressed with work. No immune problems. I did have eczema
+    as a kid.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you feel generally unwell with a fever or swollen glands, and do
+    you have any condition affecting your immune system or eczema?
+  observable: true
+- id: f3
+  text: Maybe three or four times a year. They normally take about a week to ten days
+    to scab over and go.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How often do you get them, and how long do they usually take to clear?
+  observable: true
+- id: f4
+  text: Just some from last time that's out of date. My girlfriend knows what it is.
+    No babies in the picture, thank god.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you got any cream already, and do you have a partner or baby you'd
+    need to be careful around?
+  observable: true
+rationale: A typical recurrent cold sore on the upper lip with tingling, triggered
+  by stress, no eye involvement, fever or immune problem, three or four episodes a
+  year lasting about a week. Self-care with early antiviral cream. [Written by Claude,
+  not clinician-reviewed.]

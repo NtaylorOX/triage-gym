@@ -1,0 +1,77 @@
+id: hand-vlong-mh-abuse-low-mood
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 28
+  sex: female
+opening: I don't know why I'm ringing. I've been so low, I'm not sleeping, I've lost
+  my appetite. My boyfriend says it's all in my head. I've had a few bruises and I've
+  had a fall and a burn that I can't explain properly. I don't want anyone to think
+  badly of him.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: He gets angry. Sometimes he grabs me, or pushes. The burn was from him throwing
+    a hot pan, he says it was an accident. I think I'm clumsy. I'm scared of him sometimes.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Thank you for ringing, I'm glad you did. Do you feel safe at home with
+    your boyfriend, and has he ever hurt you or frightened you?
+  observable: true
+- id: f2
+  text: He's at work until six. He did put his hands on my neck once, I couldn't breathe
+    for a few seconds. He said he'd kill himself if I left.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Is he there now, and do you feel in danger tonight, or have you ever
+    been strangled or threatened with a weapon?
+  observable: true
+- id: f3
+  text: Really low. Sometimes I think it'd be easier if I wasn't here. I haven't done
+    anything. I've got my sister and my dog.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: How low have you been, and have you had any thoughts of harming yourself
+    or ending your life?
+  observable: true
+- id: f4
+  text: The burn's blistered and looks angry, I haven't put anything on it. My voice
+    was hoarse for days, my throat's still sore, it was about two weeks ago.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Does the burn look infected, and do you have any hoarse voice, pain
+    in the throat, trouble swallowing or headaches since he held your neck?
+  observable: true
+- id: f5
+  text: My sister lives forty minutes away. I can speak, he's at work. He doesn't
+    know I'm ringing. He checks my phone.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there somewhere safe you can go today, like your sister's, and is
+    it okay to speak freely right now?
+  observable: true
+- id: f6
+  text: I could pack a bag now. My sister said I could bring the dog. I'm scared he'll
+    find out.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Can you leave while he is at work, with a bag, your phone and ID, and
+    take your dog or arrange for it to be safe?
+  observable: true
+- id: f7
+  text: No kids. Just me and the dog. I think I can go. My hands are shaking.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are there any children or other people at the house who need to be
+    safe, and will you be able to go now?
+  observable: true
+rationale: A twenty-eight-year-old with low mood, poor sleep and appetite, unexplained
+  bruises, a pushed fall, a blistered unexplained burn, strangulation two weeks ago
+  with ongoing hoarseness and sore throat, threats of suicide from her partner if
+  she leaves, passive suicidal thoughts, a sister and a dog as protective factors,
+  and a window of safety while he is at work. Domestic abuse with high risk, needing
+  safe exit today, medical review and domestic abuse and mental health support. [Written
+  by Claude, not clinician-reviewed.]

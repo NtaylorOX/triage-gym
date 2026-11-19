@@ -1,0 +1,344 @@
+- id: long-cholangitis-elderly
+  p: [78, female]
+  gold: emergency
+  style: stoic
+  open: "I've been poorly since Friday. Pain up here under my ribs, I've gone a funny colour I'm told, and last night I was shaking in bed. I had my gallbladder looked at years ago and they said stones. I don't like making a fuss."
+  t:
+    - th: "An older woman with pain under the right ribs, a funny colour and shaking, with a gallstone history. Infection of the bile duct is possible and can become sepsis. I need to understand the colour change and the pain."
+      q: "Is the yellow colour in your eyes and skin, and has your urine gone dark or your stools pale?"
+      a: "My daughter says my eyes are yellow. My wee's like tea. I haven't looked at the other, I'm not sure."
+      rf: true
+    - th: "Jaundice and dark urine with a gallstone history. The fever and rigors point to cholangitis. I need the temperature and how the pain behaves."
+      q: "Have you taken your temperature, and is the pain constant or does it come in waves and go to your back or shoulder?"
+      a: "My daughter did it, thirty-nine point two. The pain's constant, a heavy ache under the ribs on the right and it goes through to my shoulder blade."
+      rf: true
+    - th: "A high fever with constant right upper pain and jaundice is Charcot's triad. This is serious in a woman of her age. I need to check blood pressure, pulse and her thinking."
+      q: "Has anyone measured your blood pressure or pulse, and are you feeling dizzy, confused or drowsy?"
+      a: "The cuff said ninety over fifty and the pulse was a hundred and eight. I'm a bit woozy when I stand. I'm not muddled."
+      rf: true
+    - th: "A low blood pressure with a fast pulse and fever means sepsis is likely. She needs an ambulance. Before I advise, I will check medicines that matter and whether she is alone."
+      q: "Do you take any blood thinners or have diabetes, and is your daughter with you now?"
+      a: "Warfarin for my heart rhythm. No diabetes. My daughter's here, she's standing over me with the phone."
+    - th: "On warfarin with a possible blocked bile duct. The hospital will need that detail. One last check on her vomiting and fluids."
+      q: "Have you been sick, and have you kept any fluids down today?"
+      a: "Sick twice this morning. A few sips of tea. I've not passed much water."
+  fin:
+    th: "Three days of right upper abdominal pain with jaundice, dark urine and pale stools, a temperature of thirty-nine point two, rigors, a blood pressure of ninety over fifty, a pulse of a hundred and eight and dizziness, with a gallstone history on warfarin. Probable ascending cholangitis with sepsis, needing an ambulance now."
+    advice: "This sounds like an infection in the bile duct, probably from a gallstone, and with your low blood pressure it has become serious. Please let your daughter call 999 now. Tell them about the yellow eyes, the fever, the low blood pressure and that you take warfarin. Stay lying down, don't eat or drink, and have your medicines list ready."
+
+- id: long-posterior-stroke-dizzy
+  p: [64, male]
+  gold: emergency
+  style: unreliable_historian
+  open: "My husband woke up with the room spinning, he's been sick, he can't walk straight. He's had a few drinks last night so he says it's a hangover, but he doesn't get hangovers like this. I think he's just got an ear thing."
+  t:
+    - th: "A man with sudden spinning, vomiting and difficulty walking. This can be an inner ear problem, but a stroke at the back of the brain can look the same, and alcohol can mislead. I need details about the onset and the dizziness."
+      q: "Was the spinning there when he woke or did it come on suddenly, and does it change when he turns his head or lies still?"
+      a: "He went to bed fine and woke at six with it. It's constant, it doesn't change much when he moves. He's been like it for hours."
+      rf: true
+    - th: "A constant spinning that does not change with position suggests a central cause more than benign positional vertigo. Now other brainstem signs."
+      q: "Does he have double vision, slurred speech, numbness in his face, or trouble swallowing?"
+      a: "He says everything's doubled, yes. His speech is a bit thick but he says that's the drink. The left side of his face feels numb like at the dentist."
+      rf: true
+    - th: "Double vision, thick speech and one-sided facial numbness are signs of a brainstem stroke. The alcohol story must not delay this. I need to know about walking and limbs."
+      q: "Can he sit up without falling, and is one arm or leg weaker or clumsier than the other?"
+      a: "He can't sit without leaning to the left, he tried to stand and nearly went over. His left hand is clumsy, he couldn't hold his cup."
+      rf: true
+    - th: "Leaning to one side and a clumsy left hand add to the picture. An ambulance is needed. A few checks for the call: when he was last well and his medicines."
+      q: "When was he last completely normal, and does he take any blood thinners or have high blood pressure or heart rhythm problems?"
+      a: "He was normal when we went to bed at eleven. He's on blood pressure tablets, and he smokes. No blood thinners."
+    - th: "Last known well at eleven, so the exact onset is unclear, but he may still be in a treatment window if help is called now. Check his breathing and whether he is drowsy."
+      q: "Is he drowsy, vomiting a lot, or having trouble breathing, and can he stay on his side?"
+      a: "He's sleepy but answers. He's been sick three times. He's lying on his right side on the bathroom floor."
+  fin:
+    th: "A man who woke with constant spinning, vomiting, double vision, thick speech, left facial numbness, leaning to the left and a clumsy left hand, last well at eleven the previous evening, with high blood pressure and smoking. A probable brainstem or cerebellar stroke, needing an ambulance now."
+    advice: "These signs are not a hangover, they look like a stroke at the back of the brain, and it's an emergency. Call 999 now, say 'stroke, double vision, can't walk, last seen well at eleven last night'. Keep him on his side near a bowl in case he's sick, don't give him food or drink, and stay with him. Tell the crew about his blood pressure tablets."
+
+- id: long-gi-bleed-nsaids-student
+  p: [23, male]
+  gold: emergency
+  style: casual
+  open: "so I've been taking ibuprofen like constantly for a rugby shoulder, maybe eight a day, and drinking a lot at the weekend. today I threw up and it looked like coffee grounds, and I've felt dizzy and shaky. probably nothing but my mate said ring"
+  t:
+    - th: "A young man on heavy ibuprofen use and alcohol who vomited something like coffee grounds and is dizzy. That is likely old blood from a stomach ulcer. I need to know how much and whether he is bleeding now."
+      q: "How many times have you been sick, was there any fresh red blood, and have you passed any black or bloody stool?"
+      a: "Twice, the second time had a bit of red in it. My poo this morning was really black and sticky, I've never seen it like that."
+      rf: true
+    - th: "Coffee-ground vomit with fresh blood and black stool suggests an upper gastrointestinal bleed. Now signs of shock."
+      q: "Are you dizzy standing up, is your heart racing, and are you pale or sweaty?"
+      a: "I nearly went over when I stood up from the loo. My heart's pounding. My mate says I'm white as a sheet."
+      rf: true
+    - th: "Dizzy on standing, a pounding heart and pallor mean significant blood loss. I want a pulse and pressure if he has them."
+      q: "Can your mate take your pulse or do you have a watch with a heart rate on it?"
+      a: "My watch says one twenty-two. I'm sitting down."
+      rf: true
+    - th: "A resting pulse of one hundred and twenty-two on a young man is a worrying sign of bleeding. He needs an ambulance. Check for pain and ongoing vomiting."
+      q: "Do you have stomach pain, and have you been sick again since the red bit?"
+      a: "A burning pain in the top of my stomach for a week or so. I felt like being sick again just now."
+    - th: "Burning upper abdominal pain for a week with ibuprofen overuse points to a bleeding ulcer. Final check on other medicines and allergies."
+      q: "Do you take any other tablets like aspirin or steroids, and are you allergic to anything?"
+      a: "No, only ibuprofen and some protein powder. No allergies."
+  fin:
+    th: "A week of burning upper abdominal pain on heavy ibuprofen and alcohol, then coffee-ground vomit with fresh blood, black sticky stool, dizziness on standing, pallor and a resting pulse of one hundred and twenty-two. A probable bleeding stomach ulcer, needing an ambulance now."
+    advice: "This sounds like a bleeding ulcer from the ibuprofen, and with a pulse that fast it's serious. Please call 999 now, or ask your friend to. Lie down with your legs raised, don't eat or drink, and don't take any more ibuprofen. Keep any vomit or a photo to show the crew, and tell them how much ibuprofen and alcohol you've had."
+
+- id: long-dialysis-missed-hyperkalaemia
+  p: [59, male]
+  gold: emergency
+  style: minimising
+  open: "I'm on dialysis three days a week but I missed Wednesday and Friday because the transport didn't come and I was a bit under the weather. Now I feel weak and my chest feels odd. I had a lot of bananas and a big curry as a treat. I'm sure I'm fine."
+  t:
+    - th: "A dialysis patient who has missed two sessions, with weakness and an odd chest, after potassium-rich food. This is a recipe for dangerous high potassium and heart rhythm problems. I need to find out what odd means."
+      q: "Describe the chest feeling, is it skipping, slow, fluttering or pain, and how weak are your legs?"
+      a: "It feels like it's pausing and then thumping. My legs are heavy and tingly like jelly. It started this morning."
+      rf: true
+    - th: "Pauses and thumps, with heavy tingling legs. These can be signs of hyperkalaemia. I need to ask about fluid overload too."
+      q: "Are you short of breath lying flat, swollen in the legs, or gaining weight since your last session?"
+      a: "I'm breathless if I lie back, I'm sleeping in the chair. My ankles are puffy. I'm up about four kilos."
+      rf: true
+    - th: "Fluid overload and likely high potassium with missed dialysis. This needs urgent hospital treatment. Check for faintness, vomiting or chest pain."
+      q: "Have you felt faint, had any chest pain, or been sick, and is your pulse regular or slow if you take it?"
+      a: "A bit light-headed. My pulse is forty-eight and it's irregular on my machine. No pain. I feel sick."
+      rf: true
+    - th: "A slow irregular pulse in a person missing dialysis strongly suggests dangerous hyperkalaemia. This is an emergency. Check who is with him."
+      q: "Is anyone with you, and do you have the dialysis unit number card?"
+      a: "My wife's in the kitchen. I have the card in my wallet."
+  fin:
+    th: "Two missed dialysis sessions, potassium-rich food, an irregular slow pulse of forty-eight, pauses and thumps in the chest, heavy tingling legs, breathlessness lying flat, a four-kilo weight gain and nausea. Probable severe hyperkalaemia with fluid overload, needing an ambulance now."
+    advice: "Missing dialysis can let potassium build up to a level that stops the heart, and your slow irregular pulse is a warning. Please call 999 now, and tell them you're a dialysis patient who missed two sessions and have a slow irregular pulse. Sit upright, don't eat or drink anything else, and let your wife stay with you. Ring your dialysis unit afterwards."
+
+- id: long-dka-teen-vague
+  p: [17, male]
+  gold: emergency
+  style: vague
+  open: "i'm a type one. i've felt crap since the weekend, tired, sick, tummy hurts. my sugars have been high all week, like HI on the meter, i think my pump's playing up. dont wanna go to hospital, i have mocks"
+  t:
+    - th: "A teenager with type one diabetes, high readings all week, nausea, tiredness and abdominal pain. This is diabetic ketoacidosis until proven otherwise, possibly from a pump failure. He is reluctant, so I need to be clear and specific. First ketones."
+      q: "Have you checked ketones in your blood or urine, and what did it show?"
+      a: "I did a urine strip this morning, it was dark purple, like the highest colour. I haven't done a blood one."
+      rf: true
+    - th: "Dark purple urine ketones means large ketones. I need to know about his breathing, vomiting and thinking."
+      q: "Are you being sick, breathing deeply or fast, and does your breath smell fruity?"
+      a: "I've been sick four times today. I feel like I can't catch my breath, I'm huffing. My mum says my breath smells like nail polish."
+      rf: true
+    - th: "Vomiting, deep breathing and ketone breath. He is in ketoacidosis. I should check the pump, insulin and his state of alertness."
+      q: "When did you last change your pump set, are you giving injections with a pen as a backup, and are you drowsy or confused?"
+      a: "Pump set's been in about five days, it's probably blocked, I haven't changed it. I haven't done a pen injection. I'm tired but I know where I am."
+    - th: "A blocked pump set and no backup insulin for days. He needs hospital now for fluids and insulin. A last check on how long since he could keep fluids down and who is at home."
+      q: "Can you keep any fluids down, and is a parent with you?"
+      a: "Not really, water comes back up. Mum's here, she's been telling me to go for hours."
+    - th: "Her request is right. I will check whether any pain is severe or he has had any collapse, then advise ambulance or immediate A&E."
+      q: "Is the tummy pain severe, and have you fainted or nearly fainted?"
+      a: "The pain's bad, an eight out of ten. I went dizzy when I stood up in the bathroom. I think I nearly went down."
+  fin:
+    th: "A teenager with type one diabetes and a probably blocked pump set for five days, with large urine ketones, repeated vomiting, deep fast breathing, ketone breath, severe abdominal pain and near-fainting. Diabetic ketoacidosis, needing hospital now, by ambulance given the near-faint."
+    advice: "This is diabetic ketoacidosis, which is dangerous without treatment, and the mocks can wait. Please have your mum call 999 now, since you nearly fainted. Don't try to fix it with your pump, take your meter and pump with you, and tell them about the blocked set, the ketones and the vomiting. Sip water if you can keep it down."
+
+- id: long-bowel-obstruction-elderly
+  p: [81, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: rambling
+  open: "He's my dad, he's eighty-one, he's had a bad tummy for two days. Swollen up like a drum, hasn't been to the toilet properly and now he's being sick, it's brownish and it smells awful. He had an operation on his bowel years ago. He won't go to hospital, he hates it."
+  t:
+    - th: "An older man with a swollen tummy, vomiting a brown foul-smelling fluid and constipation, with previous bowel surgery. Bowel obstruction is likely. I need to confirm whether he is passing anything and the pain."
+      q: "Has he passed any wind or stool in the last day, and is the pain constant or in waves?"
+      a: "Nothing at all since Saturday, not even wind. The pain comes in waves, he groans and curls up, then it eases a bit."
+      rf: true
+    - th: "No wind or stool, colicky pain, and faeculent vomiting fit complete obstruction. I need to look for signs of strangulation or perforation, and dehydration."
+      q: "Is the tummy tender and hard, is the pain now constant, and has he had a fever or been dizzy?"
+      a: "It's tender all over but not rock hard. The pain's stayed more constant since this morning. He felt warm. He's quite dizzy when he sits up."
+      rf: true
+    - th: "A constant pain with a fever and dizziness could mean the bowel is in trouble. He needs hospital now. Check the heart, kidney and medicines."
+      q: "What medicines does he take, particularly blood thinners, and does he have heart or kidney problems?"
+      a: "A water tablet and blood pressure tablets, the aspirin. A bit of kidney trouble. His heart's okay."
+    - th: "Dehydration with a diuretic and kidney problems adds risk. I will check his drinking and passing urine."
+      q: "Has he been drinking, and has he passed urine today?"
+      a: "He's had a few sips and brought it up. He's passed a small amount, very dark."
+    - th: "An ambulance may be better than a car. A final check on his wishes and decision-making, since he does not want hospital."
+      q: "Does he understand what's happening, and has he said he'd refuse treatment, or has he got a plan about his wishes?"
+      a: "He's sharp as a tack. He doesn't want to be kept alive on machines but he's never said anything about an operation. He just hates the noise and the food."
+  fin:
+    th: "An eighty-one-year-old with previous bowel surgery, two days of colicky then constant abdominal pain, a swollen tender abdomen, brown foul vomiting, no stool or wind, fever, dizziness, dark scanty urine and kidney trouble on a diuretic. A probable bowel obstruction with risk of strangulation and dehydration, needing urgent hospital care."
+    advice: "This sounds like a blockage in the bowel, which can become dangerous quickly and needs hospital today. Please call 999, and tell him it's about treating the blockage and getting fluids, which are things the hospital can do without keeping him on machines. Don't give him food or drink, and tell the crew about the previous operation, his tablets and that he has sharp wishes about long-term care. He can discuss those wishes with the doctors."
+
+- id: long-urinary-retention-prostate
+  p: [72, male]
+  gold: urgent
+  style: embarrassed
+  open: "Sorry to talk about this. I can't pass water since last night. I feel like I need to go badly and nothing comes, just a few drips. My tummy's sore low down. I've been getting up at night for years but this is new. I took some cold medicine for my cough on Sunday."
+  t:
+    - th: "An older man unable to pass urine, with lower tummy pain, after cold medicine. Acute urinary retention from an enlarged prostate is likely, and some cold remedies can trigger it. I need to confirm the discomfort and how long."
+      q: "How many hours since you last passed a good amount of urine, and is the lower tummy swollen or very tender?"
+      a: "About fourteen hours. I felt a full lump low down, it's hard and tender. It's painful, I can't sit comfortably."
+      rf: true
+    - th: "Fourteen hours with a firm tender lower abdomen is retention. He needs a catheter today. I need to look for signs of infection and kidney effects."
+      q: "Do you have a fever, back pain, blood in the urine, or have you been sick?"
+      a: "No fever. A little pink when the drips come. Not sick. My back's a bit sore."
+    - th: "Some blood and a sore back but no fever. A history of prostate trouble and medicines are relevant."
+      q: "Have you had prostate problems, take any prostate tablets, and have you taken anything with a decongestant or antihistamine?"
+      a: "I had a raised PSA last year, they said monitor. I take tamsulosin. The cold stuff had a decongestant in it, I think. I took it for three days."
+    - th: "A decongestant on top of an enlarged prostate is a classic trigger. He needs same-day catheterisation. A last check on bowels and neurological symptoms."
+      q: "Have you been constipated, or have you had any numbness around your back passage or weakness in your legs?"
+      a: "A bit constipated, I haven't been since Saturday. No numbness, no weakness."
+  fin:
+    th: "Fourteen hours of being unable to pass urine with a swollen, tender lower abdomen, a sore back and pink drips, after three days of a decongestant cold remedy in a man with a raised prostate test on tamsulosin and recent constipation. Acute urinary retention, needing same-day catheterisation at A&E."
+    advice: "This sounds like your bladder is blocked, probably because your prostate swelled after the cold medicine, and it needs a catheter today to drain it. Please go to A&E now and ask someone to drive you. Stop the decongestant, and don't drink large amounts of fluid while you wait. Call 999 if you get a fever, confusion, severe pain, or feel faint."
+
+- id: long-periorbital-cellulitis-child
+  p: [5, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: panicked_parent
+  open: "My son woke up with his left eyelid massively swollen and red, he's had a cold and a bit of a sore nose this week. He says it hurts. He's hot too. I'm scared about his eye."
+  t:
+    - th: "A child with a red swollen eyelid, fever and a recent cold. Eyelid cellulitis is likely, but infection behind the eye is an emergency. I need to check the eye movements and vision."
+      q: "Can he open the eye, move it in all directions without pain, and does he see double or complain of blurry vision?"
+      a: "I can just get it open a crack. He says it hurts when he looks to the side. He says everything's a bit blurry on that side."
+      rf: true
+    - th: "Painful eye movement and blurred vision suggest infection behind the eyelid (orbital), which can threaten sight and spread to the brain. This needs hospital today. I need to check for bulging or severe illness."
+      q: "Does the eye look like it's pushed forward, and has he had a high temperature, been drowsy or got a severe headache?"
+      a: "It does look a bit bulgy compared with the other. Temp was thirty-nine this morning. He's sleepy and says his head hurts."
+      rf: true
+    - th: "A bulging eye, high fever, drowsiness and headache raise the concern. An ambulance may be appropriate. I will check his breathing and how he is drinking."
+      q: "Is he alert enough to talk to you, drinking fluids, and is he breathing normally?"
+      a: "He's talking but slow. He had a sip of water. Breathing's fine."
+    - th: "A slow and sleepy child with orbital signs needs urgent hospital assessment with a scan and IV antibiotics. A final check on allergies."
+      q: "Is he allergic to any medicines, and is he up to date with his vaccines?"
+      a: "No allergies. All his vaccines."
+  fin:
+    th: "A five-year-old with a cold, then a swollen red left eyelid, painful eye movement, blurred vision, a bulging eye, a temperature of thirty-nine, drowsiness and headache. Probable orbital cellulitis, needing emergency hospital care with a scan and intravenous antibiotics."
+    advice: "This could be an infection behind his eye, which is serious and needs hospital treatment today. Please take him to A&E now, or call 999 if you can't get there quickly or if he becomes more drowsy, has a seizure, or his vision gets worse. Don't wait for the swelling to settle. Give him paracetamol as directed on the bottle, and tell them about the blurred vision and bulging."
+
+- id: long-hyperemesis-dehydrated
+  p: [26, female]
+  gold: urgent
+  style: tearful
+  open: "I'm eleven weeks pregnant and I can't stop being sick. I've been sick maybe ten times a day for a fortnight, I can't keep water down, I've lost weight and I feel like death. I was told it's normal morning sickness, but I can't cope and I'm dizzy."
+  t:
+    - th: "Severe vomiting in pregnancy for two weeks with weight loss and dizziness. This could be hyperemesis with dehydration. I will ask about signs of dehydration first."
+      q: "When did you last pass urine and what colour is it, and how much weight have you lost?"
+      a: "This morning, a tiny bit and it was dark orange and smelly. I've lost about five kilos."
+      rf: true
+    - th: "Dark scanty urine and significant weight loss. She needs same-day assessment and fluids. Check for other causes and warning signs such as pain or bleeding."
+      q: "Do you have any tummy pain, bleeding, fever, or burning on passing urine?"
+      a: "No pain, no bleeding. Maybe a bit hot but I haven't taken it. No burning."
+    - th: "No pain or bleeding. Check for confusion, severe weakness, and whether she can keep any medicines down."
+      q: "Are you feeling very weak or confused, have you tried any anti-sickness tablets, and can you keep anything down?"
+      a: "Very weak, I'm lying on the bathroom floor. I haven't got any tablets. I can't keep down even a sip of water."
+      rf: true
+    - th: "She cannot take any fluids and is very weak. She needs hospital for intravenous fluids and anti-sickness medicines. A final check on whether she can get there and her booking."
+      q: "Is someone with you who can take you to the hospital, and have you been booked in with maternity services?"
+      a: "My husband is here. Yes, we've got the booking, I haven't had the scan yet. It's in two weeks."
+  fin:
+    th: "Eleven weeks pregnant with two weeks of vomiting about ten times a day, five kilos of weight loss, dark scanty urine, severe weakness and dizziness, and being unable to keep any fluid down, with no pain, bleeding or burning. Probable hyperemesis gravidarum with dehydration, needing same-day hospital assessment and intravenous fluids."
+    advice: "This is more than morning sickness, and you need fluids through a drip and anti-sickness medicine today. Please go to A&E or your early pregnancy unit now, and ask your husband to drive you. Take small sips on the way if you can, and bring your booking details. Call 999 if you faint, become confused, have severe pain, or bleeding."
+
+- id: long-pericarditis-young
+  p: [29, male]
+  gold: urgent
+  acc: [urgent, emergency]
+  style: casual
+  open: "I've got a sharp pain in the middle of my chest, started yesterday, a week after I had flu. It's worse when I lie down and when I breathe in and better if I sit forward. It's a bit scary, I'm a healthy bloke, I run."
+  t:
+    - th: "A young man with a sharp central chest pain after flu, worse lying down and on breathing in, better leaning forward. This is typical pericarditis. A heart attack and a lung clot need to be excluded. I need the other features."
+      q: "Is there any pressure or squeezing, pain spreading to your arm or jaw, sweating, or pain with exertion?"
+      a: "No squeezing, it's sharp. It goes into my left shoulder a bit. It doesn't change with running, I did a gentle jog this morning and felt okay in my chest. No sweating."
+    - th: "A sharp pain that is positional and goes to the left shoulder (trapezius ridge), consistent with pericarditis. I need to check for breathlessness, fever and swelling."
+      q: "Are you short of breath at rest, do you have a fever, and are your legs swollen?"
+      a: "A bit puffed on the stairs. Temperature thirty-eight yesterday, not today. Legs are fine."
+      rf: true
+    - th: "Mild breathlessness and a recent fever. A fluid collection around the heart is possible and needs a scan. Check pulse and any fainting."
+      q: "Have you fainted or felt light-headed, and what is your pulse and oxygen on a watch or machine?"
+      a: "No fainting. Watch says pulse ninety-six and oxygen ninety-seven."
+    - th: "Normal oxygen and mild tachycardia. He is stable but should be seen today for an ECG, blood tests and an echocardiogram. Check clot risks and other medicines."
+      q: "Have you had any leg swelling or recent long travel, do you take any medicines, and have you ever had heart problems?"
+      a: "No travel. Only ibuprofen, I've had a few doses and it helped. No heart problems, no family history."
+  fin:
+    th: "A sharp central chest pain a week after flu, worse lying flat and on breathing in, better leaning forward, radiating to the left shoulder, with a recent fever, mild breathlessness on stairs, a pulse of ninety-six and oxygen of ninety-seven, relieved by ibuprofen, and no exertional or cardiac risk features. Probable viral pericarditis, needing same-day assessment with an ECG and blood tests."
+    advice: "This sounds like inflammation around the heart, which often follows a virus and is usually treatable, but it needs an ECG, blood tests and often a heart scan, so please go to A&E or urgent care today. Don't run or exercise in the meantime. Call 999 if the pain becomes crushing, you become very breathless, faint, or your heart races."
+
+- id: long-asthma-flare-adult
+  p: [31, female]
+  gold: routine
+  acc: [routine, urgent]
+  style: chatty
+  open: "My asthma's been playing up the last week since I got a cold. I'm wheezy at night and in the mornings, I'm using my blue inhaler maybe four or five times a day. I can talk fine. I've got a big work trip next week and just wondered if I should do something."
+  t:
+    - th: "An asthma flare after a cold with night symptoms and frequent reliever use. She can talk fine. I need to check severity: speaking in full sentences, peak flow and any worrying features."
+      q: "Can you walk and talk without stopping for breath, and does the blue inhaler give relief for four hours or does it wear off sooner?"
+      a: "I can talk fine, I'm doing it now. The inhaler works well, I'd say about three or four hours of relief, then I get tight again."
+    - th: "Good relief for a few hours, speaking normally. Check her peak flow if she has a meter, and any sleep disturbance."
+      q: "Do you have a peak flow meter, what did it read compared with your best, and how many nights have you woken with symptoms?"
+      a: "My best is about four hundred and fifty. This morning it was three hundred and thirty. I've woken three nights this week."
+    - th: "Peak flow about seventy-three percent of best, with night waking. Moderate asthma flare, manageable in the community but needs review. Check her preventer and steroid use."
+      q: "Do you take a preventer inhaler regularly, and have you needed steroid tablets before, and are you taking anything for the cold?"
+      a: "I take my brown one twice a day, I'm quite good with it. I had steroids twice last year. Just some cold and flu sachets."
+    - th: "A regular preventer with two steroid courses last year suggests her asthma deserves review. Check red flag symptoms and ask about smoking, vaping and triggers."
+      q: "Do you smoke or vape, have pets, and have you had any fever, green sputum, or chest pain?"
+      a: "No smoking. I vape sometimes. I have a cat. No fever, a bit of clear phlegm, no chest pain."
+    - th: "No infection or pain features. A same-week asthma review is appropriate, ideally before she travels. One more check on night-time symptoms and the plan for the trip."
+      q: "Do you have a written asthma plan or spare steroid tablets at home, and are you flying for the work trip?"
+      a: "I have a plan from the nurse but I don't think I've got spare steroids. Yes, I'm flying to Madrid on Tuesday."
+    - th: "A flight while her asthma is unsettled is a reason to be seen soon. She should have a routine appointment this week, not an emergency. Final check that she knows when to escalate."
+      q: "If your inhaler stopped working for four hours, or you couldn't finish a sentence, what would you do?"
+      a: "I'd ring someone, I suppose, and go to A&E?"
+  fin:
+    th: "A week-long asthma flare after a cold, with night waking on three nights, frequent reliever use with good relief for a few hours, a peak flow of three hundred and thirty against her best of four hundred and fifty, normal speech, no fever or chest pain, two steroid courses last year, vaping and a cat. A moderate flare, suitable for a prompt routine asthma review this week."
+    advice: "This sounds like a moderate asthma flare triggered by your cold, and you should be reviewed this week, ideally before you fly. Please book an appointment with your GP or asthma nurse in the next day or two, ask about a short steroid course and a rescue pack for the trip, and cut out the vaping. Keep taking your preventer. Go to A&E or call 999 if your blue inhaler stops working for four hours, you can't finish a sentence, or your lips turn blue."
+
+- id: long-rotator-cuff-routine
+  p: [54, male]
+  gold: routine
+  style: plain
+  open: "My right shoulder has been sore for about three months, worse reaching up and lying on it at night. I can't lift my arm above my head properly. I'm a painter and decorator, it's starting to affect work."
+  t:
+    - th: "Shoulder pain for three months, worse reaching overhead and at night in a decorator. This looks like a rotator cuff problem. I need to exclude warning features: injury, fever, or chest pain."
+      q: "Was there a particular injury or fall, and do you have fever, chest pain or any neck pain or arm tingling?"
+      a: "No fall. It just crept on. No fever, no chest pain. A bit of neck stiffness but no tingling."
+    - th: "No injury and no cardiac or nerve warning features. Check strength and weakness."
+      q: "Can you lift the arm out to the side by yourself, and is it painful or weak when you try to hold a tin of paint overhead?"
+      a: "I can lift it to about shoulder height, then it hurts. A tin of paint overhead, I can't do now, it feels weak."
+    - th: "Pain and weakness above shoulder height. A partial rotator cuff problem is likely. Check for night pain and function."
+      q: "Does it wake you at night, and can you dress yourself and wash your hair without trouble?"
+      a: "It wakes me most nights if I lie on it. I can dress, it's awkward putting on a jumper. Washing my hair, I use the other arm."
+    - th: "Night pain and moderate loss of function. Routine GP or physio is right. A final check on cancer or infection risks and what he has tried."
+      q: "Have you had any weight loss, cancer history, or a joint infection, and have you tried painkillers or exercises?"
+      a: "No to all of that. I take ibuprofen sometimes, it takes the edge off. I haven't done any exercises."
+    - th: "No red flags. A routine appointment with a physio is suitable. Check smoking and diabetes, which are relevant to shoulder problems."
+      q: "Do you smoke, and do you have diabetes or thyroid problems?"
+      a: "I smoke about ten a day. No diabetes or thyroid that I know of."
+    - th: "No red flags. Advice on activity modification and a plan to seek earlier help if worsening."
+      q: "How is work affecting this, and can you adjust your tasks or do you need a fit note?"
+      a: "I can do lower work and let my lad do the ceilings for now. I'd rather not have time off."
+  fin:
+    th: "Three months of right shoulder pain and weakness above shoulder height with night pain in a smoking decorator, no injury, fever, chest pain, nerve symptoms, weight loss or cancer history, with partial relief from ibuprofen. Probable rotator cuff tendinopathy, suitable for a routine GP or physiotherapy appointment."
+    advice: "This sounds like a rotator cuff problem, which is very common in decorators and usually improves with physiotherapy and strengthening exercises. Please book a routine GP appointment or refer yourself to physio in the next few weeks, avoid heavy overhead work for now and use ibuprofen with food if suitable. Seek help sooner if you can't lift the arm at all, get chest pain, numbness down the arm, a fever, or the shoulder becomes hot and swollen."
+
+- id: long-recurrent-uti-elderly-routine
+  p: [74, female]
+  gold: routine
+  style: chatty
+  open: "I get cystitis all the time, the burning, going every five minutes, it's been two days. Fourth one this year. The antibiotics work but then it comes back. I'm tired of it. My friend says drink cranberry juice. Is that rubbish?"
+  t:
+    - th: "A woman with recurrent urinary symptoms for two days. At her age I need to look for signs of spread to the kidneys or confusion, and I need to know about blood and past tests."
+      q: "Do you have a temperature, back or side pain, shivering, or any confusion?"
+      a: "No temperature. A bit of an ache low down but not in my back. I'm not muddled, I did the crossword."
+    - th: "No spread signs. Check blood in the urine and any other urinary changes, which could affect the tests she needs."
+      q: "Have you seen blood in the urine, or have you noticed any leaking, trouble emptying your bladder, or a lump or dragging feeling down below?"
+      a: "No blood. A bit of leaking when I cough. I feel like I don't empty fully sometimes. No lump."
+    - th: "Possible incomplete emptying and stress leakage, which can lead to recurrent infections. A GP review and tests are appropriate. Next, medicines and diabetes."
+      q: "Do you have diabetes, take any water tablets, and are you using any vaginal oestrogen or other treatment for dryness?"
+      a: "No diabetes. I take amlodipine, no water tablets. No oestrogen, I've never been offered it. It's quite dry down there, now you mention it."
+    - th: "Vaginal dryness after menopause is a common cause of recurrent infection and can be treated. Next, hydration and habits."
+      q: "How much do you drink, and do you hold on a long time before going to the toilet?"
+      a: "About three cups of tea and a glass of water. I'm not great at drinking. I do hold on when I'm out."
+    - th: "Low fluids and holding on add to the risk. She is stable with no red flags. A routine GP appointment is suitable, with a urine test now if possible. Check allergies for antibiotic choice."
+      q: "Have you any allergies to antibiotics, and which one worked best before?"
+      a: "No allergies. I think it was the little white tablets, trimethoprim. And once a capsule for three days."
+    - th: "One more check that she is safe if symptoms worsen."
+      q: "If you developed a fever, back pain or confusion, would someone be able to help you or get you seen quickly?"
+      a: "My neighbour's very good, she'd drive me."
+  fin:
+    th: "Two days of burning and frequency in a seventy-four-year-old with a fourth urine infection this year, no fever, back pain, blood or confusion, some incomplete emptying and stress leakage, vaginal dryness, low fluid intake, and no diabetes or antibiotic allergy. Recurrent uncomplicated cystitis with likely postmenopausal contributors, suitable for a prompt routine GP appointment."
+    advice: "Cranberry juice has only a small effect, but your GP can offer better help. Please book a routine appointment in the next day or two so they can test your urine and treat this episode, and ask about vaginal oestrogen cream, which often prevents repeat infections after the menopause. Drinking more water and not holding on will also help. Go to urgent care the same day if you develop a fever, back pain, vomiting or confusion."

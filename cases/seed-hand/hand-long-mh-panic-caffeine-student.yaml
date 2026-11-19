@@ -1,0 +1,68 @@
+id: hand-long-mh-panic-caffeine-student
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 20
+  sex: female
+opening: I keep having these episodes where my heart starts pounding, I get tingly
+  all over, I can't breathe, I think I'm going to die, and it lasts about ten minutes.
+  It's happened five times in the past two weeks. The first time my flatmate called
+  an ambulance and they said my ECG was fine. I'm in my second year and I've got exams.
+  I've been drinking a lot of those energy drinks.
+disposition: routine
+acceptable:
+- routine
+facts:
+- id: f1
+  text: Usually after the energy drinks or when I'm sat in lectures worrying about
+    exams. Once in the night, I woke up and it was happening. In between I'm okay
+    but I'm scared it'll happen again, I keep checking my pulse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What happens right before an episode, and how do you feel in between,
+    such as chest pain with exertion or episodes when you're asleep?
+  observable: true
+- id: f2
+  text: I had asthma as a kid. No fainting. My grandad had a heart attack at seventy.
+    No sudden deaths.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you have asthma, thyroid problems, fainting, or any family history
+    of heart rhythm problems or sudden death?
+  observable: true
+- id: f3
+  text: Three or four energy drinks and a coffee, so a lot. I tried some of my friend's
+    study tablets once. No regular medicines.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How many energy drinks and coffees do you have a day, and do you use
+    any other stimulants, drugs, or take any medicines?
+  observable: true
+- id: f4
+  text: Anxious, a bit low about the exams. No, I haven't thought about hurting myself.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your mood in general, and have you had thoughts of harming yourself?
+  observable: true
+- id: f5
+  text: I've skipped two lectures. I sit near the door now. I'm sleeping about five
+    hours.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Are the episodes stopping you from going to lectures or sleeping, and
+    are you avoiding places in case it happens?
+  observable: true
+- id: f6
+  text: No. They all pass within about ten to fifteen minutes. I exercise okay, I
+    just don't like it when my heart goes up.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you had any chest pain with exercise, fainting, or palpitations
+    lasting hours?
+  observable: true
+rationale: Five panic-like episodes in two weeks lasting about ten minutes, triggered
+  by energy drinks and exam worry, with fear between episodes, a normal ECG, a childhood
+  asthma history, a stimulant tablet once, five hours of sleep, mild avoidance and
+  no self-harm thoughts, exertional chest pain or fainting. Likely panic disorder
+  aggravated by caffeine, suitable for a routine GP appointment. [Written by Claude,
+  not clinician-reviewed.]

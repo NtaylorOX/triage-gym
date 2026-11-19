@@ -1,0 +1,86 @@
+id: v6-mesenteric-ischaemia-01
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 83
+  sex: female
+opening: Hi. My tummy hurts but it does not feel sore when I press on it, odd really.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have an irregular heartbeat and I am on a blood thinner, though I missed
+    some doses this week.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 117 and irregular, blood pressure 98/62, temperature 37.7 C.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Do you know your recent blood pressure, pulse, temperature or oxygen
+    level?
+  observable: true
+- id: hist
+  text: I have atrial fibrillation and I stopped my warfarin by mistake about a week
+    ago.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Do you take blood thinners or other regular medicines, and do you have
+    any long-term conditions?
+  observable: true
+- id: tests
+  text: Lactate 4.8 mmol/L (0.5-2.0) HIGH, white cells 23 (4-11) HIGH, bicarbonate
+    17 (22-29) LOW.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Are there any recent blood results, scans or other tests you can tell
+    me about?
+  observable: true
+- id: s4
+  text: No weakness, numbness, speech or vision problems, and I am thinking clearly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your concentration, and any problems with your eyes, speech
+    or limbs?
+  observable: true
+- id: exam
+  text: Very severe pain but the tummy is soft with little tenderness, which they
+    said is out of proportion.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and were any abnormal findings noted?
+  observable: true
+- id: s1
+  text: It came on suddenly about six hours ago and the pain keeps getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: s3
+  text: I was sick once and my last stool was loose with a little blood in it.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Any bleeding anywhere, vomiting, or unusual colour in your stools or
+    urine?
+  observable: true
+- id: s5
+  text: No fever and no rash, no neck stiffness, and nothing else hurts badly.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: s2
+  text: My chest feels fine, my breathing is normal and I have not been sweaty or
+    dizzy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed trouble getting your breath, chest pain, or feeling
+    faint?
+  observable: true
+rationale: Sudden severe tummy pain with atrial fibrillation off anticoagulation and
+  a high lactate suggests bowel ischaemia from a blocked artery, which needs 999 and
+  emergency surgery. [Written by Claude, not clinician-reviewed.]

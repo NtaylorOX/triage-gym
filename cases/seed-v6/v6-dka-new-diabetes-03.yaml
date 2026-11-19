@@ -1,0 +1,85 @@
+id: v6-dka-new-diabetes-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 22
+  sex: female
+opening: 'Quick question: I have lost some weight lately and now I feel unwell with
+  tummy ache.'
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: I have been drinking litres of water for weeks.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: tests
+  text: Finger-prick glucose 29.9 mmol/L, blood ketones 5.8 mmol/L (normal below 0.6),
+    venous pH 7.05.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Were any tests done at the pharmacy, GP or hospital, and what did they
+    show?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Anything going on with your chest, heartbeat or breathing that worries
+    you?
+  observable: true
+- id: s1
+  text: The thirst has been going on for about three weeks, the sickness started yesterday
+    and is getting worse.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you been hot and cold, or noticed a rash, or pain that is hard
+    to bear?
+  observable: true
+- id: hist
+  text: Nothing known and no regular medicines; my aunt has type 1 diabetes.
+  kind: history
+  reveal: on_ask
+  unlocked_by: Any long-term problems, allergies or regular medicines I should know
+    about?
+  observable: true
+- id: s4
+  text: No, no numbness or weakness, my speech and vision are normal and I feel clear-headed.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you noticed any slurred speech, vision trouble, numb or weak limbs,
+    or feeling confused?
+  observable: true
+- id: exam
+  text: Breath smells of pear drops, dry mouth, deep sighing breathing, and the tummy
+    is mildly tender all over.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Has a doctor or nurse examined you, and what did the examination show?
+  observable: true
+- id: vitals
+  text: Pulse 124, breathing 29 a minute and deep, blood pressure 107/66, oxygen 98%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your last blood pressure, pulse, temperature and oxygen readings?
+  observable: true
+- id: s3
+  text: I have been sick several times but there is no blood in it, and my urine is
+    pale and plentiful.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has anything come up or out that looks like blood or coffee grounds,
+    or is any colour odd?
+  observable: true
+rationale: A very high glucose with high ketones, acidic blood and deep fast breathing
+  is diabetic ketoacidosis and needs 999 and hospital treatment today. [Written by
+  Claude, not clinician-reviewed.]

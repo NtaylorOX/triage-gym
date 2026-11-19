@@ -1,0 +1,72 @@
+id: hand-long-mh-teen-self-harm-online
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 14
+  sex: female
+opening: My daughter's school rang me. They said she's been cutting her arms and showing
+  other girls. She told the nurse it's nothing, just a phase, everyone does it. She's
+  been very secretive on her phone for months, I don't know what's going on. I'm at
+  work and I don't know what to do.
+disposition: urgent
+acceptable:
+- urgent
+- emergency
+facts:
+- id: f1
+  text: She said there were lots, old and new, on both forearms and some on her thigh.
+    A few were quite fresh from last night, and one was sore and red. She put dressings
+    on. She said none looked stitch-deep.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did the school nurse see the injuries, and did she say whether any
+    need treatment or are deep, infected or fresh?
+  observable: true
+- id: f2
+  text: The nurse said she said she didn't want to die. But she did say, I wish I
+    could just disappear. And that some of the girls are being mean. There's some
+    group chat about it, I think.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Did she say anything about wanting to die or about not wanting to be
+    here, or about what is behind this?
+  observable: true
+- id: f3
+  text: I looked at her phone last week, it was a group of girls sharing pictures
+    of cuts and telling each other to do more. I don't know if she's talking to anyone
+    who's pushing her. She said I invaded her privacy.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you know what's in the group chat, and has she been talking to anyone
+    online who is encouraging her to hurt herself or tell her to do things?
+  observable: true
+- id: f4
+  text: I haven't. I've got a drawer full of tablets and my husband's razors. My husband
+    is home from six. I can lock them away. She's never said anything about suicide
+    before.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Have you checked what medicines or sharp things she could get at home,
+    and is there another adult who can be with her tonight?
+  observable: true
+- id: f5
+  text: No, nobody. She's lost weight, I think, she skips breakfast. She's up till
+    three on her phone. I don't think she's seen a doctor since her jabs.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Has she seen anyone about her mood before, does she have any other
+    symptoms like not eating or not sleeping, and has she been to the GP?
+  observable: true
+- id: f6
+  text: I'm worried she'll shut down or say she hates me. The school nurse said she'd
+    stay with her. I'm going to leave work and collect her now.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: When you speak to her tonight, are you worried about how she'll react,
+    and is there anyone at school who can sit with her until you collect her?
+  observable: true
+rationale: A fourteen-year-old with multiple fresh and old self-inflicted forearm
+  and thigh injuries, one sore and red, a wish to disappear, bullying, an online group
+  encouraging self-harm, poor sleep and eating, no prior support, tablets and razors
+  at home, and a mother who will collect her. Moderate to high risk needing same-day
+  GP or urgent child mental health contact. [Written by Claude, not clinician-reviewed.]

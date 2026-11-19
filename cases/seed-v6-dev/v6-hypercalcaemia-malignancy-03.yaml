@@ -1,0 +1,80 @@
+id: v6-hypercalcaemia-malignancy-03
+source: claude-authored
+reviewed_by: null
+patient:
+  age: 70
+  sex: male
+opening: I have been constipated and very tired for a couple of weeks.
+disposition: emergency
+acceptable:
+- emergency
+facts:
+- id: vol_1
+  text: My family say I have been a bit vague lately.
+  kind: supportive
+  reveal: volunteered
+  unlocked_by: ''
+  observable: true
+- id: vitals
+  text: Pulse 107, blood pressure 114/64, temperature 36.8, oxygen 97%.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: What were your latest observations, if someone took them?
+  observable: true
+- id: s2
+  text: No chest pain, breathlessness or sweating, and I have not felt faint.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How is your breathing, and any pain in the chest, sweats or blackouts?
+  observable: true
+- id: tests
+  text: Corrected calcium 3.5 mmol/L (2.2-2.6) HIGH and creatinine 229 (60-110) HIGH.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Do you have any results from blood tests, an ECG, scans or a urine
+    test?
+  observable: true
+- id: s1
+  text: It has built up over about three weeks and the last few days I have been more
+    drowsy.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: How suddenly did this come on, and is it moving in the wrong direction?
+  observable: true
+- id: s5
+  text: No fever, rash or stiff neck, and no severe pain anywhere else.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Is there any fever or rash, a stiff neck, or severe pain elsewhere
+    in your body?
+  observable: true
+- id: exam
+  text: Dry mouth, tender over the lower spine and slightly drowsy but orientated.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Did anyone examine you, and did they mention anything unusual?
+  observable: true
+- id: s3
+  text: I have been feeling sick and I have had no appetite, but no bleeding.
+  kind: supportive
+  reveal: on_ask
+  unlocked_by: Any vomiting, bleeding, or dark or tarry stools?
+  observable: true
+- id: hist
+  text: I had a breast cancer treated six years ago and I take vitamin D and calcium
+    tablets.
+  kind: history
+  reveal: on_ask
+  unlocked_by: What health conditions and regular medicines do you have, and could
+    you be pregnant?
+  observable: true
+- id: s4
+  text: I am sleepier than usual and I lost track of the day yesterday.
+  kind: red_flag
+  reveal: on_ask
+  unlocked_by: Have you felt muddled or sleepy, or noticed trouble speaking, seeing
+    or moving a limb?
+  observable: true
+rationale: A very high calcium with kidney injury and drowsiness in someone with a
+  past cancer needs 999 and hospital fluids and treatment today. [Written by Claude,
+  not clinician-reviewed.]
