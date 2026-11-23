@@ -53,7 +53,7 @@ it asks questions, then decides `emergency`, `urgent`, `routine` or `self_care`.
 3. **Evaluation** of base vs SFT vs SFT+GRPO on **dev cases whose conditions are not in training**.
 
 **Before you run** (Session options): *Accelerator* = **GPU T4 x2**, *Internet* = **On**, and the dataset
-**triage-gym-cases** attached under *Input* with `cases.zip` and `sft-data.zip` in it. `SMOKE = True` runs a few steps to check
+**triage-gym-cases** attached under *Input* with the case folders and the three `sft-*.jsonl` files in it. `SMOKE = True` runs a few steps to check
 everything works; set it to `False` for the real run.
 
 **GPU use.** GPU 0: SFT, then the GRPO trainer and its vLLM rollouts. GPU 1: a frozen patient simulator and a policy server for dev evaluations.
@@ -78,7 +78,7 @@ i = find("assert n_train and n_dev", "code") + 1
 cells[i:i] = [
     md("""
 ## 2b. SFT data
-`sft-data.zip` (in the same dataset) holds three files: `sft-mtmed.train.jsonl` / `sft-mtmed.val.jsonl` (MTMedDialog-derived episodes)
+The three files below (in the same dataset, as loose files or as `sft-data.zip`) are: `sft-mtmed.train.jsonl` / `sft-mtmed.val.jsonl` (MTMedDialog-derived episodes)
 and `sft-think-v5.jsonl` (synthetic episodes from the 82 training conditions, with a teacher's reasoning). Each episode is a chat:
 system prompt, the patient's opening, then assistant turns that **think** and call `ask` or `dispose`, with the patient's reply as a tool message.
 Nothing from the dev conditions or the sealed held-out sets is in here.
@@ -86,11 +86,14 @@ Nothing from the dev conditions or the sealed held-out sets is in here.
     code("""
 import hashlib, json, random
 SFT_DATA = Path("/kaggle/working/sft")
-for z in glob.glob("/kaggle/input/**/sft-data.zip", recursive=True):
+for z in glob.glob("/kaggle/input/**/sft-data.zip", recursive=True):       # a zip, if Kaggle left it packed
     zipfile.ZipFile(z).extractall(SFT_DATA)
+SFT_DATA.mkdir(exist_ok=True)
+for f in glob.glob("/kaggle/input/**/sft-*.jsonl", recursive=True):         # or loose files (Kaggle unpacks zips on upload)
+    shutil.copy(f, SFT_DATA)
 need = ["sft-mtmed.train.jsonl", "sft-mtmed.val.jsonl", "sft-think-v5.jsonl"]
 missing = [f for f in need if not (SFT_DATA / f).exists()]
-assert not missing, f"missing {missing}; put sft-data.zip in the attached dataset. /kaggle/input: {os.listdir('/kaggle/input')}"
+assert not missing, f"missing {missing}; put the three sft jsonl files (or sft-data.zip) in the attached dataset. /kaggle/input: {os.listdir('/kaggle/input')}"
 def read_jsonl(p): return [json.loads(l) for l in open(p)]
 synthetic = read_jsonl(SFT_DATA / "sft-think-v5.jsonl")
 in_val = lambda cid: int(hashlib.sha1(cid.encode()).hexdigest(), 16) % 100 < 5   # 5% of synthetic cases go to validation, by case
@@ -206,6 +209,16 @@ edit("trainer = parallel_trainer_cls()(", '    peft_config=LoraConfig(r=16, lora
      '    peft_config=None if CONTINUE_FROM_SFT else LoraConfig(r=16, lora_alpha=32, target_modules="all-linear", task_type="CAUSAL_LM"),\n')
 edit("trainer = parallel_trainer_cls()(", '        model_init_kwargs={"attn_implementation": "sdpa", "dtype": "float16"},\n',
      '        model_init_kwargs=None if CONTINUE_FROM_SFT else {"attn_implementation": "sdpa", "dtype": "float16"},   # a loaded model needs none\n')
+
+# --- memory fixes learned on the first full GRPO run (PR 24): OOM in the backward pass on GPU 0 ----------------
+edit("N_EVAL = 8 if SMOKE", 'os.environ["CUDA_VISIBLE_DEVICES"] = "0"',
+     'os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"   # less fragmentation; set before torch loads CUDA\n'
+     'os.environ["CUDA_VISIBLE_DEVICES"] = "0"')
+edit("trainer = parallel_trainer_cls()(", "        vllm_gpu_memory_utilization=0.35,\n",
+     "        vllm_gpu_memory_utilization=0.35,\n"
+     "        vllm_enable_sleep_mode=True,                               # frees vLLM's memory on GPU 0 during the optimiser step\n")
+# a bigger early-stopping slice of the dev set (final eval keeps N_EVAL cases; 120 of the 160 dev cases in total)
+edit("N_EVAL = 8 if SMOKE", "EARLY_N = 4 if SMOKE else 24", "EARLY_N = 4 if SMOKE else 40")
 
 # --- three-way evaluation ---------------------------------------------------------------------------------
 edit("best_dir = ", '(("base", "base"), ("trained", "tuned"))', '(("base", "base"), ("sft", "sft"), ("sft_grpo", "tuned"))')
