@@ -135,6 +135,14 @@ def build() -> None:
          'RUN_ID = time.strftime("%Y%m%d-%H%M%S")      # one folder per run, so no run overwrites another\n'
          'OUT = f"/kaggle/working/runs/{RUN_ID}"\nos.makedirs(OUT, exist_ok=False)\nprint("this run writes to", OUT)\n')
 
+    # memory: the first full run hit a CUDA OOM in the backward pass on GPU 0 at step 4 (14.5 GiB card, 13.6 in use)
+    edit(find("import os, subprocess, socket"), 'os.environ["CUDA_VISIBLE_DEVICES"] = "0"',
+         'os.environ["PYTORCH_CUDA_ALLOC_CONF"] = "expandable_segments:True"   # less fragmentation; must be set before torch loads CUDA\n'
+         'os.environ["CUDA_VISIBLE_DEVICES"] = "0"')
+    edit(find("import random\nfrom datasets import Dataset"), "        vllm_gpu_memory_utilization=0.35,\n",
+         "        vllm_gpu_memory_utilization=0.35,\n"
+         "        vllm_enable_sleep_mode=True,                               # frees vLLM's ~5 GB on GPU 0 while the optimiser step runs (the OOM happened there)\n")
+
     # fail in seconds, not after the 10 minute install, when the HF_TOKEN secret is missing
     edit(find("import os, subprocess, socket"), 'print("2 GPUs and internet OK")\n',
          'print("2 GPUs and internet OK")\n'
