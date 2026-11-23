@@ -135,6 +135,13 @@ def build() -> None:
          'RUN_ID = time.strftime("%Y%m%d-%H%M%S")      # one folder per run, so no run overwrites another\n'
          'OUT = f"/kaggle/working/runs/{RUN_ID}"\nos.makedirs(OUT, exist_ok=False)\nprint("this run writes to", OUT)\n')
 
+    # fail in seconds, not after the 10 minute install, when the HF_TOKEN secret is missing
+    edit(find("import os, subprocess, socket"), 'print("2 GPUs and internet OK")\n',
+         'print("2 GPUs and internet OK")\n'
+         'try:\n    from kaggle_secrets import UserSecretsClient\n    UserSecretsClient().get_secret("HF_TOKEN")\n'
+         'except Exception:\n    raise SystemExit("No HF_TOKEN secret. Add-ons > Secrets > add HF_TOKEN (write access) and tick Attached, then run again.")\n'
+         'print("HF_TOKEN secret found")\n')
+
     # install cell: versions file lives in the run folder
     c = find("EXTRA = ")
     edit(c, "!pip freeze > /kaggle/working/out/versions.txt\n!grep -i -E \"^(vllm|trl|transformers|peft|torch|accelerate)==\" /kaggle/working/out/versions.txt",
