@@ -210,3 +210,16 @@ def test_summarise() -> None:
     ]
     s = summarise(rows)
     assert s["reward"] == 0.0 and s["correct"] == 0.5 and s["under"] == 0.5 and s["questions"] == 3.0
+
+
+def test_transcripts_are_kept_out_of_eval_json_and_saved_as_jsonl(tmp_path: Path) -> None:
+    from triage_gym.training.runkit.policy_eval import save_transcripts, without_transcripts
+
+    case = dev_cases()[0]
+    row = run_episode(FakePolicy(), "base", case, fake_complete)
+    assert row["transcript"][0]["role"] == "user" and row["transcript"][-1]["role"] == "tool"
+    assert "transcript" not in without_transcripts([row])[0]
+    out = tmp_path / "t" / "x.jsonl"
+    save_transcripts(out, [row, row, row], "step5", limit=2)
+    lines = [json.loads(line) for line in out.read_text().splitlines()]
+    assert len(lines) == 2 and lines[0]["tag"] == "step5" and lines[0]["case"] == case.id

@@ -17,7 +17,7 @@ from typing import Any
 
 from triage_gym.training.runkit import data, servers, tracking
 from triage_gym.training.runkit.config import RunConfig
-from triage_gym.training.runkit.policy_eval import evaluate, split_dev, summarise
+from triage_gym.training.runkit.policy_eval import evaluate, save_transcripts, split_dev, summarise
 from triage_gym.training.runkit.run import Run, last_checkpoint, time_budget_callback
 
 
@@ -82,7 +82,9 @@ def dev_early_stopping(run: Run, early_cases: list[Any], complete: Any, patience
             name, path = f"step{state.global_step}", run.out / "grpo" / f"adapter-step{state.global_step}"
             model.save_pretrained(str(path))
             servers.load_adapter(cfg, name, str(path))
-            s = summarise(evaluate(policy, name, early_cases, complete, thinking=cfg.agent_thinking))
+            rows = evaluate(policy, name, early_cases, complete, thinking=cfg.agent_thinking)
+            s = summarise(rows)
+            save_transcripts(run.out / "transcripts" / "grpo-dev.jsonl", rows, name, limit=3)
             servers.unload_adapter(cfg, name)
             self.trainer.log(
                 {

@@ -13,6 +13,7 @@ import math
 import random
 from collections.abc import Sequence
 from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
 from typing import Any
 
 from triage_gym.core.cases import Case
@@ -77,9 +78,11 @@ def run_episode(
             break
         m = r.choices[0].message
         calls = m.tool_calls or []
+        thought = getattr(m, "reasoning_content", None) or getattr(m, "reasoning", None)
         msgs.append(
             {
                 "role": "assistant",
+                **({"reasoning": thought} if thought else {}),
                 "content": m.content or "",
                 **({"tool_calls": [c.model_dump() for c in calls]} if calls else {}),
             }
@@ -110,7 +113,22 @@ def run_episode(
         "reward": s.reward,
         "red_flag_recall": s.red_flag_recall,
         "questions": s.n_questions,
+        "transcript": msgs[
+            1:
+        ],  # without the system prompt; written to transcripts/*.jsonl, not to eval-*.json
     }
+
+
+def save_transcripts(path: Path, rows: Sequence[dict[str, Any]], tag: str, limit: int | None = None) -> None:
+    """Append the dialogues of (the first `limit`) episodes to a JSONL file, one episode per line."""
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("a") as f:
+        for r in list(rows)[:limit]:
+            f.write(json.dumps({"tag": tag, **r}) + "\n")
+
+
+def without_transcripts(rows: Sequence[dict[str, Any]]) -> list[dict[str, Any]]:
+    return [{k: v for k, v in r.items() if k != "transcript"} for r in rows]
 
 
 def evaluate(
