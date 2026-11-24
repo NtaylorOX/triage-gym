@@ -31,7 +31,8 @@ robustness benchmark as its evaluation backbone. Design: `docs/environment-desig
   artefact and must not be used for real triage.
 
 ## Code conventions
-- Python 3.11+, `uv` for environments, `src/` layout, package `triage_gym`.
+- Python 3.11+, `uv` for environments, `src/` layout, package `triage_gym` with subpackages `core`, `envs`, `data`,
+  `training` (incl. `runkit`), `evals`, `gpu`, `sanity` (see README). New modules go in the subpackage that owns the concern.
 - Type hints everywhere; `mypy --strict` passes. `ruff` for lint and format.
 - Tests run offline by default: mock model calls. Mark tests that need a GPU `gpu`, a paid/remote API
   `api`, or that are slow `slow`.

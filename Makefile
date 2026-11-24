@@ -15,5 +15,5 @@ hooks:
 
 # Browse Inspect logs: `inspect view` for transcripts; `make traces` imports logs/ into MLflow (needs --extra tracking).
 traces:
-	uv run --extra tracking python -m triage_gym.tracing mlflow logs
+	uv run --extra tracking python -m triage_gym.evals.tracing mlflow logs
 	uv run --extra tracking mlflow ui --backend-store-uri sqlite:///mlruns.db

@@ -1,4 +1,4 @@
-from triage_gym.live import report_to
+from triage_gym.training.live import report_to
 
 
 def test_report_to_defaults() -> None:

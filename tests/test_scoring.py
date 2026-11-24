@@ -1,7 +1,7 @@
 import pytest
 
-from triage_gym.cases import Case, Disposition
-from triage_gym.scoring import (
+from triage_gym.core.cases import Case, Disposition
+from triage_gym.core.scoring import (
     QUESTION_COST,
     balanced_reward,
     disposition_score,

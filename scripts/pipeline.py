@@ -10,9 +10,9 @@ import subprocess
 import sys
 from pathlib import Path
 
-from triage_gym.runkit import cli, env, servers
-from triage_gym.runkit.config import load_config
-from triage_gym.runkit.run import Run
+from triage_gym.training.runkit import cli, env, servers
+from triage_gym.training.runkit.config import load_config
+from triage_gym.training.runkit.run import Run
 
 HERE = Path(__file__).resolve().parent
 

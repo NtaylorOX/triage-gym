@@ -1,6 +1,6 @@
 # Condition library (casebank v5)
 
-Authored by Claude, not clinician-reviewed. One entry per clinical story; `python -m triage_gym.casebank data/conditions/*.yaml`
+Authored by Claude, not clinician-reviewed. One entry per clinical story; `python -m triage_gym.data.casebank data/conditions/*.yaml`
 expands it into cases (`cases/train-v5/`, `cases/dev-v5/`) and authored episodes (`data/pilot/episodes-v5*.yaml`).
 
 Keys: `id`, `gold`, `age: [lo, hi]`, optional `sex` and `acc`; `open` (openings), `vol` (volunteered facts), `why` (reason sentence, wrapped

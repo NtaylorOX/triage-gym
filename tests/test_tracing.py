@@ -8,10 +8,10 @@ from inspect_ai import Task, eval
 from inspect_ai.model import ModelOutput, ModelUsage, get_model
 from test_episode import DEV, echo_simulator, keyword_matcher
 
-from triage_gym import tracing
-from triage_gym.env import triage_episode
-from triage_gym.scorers import triage_score
-from triage_gym.task import build_dataset
+from triage_gym.envs.env import triage_episode
+from triage_gym.envs.task import build_dataset
+from triage_gym.evals import tracing
+from triage_gym.evals.scorers import triage_score
 
 
 def _log(outputs: list[str], log_dir: Path, max_turns: int = 12) -> Path:

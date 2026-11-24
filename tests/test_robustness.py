@@ -1,6 +1,6 @@
 import pytest
 
-from triage_gym.robustness import Record, summarise
+from triage_gym.evals.robustness import Record, summarise
 
 
 def test_flip_rate_against_baseline() -> None:

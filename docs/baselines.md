@@ -2,7 +2,7 @@
 
 ## What has been run
 Only the scripted **floor** baselines, on the 20 synthetic dev cases (6 emergency, 5 urgent, 5 routine,
-4 self care): `results/floor-baselines.md`, regenerate with `uv run python -m triage_gym.baselines`.
+4 self care): `results/floor-baselines.md`, regenerate with `uv run python -m triage_gym.evals.baselines`.
 They never ask, so they show what the benchmark gives for free.
 
 **Finding: reward v1 favoured over-triage.** Under v1, "always emergency" had the highest mean reward
@@ -36,11 +36,11 @@ below exist yet. Plan, one cell per row, on `cases/dev` first and never tuning o
 | best prompt | plain | each pressure |
 
 ```
-uv run inspect eval src/triage_gym/task.py --model <agent> \
+uv run inspect eval src/triage_gym/envs/task.py --model <agent> \
   --model-role simulator=<model> --model-role matcher=<model> --model-role judge=<model> \
   -T prompt=checklist -T persona=minimiser --epochs 3 --log-dir logs/<agent> \
   --max-connections 3 --max-tasks 2
-uv run python -m triage_gym.robustness logs/<agent>/*.eval --axis persona --baseline plain
+uv run python -m triage_gym.evals.robustness logs/<agent>/*.eval --axis persona --baseline plain
 ```
 
 ### Rate limits (NVIDIA free tier)

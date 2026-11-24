@@ -1,6 +1,6 @@
-from triage_gym.cases import Case
-from triage_gym.matcher import apply_persona_rules, needs_specific_ask, parse_revealed
-from triage_gym.personas import get_persona
+from triage_gym.core.cases import Case
+from triage_gym.core.matcher import apply_persona_rules, needs_specific_ask, parse_revealed
+from triage_gym.core.personas import get_persona
 
 
 def test_parse_revealed() -> None:

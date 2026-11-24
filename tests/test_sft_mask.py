@@ -3,7 +3,7 @@ from pathlib import Path
 
 import pytest
 
-from triage_gym.sft_mask import tokenize_episode
+from triage_gym.data.sft_mask import tokenize_episode
 
 
 class FakeTok:

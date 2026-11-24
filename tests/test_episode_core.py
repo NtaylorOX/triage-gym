@@ -5,11 +5,11 @@ from fakes import async_matcher, async_simulator, fake_complete
 from inspect_ai import Task, eval
 from inspect_ai.model import ModelOutput, ModelUsage, get_model
 
-from triage_gym.cases import Case, Disposition
-from triage_gym.env import triage_episode
-from triage_gym.episode import EpisodeOver, TriageEpisode
-from triage_gym.scorers import triage_score
-from triage_gym.task import build_dataset
+from triage_gym.core.cases import Case, Disposition
+from triage_gym.core.episode import EpisodeOver, TriageEpisode
+from triage_gym.envs.env import triage_episode
+from triage_gym.envs.task import build_dataset
+from triage_gym.evals.scorers import triage_score
 
 DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
 QUESTIONS = ["Does the pain spread anywhere?", "Any sweating?", "Do you smoke?", "Hmm, anything else?"]

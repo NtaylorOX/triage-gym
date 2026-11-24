@@ -4,10 +4,10 @@ import json
 import re
 from collections.abc import Sequence
 
-from triage_gym.cases import Case, Fact
-from triage_gym.matcher import apply_persona_rules, matcher_prompt, parse_revealed
-from triage_gym.personas import Persona
-from triage_gym.simulator import build_prompt
+from triage_gym.core.cases import Case, Fact
+from triage_gym.core.matcher import apply_persona_rules, matcher_prompt, parse_revealed
+from triage_gym.core.personas import Persona
+from triage_gym.core.simulator import build_prompt
 
 KEYWORDS = {"spread": "radiation", "sweat": "sweating", "doing": "exertion", "smok": "smoker"}
 

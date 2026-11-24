@@ -76,7 +76,7 @@ listed prices, not measurements; replace them with real bills in the write-up.
 
 ### Training on Vertex AI
 - A **custom job** is a container plus a machine spec. Vertex starts the machine, runs your container, and shuts it down. That matches our
-  existing `triage_gym.train` entry point, so the container is the main work.
+  existing `triage_gym.training.train` entry point, so the container is the main work.
 - **Spot** GPUs are spare capacity at a large discount that Google can take back at short notice. Vertex bills Spot at Compute Engine Spot
   rates plus a Vertex management fee **(unverified)**. Our trainers must save checkpoints often and resume, which we already do for Modal and Kaggle.
 - Start with the smallest card that fits (L4 24 GB for LoRA SFT and DPO of a 2B model); only use A100 or H100 for GRPO. Each training stage is a Vertex custom job from the same container, with the stage chosen by the config. Listed on-demand prices

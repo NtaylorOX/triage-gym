@@ -1,8 +1,8 @@
 # Seed v6: a small, policy-built training set (2026-11-17)
 
-Answers `docs/data-review.md`. Built by `python -m triage_gym.seedset data/conditions/*.yaml data/conditions-v6/*.yaml`
+Answers `docs/data-review.md`. Built by `python -m triage_gym.data.seedset data/conditions/*.yaml data/conditions-v6/*.yaml`
 (CPU, seconds, no model calls). 396 train episodes from 99 conditions and 54 dev episodes from 18 other conditions;
-`--per-train 40` makes about 4,000. Numbers: `results/seed-v6-stats.md`. Browse: `python -m triage_gym.data_viewer data/seed-v6.jsonl`.
+`--per-train 40` makes about 4,000. Numbers: `results/seed-v6-stats.md`. Browse: `python -m triage_gym.data.data_viewer data/seed-v6.jsonl`.
 **Not trained or evaluated yet.** Cases and conditions are written by Claude, not clinician-reviewed.
 
 | Problem in the review | What v6 does |

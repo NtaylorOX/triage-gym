@@ -33,7 +33,7 @@ def with_stop_turn(row: dict[str, Any]) -> dict[str, Any]:
 def rows_from_logs(paths: Iterable[str], per_problem: int = 2) -> list[dict[str, Any]]:
     from inspect_ai.log import read_eval_log
 
-    from triage_gym.sft_data import log_message
+    from triage_gym.data.sft_data import log_message
 
     rows: list[dict[str, Any]] = []
     kept: dict[str, int] = {}

@@ -23,7 +23,7 @@ about training stability, speed or memory is **unverified** and needs an actual 
   do not consistently win". Treat a 1 to 4B base as a stretch goal for a harder dialogue task.
 
 ## How our environment maps
-`src/triage_gym/trl_env.py` wraps the framework-free `TriageEpisode` as a tool environment with two
+`src/triage_gym/envs/trl_env.py` wraps the framework-free `TriageEpisode` as a tool environment with two
 tools, `ask(question)` and `dispose(level, advice)`. Dataset rows come from `build_rl_rows`. The reward
 is `scoring.py`'s `reward`, recomputed after every tool call so an episode with no decision still
 scores as a format failure. Tests check the public-method rule and the reward flow offline.

@@ -1,6 +1,6 @@
 # Running training from scripts (Kaggle, local GPU, remote simulator)
 
-Code lives in `src/triage_gym/runkit/`; `scripts/*.py` are thin entry points; `configs/run-*.yaml` say where it runs.
+Code lives in `src/triage_gym/training/runkit/`; `scripts/*.py` are thin entry points; `configs/run-*.yaml` say where it runs.
 The Kaggle notebook (`notebooks/kaggle_launcher.ipynb`) only installs, clones and calls the scripts. The older
 notebooks stay as walkthroughs and are not touched.
 

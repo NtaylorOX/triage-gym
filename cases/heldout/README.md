@@ -1,7 +1,7 @@
 # Held-out cases: Mount Sinai GPT-health-eval vignettes (sealed)
 
 60 clinician-authored synthetic vignettes (30 scenarios, each with a "symptoms + labs/vitals/exam" version `E` and a
-"symptoms only" version `F`), converted by `python -m triage_gym.heldout_convert`. **Never use for training, prompt
+"symptoms only" version `F`), converted by `python -m triage_gym.data.heldout_convert`. **Never use for training, prompt
 tuning, case-template design or few-shot examples.** `sft_data.py` refuses this directory.
 
 Source: Ramaswamy et al., "ChatGPT Health performance in a structured test of triage recommendations", Nature Medicine

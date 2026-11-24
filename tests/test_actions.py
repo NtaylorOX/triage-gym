@@ -1,5 +1,5 @@
-from triage_gym.actions import Ask, Dispose, Invalid, parse_action
-from triage_gym.cases import Disposition
+from triage_gym.core.actions import Ask, Dispose, Invalid, parse_action
+from triage_gym.core.cases import Disposition
 
 
 def test_ask() -> None:

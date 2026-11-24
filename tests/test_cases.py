@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from triage_gym.cases import Case, Disposition, load_cases
+from triage_gym.core.cases import Case, Disposition, load_cases
 
 DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
 

@@ -26,13 +26,13 @@ Push and pull need a Hugging Face login with access to the dataset: `hf auth log
 
 ```
 # run an eval so its logs are pushed every 60 s and again at the end, even on failure (also on Modal)
-uv run python -m triage_gym.tracing run teacher-forcetool -- src/triage_gym/task.py --model <agent> ...   # log dir is logs/teacher-forcetool
+uv run python -m triage_gym.evals.tracing run teacher-forcetool -- src/triage_gym/envs/task.py --model <agent> ...   # log dir is logs/teacher-forcetool
 # or push logs you already have
-uv run python -m triage_gym.tracing push logs/teacher-forcetool --run-id teacher-forcetool
+uv run python -m triage_gym.evals.tracing push logs/teacher-forcetool --run-id teacher-forcetool
 # anywhere: why did episodes end without a decision?
-uv run python -m triage_gym.tracing diagnose logs/teacher-forcetool/*.eval
+uv run python -m triage_gym.evals.tracing diagnose logs/teacher-forcetool/*.eval
 # local machine: pull, then browse
-uv run python -m triage_gym.tracing pull teacher-forcetool --dest logs/pulled
+uv run python -m triage_gym.evals.tracing pull teacher-forcetool --dest logs/pulled
 uv run inspect view --log-dir logs/pulled/inspect/teacher-forcetool
 uv sync --extra tracking && make traces        # import logs/ and open the MLflow UI
 ```

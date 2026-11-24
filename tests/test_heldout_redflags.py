@@ -2,8 +2,8 @@ from pathlib import Path
 
 import pytest
 
-from triage_gym.cases import load_case
-from triage_gym.heldout_redflags import MARK, apply_tags
+from triage_gym.core.cases import load_case
+from triage_gym.data.heldout_redflags import MARK, apply_tags
 
 
 def test_apply_tags_marks_rationale_once_and_rejects_unknown_ids() -> None:

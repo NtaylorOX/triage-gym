@@ -3,8 +3,8 @@ from typing import Any
 
 import yaml
 
-from triage_gym.casebank import generate, split_conditions
-from triage_gym.episode_gate import AuthoredEpisode, Turn, check_episode
+from triage_gym.data.casebank import generate, split_conditions
+from triage_gym.data.episode_gate import AuthoredEpisode, Turn, check_episode
 
 LIB = sorted(Path("data/conditions").glob("*.yaml"))
 

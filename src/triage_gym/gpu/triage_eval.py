@@ -59,7 +59,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         cmd += ["--enable-lora", "--max-lora-rank", "64", "--lora-modules",
                 f"tuned={local}/runs/{a.adapter}/checkpoint-{step}"]  # fmt: skip
         served = "tuned"
-    from triage_gym.rl import wait_for_simulator
+    from triage_gym.training.rl import wait_for_simulator
 
     wait_for_simulator(os.environ["MODAL_BASE_URL"], os.environ["MODAL_API_KEY"])
     server = subprocess.Popen(cmd, env={**os.environ, "VLLM_USE_FLASHINFER_SAMPLER": "0"})
@@ -68,7 +68,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         os.environ["LOCAL_API_KEY"], os.environ["LOCAL_BASE_URL"] = "x", f"http://localhost:{PORT}/v1"
         from inspect_ai import eval as inspect_eval
 
-        from triage_gym.task import triage
+        from triage_gym.envs.task import triage
 
         task = triage(
             cases=str(Path(a.cases).resolve()), prompt=a.prompt, protocol="tools", judge=False,
@@ -99,7 +99,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         [
             sys.executable,
             "-m",
-            "triage_gym.tracing",
+            "triage_gym.evals.tracing",
             "push",
             str(a.logs / a.tag),
             "--run-id",

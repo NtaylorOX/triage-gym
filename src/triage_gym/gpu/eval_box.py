@@ -141,7 +141,7 @@ def score() -> None:
     for name, model, think, cases in RUNS:
         log_dir = out / f"{name}-{cases}"
         body = json.dumps({"chat_template_kwargs": {"enable_thinking": think}})
-        cmd = ["inspect", "eval", "/root/triage_gym/task.py", "--model", f"openai-api/agent/{model}",
+        cmd = ["inspect", "eval", "/root/triage_gym/envs/task.py", "--model", f"openai-api/agent/{model}",
                "--extra-body", body, *roles, "-T", f"cases=/root/cases/{cases}", "-T", "protocol=tools",
                "-T", "prompt=checklist", "-T", "judge=false", "-T", "force_tool=false",
                "--max-connections", "24", "--max-samples", "24", "--no-fail-on-error",
