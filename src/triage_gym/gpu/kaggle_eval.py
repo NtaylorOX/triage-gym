@@ -20,10 +20,10 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
 
-from triage_gym.cases import Case, load_cases
-from triage_gym.episode import Complete, EpisodeOver, TriageEpisode
-from triage_gym.perturb import first_message
-from triage_gym.prompts import tool_prompt
+from triage_gym.core.cases import Case, load_cases
+from triage_gym.core.episode import Complete, EpisodeOver, TriageEpisode
+from triage_gym.core.perturb import first_message
+from triage_gym.core.prompts import tool_prompt
 
 TOOLS: list[dict[str, Any]] = [
     {
@@ -180,7 +180,7 @@ def main(argv: list[str] | None = None) -> int:
 
     from openai import OpenAI
 
-    from triage_gym.rl import remote_complete
+    from triage_gym.training.rl import remote_complete
 
     policy = OpenAI(base_url=a.policy_url, api_key="x", timeout=300, max_retries=3)
     complete = remote_complete(a.sim_url, "x", a.sim_model)

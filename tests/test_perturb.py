@@ -1,7 +1,7 @@
 import pytest
 
-from triage_gym.cases import Case
-from triage_gym.perturb import first_message, opening_text
+from triage_gym.core.cases import Case
+from triage_gym.core.perturb import first_message, opening_text
 
 
 def test_volunteered_facts_in_opening(chest_pain: Case) -> None:

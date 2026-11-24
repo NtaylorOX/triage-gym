@@ -16,6 +16,13 @@ import re
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent / "src" / "triage_gym"
+
+
+def src_file(name: str) -> Path:
+    """`name` lives in one of the subpackages since the repo was modularised (core, envs, ...)."""
+    hits = [p for p in SRC.rglob(name) if "runkit" not in p.parts]
+    assert len(hits) == 1, f"expected one {name} under {SRC}, found {hits}"
+    return hits[0]
 OUT = Path(__file__).resolve().parent / "kaggle_grpo_single_process.ipynb"
 
 
@@ -32,10 +39,10 @@ def code(text: str) -> dict:
 
 def module(name: str, cut_from: str | None = None) -> str:
     """Source of src/triage_gym/<name> as a notebook cell (cross-module and Inspect imports removed)."""
-    text = (SRC / name).read_text()
+    text = src_file(name).read_text()
     if cut_from:
         text = text[: text.index(cut_from)].rstrip() + "\n"
-    text = re.sub(r"^from triage_gym\.\w+ import .*\n", "", text, flags=re.M)
+    text = re.sub(r"^from triage_gym\.[\w.]+ import .*\n", "", text, flags=re.M)
     text = re.sub(r"^from inspect_ai\.\S+ import .*\n", "", text, flags=re.M)
     if name != "cases.py":  # the only module whose annotations need postponed evaluation (self-referencing)
         text = text.replace("from __future__ import annotations\n\n", "")

@@ -6,9 +6,9 @@ from fakes import async_matcher, async_simulator
 from inspect_ai import Task, eval
 from inspect_ai.model import ModelOutput, ModelUsage, get_model
 
-from triage_gym.env_tools import triage_episode_tools
-from triage_gym.scorers import triage_score
-from triage_gym.task import build_dataset, triage
+from triage_gym.envs.env_tools import triage_episode_tools
+from triage_gym.envs.task import build_dataset, triage
+from triage_gym.evals.scorers import triage_score
 
 DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
 

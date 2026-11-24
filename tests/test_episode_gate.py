@@ -3,8 +3,8 @@ from pathlib import Path
 
 import pytest
 
-from triage_gym.cases import load_case
-from triage_gym.episode_gate import AuthoredEpisode, Turn, check_episode, load_episodes, main, to_row
+from triage_gym.core.cases import load_case
+from triage_gym.data.episode_gate import AuthoredEpisode, Turn, check_episode, load_episodes, main, to_row
 
 ROOT = Path(__file__).resolve().parents[1]
 CASES = ROOT / "cases" / "train"

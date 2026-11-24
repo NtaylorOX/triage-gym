@@ -15,6 +15,13 @@ import re
 from pathlib import Path
 
 SRC = Path(__file__).resolve().parent.parent / "src" / "triage_gym"
+
+
+def src_file(name: str) -> Path:
+    """`name` lives in one of the subpackages since the repo was modularised (core, envs, ...)."""
+    hits = [p for p in SRC.rglob(name) if "runkit" not in p.parts]
+    assert len(hits) == 1, f"expected one {name} under {SRC}, found {hits}"
+    return hits[0]
 OUT = Path(__file__).resolve().parent / "kaggle_grpo_trial.ipynb"
 
 
@@ -31,10 +38,10 @@ def code(text: str) -> dict:
 
 def module(name: str, cut_from: str | None = None, header: str = "", drop: tuple[str, ...] = ()) -> str:
     """Source of src/triage_gym/<name>.py as a flat module for the notebook."""
-    text = (SRC / name).read_text()
+    text = src_file(name).read_text()
     if cut_from:
         text = text[: text.index(cut_from)].rstrip() + "\n"
-    text = re.sub(r"from triage_gym\.(\w+) import", r"from \1 import", text)
+    text = re.sub(r"from triage_gym\.(?:\w+\.)?(\w+) import", r"from \1 import", text)
     for line in drop:
         text = text.replace(line, "")
     return header + text
@@ -177,8 +184,8 @@ def remote_complete(base_url, api_key, model):
 
 def eval_source() -> str:
     text = (SRC / "gpu" / "kaggle_eval.py").read_text()
-    text = re.sub(r"from triage_gym\.(\w+) import", r"from \1 import", text)
-    text = text.replace("from triage_gym.rl import remote_complete", "from sim_client import remote_complete")
+    text = re.sub(r"from triage_gym\.(?:\w+\.)?(\w+) import", r"from \1 import", text)
+    text = text.replace("from triage_gym.training.rl import remote_complete", "from sim_client import remote_complete")
     text = text.replace("    from rl import remote_complete", "    from sim_client import remote_complete")
     return text
 

@@ -32,7 +32,7 @@ git-ignored and private (`data/mtmed/`, `cases/mtmed*/`), must not be published,
 (unverified) until checked. MTMedDialog's own test split is for dev only, never training. Our sealed
 `cases/heldout*` sets are untouched.
 
-`src/triage_gym/mtmed.py` (`unpack` -> `label` -> `build`): `unpack` reads `MTMedDialog_RL.parquet`
+`src/triage_gym/data/mtmed.py` (`unpack` -> `label` -> `build`): `unpack` reads `MTMedDialog_RL.parquet`
 (7,068 rows, 6,539 usable unique dialogues with 3-10 distinct questions). `label` has an LLM
 (nemotron-3.5-lightning-30b-a3b via the NVIDIA API, thinking off) write a triage level, red-flag turns, per-turn
 reasoning, advice and a keep flag. `build` writes cases (each answered question becomes a fact unlocked by that

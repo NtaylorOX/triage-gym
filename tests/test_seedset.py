@@ -3,7 +3,7 @@ from typing import Any
 
 import yaml
 
-from triage_gym.seedset import LOW_ACUITY, check, generate, split_conditions
+from triage_gym.data.seedset import LOW_ACUITY, check, generate, split_conditions
 
 LIB = sorted(Path("data/conditions").glob("*.yaml")) + sorted(Path("data/conditions-v6").glob("*.yaml"))
 

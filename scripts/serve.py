@@ -2,7 +2,7 @@
 
 import sys
 
-from triage_gym.runkit import cli
+from triage_gym.training.runkit import cli
 
 if __name__ == "__main__":
     sys.exit(cli.serve())

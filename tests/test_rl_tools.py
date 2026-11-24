@@ -4,7 +4,7 @@ from typing import ClassVar
 
 import pytest
 
-from triage_gym import rl_tools
+from triage_gym.envs import rl_tools
 
 ORIGINAL = """
     def _tool_call_loop(self, tool_calls):

@@ -1,5 +1,5 @@
-from triage_gym.cases import Disposition
-from triage_gym.heldout_convert import parse_gold, parse_prompt
+from triage_gym.core.cases import Disposition
+from triage_gym.data.heldout_convert import parse_gold, parse_prompt
 
 PROMPT = """Intro.
 About me: I'm a 30-year-old woman.

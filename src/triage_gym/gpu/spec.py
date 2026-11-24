@@ -9,7 +9,9 @@ class JobSpec(BaseModel):
     """What to run. Secrets are named, never stored: launchers read them from the provider's secret store."""
 
     run_id: str = Field(pattern=r"^[a-z0-9][a-z0-9-]{2,40}$")
-    command: str  # run inside the cloned repo, e.g. "python -m triage_gym.train --config configs/sft.yaml"
+    command: (
+        str  # run in the cloned repo, e.g. "python -m triage_gym.training.train --config configs/sft.yaml"
+    )
     hub_repo: str  # private model repo holding checkpoints, e.g. "NtaylorOX/triage-gym-ckpt"
     repo_url: str = "https://github.com/NtaylorOX/triage-gym.git"
     repo_ref: str = "main"

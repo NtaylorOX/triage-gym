@@ -20,8 +20,8 @@ import yaml
 from pydantic import BaseModel
 
 from triage_gym.gpu import checkpoint
-from triage_gym.live import report_to
 from triage_gym.sanity.math_env import build_rows, make_env_class, reward_func
+from triage_gym.training.live import report_to
 
 
 class GrpoConfig(BaseModel):
@@ -79,7 +79,7 @@ def main(argv: list[str] | None = None) -> int:
 
     from triage_gym.gpu.kernels import check_kernels, log_versions
     from triage_gym.sanity.data import load_problems
-    from triage_gym.train import make_push_callback, prepare_resume
+    from triage_gym.training.train import make_push_callback, prepare_resume
 
     log_versions(run_id)
     if cfg.check_kernels:

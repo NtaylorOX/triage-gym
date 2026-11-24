@@ -2,9 +2,9 @@ import inspect
 
 from fakes import fake_complete
 
-from triage_gym.cases import Case
-from triage_gym.scoring import FORMAT_FAILURE
-from triage_gym.trl_env import build_rl_rows, make_env_class, reward_func
+from triage_gym.core.cases import Case
+from triage_gym.core.scoring import FORMAT_FAILURE
+from triage_gym.envs.trl_env import build_rl_rows, make_env_class, reward_func
 
 
 def test_only_expected_public_methods(chest_pain: Case) -> None:

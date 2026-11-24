@@ -1,5 +1,5 @@
-from triage_gym.casegen import COMPLAINTS, parse_case
-from triage_gym.cases import Disposition
+from triage_gym.core.cases import Disposition
+from triage_gym.data.casegen import COMPLAINTS, parse_case
 
 GOOD = """```yaml
 id: x

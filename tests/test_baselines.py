@@ -2,9 +2,9 @@ from pathlib import Path
 
 import pytest
 
-from triage_gym.baselines import run_floor
-from triage_gym.cases import Disposition
-from triage_gym.prompts import get_prompt
+from triage_gym.core.cases import Disposition
+from triage_gym.core.prompts import get_prompt
+from triage_gym.evals.baselines import run_floor
 
 DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
 
@@ -29,8 +29,8 @@ def test_prompts_format_and_differ() -> None:
 
 
 def test_balanced_reward_stops_constant_answers_winning() -> None:
-    from triage_gym.baselines import floor_summary
-    from triage_gym.cases import load_cases
+    from triage_gym.core.cases import load_cases
+    from triage_gym.evals.baselines import floor_summary
 
     cases = load_cases(DEV)
     assert floor_summary(cases, Disposition.EMERGENCY)["balanced"] < 0.2

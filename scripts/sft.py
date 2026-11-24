@@ -2,11 +2,11 @@
 
 import sys
 
-from triage_gym.runkit import cli
+from triage_gym.training.runkit import cli
 
 
 def main() -> int:
-    from triage_gym.runkit import sft_stage
+    from triage_gym.training.runkit import sft_stage
 
     return cli.stage(__doc__ or "", sft_stage.main, new_run=True)
 

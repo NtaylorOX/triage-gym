@@ -1,6 +1,13 @@
 from pathlib import Path
 
-from triage_gym.sft_data import Episode, build_rows, episodes_from_logs, is_good, split_by_case, to_tool_calls
+from triage_gym.data.sft_data import (
+    Episode,
+    build_rows,
+    episodes_from_logs,
+    is_good,
+    split_by_case,
+    to_tool_calls,
+)
 
 MSGS = [
     {"role": "system", "content": "sys"},
@@ -66,7 +73,7 @@ def test_log_message_keeps_tool_calls() -> None:
     from inspect_ai.model import ChatMessageAssistant, ChatMessageTool
     from inspect_ai.tool import ToolCall
 
-    from triage_gym.sft_data import log_message
+    from triage_gym.data.sft_data import log_message
 
     call = ToolCall(id="1", function="ask", arguments={"question": "Any sweating?"})
     assert log_message(ChatMessageAssistant(content="", tool_calls=[call])) == {
@@ -98,7 +105,7 @@ def test_log_message_keeps_tool_calls() -> None:
 
 
 def test_per_turn_examples_split_on_assistant_turns() -> None:
-    from triage_gym.train import per_turn_examples
+    from triage_gym.training.train import per_turn_examples
 
     class FakeTok:
         def apply_chat_template(self, msgs, add_generation_prompt, tools=None, tokenize=False, **kw):  # type: ignore[no-untyped-def]
@@ -126,7 +133,7 @@ def test_log_message_keeps_reasoning() -> None:
     from inspect_ai.model import ChatMessageAssistant, ContentReasoning, ContentText
     from inspect_ai.tool import ToolCall
 
-    from triage_gym.sft_data import log_message
+    from triage_gym.data.sft_data import log_message
 
     call = ToolCall(id="1", function="ask", arguments={"question": "Any fever?"})
     msg = ChatMessageAssistant(

@@ -122,7 +122,7 @@ def main(argv: Sequence[str] | None = None) -> int:
         [
             sys.executable,
             "-m",
-            "triage_gym.tracing",
+            "triage_gym.evals.tracing",
             "push",
             str(a.logs / a.tag),
             "--run-id",

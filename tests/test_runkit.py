@@ -8,11 +8,11 @@ from typing import Any
 import pytest
 from fakes import fake_complete
 
-from triage_gym.cases import Case, load_cases
-from triage_gym.runkit import data, servers
-from triage_gym.runkit.config import RunConfig, load_config
-from triage_gym.runkit.policy_eval import run_episode, split_dev, stratified_sample, summarise
-from triage_gym.runkit.run import Run, last_checkpoint
+from triage_gym.core.cases import Case, load_cases
+from triage_gym.training.runkit import data, servers
+from triage_gym.training.runkit.config import RunConfig, load_config
+from triage_gym.training.runkit.policy_eval import run_episode, split_dev, stratified_sample, summarise
+from triage_gym.training.runkit.run import Run, last_checkpoint
 
 ROOT = Path(__file__).resolve().parents[1]
 

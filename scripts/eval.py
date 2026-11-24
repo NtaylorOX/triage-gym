@@ -3,11 +3,11 @@ kaggle-t4x2.yaml [--smoke]"""
 
 import sys
 
-from triage_gym.runkit import cli
+from triage_gym.training.runkit import cli
 
 
 def main() -> int:
-    from triage_gym.runkit import eval_stage
+    from triage_gym.training.runkit import eval_stage
 
     return cli.stage(__doc__ or "", eval_stage.main)
 
