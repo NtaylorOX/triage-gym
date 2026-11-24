@@ -11,7 +11,13 @@ import json
 from typing import Any
 
 from triage_gym.training.runkit import data, servers, tracking
-from triage_gym.training.runkit.policy_eval import evaluate, split_dev, summarise
+from triage_gym.training.runkit.policy_eval import (
+    evaluate,
+    save_transcripts,
+    split_dev,
+    summarise,
+    without_transcripts,
+)
 from triage_gym.training.runkit.run import Run
 
 
@@ -44,8 +50,9 @@ def main(run: Run) -> dict[str, dict[str, float]]:
         )
         results[name] = summarise(rows)
         (run.out / f"eval-{name}.json").write_text(
-            json.dumps({"summary": results[name], "episodes": rows}, indent=1)
+            json.dumps({"summary": results[name], "episodes": without_transcripts(rows)}, indent=1)
         )
+        save_transcripts(run.out / "transcripts" / f"final-{name}.jsonl", rows, name)
         print(name, results[name], flush=True)
     if tracked:
         import mlflow
