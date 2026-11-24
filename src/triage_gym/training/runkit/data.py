@@ -16,9 +16,11 @@ from typing import Any
 from triage_gym.core.cases import Case, load_cases
 from triage_gym.training.runkit.config import RunConfig
 
+LEGACY_NAMES = {"sft-think.jsonl": "sft-think-v5.jsonl"}
+
 
 def load_split(cfg: RunConfig, split: str) -> list[Case]:
-    """`train-v5` or `dev-v5` under `cfg.cases_dir`. Held-out folders are refused."""
+    """`train` or `dev` under `cfg.cases_dir`. Held-out folders are refused."""
     if "heldout" in split:
         raise SystemExit("held-out cases must never be used for training or tuning")
     folder = Path(cfg.cases_dir) / split
@@ -41,6 +43,13 @@ def find_sft_files(cfg: RunConfig, dest: Path) -> dict[str, Path]:
         for f in glob.glob(f"{root}/**/*.jsonl", recursive=True):
             if Path(f).name in cfg.sft_files and not (dest / Path(f).name).exists():
                 shutil.copy(f, dest)
+    for new, old in LEGACY_NAMES.items():  # the Kaggle dataset still holds the files under their old names
+        if new in cfg.sft_files and not (dest / new).exists():
+            for f in glob.glob(f"{dest}/{old}") + [
+                g for r in cfg.sft_data_dirs for g in glob.glob(f"{r}/**/{old}", recursive=True)
+            ]:
+                shutil.copy(f, dest / new)
+                break
     missing = [n for n in cfg.sft_files if not (dest / n).exists()]
     if missing:
         raise SystemExit(

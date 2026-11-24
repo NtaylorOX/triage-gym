@@ -2,7 +2,7 @@
 # Simulator and matcher: Qwen3-30B-A3B on a separate Modal vLLM server (MODAL_BASE_URL / MODAL_API_KEY).
 base_model: Qwen/Qwen3.5-2B
 output_dir: out/triage-grpo-smoke
-cases_dir: cases/train-v5
+cases_dir: cases/train
 max_steps: 2
 save_steps: 2
 max_minutes: 20

@@ -1,7 +1,7 @@
 """Build train cases and gated episodes from compact authored bundles.
 
     uv run python -m triage_gym.data.author_bundle data/pilot/bundles/*.yaml
-    (writes cases/train-v2/ and data/pilot/episodes-v2.yaml by default)
+    (writes cases/generated/ and data/pilot/episodes-v2.yaml by default)
 
 A bundle writes a case and its episode together, so each question is the one that unlocks the fact it is
 credited with. Per entry: `id`, `p: [age, sex]`, `gold`, `acc` (gold, plus at most a MORE urgent level),
@@ -83,7 +83,7 @@ def check_bundle_entry(entry: dict[str, Any]) -> list[str]:
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("bundles", type=Path, nargs="+")
-    ap.add_argument("--cases-out", type=Path, default=Path("cases/train-v2"))
+    ap.add_argument("--cases-out", type=Path, default=Path("cases/generated"))
     ap.add_argument("--episodes-out", type=Path, default=Path("data/pilot/episodes-v2.yaml"))
     args = ap.parse_args(argv)
     args.cases_out.mkdir(parents=True, exist_ok=True)

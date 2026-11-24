@@ -33,7 +33,7 @@ SIMULATOR_MODEL = "Qwen/Qwen3-30B-A3B-FP8"
 class RlConfig(BaseModel):
     base_model: str = "Qwen/Qwen3.5-2B"
     output_dir: str = "out/triage-grpo"
-    cases_dir: str = "cases/train-v5"  # never cases/heldout or cases/heldout-controls
+    cases_dir: str = "cases/train"  # never cases/heldout or cases/heldout-controls
     n_cases: int | None = None
     max_steps: int = 30
     save_steps: int = 5

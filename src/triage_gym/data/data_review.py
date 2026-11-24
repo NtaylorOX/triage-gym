@@ -1,6 +1,6 @@
 """Numbers for the training-data review: episode length, which topics get asked, what survives the gate.
 
-    uv run python -m triage_gym.data.data_review data/sft-think-v5.jsonl --cases cases/train-v5
+    uv run python -m triage_gym.data.data_review data/sft-think.jsonl --cases cases/train
 
 Uses the same case lookup and topic keywords as `data_viewer`. "Lab-gated" means every red-flag fact of an
 emergency or urgent case sits behind a question about tests, vitals or an exam (read from `unlocked_by`).
@@ -29,7 +29,7 @@ def is_lab_gated(case: dict[str, Any]) -> bool:
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("data", type=Path)
-    ap.add_argument("--cases", nargs="+", default=["cases/train-v5", "cases/dev-v5"])
+    ap.add_argument("--cases", nargs="+", default=["cases/train", "cases/dev"])
     args = ap.parse_args(argv)
     rows = [json.loads(line) for line in args.data.read_text().splitlines() if line.strip()]
     cases = load_cases(args.cases)

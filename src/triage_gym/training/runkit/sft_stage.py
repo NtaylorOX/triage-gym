@@ -197,7 +197,7 @@ def dev_check(run: Run) -> None:
 
     servers.start(cfg, ["sim", "policy"], servers.folder(cfg))
     complete = servers.remote_complete(cfg.sim_url)
-    early, _ = split_dev(data.load_split(cfg, "dev-v5"), cfg.early_n, cfg.final_n)
+    early, _ = split_dev(data.load_split(cfg, "dev"), cfg.early_n, cfg.final_n)
     servers.load_adapter(cfg, "sft", str(run.out / "sft" / "best"))
     policy = OpenAI(base_url=cfg.policy_url, api_key="x", timeout=600, max_retries=2)
     s = summarise(evaluate(policy, "sft", early, complete, thinking=cfg.agent_thinking))

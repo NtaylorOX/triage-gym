@@ -23,7 +23,7 @@ until checked against primary sources.
 AGENTS.md: "No real patient data, ever. Cases are synthetic or from published vignettes with a checked licence."
 MTMedDialog is derived from real (de-identified, public) consultations with unchecked upstream licences, so using it
 for training needs an explicit decision from the owner. Safe alternatives: generate far more synthetic conditions
-(casebank already does this; train-v5 has only 82 conditions and 36 distinct questions, see data-audit.md) and
+(casebank already does this; train has only 82 conditions and 36 distinct questions, see data-audit.md) and
 use DoctorAgent-RL's *recipe* (teacher-written reasoning per turn, SFT then RL) on our own synthetic episodes.
 
 ## Decision (Niall, 2026-11-22) and what was built

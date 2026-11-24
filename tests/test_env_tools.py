@@ -10,7 +10,7 @@ from triage_gym.envs.env_tools import triage_episode_tools
 from triage_gym.envs.task import build_dataset, triage
 from triage_gym.evals.scorers import triage_score
 
-DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
+DEV = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "cases"
 
 
 def _call(name: str, **args: str) -> ModelOutput:

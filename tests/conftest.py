@@ -4,7 +4,7 @@ import pytest
 
 from triage_gym.core.cases import Case, load_cases
 
-DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
+DEV = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "cases"
 
 
 @pytest.fixture

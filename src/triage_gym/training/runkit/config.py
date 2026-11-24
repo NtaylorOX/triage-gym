@@ -20,14 +20,14 @@ class RunConfig(BaseModel):
     agent_thinking: bool = True  # Qwen3 thinking mode for the agent (simulator is always non-thinking)
     precision: str = "fp16"  # "fp16" (T4 has no bf16) or "bf16"
     # data
-    cases_dir: str = "cases"  # holds train-v5/ and dev-v5/
+    cases_dir: str = "cases"  # holds train/ and dev/
     sft_data_dirs: list[str] = [
         "data",
         "/kaggle/input",
     ]  # searched for the sft-*.jsonl files (or sft-data.zip)
     sft_mtmed_train: str = "sft-mtmed.train.jsonl"  # MTMedDialog-derived episodes (private)
     sft_mtmed_val: str = "sft-mtmed.val.jsonl"
-    sft_synthetic: str = "sft-think-v5.jsonl"  # synthetic teacher episodes
+    sft_synthetic: str = "sft-think.jsonl"  # synthetic teacher episodes
     # where things run
     trainer_gpu: int = 0  # GPU for SFT and the GRPO trainer (with its colocated vLLM)
     server_gpu: int | None = 1  # GPU for locally started servers; None = share the trainer GPU

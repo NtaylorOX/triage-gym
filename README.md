@@ -104,4 +104,4 @@ See `docs/run-scripts.md` for Kaggle secrets, the second-PC simulator setup and 
 ## Where to read next
 
 `docs/environment-design.md` (cases, personas, reward) · `docs/training-recipe.md` · `docs/grpo-training-flow.md` ·
-`docs/run-scripts.md` · `docs/baselines.md` · `docs/data-audit.md` · `docs/experiment-log.md` · `ROADMAP.md`
+`docs/run-scripts.md` · `data/CATALOG.md` · `docs/baselines.md` · `docs/data-audit.md` · `docs/experiment-log.md` · `ROADMAP.md`

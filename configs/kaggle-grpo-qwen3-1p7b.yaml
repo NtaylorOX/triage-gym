@@ -2,7 +2,7 @@
 # Qwen3-1.7B on GPU 1 (a much weaker simulator than the Qwen3-30B used in the main design).
 base_model: Qwen/Qwen3-1.7B
 output_dir: out/triage-grpo-kaggle
-cases_dir: cases/train-v5
+cases_dir: cases/train
 max_steps: 20
 save_steps: 5
 max_minutes: 150

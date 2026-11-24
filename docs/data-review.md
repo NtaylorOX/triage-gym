@@ -1,6 +1,6 @@
 # Why the trained triage models do not beat base: data review (2026-11-17)
 
-CPU only, nothing trained. Data reviewed: `data/sft-think-v5.jsonl` (887 teacher episodes with reasoning, PR #16)
+CPU only, nothing trained. Data reviewed: `data/sft-think.jsonl` (887 teacher episodes with reasoning, PR #16)
 and `data/sft-claude-v5.jsonl` (1,148 scripted episodes, the earlier audit in `docs/data-audit.md`), the eval
 logs of PR #16 (Hub dataset `NTaylor/triage-gym-traces`, folders `runs/box-*-heldout`), and the case files.
 Numbers come from `python -m triage_gym.data.data_review` and the viewer (`python -m triage_gym.data.data_viewer`).
@@ -9,7 +9,7 @@ Held-out cases were read only to understand the eval, never used for training.
 ## Browse the data
 
 ```
-uv run python -m triage_gym.data.data_viewer data/sft-think-v5.jsonl --out viewer/think-v5.html
+uv run python -m triage_gym.data.data_viewer data/sft-think.jsonl --out viewer/think-v5.html
 ```
 
 One HTML file, no server. Green text is trained (loss), grey is masked. Filters: condition, gold level,

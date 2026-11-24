@@ -5,7 +5,7 @@ from pydantic import ValidationError
 
 from triage_gym.core.cases import Case, Disposition, load_cases
 
-DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
+DEV = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "cases"
 
 BASE = {
     "id": "x",

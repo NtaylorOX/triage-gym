@@ -29,7 +29,7 @@ AGENT = "Qwen/Qwen3.5-2B"
 HUB = "NTaylor/triage-gym-checkpoints"
 TRACES = "NTaylor/triage-gym-traces"
 # name -> (served model, thinking). `think` and `v5a` are LoRA adapters fetched from the Hub.
-LORAS = {"think": "sft-think-v5-qwen35-2b@300", "v5a": "sft-v5-qwen35-2b@240"}
+LORAS = {"think": "sft-think-qwen35-2b@300", "v5a": "sft-v5-qwen35-2b@240"}
 RUNS = [  # priority order: if the time runs out, the first rows are the ones that matter
     ("think-ckpt300", "think", True, "heldout"),
     ("base-nothink", AGENT, False, "heldout"),

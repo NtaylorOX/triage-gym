@@ -12,6 +12,8 @@ Add new entries at the bottom with the next number. Keep them short and say plai
 under-triage penalty. Test set = the 60 sealed Mount Sinai vignettes (`cases/heldout`, 28 emergency / 14 urgent / 10 routine / 8 self-care),
 plus, from entry 8, 40 low-acuity controls in `cases/heldout-controls`. Nothing in either is ever used for training or tuning.
 
+**Data paths.** Entries below name datasets as they were at the time (`cases/train-v5`, `data/sft-claude-v5.jsonl`, ...). Since 2026-11-24 the current sets use plain names (`cases/train`, `cases/dev`, `data/sft-think.jsonl`) and everything older is archived on the Hub at `NTaylor/triage-gym-data`, revision `v2-2026-11-24`. See `data/CATALOG.md`.
+
 ---
 
 ## 1. Prompted baseline, gpt-oss-20b (2026-10-23)

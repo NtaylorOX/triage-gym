@@ -6,7 +6,7 @@ from triage_gym.core.cases import Disposition
 from triage_gym.core.prompts import get_prompt
 from triage_gym.evals.baselines import run_floor
 
-DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
+DEV = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "cases"
 
 
 def test_always_emergency_never_undertriages(tmp_path: Path) -> None:

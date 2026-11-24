@@ -1,7 +1,7 @@
 """Score a served policy on dev cases with the tool protocol, against a served simulator.
 
     python -m triage_gym.gpu.kaggle_eval --policy-url http://localhost:8000/v1 --policy-model base \\
-        --sim-url http://localhost:8001/v1 --sim-model sim --cases cases/dev-v5 --n 80 \\
+        --sim-url http://localhost:8001/v1 --sim-model sim --cases cases/dev --n 80 \\
         --out out/eval-base.json
 
 Same protocol as TRL's rollouts: `ask` and `dispose` tools, `tool_choice` left on auto, thinking on, plain
@@ -168,7 +168,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--policy-model", required=True)
     ap.add_argument("--sim-url", required=True)
     ap.add_argument("--sim-model", default="sim")
-    ap.add_argument("--cases", default="cases/dev-v5")
+    ap.add_argument("--cases", default="cases/dev")
     ap.add_argument("--n", type=int, default=80)
     ap.add_argument("--max-turns", type=int, default=14)
     ap.add_argument("--workers", type=int, default=16)
