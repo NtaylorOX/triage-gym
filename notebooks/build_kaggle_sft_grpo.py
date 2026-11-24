@@ -121,7 +121,7 @@ weights in fp32, gradient checkpointing. Validation loss is checked every few st
 """),
     mod_cell("sft_mask.py"),
     code("""
-import gc, torch
+import gc, math, torch
 from datasets import Dataset
 from peft import LoraConfig, PeftModel, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer, EarlyStoppingCallback, Trainer, TrainerCallback, TrainingArguments
@@ -171,13 +171,14 @@ def run_sft():
     for p in model.parameters():
         if p.requires_grad: p.data = p.data.float()       # fp32 adapters under fp16 autocast
     model.print_trainable_parameters()
+    SFT_WARMUP = max(1, int(0.05 * math.ceil(len(enc_train) / 8) * SFT_EPOCHS))   # 5% of the optimiser steps
     if TRACKER == "mlflow": mlflow.start_run(run_name="sft", nested=True)
     trainer = Trainer(
         model=model,
         args=TrainingArguments(
             output_dir=SFT_DIR, num_train_epochs=SFT_EPOCHS, max_steps=4 if SMOKE else -1,
             per_device_train_batch_size=1, per_device_eval_batch_size=1, gradient_accumulation_steps=8,
-            learning_rate=SFT_LR, lr_scheduler_type="cosine", warmup_ratio=0.05, fp16=True,
+            learning_rate=SFT_LR, lr_scheduler_type="cosine", warmup_steps=SFT_WARMUP, fp16=True,   # (`warmup_ratio` is gone in transformers 5)
             logging_steps=1, eval_strategy="steps", eval_steps=SFT_EVAL_EVERY, save_strategy="steps", save_steps=SFT_EVAL_EVERY,
             save_total_limit=2, load_best_model_at_end=True, metric_for_best_model="eval_loss", greater_is_better=False,
             report_to=REPORT_TO, disable_tqdm=True, remove_unused_columns=False, seed=0),
