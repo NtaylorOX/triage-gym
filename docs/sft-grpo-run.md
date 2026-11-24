@@ -15,10 +15,11 @@ so keep the dataset and the notebook private. Labels and reasoning in it are LLM
 ## Resume after a crash or timeout
 Set `RESUME_RUN = "<RUN_ID>"` (printed at the top of the earlier run; also the folder name in the HF repo) and run all. A finished SFT is skipped; an unfinished SFT or GRPO continues from its newest checkpoint (optimiser state included). Early-stopping counters restart; the best adapter so far is kept.
 
-## What decides the run length (estimates, unverified until the smoke run reports timings)
-Kaggle stops a session at 12 h. Earlier smoke runs measured about 250 s per GRPO step (2 cases x 8 episodes), so 60 steps is about 4.2 h plus a dev eval every 5 steps. SFT on about 1.8k episodes for 2 epochs is a guess of 1 to 2 h. Install and servers take about 15 minutes. Training stops by itself after `TIME_BUDGET_H` and the final evaluation (base, SFT, SFT+GRPO on 80 dev cases each) still runs. If the first steps are slower than expected, lower `STEPS`.
+## Smoke run result (2026-11-24, Kaggle 2x T4, `SMOKE = True`, version 2 of the kernel)
+It ran end to end in 58 minutes: install and servers, SFT (48 train episodes, 4 optimiser steps), GRPO continuing from the SFT adapter (2 steps), and a base vs SFT vs SFT+GRPO dev evaluation on 8 cases. The first version of this run crashed in SFT on `warmup_ratio` (removed in transformers 5); fixed with `warmup_steps`.
+Dev reward on 8 cases (standard error about 0.4 to 0.5, so no real difference is shown): base -0.51, SFT 0.07, SFT+GRPO 0.23. This only shows the pipeline works.
+Measured timings (one run, so rough): SFT about 17 s per optimiser step of 8 episodes; GRPO about 850 to 900 s per step including a 4-case dev eval (not the 250 s of earlier runs, since episodes are about 2,000 tokens); final eval about 12 minutes for 8 cases per model.
+At those rates 60 GRPO steps would take about 15 hours, which does not fit Kaggle's 12-hour limit: with the time budget the run would stop early (about 30 steps). Choose `STEPS` accordingly, for example 25.
 
 ## Not yet verified
-- Whole notebook on Kaggle (a smoke run was queued behind Kaggle's GPU queue when this was written).
-- TRL continuing GRPO from a loaded SFT adapter (`CONTINUE_FROM_SFT = True`); the fallback is `False` (fresh LoRA on the base model).
-- Resume on Kaggle. Locally checked: the backup uploads checkpoints and the files download back for resume.
+- A long run, and resume on Kaggle (the backup upload, the download for resume and an SFT resume were checked locally; the HF backup was off in the Kaggle smoke run because no `HF_TOKEN` secret was attached).
