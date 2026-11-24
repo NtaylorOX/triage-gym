@@ -111,14 +111,22 @@ def server_env(cfg: RunConfig) -> dict[str, str]:
     }
 
 
+def log_excerpt(log: Path | None, tail: int = 4000) -> str:
+    """The first error lines (the root cause) and the end of a server log, for failure messages."""
+    if log is None or not log.exists():
+        return ""
+    text = log.read_text(errors="replace")
+    errors = [ln for ln in text.splitlines() if "Error" in ln or "ERROR" in ln][:12]
+    return "first errors:\n" + "\n".join(errors) + "\n--- end of log:\n" + text[-tail:]
+
+
 def wait_ready(
     url: str, proc: subprocess.Popen[bytes] | None, log: Path | None, timeout: float = 1200
 ) -> None:
     t0 = time.time()
     while True:
         if proc is not None and proc.poll() is not None:
-            tail = log.read_text()[-2000:] if log and log.exists() else ""
-            raise RuntimeError(f"server for {url} exited; log: {log}\n{tail}")
+            raise RuntimeError(f"server for {url} exited; log: {log}\n{log_excerpt(log)}")
         try:
             if urllib.request.urlopen(f"{url}/models", timeout=5).status == 200:
                 return
@@ -131,7 +139,6 @@ def wait_ready(
 def start(cfg: RunConfig, roles: list[str], folder: Path, host: str = "127.0.0.1") -> None:
     """Start the servers (detached, so they outlive this script) and wait until they answer."""
     folder.mkdir(parents=True, exist_ok=True)
-    started: list[tuple[str, str, subprocess.Popen[bytes], Path]] = []
     for role in roles:
         url = cfg.sim_url if role == "sim" else cfg.policy_url
         if not is_local(url) and host == "127.0.0.1":
@@ -155,10 +162,10 @@ def start(cfg: RunConfig, roles: list[str], folder: Path, host: str = "127.0.0.1
             start_new_session=True,
             env=server_env(cfg),
         )
-        started.append((role, url, proc, log))
         with open(folder / "servers.pids", "a") as f:
             f.write(f"{role} {proc.pid}\n")
-    for role, url, proc, log in started:
+        # One at a time: vLLM checks free GPU memory while starting, so two servers launching together
+        # on the same GPU fail with "Engine core initialization failed".
         t0 = time.time()
         wait_ready(f"http://127.0.0.1:{port_of(url)}/v1", proc, log)
         print(f"{role} server ready after {time.time() - t0:.0f}s at {url}", flush=True)
