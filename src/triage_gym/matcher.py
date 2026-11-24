@@ -9,12 +9,13 @@ from __future__ import annotations
 import json
 import re
 from collections.abc import Sequence
-from typing import Protocol
-
-from inspect_ai.model import GenerateConfig, Model, get_model
+from typing import TYPE_CHECKING, Protocol
 
 from triage_gym.cases import Case, Fact
 from triage_gym.personas import Persona
+
+if TYPE_CHECKING:  # Inspect is imported where it is used, so the RL scripts do not need it installed
+    from inspect_ai.model import Model
 
 MATCHER_PROMPT = """\
 You decide which facts a patient would reveal in answer to a question.
@@ -93,6 +94,8 @@ class LLMMatcher:
         if not locked:
             return []
         prompt = matcher_prompt(question, locked, persona)
+        from inspect_ai.model import GenerateConfig, get_model
+
         model = get_model(self._model, role="matcher")
         out = await model.generate(
             prompt,

@@ -1,0 +1,108 @@
+"""One config for a whole run (SFT, GRPO, dev evaluation, servers, backup). YAML file plus `key=value`
+overrides."""
+
+from __future__ import annotations
+
+import time
+from pathlib import Path
+from typing import Any
+
+import yaml
+from pydantic import BaseModel, ConfigDict
+
+
+class RunConfig(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+
+    # models
+    model: str = "Qwen/Qwen3-1.7B"  # the policy being trained
+    sim_model: str = "Qwen/Qwen3-1.7B"  # the frozen patient simulator and fact matcher
+    agent_thinking: bool = True  # Qwen3 thinking mode for the agent (simulator is always non-thinking)
+    precision: str = "fp16"  # "fp16" (T4 has no bf16) or "bf16"
+    # data
+    cases_dir: str = "cases"  # holds train-v5/ and dev-v5/
+    sft_data_dirs: list[str] = [
+        "data",
+        "/kaggle/input",
+    ]  # searched for the sft-*.jsonl files (or sft-data.zip)
+    sft_mtmed_train: str = "sft-mtmed.train.jsonl"  # MTMedDialog-derived episodes (private)
+    sft_mtmed_val: str = "sft-mtmed.val.jsonl"
+    sft_synthetic: str = "sft-think-v5.jsonl"  # synthetic teacher episodes
+    # where things run
+    trainer_gpu: int = 0  # GPU for SFT and the GRPO trainer (with its colocated vLLM)
+    server_gpu: int | None = 1  # GPU for locally started servers; None = share the trainer GPU
+    sim_url: str = "http://localhost:8001/v1"  # patient simulator; point at another machine to offload it
+    policy_url: str = "http://localhost:8002/v1"  # policy server for dev evals (must see this machine's disk)
+    sim_gpu_memory: float = 0.35
+    policy_gpu_memory: float = 0.5
+    # SFT
+    sft: bool = True
+    sft_epochs: int = 2
+    sft_lr: float = 1e-4
+    sft_max_len: int = 4096
+    sft_eval_every: int = 40
+    sft_batch_accum: int = 8
+    sft_max_steps: int = -1
+    # GRPO
+    continue_from_sft: bool = True
+    steps: int = 60
+    generations: int = 8
+    prompts_per_step: int = 2
+    max_completion: int = 4096
+    learning_rate: float = 1e-5
+    lora_r: int = 16
+    vllm_gpu_memory: float = 0.35
+    save_every: int = 5
+    max_questions: int = 11
+    # dev evaluation, early stopping
+    eval_every: int = 5  # 0 = no dev eval during training (single-GPU machines)
+    early_n: int = 40
+    final_n: int = 80
+    patience: int = 3
+    # run management
+    time_budget_h: float = 10.5
+    hf_repo: str | None = "NTaylor/triage-gym-checkpoints"  # None = no backup
+    hf_prefix: str = "kaggle-runs"
+    runs_dir: str = "runs"
+    tracker: str = "mlflow"  # "mlflow" or "none"
+    seed: int = 0
+
+    @property
+    def dtype(self) -> str:
+        return "float16" if self.precision == "fp16" else "bfloat16"
+
+    @property
+    def sft_files(self) -> list[str]:
+        return [self.sft_mtmed_train, self.sft_mtmed_val, self.sft_synthetic]
+
+
+SMOKE: dict[str, Any] = {
+    "steps": 2,
+    "early_n": 4,
+    "final_n": 8,
+    "eval_every": 1,
+    "save_every": 1,
+    "sft_max_steps": 4,
+    "sft_eval_every": 2,
+}
+
+
+def parse_value(raw: str) -> Any:
+    return yaml.safe_load(raw)
+
+
+def load_config(path: Path | None, overrides: list[str] | None = None, smoke: bool = False) -> RunConfig:
+    """YAML file, then the smoke preset, then `key=value` overrides (YAML syntax for the value)."""
+    data: dict[str, Any] = yaml.safe_load(path.read_text()) if path else {}
+    if smoke:
+        data = {**data, **SMOKE}
+    for item in overrides or []:
+        key, sep, raw = item.partition("=")
+        if not sep:
+            raise SystemExit(f"override {item!r} must look like key=value")
+        data[key.strip()] = parse_value(raw)
+    return RunConfig.model_validate(data)
+
+
+def new_run_id() -> str:
+    return time.strftime("%Y%m%d-%H%M%S")

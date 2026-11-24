@@ -1,0 +1,213 @@
+"""vLLM servers for the patient simulator and the dev-evaluation policy, started where the config says.
+
+`sim` answers the matcher and simulator prompts (frozen model, thinking off). `policy` holds the base
+model and loads
+LoRA adapters while running, so each dev evaluation can play the newest adapter. A server is only started
+here when
+its URL points at this machine; set `sim_url` to another machine (started there with `scripts/serve.py`)
+to offload it.
+The policy server loads adapters by path, so it must run on the machine that trains.
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import signal
+import subprocess
+import sys
+import time
+import urllib.request
+from pathlib import Path
+from urllib.parse import urlparse
+
+from triage_gym.episode import Complete
+from triage_gym.runkit.config import RunConfig
+
+ROLES = ("sim", "policy")
+
+
+def folder(cfg: RunConfig) -> Path:
+    """Where server logs and pids live; shared by every stage and by `scripts/serve.py`."""
+    return Path(cfg.runs_dir) / "servers"
+
+
+def is_local(url: str) -> bool:
+    return urlparse(url).hostname in ("localhost", "127.0.0.1", "0.0.0.0")
+
+
+def port_of(url: str) -> int:
+    return urlparse(url).port or 80
+
+
+def build_command(cfg: RunConfig, role: str, host: str = "127.0.0.1") -> list[str]:
+    """The `vllm.entrypoints.openai.api_server` command line for a role (pure, so it can be tested)."""
+    if role == "sim":
+        return [
+            sys.executable,
+            "-m",
+            "vllm.entrypoints.openai.api_server",
+            "--model",
+            cfg.sim_model,
+            "--served-model-name",
+            "sim",
+            "--dtype",
+            cfg.dtype,
+            "--host",
+            host,
+            "--port",
+            str(port_of(cfg.sim_url)),
+            "--max-model-len",
+            "4096",
+            "--gpu-memory-utilization",
+            str(cfg.sim_gpu_memory),
+            "--enforce-eager",
+            "--max-num-seqs",
+            "64",
+            "--default-chat-template-kwargs",
+            '{"enable_thinking": false}',
+        ]
+    if role == "policy":
+        return [
+            sys.executable,
+            "-m",
+            "vllm.entrypoints.openai.api_server",
+            "--model",
+            cfg.model,
+            "--served-model-name",
+            "base",
+            "--dtype",
+            cfg.dtype,
+            "--host",
+            host,
+            "--port",
+            str(port_of(cfg.policy_url)),
+            "--max-model-len",
+            "8192",
+            "--gpu-memory-utilization",
+            str(cfg.policy_gpu_memory),
+            "--enforce-eager",
+            "--max-num-seqs",
+            "32",
+            "--enable-lora",
+            "--max-lora-rank",
+            str(max(cfg.lora_r, 16)),
+            "--enable-auto-tool-choice",
+            "--tool-call-parser",
+            "hermes",
+            "--reasoning-parser",
+            "qwen3",
+        ]
+    raise ValueError(f"unknown role {role!r}; choose from {ROLES}")
+
+
+def server_env(cfg: RunConfig) -> dict[str, str]:
+    gpu = cfg.server_gpu if cfg.server_gpu is not None else cfg.trainer_gpu
+    return {
+        **os.environ,
+        "CUDA_VISIBLE_DEVICES": str(gpu),
+        "VLLM_USE_FLASHINFER_SAMPLER": "0",
+        "VLLM_ALLOW_RUNTIME_LORA_UPDATING": "True",
+    }
+
+
+def wait_ready(
+    url: str, proc: subprocess.Popen[bytes] | None, log: Path | None, timeout: float = 1200
+) -> None:
+    t0 = time.time()
+    while True:
+        if proc is not None and proc.poll() is not None:
+            tail = log.read_text()[-2000:] if log and log.exists() else ""
+            raise RuntimeError(f"server for {url} exited; log: {log}\n{tail}")
+        try:
+            if urllib.request.urlopen(f"{url}/models", timeout=5).status == 200:
+                return
+        except Exception:
+            time.sleep(10)
+        if time.time() - t0 > timeout:
+            raise TimeoutError(f"{url} did not come up within {timeout:.0f}s")
+
+
+def start(cfg: RunConfig, roles: list[str], folder: Path, host: str = "127.0.0.1") -> None:
+    """Start the servers (detached, so they outlive this script) and wait until they answer."""
+    folder.mkdir(parents=True, exist_ok=True)
+    started: list[tuple[str, str, subprocess.Popen[bytes], Path]] = []
+    for role in roles:
+        url = cfg.sim_url if role == "sim" else cfg.policy_url
+        if not is_local(url) and host == "127.0.0.1":
+            print(
+                f"{role} server is at {url}, not on this machine: start it there with scripts/serve.py",
+                flush=True,
+            )
+            continue
+        try:
+            urllib.request.urlopen(f"{url}/models", timeout=3)
+            print(f"{role} server already answering at {url}", flush=True)
+            continue
+        except Exception:
+            pass
+        log = folder / f"{role}-server.log"
+        log_file = open(log, "wb")  # noqa: SIM115  stays open for the life of the server
+        proc = subprocess.Popen(
+            build_command(cfg, role, host),
+            stdout=log_file,
+            stderr=subprocess.STDOUT,
+            start_new_session=True,
+            env=server_env(cfg),
+        )
+        started.append((role, url, proc, log))
+        with open(folder / "servers.pids", "a") as f:
+            f.write(f"{role} {proc.pid}\n")
+    for role, url, proc, log in started:
+        t0 = time.time()
+        wait_ready(f"http://127.0.0.1:{port_of(url)}/v1", proc, log)
+        print(f"{role} server ready after {time.time() - t0:.0f}s at {url}", flush=True)
+
+
+def stop(folder: Path) -> None:
+    pids = folder / "servers.pids"
+    if not pids.exists():
+        return
+    for line in pids.read_text().splitlines():
+        role, pid = line.split()
+        try:
+            os.killpg(int(pid), signal.SIGTERM)
+            print(f"stopped {role} server ({pid})", flush=True)
+        except ProcessLookupError:
+            pass
+    pids.unlink()
+
+
+def remote_complete(url: str, model: str = "sim", api_key: str | None = None) -> Complete:
+    """A `Complete` over an OpenAI-compatible endpoint (matcher and simulator prompts)."""
+    from openai import OpenAI
+
+    client = OpenAI(
+        base_url=url, api_key=api_key or os.environ.get("SIM_API_KEY", "x"), timeout=120, max_retries=6
+    )
+
+    def complete(prompt: str, temperature: float, max_tokens: int) -> str:
+        r = client.chat.completions.create(
+            model=model,
+            messages=[{"role": "user", "content": prompt}],
+            temperature=temperature,
+            max_tokens=max_tokens,
+        )
+        return r.choices[0].message.content or ""
+
+    return complete
+
+
+def load_adapter(cfg: RunConfig, name: str, path: str) -> None:
+    _post(cfg.policy_url, "/load_lora_adapter", {"lora_name": name, "lora_path": str(Path(path).resolve())})
+
+
+def unload_adapter(cfg: RunConfig, name: str) -> None:
+    _post(cfg.policy_url, "/unload_lora_adapter", {"lora_name": name})
+
+
+def _post(base_url: str, path: str, body: dict[str, str]) -> None:
+    req = urllib.request.Request(
+        base_url + path, json.dumps(body).encode(), {"Content-Type": "application/json"}
+    )
+    urllib.request.urlopen(req, timeout=120).read()

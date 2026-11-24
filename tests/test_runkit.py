@@ -1,0 +1,212 @@
+"""Offline tests for the run scripts' plumbing: config, run folder backup, server commands, dev evaluation."""
+
+import json
+from pathlib import Path
+from types import SimpleNamespace
+from typing import Any
+
+import pytest
+from fakes import fake_complete
+
+from triage_gym.cases import Case, load_cases
+from triage_gym.runkit import data, servers
+from triage_gym.runkit.config import RunConfig, load_config
+from triage_gym.runkit.policy_eval import run_episode, split_dev, stratified_sample, summarise
+from triage_gym.runkit.run import Run, last_checkpoint
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class FakeHub:
+    def __init__(self, fail: bool = False) -> None:
+        self.calls: list[tuple[str, dict[str, Any]]] = []
+        self.fail = fail
+
+    def create_repo(self, repo_id: str, **kw: Any) -> None:
+        self.calls.append(("create_repo", {"repo_id": repo_id, **kw}))
+
+    def upload_file(self, **kw: Any) -> None:
+        self.calls.append(("upload_file", kw))
+
+    def upload_folder(self, **kw: Any) -> None:
+        if self.fail:
+            raise ConnectionError("offline")
+        self.calls.append(("upload_folder", kw))
+
+
+def make_cfg(tmp_path: Path, **kw: Any) -> RunConfig:
+    return RunConfig(runs_dir=str(tmp_path / "runs"), **kw)
+
+
+# --- config
+
+
+def test_smoke_and_overrides(tmp_path: Path) -> None:
+    f = tmp_path / "c.yaml"
+    f.write_text("steps: 60\nmodel: Qwen/Qwen3-1.7B\n")
+    cfg = load_config(f, ["steps=7", "hf_repo=null"], smoke=True)
+    assert cfg.steps == 7 and cfg.hf_repo is None  # override beats smoke beats file
+    assert cfg.eval_every == 1 and cfg.sft_max_steps == 4
+
+
+def test_unknown_key_is_rejected() -> None:
+    with pytest.raises(ValueError):
+        load_config(None, ["stepz=3"])
+
+
+def test_shipped_configs_load() -> None:
+    for name in ("run-kaggle-t4x2.yaml", "run-kaggle-t4x2-grpo-nothink.yaml", "run-local-5080.yaml"):
+        cfg = load_config(ROOT / "configs" / name)
+        assert cfg.model and cfg.dtype in ("float16", "bfloat16")
+    assert load_config(ROOT / "configs" / "run-kaggle-t4x2.yaml").dtype == "float16"
+
+
+# --- run folder
+
+
+def test_backup_uploads_folder_and_skips_mlflow_db(tmp_path: Path) -> None:
+    hub = FakeHub()
+    run = Run(make_cfg(tmp_path), "20261124-080000", hub=hub)
+    (run.out / "sft").mkdir()
+    assert run.backup("start", strict=True)
+    kind, kw = hub.calls[-1]
+    assert kind == "upload_folder" and kw["path_in_repo"] == "kaggle-runs/20261124-080000"
+    assert "mlflow.db" in kw["ignore_patterns"] and (run.out / "RUN_INFO.json").exists()
+
+
+def test_backup_failure_warns_unless_strict(tmp_path: Path, capsys: pytest.CaptureFixture[str]) -> None:
+    run = Run(make_cfg(tmp_path), "r1", hub=FakeHub(fail=True))
+    assert run.backup("x") is False
+    assert "WARNING" in capsys.readouterr().out
+    with pytest.raises(ConnectionError):
+        run.backup("x", strict=True)
+
+
+def test_no_token_fails_a_real_run_but_not_a_smoke_run(tmp_path: Path) -> None:
+    with pytest.raises(SystemExit):
+        Run(make_cfg(tmp_path), "r1").check_backup()
+    Run(make_cfg(tmp_path), "r2", smoke=True).check_backup()  # only warns
+
+
+def test_latest_run_is_remembered(tmp_path: Path) -> None:
+    cfg = make_cfg(tmp_path, hf_repo=None)
+    first = Run.open(cfg, None)
+    assert Run.open(cfg, "latest").run_id == first.run_id
+    assert Run.open(cfg, "latest-or-new").run_id == first.run_id
+
+
+def test_last_checkpoint_picks_highest_step(tmp_path: Path) -> None:
+    for n in (5, 10, 100):
+        (tmp_path / f"checkpoint-{n}").mkdir()
+    (tmp_path / "checkpoint-best").mkdir()
+    assert last_checkpoint(tmp_path) == str(tmp_path / "checkpoint-100")
+    assert last_checkpoint(tmp_path / "missing") is None
+
+
+def test_time_budget_is_per_session(tmp_path: Path) -> None:
+    run = Run(make_cfg(tmp_path, time_budget_h=1.0), "r1")
+    assert 3590 < run.budget_left() <= 3600
+    (Path(run.cfg.runs_dir) / "SESSION_START").write_text("0")  # a session that started long ago
+    assert run.budget_left() < 0
+
+
+# --- servers
+
+
+def test_server_commands(tmp_path: Path) -> None:
+    cfg = make_cfg(tmp_path, sim_url="http://localhost:9001/v1")
+    sim = servers.build_command(cfg, "sim")
+    assert sim[sim.index("--port") + 1] == "9001" and '"enable_thinking": false' in sim[-1]
+    pol = servers.build_command(cfg, "policy")
+    assert "--enable-lora" in pol and pol[pol.index("--served-model-name") + 1] == "base"
+    assert servers.build_command(cfg, "sim", host="0.0.0.0")[sim.index("--host") + 1] == "0.0.0.0"
+    with pytest.raises(ValueError):
+        servers.build_command(cfg, "nope")
+
+
+def test_locality_and_gpu_choice(tmp_path: Path) -> None:
+    assert servers.is_local("http://localhost:8001/v1") and not servers.is_local("http://192.168.1.5:8001/v1")
+    assert servers.server_env(make_cfg(tmp_path, server_gpu=1))["CUDA_VISIBLE_DEVICES"] == "1"
+    assert (
+        servers.server_env(make_cfg(tmp_path, server_gpu=None, trainer_gpu=0))["CUDA_VISIBLE_DEVICES"] == "0"
+    )
+
+
+# --- data
+
+
+def test_sft_files_found_loose_and_split(tmp_path: Path) -> None:
+    src = tmp_path / "input" / "ds"
+    src.mkdir(parents=True)
+    ep = {"case_id": "a", "messages": [], "tools": []}
+    for name in ("sft-mtmed.train.jsonl", "sft-mtmed.val.jsonl"):
+        (src / name).write_text(json.dumps({**ep, "case_id": name}) + "\n")
+    (src / "sft-think-v5.jsonl").write_text(
+        "\n".join(json.dumps({**ep, "case_id": f"c{i}"}) for i in range(200))
+    )
+    cfg = make_cfg(tmp_path, sft_data_dirs=[str(tmp_path / "input")])
+    files = data.find_sft_files(cfg, tmp_path / "sft-data")
+    train, val = data.sft_splits(cfg, files, smoke=False)
+    assert len(train) + len(val) == 202 and 1 <= len(val) - 1 < 30  # about 5% of the synthetic cases
+    assert all(not data.in_validation(r["case_id"]) for r in train if r["case_id"].startswith("c"))
+    with pytest.raises(SystemExit):
+        data.find_sft_files(make_cfg(tmp_path, sft_data_dirs=[str(tmp_path / "empty")]), tmp_path / "x")
+
+
+def test_heldout_is_refused(tmp_path: Path) -> None:
+    with pytest.raises(SystemExit):
+        data.load_split(make_cfg(tmp_path), "heldout")
+
+
+# --- dev evaluation
+
+
+def dev_cases() -> list[Case]:
+    return load_cases(ROOT / "cases" / "dev-v5")
+
+
+def test_stratified_sample_is_even_and_stable() -> None:
+    cases = dev_cases()
+    a, b = stratified_sample(cases, 8, seed=0), stratified_sample(cases, 8, seed=0)
+    assert [c.id for c in a] == [c.id for c in b] and len(a) == 8
+    assert len({c.disposition for c in a}) >= 2
+
+
+def test_early_and_final_slices_are_disjoint() -> None:
+    early, final = split_dev(dev_cases(), 10, 20)
+    assert not {c.id for c in early} & {c.id for c in final}
+
+
+class FakePolicy:
+    """Asks one question, then decides `urgent`."""
+
+    def __init__(self) -> None:
+        self.n = 0
+        self.chat = SimpleNamespace(completions=SimpleNamespace(create=self.create))
+
+    def create(self, **kw: Any) -> Any:
+        self.n += 1
+        name, args = ("ask", {"question": "any other symptoms?"}) if self.n == 1 else (
+            "dispose", {"level": "urgent", "advice": "see someone today"},
+        )  # fmt: skip
+        call = SimpleNamespace(
+            id=f"c{self.n}", function=SimpleNamespace(name=name, arguments=json.dumps(args)),
+            model_dump=lambda: {"id": f"c{self.n}", "type": "function"},
+        )  # fmt: skip
+        msg = SimpleNamespace(content="", tool_calls=[call])
+        return SimpleNamespace(choices=[SimpleNamespace(message=msg)])
+
+
+def test_run_episode_plays_ask_then_dispose() -> None:
+    case = dev_cases()[0]
+    row = run_episode(FakePolicy(), "base", case, fake_complete)
+    assert row["given"] == "urgent" and row["questions"] == 1 and row["case"] == case.id
+
+
+def test_summarise() -> None:
+    rows = [
+        {"reward": 1.0, "error": "correct", "red_flag_recall": 1.0, "questions": 2},
+        {"reward": -1.0, "error": "under", "red_flag_recall": 0.0, "questions": 4},
+    ]
+    s = summarise(rows)
+    assert s["reward"] == 0.0 and s["correct"] == 0.5 and s["under"] == 0.5 and s["questions"] == 3.0

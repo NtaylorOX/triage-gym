@@ -1,0 +1,148 @@
+"""Play dev cases against the policy server (base model or a LoRA adapter) and summarise the scores.
+
+Same protocol as training: `ask` / `dispose` tools, tool choice left on auto, the agent thinks. The
+patient side is the
+same `TriageEpisode` (matcher + simulator) the trainer uses, so dev reward is comparable to training reward.
+Only dev cases ever go through here; the sealed held-out set is never touched.
+"""
+
+from __future__ import annotations
+
+import json
+import math
+import random
+from collections.abc import Sequence
+from concurrent.futures import ThreadPoolExecutor
+from typing import Any
+
+from triage_gym.cases import Case
+from triage_gym.episode import Complete, EpisodeOver, TriageEpisode
+from triage_gym.perturb import first_message
+from triage_gym.prompts import tool_prompt
+from triage_gym.sft_data import TOOLS
+
+
+def stratified_sample(cases: Sequence[Case], n: int, seed: int = 0) -> list[Case]:
+    """n cases spread evenly over the four levels; fixed by the seed so every model sees the same ones."""
+    rng = random.Random(seed)
+    by: dict[str, list[Case]] = {}
+    for c in cases:
+        by.setdefault(c.disposition.value, []).append(c)
+    for v in by.values():
+        rng.shuffle(v)
+    out: list[Case] = []
+    while len(out) < min(n, len(cases)):
+        for k in sorted(by):
+            if by[k] and len(out) < n:
+                out.append(by[k].pop())
+    return out
+
+
+def split_dev(dev: Sequence[Case], early_n: int, final_n: int) -> tuple[list[Case], list[Case]]:
+    """Two disjoint slices of the dev set: one steers early stopping, the other gives the final numbers."""
+    final = stratified_sample(dev, final_n, seed=0)
+    used = {c.id for c in final}
+    early = stratified_sample([c for c in dev if c.id not in used], early_n, seed=1)
+    return early, final
+
+
+def run_episode(
+    policy: Any,
+    model: str,
+    case: Case,
+    complete: Complete,
+    *,
+    thinking: bool = True,
+    max_questions: int = 11,
+    max_turns: int = 14,
+    seed: int = 0,
+) -> dict[str, Any]:
+    ep = TriageEpisode(case, complete, seed=seed, max_questions=max_questions)
+    msgs: list[dict[str, Any]] = [
+        {"role": "system", "content": tool_prompt(ep.max_questions, "zero_shot")},
+        {"role": "user", "content": first_message(case, "original", "free_text", seed)},
+    ]
+    for _ in range(max_turns):
+        try:
+            r = policy.chat.completions.create(
+                model=model,
+                messages=msgs,
+                tools=TOOLS,
+                temperature=0.7,
+                max_tokens=3000,
+                extra_body={"chat_template_kwargs": {"enable_thinking": thinking}},
+            )
+        except Exception as e:  # e.g. context overflow: the episode ends undecided
+            print("eval episode stopped:", str(e)[:120], flush=True)
+            break
+        m = r.choices[0].message
+        calls = m.tool_calls or []
+        msgs.append(
+            {
+                "role": "assistant",
+                "content": m.content or "",
+                **({"tool_calls": [c.model_dump() for c in calls]} if calls else {}),
+            }
+        )
+        if not calls:
+            break
+        for c in calls:
+            try:
+                a = json.loads(c.function.arguments)
+                if c.function.name == "ask":
+                    out = ep.ask(str(a["question"]))
+                elif c.function.name == "dispose":
+                    ep.dispose(str(a["level"]), str(a.get("advice", "")))
+                    out = "Decision recorded."
+                else:
+                    out = "Unknown tool."
+            except (EpisodeOver, ValueError, KeyError, TypeError) as e:
+                out = f"Error: {e}"
+            msgs.append({"role": "tool", "tool_call_id": c.id, "content": out})
+        if ep.done:
+            break
+    s = ep.score()
+    return {
+        "case": case.id,
+        "truth": case.disposition.value,
+        "given": ep.disposition.value if ep.disposition else None,
+        "error": s.error,
+        "reward": s.reward,
+        "red_flag_recall": s.red_flag_recall,
+        "questions": s.n_questions,
+    }
+
+
+def evaluate(
+    policy: Any,
+    model: str,
+    cases: Sequence[Case],
+    complete: Complete,
+    *,
+    thinking: bool = True,
+    workers: int = 16,
+) -> list[dict[str, Any]]:
+    with ThreadPoolExecutor(workers) as pool:
+        return list(pool.map(lambda c: run_episode(policy, model, c, complete, thinking=thinking), cases))
+
+
+def summarise(rows: Sequence[dict[str, Any]]) -> dict[str, float]:
+    n = len(rows)
+    rewards = [r["reward"] for r in rows]
+    mean = sum(rewards) / n
+    se: float = math.sqrt(sum((x - mean) ** 2 for x in rewards) / max(n - 1, 1) / n)
+
+    def frac(k: str) -> float:
+        return float(round(sum(r["error"] == k for r in rows) / n, 3))
+
+    return {
+        "n": n,
+        "reward": round(mean, 3),
+        "reward_se": round(se, 3),
+        "correct": frac("correct"),
+        "under": frac("under"),
+        "over": frac("over"),
+        "no_decision": frac("none"),
+        "red_flag_recall": round(sum(r["red_flag_recall"] for r in rows) / n, 3),
+        "questions": round(sum(r["questions"] for r in rows) / n, 2),
+    }
