@@ -8795,6 +8795,10 @@ dependencies = [
 ]
 
 [package.optional-dependencies]
+data = [
+    { name = "pandas" },
+    { name = "pyarrow" },
+]
 gpu = [
     { name = "modal", extra = ["api-proxy-support"] },
 ]
@@ -8839,7 +8843,9 @@ requires-dist = [
     { name = "mlflow", marker = "extra == 'tracking'", specifier = ">=3.1" },
     { name = "modal", extras = ["api-proxy-support"], marker = "extra == 'gpu'" },
     { name = "openai", specifier = ">=1.0" },
+    { name = "pandas", marker = "extra == 'data'" },
     { name = "peft", marker = "extra == 'train'" },
+    { name = "pyarrow", marker = "extra == 'data'" },
     { name = "pydantic", specifier = ">=2.14.1" },
     { name = "pyyaml", specifier = ">=6.0.3" },
     { name = "tensorboard", marker = "extra == 'train'" },
@@ -8848,7 +8854,7 @@ requires-dist = [
     { name = "trl", marker = "extra == 'train'" },
     { name = "vllm", marker = "extra == 'sanity'" },
 ]
-provides-extras = ["gpu", "train", "sanity", "tracking"]
+provides-extras = ["gpu", "train", "sanity", "data", "tracking"]
 
 [package.metadata.requires-dev]
 dev = [

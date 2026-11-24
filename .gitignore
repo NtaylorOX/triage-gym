@@ -13,3 +13,7 @@ wandb/
 .gpu-jobs/
 mlruns/
 mlruns.db
+
+# MTMedDialog-derived data: private, upstream licences unchecked (docs/external-dialogue-data.md)
+data/mtmed/
+cases/mtmed*/

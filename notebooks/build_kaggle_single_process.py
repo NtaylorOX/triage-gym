@@ -471,11 +471,12 @@ print("trained:", results["trained"])
 """),
 ]
 
-nb = {
-    "cells": cells,
-    "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}},
-    "nbformat": 4,
-    "nbformat_minor": 5,
-}
-OUT.write_text(json.dumps(nb, indent=1))
-print(f"wrote {OUT} with {len(cells)} cells")
+if __name__ == "__main__":  # the SFT notebook builder imports `cells` from here
+    nb = {
+        "cells": cells,
+        "metadata": {"kernelspec": {"display_name": "Python 3", "language": "python", "name": "python3"}},
+        "nbformat": 4,
+        "nbformat_minor": 5,
+    }
+    OUT.write_text(json.dumps(nb, indent=1))
+    print(f"wrote {OUT} with {len(cells)} cells")
