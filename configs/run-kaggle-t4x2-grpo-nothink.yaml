@@ -9,6 +9,7 @@ continue_from_sft: false
 max_completion: 3072
 trainer_gpu: 0
 server_gpu: 1
-steps: 60
-eval_every: 5
+steps: 30                    # measured on Kaggle: about 850 s per GRPO step with a dev eval, so 60 would not fit in 12 h
+eval_every: 10
+final_n: 16                 # final eval is about 12 min per 8 cases per model
 time_budget_h: 10.5
