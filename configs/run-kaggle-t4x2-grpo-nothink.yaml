@@ -1,0 +1,14 @@
+# First-trial variant from project memory: GRPO from the base model with thinking OFF, no SFT. Thinking on is the later
+# ablation (the SFT data has reasoning, so the SFT config keeps it on). Same machine layout as run-kaggle-t4x2.yaml.
+model: Qwen/Qwen3-1.7B
+sim_model: Qwen/Qwen3-1.7B
+precision: fp16
+agent_thinking: false
+sft: false
+continue_from_sft: false
+max_completion: 3072
+trainer_gpu: 0
+server_gpu: 1
+steps: 60
+eval_every: 5
+time_budget_h: 10.5

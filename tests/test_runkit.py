@@ -55,7 +55,7 @@ def test_unknown_key_is_rejected() -> None:
 
 
 def test_shipped_configs_load() -> None:
-    for name in ("run-kaggle-t4x2.yaml", "run-local-5080.yaml"):
+    for name in ("run-kaggle-t4x2.yaml", "run-kaggle-t4x2-grpo-nothink.yaml", "run-local-5080.yaml"):
         cfg = load_config(ROOT / "configs" / name)
         assert cfg.model and cfg.dtype in ("float16", "bfloat16")
     assert load_config(ROOT / "configs" / "run-kaggle-t4x2.yaml").dtype == "float16"
