@@ -1,0 +1,13 @@
+# SFT then GRPO on Kaggle 2x T4. GPU 0: SFT, then the GRPO trainer with its colocated vLLM. GPU 1: the frozen patient
+# simulator and a policy server for dev evaluations. T4 has no bf16, so fp16 weights with fp32 LoRA adapters.
+#   python scripts/pipeline.py --config configs/run-kaggle-t4x2.yaml            (add --smoke to check it all runs)
+model: Qwen/Qwen3-1.7B
+sim_model: Qwen/Qwen3-1.7B
+precision: fp16
+agent_thinking: true
+trainer_gpu: 0
+server_gpu: 1
+steps: 60
+eval_every: 5
+time_budget_h: 10.5          # Kaggle ends a session at 12 h and the final evaluation needs about 1 h
+hf_repo: NTaylor/triage-gym-checkpoints

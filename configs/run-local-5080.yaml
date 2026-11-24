@@ -1,0 +1,16 @@
+# One local GPU (RTX 5080, 16 GB, bf16) with the patient simulator on a second PC (RTX 3060). On the second PC:
+#   python scripts/serve.py start --config configs/run-local-5080.yaml --roles sim --host 0.0.0.0
+# then replace SECOND_PC below with its address (and open port 8001). Nothing is evaluated during training because
+# there is no room for a second vLLM next to the trainer; scripts/eval.py runs afterwards on the freed GPU.
+model: Qwen/Qwen3-1.7B
+sim_model: Qwen/Qwen3-1.7B
+precision: bf16
+agent_thinking: true
+trainer_gpu: 0
+server_gpu: null
+sim_url: http://SECOND_PC:8001/v1
+eval_every: 0
+steps: 60
+time_budget_h: 24
+hf_repo: NTaylor/triage-gym-checkpoints
+hf_prefix: local-runs

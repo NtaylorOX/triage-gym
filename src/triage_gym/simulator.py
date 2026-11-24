@@ -4,12 +4,13 @@ from __future__ import annotations
 
 import re
 from collections.abc import Sequence
-from typing import Protocol
-
-from inspect_ai.model import GenerateConfig, Model, get_model
+from typing import TYPE_CHECKING, Protocol
 
 from triage_gym.cases import Case, Fact
 from triage_gym.personas import Persona
+
+if TYPE_CHECKING:  # Inspect is imported where it is used, so the RL scripts do not need it installed
+    from inspect_ai.model import Model
 
 SIMULATOR_PROMPT = """\
 You are role-playing the {speaker} in a conversation with a triage assistant.
@@ -83,6 +84,8 @@ class LLMSimulator:
         said: Sequence[Fact],
         new: Sequence[Fact],
     ) -> str:
+        from inspect_ai.model import GenerateConfig, get_model
+
         model = get_model(self._model, role="simulator")
         out = await model.generate(
             build_prompt(case, persona, pressure, question, said, new),
