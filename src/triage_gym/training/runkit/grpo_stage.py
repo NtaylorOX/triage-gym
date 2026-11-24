@@ -178,8 +178,8 @@ def main(run: Run) -> None:
     complete = servers.remote_complete(cfg.sim_url)
     complete("Reply with the word ok.", 0.0, 5)  # fail now if the simulator is unreachable
 
-    train_cases = data.load_split(cfg, "train-v5")
-    dev = data.load_split(cfg, "dev-v5")
+    train_cases = data.load_split(cfg, "train")
+    dev = data.load_split(cfg, "dev")
     early_cases, _ = split_dev(dev, cfg.early_n, cfg.final_n)
     rows = build_rl_rows(train_cases, max_questions=cfg.max_questions, prompt="zero_shot", seed=0)
     rows = balanced_rows(rows, {c.id: c.disposition.value for c in train_cases}, seed=cfg.seed)

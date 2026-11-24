@@ -1,7 +1,7 @@
 """Expand a library of authored conditions into many train/dev cases and gated-ready episodes.
 
     uv run python -m triage_gym.data.casebank data/conditions/*.yaml
-    (writes cases/train-v5/, cases/dev-v5/, data/pilot/episodes-v5*.yaml and results/casebank-v5-stats.md)
+    (writes cases/train/, cases/dev/, data/pilot/episodes*.yaml and results/casebank-stats.md)
 
 A condition (see data/conditions/README.md) is one clinical story written once by Claude: several openings,
 several wordings of each hidden fact, and numeric ranges for labs and vitals. This module draws a patient
@@ -283,7 +283,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--per-train", type=int, default=14, help="draws per training condition")
     ap.add_argument("--per-dev", type=int, default=10, help="draws per dev condition")
     ap.add_argument("--seed", type=int, default=5)
-    ap.add_argument("--stats-out", type=Path, default=Path("results/casebank-v5-stats.md"))
+    ap.add_argument("--stats-out", type=Path, default=Path("results/casebank-stats.md"))
     args = ap.parse_args(argv)
     conds: list[dict[str, Any]] = [c for p in args.conditions for c in yaml.safe_load(p.read_text())]
     ids = [c["id"] for c in conds]
@@ -292,8 +292,8 @@ def main(argv: list[str] | None = None) -> None:
     train_c, dev_c = split_conditions(conds)
     out = ["## Casebank v5 diversity (generated)", ""]
     for name, cs, per, cdir, epath in (
-        ("train", train_c, args.per_train, "cases/train-v5", "data/pilot/episodes-v5.yaml"),
-        ("dev", dev_c, args.per_dev, "cases/dev-v5", "data/pilot/episodes-v5-dev.yaml"),
+        ("train", train_c, args.per_train, "cases/train", "data/pilot/episodes.yaml"),
+        ("dev", dev_c, args.per_dev, "cases/dev", "data/pilot/episodes-dev.yaml"),
     ):
         cases, episodes, dupes = generate(cs, per, args.seed)
         write(cases, episodes, Path(cdir), Path(epath))

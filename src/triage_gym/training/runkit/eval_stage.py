@@ -21,7 +21,7 @@ def main(run: Run) -> dict[str, dict[str, float]]:
     cfg = run.cfg
     servers.start(cfg, ["sim", "policy"], servers.folder(cfg))
     complete = servers.remote_complete(cfg.sim_url)
-    _, final_cases = split_dev(data.load_split(cfg, "dev-v5"), cfg.early_n, cfg.final_n)
+    _, final_cases = split_dev(data.load_split(cfg, "dev"), cfg.early_n, cfg.final_n)
     policy = OpenAI(base_url=cfg.policy_url, api_key="x", timeout=600, max_retries=2)
 
     models: list[tuple[str, str]] = [("base", "base")]

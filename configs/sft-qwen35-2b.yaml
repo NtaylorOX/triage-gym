@@ -1,0 +1,18 @@
+# Qwen3.5-2B LoRA on teacher episodes WITH reasoning (Qwen3-30B-A3B thinking, auto tool choice, checklist prompt).
+# Rejection sampled: correct, not under-triaged, reward >= 0.5, best 2 per case, <= 250 per class (routine has fewer).
+# thinking: true trains the <think> text as part of each assistant turn; evaluate with thinking on.
+base_model: Qwen/Qwen3.5-2B
+data: data/sft-think.jsonl
+eval_data: data/sft-think-dev.jsonl
+output_dir: out/sft-think-qwen35-2b
+thinking: true
+epochs: 2.0
+save_steps: 100
+per_device_batch_size: 2
+grad_accum: 8
+learning_rate: 5.0e-5
+max_length: 4096
+lora_r: 16
+lora_alpha: 32
+seed: 0
+logging_steps: 10

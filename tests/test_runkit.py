@@ -141,7 +141,7 @@ def test_sft_files_found_loose_and_split(tmp_path: Path) -> None:
     ep = {"case_id": "a", "messages": [], "tools": []}
     for name in ("sft-mtmed.train.jsonl", "sft-mtmed.val.jsonl"):
         (src / name).write_text(json.dumps({**ep, "case_id": name}) + "\n")
-    (src / "sft-think-v5.jsonl").write_text(
+    (src / "sft-think.jsonl").write_text(
         "\n".join(json.dumps({**ep, "case_id": f"c{i}"}) for i in range(200))
     )
     cfg = make_cfg(tmp_path, sft_data_dirs=[str(tmp_path / "input")])
@@ -162,7 +162,7 @@ def test_heldout_is_refused(tmp_path: Path) -> None:
 
 
 def dev_cases() -> list[Case]:
-    return load_cases(ROOT / "cases" / "dev-v5")
+    return load_cases(ROOT / "cases" / "dev")
 
 
 def test_stratified_sample_is_even_and_stable() -> None:

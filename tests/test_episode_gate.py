@@ -7,7 +7,7 @@ from triage_gym.core.cases import load_case
 from triage_gym.data.episode_gate import AuthoredEpisode, Turn, check_episode, load_episodes, main, to_row
 
 ROOT = Path(__file__).resolve().parents[1]
-CASES = ROOT / "cases" / "train"
+CASES = ROOT / "tests" / "fixtures" / "cases"
 CASE = load_case(CASES / "train-suddenly-breathless-with-cal-11.yaml")
 GOOD = AuthoredEpisode(
     case_id=CASE.id,
@@ -46,6 +46,6 @@ def test_gate_rejects(bad: AuthoredEpisode, expected: str) -> None:
 
 def test_pilot_episodes_pass_and_sealed_cases_are_refused(tmp_path: Path) -> None:
     for ep in load_episodes(ROOT / "data" / "pilot" / "episodes.yaml"):
-        assert check_episode(load_case(CASES / f"{ep.case_id}.yaml"), ep) == []
+        assert check_episode(load_case(ROOT / "cases" / "train" / f"{ep.case_id}.yaml"), ep) == []
     with pytest.raises(SystemExit):
         main([str(ROOT / "data" / "pilot" / "episodes.yaml"), "--cases", str(ROOT / "cases" / "heldout")])

@@ -1,6 +1,6 @@
-"""Generate synthetic training cases with an LLM. Output is unreviewed and lives in `cases/train/`.
+"""Generate synthetic training cases with an LLM. Output is unreviewed and lives in `cases/generated/`.
 
-    uv run python -m triage_gym.data.casegen --model openai-api/nvidia/<model> --out cases/train
+    uv run python -m triage_gym.data.casegen --model openai-api/nvidia/<model> --out cases/generated
 
 Complaints here are deliberately different from the ones in `cases/dev/`, so dev stays a fair check.
 Each reply must parse into a `Case` and pass `check_case`; anything else is dropped, not repaired.
@@ -144,7 +144,7 @@ async def generate(model_name: str, out: Path, variants: int, concurrency: int) 
 def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--model", required=True)
-    ap.add_argument("--out", type=Path, default=Path("cases/train"))
+    ap.add_argument("--out", type=Path, default=Path("cases/generated"))
     ap.add_argument("--variants", type=int, default=2)
     ap.add_argument("--concurrency", type=int, default=2)
     args = ap.parse_args(argv)

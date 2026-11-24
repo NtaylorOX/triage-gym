@@ -11,7 +11,7 @@ from triage_gym.envs.env import triage_episode
 from triage_gym.envs.task import build_dataset
 from triage_gym.evals.scorers import triage_score
 
-DEV = Path(__file__).resolve().parents[1] / "cases" / "dev"
+DEV = Path(__file__).resolve().parents[1] / "tests" / "fixtures" / "cases"
 QUESTIONS = ["Does the pain spread anywhere?", "Any sweating?", "Do you smoke?", "Hmm, anything else?"]
 
 

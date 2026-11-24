@@ -1,6 +1,6 @@
 """Browse SFT episodes in one self-contained HTML page, with the loss mask shown.
 
-    uv run python -m triage_gym.data.data_viewer data/sft-think-v5.jsonl --out viewer/think-v5.html
+    uv run python -m triage_gym.data.data_viewer data/sft-think.jsonl --out viewer/think-v5.html
     open viewer/think-v5.html        # no server needed, just a browser
 
 Each episode is rendered exactly as `train.per_turn_examples` renders it for the trainer: the chat template's
@@ -27,13 +27,6 @@ from typing import Any
 import yaml
 
 DEFAULT_CASE_DIRS = [
-    "cases/seed-v6",
-    "cases/seed-v6-dev",
-    "cases/train-v5",
-    "cases/dev-v5",
-    "cases/train-v4",
-    "cases/train-v3",
-    "cases/train-v2",
     "cases/train",
     "cases/dev",
 ]

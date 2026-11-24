@@ -181,7 +181,7 @@ def test_resume_fresh_run_and_push(tmp_path: Path) -> None:
 def test_train_config_and_resume_plumbing(tmp_path: Path) -> None:
     from triage_gym.training.train import load_config, prepare_resume, step_of
 
-    cfg = load_config(Path("configs/sft-smoke.yaml"))
+    cfg = load_config(Path("configs/sft-qwen35-2b.yaml"))
     assert cfg.save_steps <= cfg.max_steps and cfg.base_model
     assert prepare_resume(None, "u/ckpt", "a", tmp_path) is None
     hub = FakeHub(["runs/a/checkpoint-25/adapter.safetensors"])
