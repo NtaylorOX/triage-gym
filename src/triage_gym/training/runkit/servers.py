@@ -17,6 +17,7 @@ import signal
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 from urllib.parse import urlparse
@@ -206,6 +207,11 @@ def remote_complete(url: str, model: str = "sim", api_key: str | None = None) ->
 
 
 def load_adapter(cfg: RunConfig, name: str, path: str) -> None:
+    """Load a LoRA adapter on the policy server, replacing one of the same name (vLLM rejects a second load)."""
+    try:
+        unload_adapter(cfg, name)
+    except urllib.error.HTTPError:
+        pass  # not loaded yet
     _post(cfg.policy_url, "/load_lora_adapter", {"lora_name": name, "lora_path": str(Path(path).resolve())})
 
 
@@ -217,4 +223,9 @@ def _post(base_url: str, path: str, body: dict[str, str]) -> None:
     req = urllib.request.Request(
         base_url + path, json.dumps(body).encode(), {"Content-Type": "application/json"}
     )
-    urllib.request.urlopen(req, timeout=120).read()
+    try:
+        urllib.request.urlopen(req, timeout=120).read()
+    except urllib.error.HTTPError as e:
+        raise urllib.error.HTTPError(
+            e.url, e.code, f"{e.msg}: {e.read().decode(errors='replace')[:500]}", e.headers, None
+        ) from e
