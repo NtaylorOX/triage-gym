@@ -11,6 +11,7 @@ The policy server loads adapters by path, so it must run on the machine that tra
 
 from __future__ import annotations
 
+import contextlib
 import json
 import os
 import signal
@@ -207,11 +208,9 @@ def remote_complete(url: str, model: str = "sim", api_key: str | None = None) ->
 
 
 def load_adapter(cfg: RunConfig, name: str, path: str) -> None:
-    """Load a LoRA adapter on the policy server, replacing one of the same name (vLLM rejects a second load)."""
-    try:
+    """Load a LoRA adapter, replacing one of the same name (vLLM answers 400 to a second load)."""
+    with contextlib.suppress(urllib.error.HTTPError):  # not loaded yet
         unload_adapter(cfg, name)
-    except urllib.error.HTTPError:
-        pass  # not loaded yet
     _post(cfg.policy_url, "/load_lora_adapter", {"lora_name": name, "lora_path": str(Path(path).resolve())})
 
 
