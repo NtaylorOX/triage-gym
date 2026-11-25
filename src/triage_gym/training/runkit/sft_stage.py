@@ -205,4 +205,5 @@ def dev_check(run: Run) -> None:
     save_transcripts(run.out / "transcripts" / "sft-dev.jsonl", rows, "sft", limit=3)
     print("SFT dev (early-stopping slice):", s, flush=True)
     (run.out / "sft-dev.json").write_text(json.dumps(s))
+    servers.unload_adapter(cfg, "sft")
     run.backup("sft dev check")

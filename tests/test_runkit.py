@@ -223,3 +223,18 @@ def test_transcripts_are_kept_out_of_eval_json_and_saved_as_jsonl(tmp_path: Path
     save_transcripts(out, [row, row, row], "step5", limit=2)
     lines = [json.loads(line) for line in out.read_text().splitlines()]
     assert len(lines) == 2 and lines[0]["tag"] == "step5" and lines[0]["case"] == case.id
+
+
+def test_load_adapter_replaces_one_of_the_same_name(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import urllib.error
+
+    calls: list[str] = []
+
+    def fake_post(base_url: str, path: str, body: dict[str, str]) -> None:
+        calls.append(path)
+        if path == "/unload_lora_adapter":
+            raise urllib.error.HTTPError(base_url, 404, "not loaded", None, None)  # type: ignore[arg-type]
+
+    monkeypatch.setattr(servers, "_post", fake_post)
+    servers.load_adapter(make_cfg(tmp_path), "sft", str(tmp_path))
+    assert calls == ["/unload_lora_adapter", "/load_lora_adapter"]
