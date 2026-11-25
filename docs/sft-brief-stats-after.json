@@ -1,0 +1,58 @@
+{
+  "/tmp/claude/work/sft-brief.jsonl": {
+    "episodes": 645,
+    "turns_per_episode_median": 4,
+    "reasoning_tokens_per_turn_median": 51.5,
+    "reasoning_tokens_per_turn_p95": 65.7,
+    "reasoning_tokens_per_turn_max": 106,
+    "rollout_tokens_median": 566,
+    "rollout_tokens_p95": 865,
+    "rollout_tokens_max": 1301,
+    "share_over_grpo_cap": 0.0,
+    "reasoning_share_of_rollout": 0.329,
+    "ask_calls": 1669,
+    "distinct_questions": 1588
+  },
+  "/tmp/claude/work/sft-brief-dev.jsonl": {
+    "episodes": 59,
+    "turns_per_episode_median": 4,
+    "reasoning_tokens_per_turn_median": 50.2,
+    "reasoning_tokens_per_turn_p95": 69.6,
+    "reasoning_tokens_per_turn_max": 103,
+    "rollout_tokens_median": 560,
+    "rollout_tokens_p95": 950,
+    "rollout_tokens_max": 1373,
+    "share_over_grpo_cap": 0.0,
+    "reasoning_share_of_rollout": 0.329,
+    "ask_calls": 173,
+    "distinct_questions": 168
+  },
+  "/tmp/claude/work/mtmed-brief.train.jsonl": {
+    "episodes": 528,
+    "turns_per_episode_median": 4.0,
+    "reasoning_tokens_per_turn_median": 44.0,
+    "reasoning_tokens_per_turn_p95": 61.2,
+    "reasoning_tokens_per_turn_max": 93,
+    "rollout_tokens_median": 641.0,
+    "rollout_tokens_p95": 1013,
+    "rollout_tokens_max": 1654,
+    "share_over_grpo_cap": 0.0,
+    "reasoning_share_of_rollout": 0.327,
+    "ask_calls": 2148,
+    "distinct_questions": 1933
+  },
+  "/tmp/claude/work/mtmed-brief.val.jsonl": {
+    "episodes": 26,
+    "turns_per_episode_median": 4.5,
+    "reasoning_tokens_per_turn_median": 40.1,
+    "reasoning_tokens_per_turn_p95": 63.8,
+    "reasoning_tokens_per_turn_max": 70,
+    "rollout_tokens_median": 597.5,
+    "rollout_tokens_p95": 1096,
+    "rollout_tokens_max": 1146,
+    "share_over_grpo_cap": 0.0,
+    "reasoning_share_of_rollout": 0.329,
+    "ask_calls": 102,
+    "distinct_questions": 100
+  }
+}
