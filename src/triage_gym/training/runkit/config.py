@@ -48,7 +48,15 @@ class RunConfig(BaseModel):
     steps: int = 60
     generations: int = 8
     prompts_per_step: int = 2
-    max_completion: int = 4096
+    max_completion: int = 4096  # tokens over the whole episode (TRL cannot cap a single turn)
+    turn_max_tokens: int = 3000  # per-reply cap in the dev evals; GRPO's own cap is max_completion
+    mask_truncated: bool = True  # True: episodes cut off by max_completion get no gradient at all
+    # Per-episode question limit, uniform in [lo, hi] (DoctorAgent-RL: 2 to 10); None = max_questions.
+    question_budget: list[int] | None = None
+    turn_reminder: bool = False  # append "[Questions left: n]" to each patient reply
+    rollout_log_every: int = (
+        0  # every n-th reward call, write a few training rollouts to transcripts/ (0 = off)
+    )
     learning_rate: float = 1e-5
     lora_r: int = 16
     vllm_gpu_memory: float = 0.35

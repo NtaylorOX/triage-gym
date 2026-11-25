@@ -62,6 +62,23 @@ only DoctorAgent-RL's code was checked. Open Doctor-R1's `verl/interactions` and
 the 1.7B model must learn a schema. Tags need a strict parser and a format penalty. Porting DoctorAgent-RL to `ask`/`decide`
 tools changes its setup, so run one arm in its original format first if we want a clean comparison.
 
+## How DoctorAgent-RL keeps episodes short (read 2026-11-25 in the paper and repo)
+
+- **SFT first, then GRPO.** SFT on 1,000 dialogues whose doctor questions DeepSeek-V3 augmented with short structured
+  reasoning (paper Sec 4.2; the README says the data was made by prompting DeepSeek-V3 for "the thinking process"). LoRA
+  rank 64, lr 1e-4, 3 epochs, cutoff 6,784 tokens (`sft/finetune_lora_med.sh`). Then GRPO from that checkpoint.
+  Ablation: no SFT costs 5.5%, no RL costs 6.5%.
+- **Short replies.** The RL script sets `max_response_length=256` and `max_obs_length=256`. In the code I read,
+  `generation.py` never uses `max_response_length`, so I could not confirm where or whether it caps one reply.
+- **Bounded turns.** Each episode draws a budget of 2 to 10 turns (`random.randint(2, 10)` in `reset`); the doctor sees
+  `Turn n/max`. No decision when the budget runs out ends the episode with reward -5. A bad format, a repeated question
+  or two questions at once cost -2 each.
+- **No length penalty and no truncation handling** were found. `no_think_rl` (a `generation.py` flag) replaces the reply
+  with a bare `<answer>` and drops the thinking from what is trained on; where it is set was not found.
+- Our difference: `max_completion_length` here is the whole episode, and TRL masks truncated episodes, so a cut-off episode
+  teaches nothing. `configs/run-kaggle-t4x2-grpo-short.yaml` copies the budget, the reminder and "no decision is punished"
+  (`mask_truncated: false`). It is written, not run. TRL cannot cap a single reply, so the per-reply cap only applies to the dev evals.
+
 ## General multi-turn tool-RL recipes with public code
 
 | | What it is | Licence | Small-scale fit |

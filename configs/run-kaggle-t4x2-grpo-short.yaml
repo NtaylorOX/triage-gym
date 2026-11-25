@@ -1,0 +1,21 @@
+# GRPO from the base model, thinking OFF, built to keep episodes short (what DoctorAgent-RL does, see
+# docs/replication-candidates.md): a random question budget with a reminder, truncated episodes are
+# punished instead of ignored, and a few training rollouts are written to transcripts/grpo-train.jsonl.
+# Same machine layout as run-kaggle-t4x2.yaml. Written, not run.
+model: Qwen/Qwen3-1.7B
+sim_model: Qwen/Qwen3-1.7B
+precision: fp16
+agent_thinking: false
+sft: false
+continue_from_sft: false
+max_completion: 3072        # whole episode; with thinking off a normal episode is far below this
+turn_max_tokens: 512        # per reply in the dev evals (DoctorAgent-RL caps a response at 256)
+mask_truncated: false       # a cut-off episode has no decision, so it scores -2 and trains the model away from it
+question_budget: [4, 10]    # each episode gets its own limit, stated in the prompt
+turn_reminder: true         # "[Questions left: n]" after every patient reply
+rollout_log_every: 5
+trainer_gpu: 0
+server_gpu: 1
+steps: 60
+eval_every: 5
+time_budget_h: 10.5

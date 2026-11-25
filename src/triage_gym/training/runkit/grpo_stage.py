@@ -82,7 +82,14 @@ def dev_early_stopping(run: Run, early_cases: list[Any], complete: Any, patience
             name, path = f"step{state.global_step}", run.out / "grpo" / f"adapter-step{state.global_step}"
             model.save_pretrained(str(path))
             servers.load_adapter(cfg, name, str(path))
-            rows = evaluate(policy, name, early_cases, complete, thinking=cfg.agent_thinking)
+            rows = evaluate(
+                policy,
+                name,
+                early_cases,
+                complete,
+                thinking=cfg.agent_thinking,
+                max_tokens=cfg.turn_max_tokens,
+            )
             s = summarise(rows)
             save_transcripts(run.out / "transcripts" / "grpo-dev.jsonl", rows, name, limit=3)
             servers.unload_adapter(cfg, name)
@@ -93,6 +100,8 @@ def dev_early_stopping(run: Run, early_cases: list[Any], complete: Any, patience
                     "dev/correct": s["correct"],
                     "dev/under": s["under"],
                     "dev/red_flag_recall": s["red_flag_recall"],
+                    "dev/truncated": s["truncated"],
+                    "dev/no_decision": s["no_decision"],
                 }
             )
             print(f"[early-stop] step {state.global_step} dev {s}", flush=True)
@@ -145,7 +154,7 @@ def grpo_config(cfg: RunConfig, run: Run, report_to: list[str], from_sft: bool) 
         vllm_enable_sleep_mode=True,  # frees vLLM memory in the optimiser step (the step-4 OOM)
         vllm_max_model_length=cfg.max_completion
         + 2048,  # prompt + episode; the default needs more KV cache than fits
-        mask_truncated_completions=True,  # episodes cut off by the cap get no gradient
+        mask_truncated_completions=cfg.mask_truncated,  # True: episodes cut off by the cap get no gradient
         chat_template_kwargs={"enable_thinking": cfg.agent_thinking},
         model_init_kwargs=None if from_sft else {"attn_implementation": "sdpa", "dtype": cfg.dtype},
         fp16=cfg.precision == "fp16",
@@ -167,7 +176,7 @@ def main(run: Run) -> None:
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
     from triage_gym.envs.rl_tools import parallel_trainer_cls
-    from triage_gym.envs.trl_env import build_rl_rows, make_env_class, reward_func
+    from triage_gym.envs.trl_env import build_rl_rows, make_env_class, rollout_logging_reward
 
     cfg = run.cfg
     from_sft = cfg.continue_from_sft and cfg.sft
@@ -183,7 +192,14 @@ def main(run: Run) -> None:
     train_cases = data.load_split(cfg, "train")
     dev = data.load_split(cfg, "dev")
     early_cases, _ = split_dev(dev, cfg.early_n, cfg.final_n)
-    rows = build_rl_rows(train_cases, max_questions=cfg.max_questions, prompt="zero_shot", seed=0)
+    rows = build_rl_rows(
+        train_cases,
+        max_questions=cfg.max_questions,
+        prompt="zero_shot",
+        seed=0,
+        question_budget=tuple(cfg.question_budget) if cfg.question_budget else None,  # type: ignore[arg-type]
+        remind=cfg.turn_reminder,
+    )
     rows = balanced_rows(rows, {c.id: c.disposition.value for c in train_cases}, seed=cfg.seed)
     os.environ["TENSORBOARD_LOGGING_DIR"] = str(run.out / "tensorboard")
 
@@ -218,7 +234,9 @@ def main(run: Run) -> None:
     trainer = parallel_trainer_cls()(
         model=policy_model,
         processing_class=AutoTokenizer.from_pretrained(cfg.model),
-        reward_funcs=reward_func,
+        reward_funcs=rollout_logging_reward(
+            run.out / "transcripts" / "grpo-train.jsonl", cfg.max_completion, cfg.rollout_log_every
+        ),
         train_dataset=Dataset.from_list(rows),
         environment_factory=make_env_class(train_cases, complete),
         peft_config=None
