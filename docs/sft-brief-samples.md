@@ -1,119 +1,173 @@
 # Sample brief-reasoning episodes
 
-Three synthetic episodes (one per level) and one MTMedDialog-derived episode, drawn with a fixed random seed from the final files (not hand-picked). Notes are LLM-written compressions, unvalidated. The MTMedDialog episode is derived from real consultations whose licence is unchecked, so delete that sample before this repo ever goes public. Research artefact, not medical advice.
+Three synthetic episodes (one per level) and one MTMedDialog-derived episode, drawn with a fixed random seed from the final files (not hand-picked). Notes are LLM-written, one call per turn, unvalidated. The MTMedDialog episode is derived from real consultations whose licence is unchecked, so delete that sample before this repo ever goes public. Research artefact, not medical advice.
 
-### v5-subarachnoid-haemorrhage-12
+### v5-testicular-torsion-12
 
-**Patient:** My neck is a bit stiff and I have a sore head, I think I slept wrong. I rarely get headaches. I am a smoker and my mother had a brain aneurysm.
+**Patient:** Sorry to bother you, I have had a stomach ache and felt sick since last night. I did not mention it earlier because I was embarrassed. I have not had any injury.
 
-*Note:* Leading: stiff neck, new headache, family aneurysm history; Evidence: none yet; Next: how and when symptoms started, severity, and any precipitating position.
+*Note:* Leading: appendicitis, gastroenteritis, or early appendicitis; ectopic pregnancy still to rule out. Evidence: stomach ache and feeling sick since last night, no injury. Next: severity and progression of pain will help differentiate common causes from surgical emergencies.
 
-**ask:** How and when did the stiffness and sore head start? Were there any specific activities or positions that triggered it, like sleeping in an unusual position?
+**ask:** How severe is the stomach ache on a scale of 1 to 10, and has it gotten worse since last night?
 
-**Patient:** The stiffness and sore head came on instantly during exercise and reached its worst in seconds. I was doing some light stretching when it happened. My neck is stiff and I vomited twice, but there's no rash and no temperature.
+**Patient:** The pain is about an 8 out of 10, and it has definitely gotten worse since last night. It started suddenly about five hours ago. I didn't mention it earlier because I was embarrassed.
 
-*Note:* Leading: sudden severe headache during exercise; Evidence: instant onset during stretching, worst ever, vomiting twice, no fever; Next: rule out subarachnoid hemorrhage given sudden onset and family risk factors.
+*Note:* Leading: acute abdomen, appendicitis, gastroenteritis; ectopic pregnancy if female. Evidence: severe 8/10 pain worsening 5h, sudden onset, no injury. Next: vomiting or diarrhea would suggest gastroenteritis; absence helps rule out some infectious causes.
 
-**ask:** Is the headache the worst you've ever had? Are you experiencing any confusion, vision changes, or weakness in your arms/legs?
+**ask:** Have you experienced vomiting, diarrhea, or fever along with the stomach pain?
 
-**Patient:** Yes, the headache was the worst I've ever had. I felt briefly confused and light hurts my eyes. I don't have any medical conditions and don't take regular medications. I'm not pregnant.
+**Patient:** Yes, I have vomited twice, but there was no blood. I don't think I have a fever. I haven't had any issues passing water.
 
-*Note:* Leading: possible SAH ruled out focal deficits; Evidence: no weakness, no speech issues, confusion and light sensitivity reported; Next: assess for any other neurological signs before final disposition.
+*Note:* Leading: severe gastroenteritis, appendicitis, or early sepsis; consider ischemic bowel if persistent. Evidence: 8/10 worsening pain, vomiting without blood, afebrile, normal urine output. Next: assess for dehydration signs like dry mouth, dizziness, or oliguria to guide fluid status and urgency.
 
-**ask:** Do you have any weakness or numbness in your face, arms, or legs? Are you having trouble speaking or understanding speech?
+**ask:** Do you feel dehydrated? For example, do you have a dry mouth, dizziness, or have you urinated less than usual?
 
-**Patient:** No, I don't have any weakness or numbness, and I'm not having trouble speaking or understanding speech.
+**Patient:** No, I don't feel dehydrated. I have been able to pass water normally. I don't have a dry mouth or feel dizzy.
 
-*Note:* Leading: subarachnoid hemorrhage most likely; Evidence: thunderclap onset, worst ever headache, confusion, photophobia, vomiting, aneurysm family history; Decision: emergency because sudden severe headache with neurological red flags requires immediate CT scan and neurosurgical evaluation.
+*Note:* Leading: appendicitis, gastroenteritis, or early obstruction; ectopic still possible if female. Evidence: severe worsening pain, vomiting, no fever, no dehydration. Next: medical history or recent food/travel to identify triggers or comorbidities.
 
-**dispose:** emergency. Go to A&E or call 999 immediately. Your symptoms (sudden severe headache, confusion, light sensitivity, vomiting) could indicate a brain aneurysm or other serious condition. Do not delay care.
+**ask:** Do you have any existing medical conditions, take regular medications, or have you recently traveled or eaten anything unusual?
 
----
+**Patient:** I am generally healthy and take nothing regularly. I haven't traveled or eaten anything unusual that I can think of. I'm a 24-year-old male, and I'm not pregnant.
 
-### v5-calf-dvt-11
+*Note:* Leading: appendicitis, gastroenteritis; ectopic pregnancy ruled out. Evidence: severe worsening pain, vomiting, no fever/dehydration, healthy 24M. Next: pain location to assess appendicitis vs generalized gastroenteritis.
 
-**Patient:** Hello, one ankle is more swollen than the other, I am not sure why. I take the contraceptive pill and I have been less active lately.
+**ask:** Where exactly is the stomach pain located? Is it in the lower right side of your abdomen, or is it more general?
 
-*Note:* Leading: unilateral ankle swelling; DVT from contraceptive pill or immobility, cellulitis less likely. Evidence: patient opening: one ankle swollen, on contraceptive pill, less active lately. Next: ask about pain, redness, or warmth to assess for inflammation or clotting signs.
+**Patient:** The pain is more general, not just in one specific spot. It's throughout my stomach area.
 
-**ask:** Is there any pain, redness, or warmth in the swollen ankle?
+*Note:* Leading: gastroenteritis, appendicitis, early obstruction; dangerous: ruptured ectopic if female despite denial. Evidence: severe worsening pain, vomiting, no fever, no dehydration, general location, no prior history given. Next: prior episode history will help distinguish isolated event from recurrent condition.
 
-**Patient:** Yes, it's sore. I haven't noticed redness or warmth. The swelling has been getting worse over the last three days.
+**ask:** Have you had similar episodes of stomach pain and vomiting before, or has this been a first-time occurrence?
 
-*Note:* Leading: DVT risk from pill and reduced activity; injury or infection less likely. Evidence: no recent injuries/surgeries, but less active lately. Next: ask about calf pain or tenderness to evaluate for deep vein thrombosis.
+**Patient:** No, this is the first time I've had anything like this. I've never had pain in my testicle before, and I don't think I've ever had a stomach ache this bad. My arms and legs feel normal, my speech and sight are fine, and I am not confused. The left testicle lies higher and horizontally compared with the right and any touch causes severe pain.
 
-**ask:** Have you had any recent injuries, surgeries, or periods of immobility (like bed rest) in the last few weeks?
+*Note:* Leading: testicular torsion or epididymitis; generalized abdominal pain less likely. Evidence: first-time severe stomach pain, vomiting, no fever, no dehydration, left testicle elevated and tender. Next: confirms if testicular pain is new and pain‑avoidance behavior, indicating possible torsion.
 
-**Patient:** No, I haven't had any recent injuries or surgeries. I have been less active lately, but I haven't been on bed rest.
+**ask:** You mentioned severe pain in your left testicle. Is this a new symptom, and are you avoiding touching that area due to the pain?
 
-*Note:* Leading: possible DVT; cellulitis less likely without redness/warmth initially. Evidence: left calf swollen, warm and tender; other leg normal; no systemic symptoms. Next: assess urgency and need for imaging based on calf findings.
+**Patient:** Yes, it's a new symptom that started with the stomach ache. I am definitely avoiding touching that area because it hurts so much.
 
-**ask:** Do you have any pain or tenderness in your calf, or does the swelling extend to your calf?
+*Note:* Leading: Sudden severe testicular pain with abdominal pain suggests testicular torsion, a surgical emergency. Evidence: 8/10 pain, onset 5 h ago, new left‑testicle pain, high horizontal position, tenderness on touch, vomiting, no fever, no dehydration. Decision: Level 1 – red flag for testicular torsion, require immediate ED.
 
-**Patient:** Yes, the left calf is swollen, warm and tender to touch. I don't have any swelling in the other leg. My arms and legs feel normal, my speech and sight are fine, and I am not confused.
-
-*Note:* Leading: deep vein thrombosis. Evidence: unilateral calf swelling, warmth, tenderness; contraceptive pill use; reduced activity. Decision: urgent because calf swelling with warmth and tenderness indicates possible clot needing ruling out pulmonary embolism.
-
-**dispose:** urgent. You should be seen by a healthcare professional today. Swelling, warmth, and tenderness in the calf could indicate a blood clot (DVT), especially given your use of the contraceptive pill and reduced activity. Seek urgent medical attention to rule out serious complications.
+**dispose:** emergency. This is a medical emergency. Severe testicular pain that started suddenly, especially with associated abdominal pain, could indicate testicular torsion or another urgent condition. Please go to the nearest emergency department or call an ambulance immediately.
 
 ---
 
-### v5-hay-fever-04
+### v5-threatened-miscarriage-08
 
-**Patient:** Hello, I keep sneezing and my eyes are itchy, it happens every May. It's worse on dry windy days.
+**Patient:** Hi. I think my period came back but I am pregnant, the tests were positive last week. This is a wanted pregnancy and I had my first scan booking.
 
-*Note:* Leading: seasonal allergies or infection; Evidence: sneezing, itchy eyes, runny nose, worse on dry windy days, no fever, no cough, no breathing difficulty; Next: check for other symptoms or red flags like wheezing or severe pain.
+*Note:* Leading: threatened miscarriage or ectopic pregnancy; normal breakthrough bleeding less likely   Evidence: self-reported return of bleeding in confirmed pregnancy, no mention of clots or pain yet   Next: quantify bleeding volume and assess for concurrent cramping to gauge obstetric emergency risk
 
-**ask:** Do you have any other symptoms like a runny nose, cough, or difficulty breathing?
+**ask:** How heavy is the bleeding compared to a normal period, and are you experiencing any abdominal pain or cramping?
 
-**Patient:** I have a runny nose, but no cough or difficulty breathing. It started two weeks ago when the pollen count went up, and it hasn't gotten better. It's worse on dry, windy days. I don't have a fever.
+**Patient:** The bleeding is like a light period. I don't have any abdominal pain or cramping.
 
-*Note:* Leading: seasonal allergies or infection; Evidence: annual May symptoms, dry windy days, no fever, no chronic conditions, no meds; Next: assess for allergy history or asthma to confirm diagnosis.
+*Note:* Leading: implantation bleed, threatened miscarriage, ectopic; none yet.   Evidence: light bleeding, no pain or cramping, positive test, scan booked.   Next: dizziness, fever, nausea would indicate systemic issue or internal bleed.
 
-**ask:** Do you have a history of allergies, asthma, or other chronic conditions?
+**ask:** Are you experiencing any dizziness, fever, or nausea alongside the bleeding?
 
-**Patient:** I have no history of allergies, asthma, or other chronic conditions. I don't take any regular medications. I'm not pregnant.
+**Patient:** No, I haven't noticed any dizziness or fever. I don't think I've had nausea either. I just have the cramps and the bleeding.
 
-*Note:* Leading: seasonal allergies; Evidence: no OTC meds tried, no fever, no respiratory distress, seasonal pattern; Next: evaluate need for treatment or red flags like worsening symptoms.
+*Note:* Leading: threatened miscarriage or miscarriage, ectopic pregnancy possible; no severe bleeding rules out active hemorrhage. Evidence: light period-like bleeding, no pain or systemic symptoms. Next: history of prior loss or ectopic risk factors would guide urgency.
 
-**ask:** Have you tried any over-the-counter medications or remedies for these symptoms?
+**ask:** Do you have any known medical conditions or a history of miscarriage that you'd like to share?
 
-**Patient:** No, I haven't tried any over-the-counter medications. I just thought it was seasonal allergies. I don't take any regular medicines.
+**Patient:** I had a miscarriage before, but I'm not sure if that's relevant. I don't have a coil and I don't think I have an ectopic pregnancy.
 
-*Note:* Leading: seasonal allergies; Evidence: annual May symptoms, dry windy days, no fever, no chronic conditions, no meds, no red flags; Decision: self_care because no severe symptoms or red flags present.
+*Note:* Leading: history of miscarriage + current bleeding indicates threatened/recurrent loss, outweighing mild bleeding. Evidence: prior miscarriage is a red flag for pregnancy instability; patient denies severe symptoms but bleeding warrants assessment. Decision: urgent (red flag: miscarriage history)
 
-**dispose:** self_care. Your symptoms are likely due to seasonal allergies (hay fever). Try over-the-counter antihistamines or nasal sprays. Avoid outdoor exposure on high-pollen days. Seek urgent care if you develop wheezing, severe facial pain, or vision changes.
+**dispose:** urgent. You should be seen by a healthcare professional as soon as possible to assess the bleeding and ensure the pregnancy is progressing normally. Contact your GP or midwife immediately. If you experience heavy bleeding, severe pain, dizziness, or fever, go to A&E or call an ambulance.
 
 ---
 
-### mtm-28daa76238
+### v5-mild-sunburn-11
 
-**Patient:** I've been having difficulty with bowel movements for the past month, often feeling the urge but unable to pass stool. The stool isn't dry, but I sometimes feel bloated and have no appetite. What should I do?
+**Patient:** Sorry to bother you, my back is burnt and sore after the beach. I'm drinking water.
 
-*Note:* Leading: constipation or obstruction; likely functional, need to rule out serious causes. Evidence: none yet. Next: Ask frequency and stool characteristics.
+*Note:* Leading: second-degree burn; sunburn; infection; dangerous: severe burn, infection, sepsis. Evidence: patient reports back burn after beach, drinking water. Next: assess blistering and pain severity to gauge depth and urgency.
 
-**ask:** Hello, I'm happy to assist you. Do you have bowel movements once a day? Is the stool formed?
+**ask:** Is there any blistering or peeling on the burned area, and how would you rate the pain on a scale of 1 to 10?
 
-**Patient:** Once a day, but the stool is small in amount and size.
+**Patient:** I don't think there's blistering, but I'm not sure. The pain is around a 6 or 7.
 
-*Note:* Leading: functional constipation likely; rule out structural obstruction. Evidence: once a day, small, formed stool. Next: Inquire about abdominal pain and gas to assess severity.
+*Note:* Leading: severe burn, infection, sepsis; sunburn less likely. Evidence: pain 6-7, unsure blistering, no fever/chills reported yet. Next: fever, chills, or worsening pain would indicate infection or deeper injury needing urgent care.
 
-**ask:** Do you experience abdominal pain? Do you pass gas frequently?
+**ask:** Do you have a fever, chills, or feel dizzy? Is the pain getting worse over time?
 
-**Patient:** No abdominal pain, but I often pass gas.
+**Patient:** No fever or chills. I don't feel dizzy. The pain isn't getting worse, but it's still sore. I'm a 40-year-old female.
 
-*Note:* Leading: consider dietary triggers; evaluate stress impact. Evidence: regular diet, recent spicy food, no anger noted. Next: Assess diet consistency and emotional stressors.
+*Note:* Leading: Sunburn likely first-degree, no blistering, no systemic signs, pain stable. Evidence: 6-7 pain, no fever/chills/dizziness, no worsening pain, patient hydrated, 40F female. Decision: self_care; red flag: blistering or fever.
 
-**ask:** Is your diet regular? Do you often eat sweet, sour, spicy, or cold and stimulating foods? Do you get angry or stressed easily?
+**dispose:** self_care. You have a sunburn, which is painful but not an emergency. Manage at home by: 1) Applying a cool compress or aloe vera gel 2) Taking over-the-counter painkillers like ibuprofen 3) Staying hydrated 4) Avoiding further sun exposure. Seek urgent care if you develop blisters, fever, or worsening pain.
 
-**Patient:** My diet is fairly regular. I ate some spicy food recently, but I haven't been angry.
+---
 
-*Note:* Leading: functional constipation persists; structural causes unlikely without colonoscopy history. Evidence: no prior colonoscopy, consistent daily pattern. Next: Confirm absence of red flag symptoms.
+### mtm-81854d3182
 
-**ask:** Have you had a colonoscopy?
+**Patient:** My stomach has been hurting for several days, and the pain is persistent. What should I do? Should I go to the hospital?
 
-**Patient:** No.
+*Note:* Leading: appendicitis, gastroenteritis, or early appendicitis; ectopic pregnancy still to rule out. Evidence: persistent abdominal pain for days. Next: location and character of pain to narrow diagnosis.
 
-*Note:* Leading: routine constipation; no red flags. Evidence: daily small stools, no pain or bleeding, stable weight implied. Decision: level: routine (no red flags, functional).
+**ask:** Hello, where exactly does it hurt?
 
-**dispose:** routine. You likely have constipation related to diet and stress. Try increasing fiber intake (fruits, vegetables, whole grains) and drinking more water. Gentle daily exercise, like walking, can help. Avoid holding in bowel movements. See your GP within the next few days if symptoms do not improve or if you notice blood in your stool, unexplained weight loss, or severe pain.
+**Patient:** Above the belly button.
+
+*Note:* Leading: appendicitis, early cholecystitis, intra-abdominal infection; dangerous: ruptured ectopic if applicable. Evidence: pain localized above umbilicus, persistent for days. Next: fever presence or absence will help differentiate inflammatory vs infectious etiology.
+
+**ask:** Do you have a fever?
+
+**Patient:** I don't think so.
+
+*Note:* Leading: gastroenteritis or early appendicitis; ectopic still to rule out. Evidence: pain above navel, no fever, mild diarrhea. Next: severity and duration of diarrhea, any blood, vomiting, or worsening pain.
+
+**ask:** Do you have diarrhea?
+
+**Patient:** A little.
+
+*Note:* Leading: foodborne illness or infection; appendicitis; consider bowel obstruction. Evidence: persistent pain above belly button, mild diarrhea, no fever. Next: clarifying pain quality and recent food exposure will help differentiate between infectious and obstructive causes.
+
+**ask:** Did you eat something bad? Is it a dull pain or sharp pain?
+
+**Patient:** I ate the same things as my roommate before the pain started.
+
+*Note:* Leading: gastroenteritis or food poisoning; appendicitis less likely; rule out ischemic colitis. Evidence: dull pain above navel, mild diarrhea, recent shared meals. Next: details of what was eaten will clarify exposure source or pattern.
+
+**ask:** What did you eat?
+
+**Patient:** Dull pain.
+
+*Note:* Leading: food poisoning or gastroenteritis; appendicitis still possible. Evidence: dull pain above belly button, ate same food as roommate, mild diarrhea. Next: localizing pain to stomach vs intestines helps differentiate gastritis from bowel involvement.
+
+**ask:** Can you tell if the pain is in your stomach or intestines?
+
+**Patient:** Shanghai soup dumplings from the school gate.
+
+*Note:* Leading: viral gastroenteritis or food poisoning; appendicitis still to rule out. Evidence: dull persistent pain above belly button, mild diarrhea, ate same food as roommate, nausea. Next: presence of vomiting or sour burping would indicate gastritis or ulcer rather than infection.
+
+**ask:** Do you have nausea, vomiting, acid reflux, or burping with sour liquid?
+
+**Patient:** I can't tell. I feel a bit nauseous.
+
+*Note:* Leading: appendicitis, gastritis, ulcer; dangerous: ruptured ectopic still to rule out. Evidence: periumbilical pain, dull, nausea, ate same food as roommate. Next: upper left pain would suggest splenic or gastric issue; absence helps focus on midgut sources.
+
+**ask:** Is the pain in the upper left abdomen?
+
+**Patient:** It's just above the belly button, in the middle.
+
+*Note:* Leading: central abdominal pathology; appendicitis; gastroenteritis; dangerous: internal bleeding or perforation. Evidence: dull persistent pain above belly button, slight nausea, ate same food as roommate. Next: exact distance will clarify central vs localized source and guide further assessment.
+
+**ask:** How many centimeters above the belly button?
+
+**Patient:** Within about six or seven centimeters above the belly button. It hurts right above the belly button.
+
+*Note:* Leading: appendicitis or gastroenteritis; appendicitis still critical. Evidence: pain above belly button, mild nausea, no fever, little diarrhea. Next: tenderness in right lower quadrant would suggest appendicitis; absence helps rule out peritoneal irritation.
+
+**ask:** Do you have pain at the outer middle third of the line connecting the right anterior superior iliac spine and the belly button? Press and check.
+
+**Patient:** I don’t understand.
+
+*Note:* Leading: likely enteritis from contaminated food. Evidence: dull mid‑abdominal pain, mild nausea, recent shared meal, no fever, no localized tenderness. Decision: low‑risk, routine home care, no red flag.
+
+**dispose:** routine. This appears to be a mild gastrointestinal upset (likely enteritis). Manage symptoms at home with rest and hydration. Avoid rich or fatty foods. If the pain becomes sharp, localizes to the lower right abdomen, or if you develop a high fever or inability to keep fluids down, seek medical attention sooner.

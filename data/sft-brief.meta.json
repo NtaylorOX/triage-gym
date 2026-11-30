@@ -3,24 +3,20 @@
     "data/sft-think.jsonl",
     "data/sft-think-dev.jsonl"
   ],
-  "produced_by": "python -m triage_gym.data.brief_reasoning (whole-episode mode, hindsight-number gate)",
-  "rewriter_models": [
-    "nvidia/nemotron-3.5-lightning-30b-a3b",
-    "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
-  ],
+  "produced_by": "python -m triage_gym.data.brief_reasoning --per-turn (one call per turn; gates: format, length, no number the patient has not said yet)",
+  "rewriter_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
   "endpoint": "NVIDIA hosted free tier, thinking off",
   "tokenizer": "Qwen/Qwen3.5-2B",
   "transformers": "5.24.1",
   "vllm": null,
   "tool_choice": "not used: the rewriter only writes text notes",
-  "date": "2026-11-25",
+  "date": "2026-12-01",
   "episodes_in": {
     "sft-brief": 887,
     "sft-brief-dev": 107
   },
   "episodes_kept": {
-    "sft-brief": 645,
-    "sft-brief-dev": 59
-  },
-  "note": "Episodes dropped when no rewrite passed the gate before the endpoint's rate limit stopped the run."
+    "sft-brief": 828,
+    "sft-brief-dev": 101
+  }
 }

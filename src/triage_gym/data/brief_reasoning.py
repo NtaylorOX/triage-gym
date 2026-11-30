@@ -120,7 +120,7 @@ Three parts, 40 to 90 tokens in total:
 Start your reply with the word "Leading:"."""
 
 
-def render_turn_prompt(row: dict[str, Any], k: int) -> str:
+def render_turn_prompt(row: dict[str, Any], k: int, with_original: bool = True) -> str:
     """Prompt for the note of assistant turn `k`: earlier turns with their answers, turn k's action alone."""
     msgs = row["messages"]
     assistant = [i for i, m in enumerate(msgs) if m["role"] == "assistant"]
@@ -134,7 +134,7 @@ def render_turn_prompt(row: dict[str, Any], k: int) -> str:
         else:
             lines.append(f"Turn {j} (final): nurse decides {args['level']}. Advice: {args['advice']}")
     original = (msgs[assistant[k]].get("reasoning_content") or "").strip()
-    if original:
+    if original and with_original:
         lines.append(f"Original thinking before turn {k}: {original}")
     final = _tool_call(msgs[assistant[k]])[0] != "ask"
     what = (
@@ -185,9 +185,12 @@ _WORDS = {
 
 
 def _numbers(text: str) -> set[str]:
-    return set(
-        re.findall(r"\d+(?:\.\d+)?", re.sub(r"\b[a-z]+\b", lambda m: _WORDS.get(m[0], m[0]), text.lower()))
-    )
+    """Digits in `text`, with number words (one to twelve, once, twice, "a week") folded to digits."""
+    t = text.lower()
+    t = re.sub(r"\b(?:a|an)\s+(?=(?:day|week|month|year|hour|minute|couple)s?\b)", "1 ", t)
+    t = re.sub(r"\b(once|twice|thrice)\b", lambda m: {"once": "1", "twice": "2", "thrice": "3"}[m[1]], t)
+    t = re.sub(r"\b[a-z]+\b", lambda m: _WORDS.get(m[0], m[0]), t)
+    return set(re.findall(r"\d+(?:\.\d+)?", t))
 
 
 def unseen_numbers(row: dict[str, Any], notes: Sequence[str]) -> list[str]:
@@ -203,7 +206,9 @@ def unseen_numbers(row: dict[str, Any], notes: Sequence[str]) -> list[str]:
     for i, m in enumerate(msgs):
         if m["role"] != "assistant":
             continue
-        note = next(it)
+        note = next(it, None)
+        if note is None:
+            break
         evidence = re.search(r"Evidence:(.*?)(?:Next:|Decision:|$)", note, re.S)
         bad += sorted(_numbers(evidence[1]) - seen) if evidence else []
         if i + 1 < len(msgs) and msgs[i + 1]["role"] == "tool":
@@ -235,19 +240,30 @@ def rewrite_episode(
     level = str(final_args.get("level", "")) or None
     prompt = render_prompt(row)
     last: Exception | None = None
+    if per_turn:  # one call per turn, so a note can never see the answer to its own question
+        notes: list[str] = []
+        for k in range(len(assistant)):
+            for attempt in range(retries):  # a bad note is redone alone, earlier notes are kept
+                try:
+                    # the original thinking can carry hindsight (age, later answers): drop it after two misses
+                    raw = rewriter(render_turn_prompt(row, k, with_original=attempt < 2), 0.2 + 0.2 * attempt)
+                    note = (
+                        re.sub(r"^\s*(?:Turn\s+\d+\s*:\s*)?", "", raw).strip().strip("<>").replace("\n", " ")
+                    )
+                    check_note(note, k == len(assistant) - 1, level, count_tokens)
+                    if leaked := unseen_numbers(row, [*notes, note]):
+                        raise ValueError(f"notes cite numbers not yet said: {leaked}")
+                    notes.append(note)
+                    break
+                except Exception as e:
+                    last = e
+                    time.sleep((10.0 if "429" in str(e) else 0.5) * (attempt + 1))
+            else:
+                raise RuntimeError(f"{row.get('case_id')} turn {k}: {last}")
+        return apply_notes(row, notes)
     for attempt in range(retries):
         try:
-            temp = 0.2 + 0.2 * attempt
-            if per_turn:  # one call per turn, so a note can never see the answer to its own question
-                notes = [
-                    re.sub(r"^\s*(?:Turn\s+\d+\s*:\s*)?", "", rewriter(render_turn_prompt(row, k), temp))
-                    .strip()
-                    .strip("<>")
-                    .replace("\n", " ")
-                    for k in range(len(assistant))
-                ]
-            else:
-                notes = parse_notes(rewriter(prompt, temp), len(assistant))
+            notes = parse_notes(rewriter(prompt, 0.2 + 0.2 * attempt), len(assistant))
             for i, note in enumerate(notes):
                 check_note(note, i == len(notes) - 1, level, count_tokens)
             if leaked := unseen_numbers(row, notes):
@@ -267,7 +283,7 @@ def nvidia_rewriter(model: str, min_interval: float = 2.0) -> Rewriter:
     """
     import threading
 
-    from openai import OpenAI
+    from openai import OpenAI, RateLimitError
 
     lock = threading.Lock()
     next_slot = [0.0]
@@ -285,14 +301,46 @@ def nvidia_rewriter(model: str, min_interval: float = 2.0) -> Rewriter:
             next_slot[0] = max(next_slot[0], time.monotonic()) + min_interval
         if wait > 0:
             time.sleep(wait)
-        r = client.chat.completions.create(
-            model=model,
-            messages=[{"role": "user", "content": prompt}],
-            temperature=temperature,
-            max_tokens=3000,
-            extra_body={"chat_template_kwargs": {"enable_thinking": False}},
-        )
-        return r.choices[0].message.content or ""
+        delay = 20.0
+        for _ in range(12):  # about an hour of patience before the episode retry logic takes over
+            try:
+                r = client.chat.completions.create(
+                    model=model,
+                    messages=[{"role": "user", "content": prompt}],
+                    temperature=temperature,
+                    max_tokens=3000,
+                    extra_body={"chat_template_kwargs": {"enable_thinking": False}},
+                )
+                return r.choices[0].message.content or ""
+            except RateLimitError:
+                time.sleep(delay)
+                delay = min(delay * 1.6, 300.0)
+        raise RuntimeError("rate limited for about an hour")
+
+    return run
+
+
+def cached_rewriter(inner: Rewriter, path: Path) -> Rewriter:
+    """Remember every reply on disk, keyed by prompt and temperature, so a rerun repeats no finished call."""
+    import threading
+
+    lock = threading.Lock()
+    memo: dict[str, str] = {}
+    if path.exists():
+        for line in path.read_text().splitlines():
+            rec = json.loads(line)
+            memo[rec["k"]] = rec["v"]
+
+    def run(prompt: str, temperature: float) -> str:
+        k = hashlib.sha1(f"{temperature}\n{prompt}".encode()).hexdigest()
+        if k in memo:
+            return memo[k]
+        reply = inner(prompt, temperature)
+        with lock:
+            memo[k] = reply
+            with path.open("a") as f:
+                f.write(json.dumps({"k": k, "v": reply}) + "\n")
+        return reply
 
     return run
 
@@ -314,9 +362,11 @@ def convert_file(
     limit: int | None = None,
     retries: int = 5,
     per_turn: bool = False,
+    shard: tuple[int, int] = (0, 1),
 ) -> dict[str, int]:
     """Rewrite every episode of `src` into `out`. A `.cache.jsonl` beside `out` lets a rerun resume."""
     rows = [json.loads(line) for line in src.read_text().splitlines() if line.strip()][:limit]
+    rows = rows[shard[0] :: shard[1]]
     cache_path = out.with_suffix(".cache.jsonl")
     cache: dict[str, dict[str, Any]] = {}
     if cache_path.exists():
@@ -358,6 +408,7 @@ def main(argv: Sequence[str] | None = None) -> None:
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--min-interval", type=float, default=2.0, help="seconds between requests")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--shard", default="0/1", help="K/N: handle episodes K, K+N, ... only")
     ap.add_argument("--per-turn", action="store_true", help="one call per turn: no hindsight leakage")
     ap.add_argument(
         "--cache-only", action="store_true", help="keep only episodes already in the cache; call no model"
@@ -372,7 +423,13 @@ def main(argv: Sequence[str] | None = None) -> None:
     def count(s: str) -> int:
         return len(tok(s, add_special_tokens=False)["input_ids"])
 
-    rewriter = nvidia_rewriter(args.model, args.min_interval) if not args.cache_only else _no_model
+    rewriter = (
+        cached_rewriter(
+            nvidia_rewriter(args.model, args.min_interval), args.out.with_suffix(".replies.jsonl")
+        )
+        if not args.cache_only
+        else _no_model
+    )
     stats = convert_file(
         args.src,
         args.out,
@@ -382,6 +439,7 @@ def main(argv: Sequence[str] | None = None) -> None:
         args.limit,
         retries=1 if args.cache_only else 5,
         per_turn=args.per_turn,
+        shard=(int(args.shard.split("/")[0]), int(args.shard.split("/")[1])),
     )
     meta = {
         "source": str(args.src),
