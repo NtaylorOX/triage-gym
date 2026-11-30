@@ -46,7 +46,12 @@ def main(run: Run) -> dict[str, dict[str, float]]:
     tracked = tracking.start(run, {"model": cfg.model, "stage": "eval"})
     for name, served in models:
         rows: list[dict[str, Any]] = evaluate(
-            policy, served, final_cases, complete, thinking=cfg.agent_thinking
+            policy,
+            served,
+            final_cases,
+            complete,
+            thinking=cfg.agent_thinking,
+            max_tokens=cfg.turn_max_tokens,
         )
         results[name] = summarise(rows)
         (run.out / f"eval-{name}.json").write_text(

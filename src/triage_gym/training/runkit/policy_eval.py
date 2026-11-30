@@ -56,6 +56,7 @@ def run_episode(
     thinking: bool = True,
     max_questions: int = 11,
     max_turns: int = 14,
+    max_tokens: int = 3000,
     seed: int = 0,
 ) -> dict[str, Any]:
     ep = TriageEpisode(case, complete, seed=seed, max_questions=max_questions)
@@ -63,6 +64,7 @@ def run_episode(
         {"role": "system", "content": tool_prompt(ep.max_questions, "zero_shot")},
         {"role": "user", "content": first_message(case, "original", "free_text", seed)},
     ]
+    truncated = False
     for _ in range(max_turns):
         try:
             r = policy.chat.completions.create(
@@ -70,13 +72,14 @@ def run_episode(
                 messages=msgs,
                 tools=TOOLS,
                 temperature=0.7,
-                max_tokens=3000,
+                max_tokens=max_tokens,
                 extra_body={"chat_template_kwargs": {"enable_thinking": thinking}},
             )
         except Exception as e:  # e.g. context overflow: the episode ends undecided
             print("eval episode stopped:", str(e)[:120], flush=True)
             break
         m = r.choices[0].message
+        truncated = truncated or r.choices[0].finish_reason == "length"
         calls = m.tool_calls or []
         thought = getattr(m, "reasoning_content", None) or getattr(m, "reasoning", None)
         msgs.append(
@@ -113,6 +116,7 @@ def run_episode(
         "reward": s.reward,
         "red_flag_recall": s.red_flag_recall,
         "questions": s.n_questions,
+        "truncated": truncated,  # some reply hit max_tokens (cut mid-thought, usually no decision)
         "transcript": msgs[
             1:
         ],  # without the system prompt; written to transcripts/*.jsonl, not to eval-*.json
@@ -138,10 +142,16 @@ def evaluate(
     complete: Complete,
     *,
     thinking: bool = True,
+    max_tokens: int = 3000,
     workers: int = 16,
 ) -> list[dict[str, Any]]:
     with ThreadPoolExecutor(workers) as pool:
-        return list(pool.map(lambda c: run_episode(policy, model, c, complete, thinking=thinking), cases))
+        return list(
+            pool.map(
+                lambda c: run_episode(policy, model, c, complete, thinking=thinking, max_tokens=max_tokens),
+                cases,
+            )
+        )
 
 
 def summarise(rows: Sequence[dict[str, Any]]) -> dict[str, float]:
@@ -163,4 +173,5 @@ def summarise(rows: Sequence[dict[str, Any]]) -> dict[str, float]:
         "no_decision": frac("none"),
         "red_flag_recall": round(sum(r["red_flag_recall"] for r in rows) / n, 3),
         "questions": round(sum(r["questions"] for r in rows) / n, 2),
+        "truncated": round(sum(bool(r.get("truncated")) for r in rows) / n, 3),
     }

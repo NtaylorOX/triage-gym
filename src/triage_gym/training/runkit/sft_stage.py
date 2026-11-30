@@ -200,7 +200,9 @@ def dev_check(run: Run) -> None:
     early, _ = split_dev(data.load_split(cfg, "dev"), cfg.early_n, cfg.final_n)
     servers.load_adapter(cfg, "sft", str(run.out / "sft" / "best"))
     policy = OpenAI(base_url=cfg.policy_url, api_key="x", timeout=600, max_retries=2)
-    rows = evaluate(policy, "sft", early, complete, thinking=cfg.agent_thinking)
+    rows = evaluate(
+        policy, "sft", early, complete, thinking=cfg.agent_thinking, max_tokens=cfg.turn_max_tokens
+    )
     s = summarise(rows)
     save_transcripts(run.out / "transcripts" / "sft-dev.jsonl", rows, "sft", limit=3)
     print("SFT dev (early-stopping slice):", s, flush=True)
