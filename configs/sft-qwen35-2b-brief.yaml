@@ -1,0 +1,17 @@
+# Same as sft-qwen35-2b.yaml but on the brief-reasoning set (about 55 reasoning tokens per turn, whole episode
+# about 600 tokens instead of 1,500). Not run yet. The MTMedDialog brief set is on the Hub only (see data/CATALOG.md).
+base_model: Qwen/Qwen3.5-2B
+data: data/sft-brief.jsonl
+eval_data: data/sft-brief-dev.jsonl
+output_dir: out/sft-brief-qwen35-2b
+thinking: true
+epochs: 2.0
+save_steps: 100
+per_device_batch_size: 2
+grad_accum: 8
+learning_rate: 5.0e-5
+max_length: 2048
+lora_r: 16
+lora_alpha: 32
+seed: 0
+logging_steps: 10
