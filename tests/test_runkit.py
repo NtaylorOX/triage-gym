@@ -248,3 +248,24 @@ def test_run_episode_flags_a_reply_cut_off_by_the_token_cap() -> None:
     case = dev_cases()[0]
     row = run_episode(policy, "base", case, fake_complete, max_tokens=64)
     assert row["truncated"] is True
+
+
+def test_missing_sft_file_comes_from_the_hub(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import huggingface_hub
+
+    for name in ("sft-mtmed.train.jsonl", "sft-mtmed.val.jsonl"):
+        (tmp_path / "in").mkdir(exist_ok=True)
+        (tmp_path / "in" / name).write_text("{}\n")
+    (tmp_path / "hub.jsonl").write_text("{}\n")
+    asked: list[str] = []
+
+    def fake(repo: str, path: str, **kw: object) -> str:
+        asked.append(path)
+        return str(tmp_path / "hub.jsonl")
+
+    monkeypatch.setattr(huggingface_hub, "hf_hub_download", fake)
+    cfg = make_cfg(
+        tmp_path, sft_data_dirs=[str(tmp_path / "in")], sft_hub_files={"sft-think.jsonl": "current/x.jsonl"}
+    )
+    files = data.find_sft_files(cfg, tmp_path / "sft-data")
+    assert asked == ["current/x.jsonl"] and files["sft-think.jsonl"].exists()

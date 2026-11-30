@@ -51,6 +51,16 @@ def find_sft_files(cfg: RunConfig, dest: Path) -> dict[str, Path]:
                 shutil.copy(f, dest / new)
                 break
     missing = [n for n in cfg.sft_files if not (dest / n).exists()]
+    wanted = [n for n in missing if n in cfg.sft_hub_files]
+    if wanted:
+        from huggingface_hub import hf_hub_download
+
+        for n in wanted:
+            got = hf_hub_download(
+                cfg.sft_hub_repo, cfg.sft_hub_files[n], repo_type="dataset", revision=cfg.sft_hub_revision
+            )
+            shutil.copy(got, dest / n)
+        missing = [n for n in cfg.sft_files if not (dest / n).exists()]
     if missing:
         raise SystemExit(
             f"missing SFT files {missing}. Looked in {cfg.sft_data_dirs}. The MTMedDialog files are private: "

@@ -1,0 +1,30 @@
+# End-to-end run: SFT warm start on the brief-reasoning data, then GRPO from that adapter, then evaluation.
+# Brief notes live in the thinking block, so thinking stays on. Short-episode GRPO settings from run-kaggle-t4x2-grpo-short.yaml.
+#   python scripts/pipeline.py --config configs/run-kaggle-t4x2-brief.yaml            (add --smoke first)
+# Needs HF_TOKEN: the MTMedDialog brief files are downloaded from the private Hub dataset. Written, not run.
+model: Qwen/Qwen3-1.7B
+sim_model: Qwen/Qwen3-1.7B
+precision: fp16
+agent_thinking: true
+sft_mtmed_train: mtmed-brief.train.jsonl
+sft_mtmed_val: mtmed-brief.val.jsonl
+sft_synthetic: sft-brief.jsonl
+sft_hub_files:
+  mtmed-brief.train.jsonl: current/sft/mtmed-brief.train.jsonl
+  mtmed-brief.val.jsonl: current/sft/mtmed-brief.val.jsonl
+sft_epochs: 2
+sft_max_len: 2048
+max_completion: 3072
+turn_max_tokens: 512
+mask_truncated: false
+question_budget: [4, 10]
+turn_reminder: true
+rollout_log_every: 5
+trainer_gpu: 0
+server_gpu: 1
+steps: 20
+eval_every: 5
+early_n: 16
+final_n: 16
+time_budget_h: 10.5
+hf_repo: NTaylor/triage-gym-checkpoints
