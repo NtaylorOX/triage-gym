@@ -193,13 +193,25 @@ def test_modal_guard_refuses(tmp_path: Path) -> None:
     ledger = Ledger(tmp_path / "q.json")
     cli = FakeCli()
     launcher = ModalLauncher(tmp_path, ledger, cli)
-    for bad in (spec(gpu="H100"), spec(expected_hours=7), spec(gpu="A100-40GB", expected_hours=5)):
+    for bad in (
+        spec(gpu="H100", expected_hours=5),  # over the 80 GB cards' own 4.5 h limit
+        spec(gpu="H100", expected_hours=4.5),  # worst case $22.2 > $22
+        spec(gpu="B200"),  # not allowlisted
+        spec(expected_hours=7),
+        spec(gpu="A100-40GB", expected_hours=5),
+    ):
         with pytest.raises(SpendGuardError):
             launcher.launch(bad)
     ledger.record("modal", 24.0, run_id="x")
     with pytest.raises(SpendGuardError):
         launcher.launch(spec(expected_hours=2))
     assert cli.calls == []
+
+
+def test_modal_guard_allows_h100_within_big_limits(tmp_path: Path) -> None:
+    assert guard.check(spec(gpu="H100", expected_hours=4), 0.0) == 19.75
+    with pytest.raises(SpendGuardError):  # the monthly cap still applies
+        guard.check(spec(gpu="H100", expected_hours=4), 6.0)
 
 
 def test_guard_estimate_and_generated_app_limits(tmp_path: Path) -> None:
