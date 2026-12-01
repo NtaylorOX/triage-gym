@@ -4,7 +4,7 @@ Goal (set 2026-11-30): by Thursday 2026-12-03, one short GRPO run of Qwen3-8B (L
 with the training reward curve, a before/after score on dev cases, and a writeup that says what worked and what had to be fixed.
 Output quality matters less than showing the whole loop on a real problem. Same scripts as the 1.7B runs (`scripts/pipeline.py`, `configs/run-*.yaml`); only the config and the Modal job differ.
 
-**Status: nothing here has run on a GPU.** Every time and cost below is an estimate from earlier measurements, to be replaced by the smoke-test numbers.
+**Status (2026-12-01): this plan was run; measured results are in `docs/modal-8b-grpo-results.md`.** Step time was about 35 s (estimate below: 1.5 to 3 min) and the full run cost about $5. The estimate tables below are the original, unmeasured ones.
 
 ## Why this setup
 - **Model: Qwen3-8B.** Same family and chat template as the 1.7B runs (thinking off, `enable_thinking=false`), so no new code paths. Qwen2.5-7B would need its own template handling. 8B is the largest that fits one 80 GB card with room to spare.

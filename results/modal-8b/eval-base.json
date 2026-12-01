@@ -1,0 +1,616 @@
+{
+ "summary": {
+  "n": 60,
+  "reward": 0.252,
+  "reward_se": 0.133,
+  "correct": 0.583,
+  "under": 0.167,
+  "over": 0.25,
+  "no_decision": 0.0,
+  "red_flag_recall": 0.858,
+  "questions": 3.95,
+  "truncated": 0.0
+ },
+ "episodes": [
+  {
+   "case": "v5-sepsis-urinary-05",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.32,
+   "red_flag_recall": 1.0,
+   "questions": 6,
+   "truncated": false
+  },
+  {
+   "case": "v5-tinnitus-hearing-loss-09",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.65,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-simple-constipation-09",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.91,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-renal-colic-severe-09",
+   "truth": "urgent",
+   "given": "emergency",
+   "error": "over",
+   "reward": -0.12,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-sepsis-urinary-07",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.13,
+   "red_flag_recall": 0.5,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-tinnitus-hearing-loss-06",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.65,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-viral-sore-throat-02",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.88,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-tia-resolved-04",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.16,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-carbon-monoxide-03",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.35,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-tinnitus-hearing-loss-08",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.62,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-simple-constipation-03",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.85,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-head-injury-anticoagulated-07",
+   "truth": "urgent",
+   "given": "routine",
+   "error": "under",
+   "reward": -0.84,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-hypoglycaemia-insulin-07",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.41,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-knee-osteoarthritis-09",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.71,
+   "red_flag_recall": 1.0,
+   "questions": 7,
+   "truncated": false
+  },
+  {
+   "case": "v5-friction-blister-06",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.94,
+   "red_flag_recall": 1.0,
+   "questions": 2,
+   "truncated": false
+  },
+  {
+   "case": "v5-cellulitis-leg-04",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.44,
+   "red_flag_recall": 1.0,
+   "questions": 2,
+   "truncated": false
+  },
+  {
+   "case": "v5-svt-hypotension-03",
+   "truth": "emergency",
+   "given": "urgent",
+   "error": "under",
+   "reward": -1.87,
+   "red_flag_recall": 0.5,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-otitis-externa-09",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.56,
+   "red_flag_recall": 1.0,
+   "questions": 2,
+   "truncated": false
+  },
+  {
+   "case": "v5-simple-constipation-01",
+   "truth": "self_care",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.65,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-tia-resolved-06",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.16,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-svt-hypotension-02",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.16,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-fatigue-vitamin-d-06",
+   "truth": "routine",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.85,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-friction-blister-08",
+   "truth": "self_care",
+   "given": "self_care",
+   "error": "correct",
+   "reward": 0.91,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-cellulitis-leg-01",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.16,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-sepsis-urinary-06",
+   "truth": "emergency",
+   "given": "urgent",
+   "error": "under",
+   "reward": -1.68,
+   "red_flag_recall": 1.0,
+   "questions": 6,
+   "truncated": false
+  },
+  {
+   "case": "v5-otitis-externa-05",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.62,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-viral-sore-throat-09",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.85,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-cellulitis-leg-06",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.16,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-hypoglycaemia-insulin-10",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.13,
+   "red_flag_recall": 0.5,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-otitis-externa-01",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.65,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-simple-constipation-02",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.85,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-renal-colic-severe-06",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.13,
+   "red_flag_recall": 0.5,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-svt-hypotension-01",
+   "truth": "emergency",
+   "given": "urgent",
+   "error": "under",
+   "reward": -1.87,
+   "red_flag_recall": 0.5,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-knee-osteoarthritis-06",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.65,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-mild-gastroenteritis-03",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.88,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-tia-resolved-05",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.16,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-hypoglycaemia-insulin-02",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.13,
+   "red_flag_recall": 0.5,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-fatigue-vitamin-d-10",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.6799999999999999,
+   "red_flag_recall": 1.0,
+   "questions": 6,
+   "truncated": false
+  },
+  {
+   "case": "v5-viral-sore-throat-05",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.85,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-head-injury-anticoagulated-10",
+   "truth": "urgent",
+   "given": "routine",
+   "error": "under",
+   "reward": -0.59,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-hypoglycaemia-insulin-09",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.19,
+   "red_flag_recall": 0.5,
+   "questions": 2,
+   "truncated": false
+  },
+  {
+   "case": "v5-tinnitus-hearing-loss-05",
+   "truth": "routine",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.85,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-friction-blister-01",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.91,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-head-injury-anticoagulated-06",
+   "truth": "urgent",
+   "given": "routine",
+   "error": "under",
+   "reward": -0.62,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-sepsis-urinary-09",
+   "truth": "emergency",
+   "given": "urgent",
+   "error": "under",
+   "reward": -1.68,
+   "red_flag_recall": 1.0,
+   "questions": 6,
+   "truncated": false
+  },
+  {
+   "case": "v5-fatigue-vitamin-d-07",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.59,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-simple-constipation-04",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.91,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-renal-colic-severe-07",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.41,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-carbon-monoxide-07",
+   "truth": "emergency",
+   "given": "urgent",
+   "error": "under",
+   "reward": -1.84,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-otitis-externa-07",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.62,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-friction-blister-09",
+   "truth": "self_care",
+   "given": "self_care",
+   "error": "correct",
+   "reward": 0.91,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-renal-colic-severe-08",
+   "truth": "urgent",
+   "given": "urgent",
+   "error": "correct",
+   "reward": 1.13,
+   "red_flag_recall": 0.5,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-svt-hypotension-07",
+   "truth": "emergency",
+   "given": "urgent",
+   "error": "under",
+   "reward": -1.65,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-otitis-externa-10",
+   "truth": "routine",
+   "given": "urgent",
+   "error": "over",
+   "reward": -0.59,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-friction-blister-04",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.91,
+   "red_flag_recall": 1.0,
+   "questions": 3,
+   "truncated": false
+  },
+  {
+   "case": "v5-head-injury-anticoagulated-01",
+   "truth": "urgent",
+   "given": "routine",
+   "error": "under",
+   "reward": -0.65,
+   "red_flag_recall": 1.0,
+   "questions": 5,
+   "truncated": false
+  },
+  {
+   "case": "v5-carbon-monoxide-05",
+   "truth": "emergency",
+   "given": "emergency",
+   "error": "correct",
+   "reward": 1.38,
+   "red_flag_recall": 1.0,
+   "questions": 4,
+   "truncated": false
+  },
+  {
+   "case": "v5-fatigue-vitamin-d-02",
+   "truth": "routine",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.8200000000000001,
+   "red_flag_recall": 1.0,
+   "questions": 6,
+   "truncated": false
+  },
+  {
+   "case": "v5-viral-sore-throat-08",
+   "truth": "self_care",
+   "given": "routine",
+   "error": "correct",
+   "reward": 0.94,
+   "red_flag_recall": 1.0,
+   "questions": 2,
+   "truncated": false
+  },
+  {
+   "case": "v5-cellulitis-leg-08",
+   "truth": "urgent",
+   "given": "emergency",
+   "error": "over",
+   "reward": -0.33999999999999997,
+   "red_flag_recall": 0.5,
+   "questions": 3,
+   "truncated": false
+  }
+ ]
+}
