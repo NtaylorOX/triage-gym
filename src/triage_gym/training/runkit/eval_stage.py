@@ -25,8 +25,8 @@ def main(run: Run) -> dict[str, dict[str, float]]:
     from openai import OpenAI
 
     cfg = run.cfg
-    servers.start(cfg, ["sim", "policy"], servers.folder(cfg))
-    complete = servers.remote_complete(cfg.sim_url)
+    servers.start(cfg, servers.sim_roles(cfg, ["sim", "policy"]), servers.folder(cfg))
+    complete = servers.make_complete(cfg)
     _, final_cases = split_dev(data.load_split(cfg, "dev"), cfg.early_n, cfg.final_n)
     policy = OpenAI(base_url=cfg.policy_url, api_key="x", timeout=600, max_retries=2)
 

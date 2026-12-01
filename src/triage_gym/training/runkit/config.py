@@ -17,6 +17,11 @@ class RunConfig(BaseModel):
     # models
     model: str = "Qwen/Qwen3-1.7B"  # the policy being trained
     sim_model: str = "Qwen/Qwen3-1.7B"  # the frozen patient simulator and fact matcher
+    # Patient simulator and matcher backend: "vllm" (sim_model on sim_url) or "anthropic" (Claude through the
+    # Anthropic API; needs ANTHROPIC_API_KEY, or ANTHROPIC_AUTH_TOKEN for an OAuth token; see servers.py).
+    sim_backend: str = "vllm"
+    sim_claude_model: str = "claude-haiku-5-5"
+    sim_concurrency: int = 16  # most Claude calls in flight at once, to stay under rate limits
     agent_thinking: bool = True  # Qwen3 thinking mode for the agent (simulator is always non-thinking)
     precision: str = "fp16"  # "fp16" (T4 has no bf16) or "bf16"
     # data

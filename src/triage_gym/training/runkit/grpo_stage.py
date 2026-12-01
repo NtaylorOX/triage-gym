@@ -185,8 +185,10 @@ def main(run: Run) -> None:
             "continue_from_sft needs a finished SFT in this run: run scripts/sft.py first "
             "(or set continue_from_sft=false)"
         )
-    servers.start(cfg, ["sim", "policy"] if cfg.eval_every > 0 else ["sim"], servers.folder(cfg))
-    complete = servers.remote_complete(cfg.sim_url)
+    servers.start(
+        cfg, servers.sim_roles(cfg, ["sim", "policy"] if cfg.eval_every > 0 else ["sim"]), servers.folder(cfg)
+    )
+    complete = servers.make_complete(cfg)
     complete("Reply with the word ok.", 0.0, 5)  # fail now if the simulator is unreachable
 
     train_cases = data.load_split(cfg, "train")

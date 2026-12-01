@@ -269,3 +269,39 @@ def test_missing_sft_file_comes_from_the_hub(tmp_path: Path, monkeypatch: pytest
     )
     files = data.find_sft_files(cfg, tmp_path / "sft-data")
     assert asked == ["current/x.jsonl"] and files["sft-think.jsonl"].exists()
+
+
+def test_sim_backend_anthropic_skips_local_sim_server_and_needs_a_credential(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    cfg = make_cfg(tmp_path, sim_backend="anthropic")
+    assert servers.sim_roles(cfg, ["sim", "policy"]) == ["policy"]
+    assert servers.sim_roles(make_cfg(tmp_path), ["sim", "policy"]) == ["sim", "policy"]
+    for k in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN"):
+        monkeypatch.delenv(k, raising=False)
+    with pytest.raises(SystemExit, match="ANTHROPIC_API_KEY"):
+        servers.make_complete(cfg)
+    with pytest.raises(SystemExit, match="unknown sim_backend"):
+        servers.make_complete(make_cfg(tmp_path, sim_backend="nope"))
+
+
+def test_claude_complete_sends_no_sampling_params_and_joins_text_blocks(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    import sys
+
+    seen: dict[str, Any] = {}
+
+    class FakeMessages:
+        def create(self, **kw: Any) -> Any:
+            seen.update(kw)
+            blocks = [SimpleNamespace(type="thinking"), SimpleNamespace(type="text", text="No fever.")]
+            return SimpleNamespace(content=blocks, usage=SimpleNamespace(input_tokens=10, output_tokens=3))
+
+    fake = SimpleNamespace(Anthropic=lambda **kw: SimpleNamespace(messages=FakeMessages()))
+    monkeypatch.setitem(sys.modules, "anthropic", fake)
+    before = dict(servers.CLAUDE_CALLS)
+    complete = servers.claude_complete("claude-haiku-5-5", concurrency=2)
+    assert complete("Do you have a fever?", 0.7, 80) == "No fever."
+    assert "temperature" not in seen and seen["max_tokens"] == 512 and seen["model"] == "claude-haiku-5-5"
+    assert servers.CLAUDE_CALLS["calls"] == before["calls"] + 1

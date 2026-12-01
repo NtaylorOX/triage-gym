@@ -17,6 +17,7 @@ gpu = ["modal[api-proxy-support]"]
 train = ["transformers", "trl", "peft", "accelerate", "bitsandbytes", "tensorboard", "trackio"]
 sanity = ["vllm", "datasets", "flash-linear-attention", "liger-kernel"]
 data = ["pandas", "pyarrow"]
+claude = ["anthropic>=1.0"]
 tracking = [
     "mlflow>=3.1",
 ]

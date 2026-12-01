@@ -187,6 +187,63 @@ def stop(folder: Path) -> None:
     pids.unlink()
 
 
+CLAUDE_CALLS = {"calls": 0, "input_tokens": 0, "output_tokens": 0}
+
+
+def claude_complete(model: str = "claude-haiku-5-5", concurrency: int = 16) -> Complete:
+    """A `Complete` over the Anthropic API (patient simulator and matcher prompts).
+
+    Credentials come from the environment, in the SDK's own order: `ANTHROPIC_API_KEY`, then
+    `ANTHROPIC_AUTH_TOKEN` (an OAuth bearer token; short-lived, not refreshed when passed this way), then an
+    `ant auth login` profile on disk. Nothing is read from or written to the repo. `temperature` is ignored:
+    Claude Haiku 5.5 and Sonnet 5.5 answer 400 to non-default sampling values. Effort is `low`, thinking is
+    left at the model default, so replies stay short. Prompts here are a few hundred tokens, under the
+    cacheable minimum, so no `cache_control` is set. A semaphore caps concurrent requests; the SDK retries 429.
+    """
+    import threading
+
+    import anthropic
+
+    client = anthropic.Anthropic(max_retries=6, timeout=120)
+    gate = threading.BoundedSemaphore(concurrency)
+    lock = threading.Lock()
+
+    def complete(prompt: str, temperature: float, max_tokens: int) -> str:
+        with gate:
+            r = client.messages.create(
+                model=model,
+                max_tokens=max(max_tokens, 512),  # room for any thinking before the reply
+                output_config={"effort": "low"},
+                messages=[{"role": "user", "content": prompt}],
+            )
+        with lock:
+            CLAUDE_CALLS["calls"] += 1
+            CLAUDE_CALLS["input_tokens"] += r.usage.input_tokens
+            CLAUDE_CALLS["output_tokens"] += r.usage.output_tokens
+        return "".join(b.text for b in r.content if b.type == "text")  # empty on a refusal
+
+    return complete
+
+
+def make_complete(cfg: RunConfig) -> Complete:
+    """The patient simulator / matcher for this run, as chosen by `cfg.sim_backend`."""
+    if cfg.sim_backend == "anthropic":
+        if not any(os.environ.get(k) for k in ("ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN")):
+            raise SystemExit(
+                "sim_backend=anthropic needs the secret ANTHROPIC_API_KEY (or ANTHROPIC_AUTH_TOKEN for an "
+                "OAuth token) in the environment"
+            )
+        return claude_complete(cfg.sim_claude_model, cfg.sim_concurrency)
+    if cfg.sim_backend != "vllm":
+        raise SystemExit(f"unknown sim_backend {cfg.sim_backend!r}; choose vllm or anthropic")
+    return remote_complete(cfg.sim_url)
+
+
+def sim_roles(cfg: RunConfig, roles: list[str]) -> list[str]:
+    """Drop the local simulator server from `roles` when Claude plays the patient."""
+    return [r for r in roles if not (r == "sim" and cfg.sim_backend == "anthropic")]
+
+
 def remote_complete(url: str, model: str = "sim", api_key: str | None = None) -> Complete:
     """A `Complete` over an OpenAI-compatible endpoint (matcher and simulator prompts)."""
     from openai import OpenAI
