@@ -195,8 +195,8 @@ def dev_check(run: Run) -> None:
 
     from triage_gym.training.runkit.policy_eval import evaluate, save_transcripts, split_dev, summarise
 
-    servers.start(cfg, ["sim", "policy"], servers.folder(cfg))
-    complete = servers.remote_complete(cfg.sim_url)
+    servers.start(cfg, servers.sim_roles(cfg, ["sim", "policy"]), servers.folder(cfg))
+    complete = servers.make_complete(cfg)
     early, _ = split_dev(data.load_split(cfg, "dev"), cfg.early_n, cfg.final_n)
     servers.load_adapter(cfg, "sft", str(run.out / "sft" / "best"))
     policy = OpenAI(base_url=cfg.policy_url, api_key="x", timeout=600, max_retries=2)
