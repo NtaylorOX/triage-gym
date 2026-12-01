@@ -68,6 +68,9 @@ class RunConfig(BaseModel):
         0  # every n-th reward call, write a few training rollouts to transcripts/ (0 = off)
     )
     learning_rate: float = 1e-5
+    # TRL advantage scaling: "group" divides by the group's reward std (TRL default; blows up near-tie groups
+    # so a tiny cost dominates), "none" only subtracts the group mean (Dr. GRPO), "batch" uses the batch std.
+    scale_rewards: str = "group"
     lora_r: int = 16
     vllm_gpu_memory: float = 0.35
     save_every: int = 5
