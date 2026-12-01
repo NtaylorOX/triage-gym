@@ -198,7 +198,7 @@ def claude_complete(model: str = "claude-haiku-5-5", concurrency: int = 16) -> C
     `ant auth login` profile on disk. Nothing is read from or written to the repo. `temperature` is ignored:
     Claude Haiku 5.5 and Sonnet 5.5 answer 400 to non-default sampling values. Effort is `low`, thinking is
     left at the model default, so replies stay short. Prompts here are a few hundred tokens, under the
-    cacheable minimum, so no `cache_control` is set. A semaphore caps concurrent requests; the SDK retries 429.
+    cacheable minimum, so no `cache_control`. A semaphore caps concurrent requests; the SDK retries 429.
     """
     import threading
 
