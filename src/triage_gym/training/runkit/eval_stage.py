@@ -52,6 +52,7 @@ def main(run: Run) -> dict[str, dict[str, float]]:
             complete,
             thinking=cfg.agent_thinking,
             max_tokens=cfg.turn_max_tokens,
+            max_failed=cfg.max_failed_episodes,
         )
         results[name] = summarise(rows)
         (run.out / f"eval-{name}.json").write_text(

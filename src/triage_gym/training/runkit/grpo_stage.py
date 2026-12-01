@@ -89,6 +89,7 @@ def dev_early_stopping(run: Run, early_cases: list[Any], complete: Any, patience
                 complete,
                 thinking=cfg.agent_thinking,
                 max_tokens=cfg.turn_max_tokens,
+                max_failed=cfg.max_failed_episodes,
             )
             s = summarise(rows)
             save_transcripts(run.out / "transcripts" / "grpo-dev.jsonl", rows, name, limit=3)

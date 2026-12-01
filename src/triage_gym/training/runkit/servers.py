@@ -20,7 +20,9 @@ import sys
 import time
 import urllib.error
 import urllib.request
+from collections.abc import Callable
 from pathlib import Path
+from typing import Any
 from urllib.parse import urlparse
 
 from triage_gym.core.episode import Complete
@@ -187,10 +189,31 @@ def stop(folder: Path) -> None:
     pids.unlink()
 
 
-CLAUDE_CALLS = {"calls": 0, "input_tokens": 0, "output_tokens": 0}
+CLAUDE_CALLS = {"calls": 0, "input_tokens": 0, "output_tokens": 0, "retries": 0, "gave_up": 0}
+RETRY_STATUS = (429, 503, 529)  # rate limited, unavailable, overloaded
 
 
-def claude_complete(model: str = "claude-haiku-5-5", concurrency: int = 16) -> Complete:
+class ClaudeUnavailable(RuntimeError):
+    """The Claude API kept refusing (rate limit or overload) until all retries were used."""
+
+
+def retry_delay(attempt: int, retry_after: str | None, rand: float) -> float:
+    """Seconds to wait before retry number `attempt` (0-based): the `retry-after` header if sent, else
+    2, 4, 8 ... capped at 60, plus up to 25% jitter (`rand` is in [0, 1)) so parallel workers do not retry
+    in step."""
+    try:
+        base = float(retry_after) if retry_after is not None else min(60.0, 2.0 ** (attempt + 1))
+    except ValueError:
+        base = min(60.0, 2.0 ** (attempt + 1))
+    return min(base, 120.0) * (1.0 + 0.25 * rand)
+
+
+def claude_complete(
+    model: str = "claude-haiku-5-5",
+    concurrency: int = 4,
+    max_retries: int = 8,
+    sleep: Callable[[float], None] = time.sleep,
+) -> Complete:
     """A `Complete` over the Anthropic API (patient simulator and matcher prompts).
 
     Credentials come from the environment, in the SDK's own order: `ANTHROPIC_API_KEY`, then
@@ -198,24 +221,56 @@ def claude_complete(model: str = "claude-haiku-5-5", concurrency: int = 16) -> C
     `ant auth login` profile on disk. Nothing is read from or written to the repo. `temperature` is ignored:
     Claude Haiku 5.5 and Sonnet 5.5 answer 400 to non-default sampling values. Effort is `low`, thinking is
     left at the model default, so replies stay short. Prompts here are a few hundred tokens, under the
-    cacheable minimum, so no `cache_control`. A semaphore caps concurrent requests; the SDK retries 429.
+    cacheable minimum, so no `cache_control`. A semaphore caps concurrent requests. 429/503/529 are retried
+    here (`max_retries` times, exponential backoff with jitter, honouring `retry-after`); the first rate-limit
+    response also prints its `*ratelimit*` headers once, so the real limit of this credential is in the log.
+    When retries run out it raises `ClaudeUnavailable`, which callers may catch per episode.
     """
+    import random
     import threading
 
     import anthropic
 
-    client = anthropic.Anthropic(max_retries=6, timeout=120)
+    client = anthropic.Anthropic(max_retries=2, timeout=120)  # the SDK still handles connection errors
     gate = threading.BoundedSemaphore(concurrency)
     lock = threading.Lock()
+    logged: list[bool] = []
+
+    def log_limits(headers: Any) -> None:
+        with lock:
+            if logged:
+                return
+            logged.append(True)
+        shown = {
+            k: v for k, v in dict(headers).items() if "ratelimit" in k.lower() or k.lower() == "retry-after"
+        }
+        print(f"[claude] first rate-limit response, headers: {shown or 'none sent'}", flush=True)
 
     def complete(prompt: str, temperature: float, max_tokens: int) -> str:
-        with gate:
-            r = client.messages.create(
-                model=model,
-                max_tokens=max(max_tokens, 512),  # room for any thinking before the reply
-                output_config={"effort": "low"},
-                messages=[{"role": "user", "content": prompt}],
-            )
+        for attempt in range(max_retries + 1):
+            try:
+                with gate:
+                    r = client.messages.create(
+                        model=model,
+                        max_tokens=max(max_tokens, 512),  # room for any thinking before the reply
+                        output_config={"effort": "low"},
+                        messages=[{"role": "user", "content": prompt}],
+                    )
+                break
+            except Exception as e:
+                if getattr(e, "status_code", None) not in RETRY_STATUS:
+                    raise
+                headers = getattr(getattr(e, "response", None), "headers", {}) or {}
+                log_limits(headers)
+                if attempt == max_retries:
+                    with lock:
+                        CLAUDE_CALLS["gave_up"] += 1
+                    raise ClaudeUnavailable(
+                        f"Claude API still refusing after {max_retries} retries: {e}"
+                    ) from e
+                with lock:
+                    CLAUDE_CALLS["retries"] += 1
+                sleep(retry_delay(attempt, headers.get("retry-after"), random.random()))
         with lock:
             CLAUDE_CALLS["calls"] += 1
             CLAUDE_CALLS["input_tokens"] += r.usage.input_tokens
@@ -233,7 +288,7 @@ def make_complete(cfg: RunConfig) -> Complete:
                 "sim_backend=anthropic needs the secret ANTHROPIC_API_KEY (or ANTHROPIC_AUTH_TOKEN for an "
                 "OAuth token) in the environment"
             )
-        return claude_complete(cfg.sim_claude_model, cfg.sim_concurrency)
+        return claude_complete(cfg.sim_claude_model, cfg.sim_concurrency, cfg.sim_max_retries)
     if cfg.sim_backend != "vllm":
         raise SystemExit(f"unknown sim_backend {cfg.sim_backend!r}; choose vllm or anthropic")
     return remote_complete(cfg.sim_url)
