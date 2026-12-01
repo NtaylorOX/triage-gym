@@ -28,6 +28,11 @@ class RunConfig(BaseModel):
     sft_mtmed_train: str = "sft-mtmed.train.jsonl"  # MTMedDialog-derived episodes (private)
     sft_mtmed_val: str = "sft-mtmed.val.jsonl"
     sft_synthetic: str = "sft-think.jsonl"  # synthetic teacher episodes
+    # Files still missing after the local search are fetched from this private Hub dataset (needs HF_TOKEN):
+    # {file name: path in the repo}. Empty = never download.
+    sft_hub_repo: str = "NTaylor/triage-gym-data"
+    sft_hub_revision: str = "v4-2026-12-01"
+    sft_hub_files: dict[str, str] = {}
     # where things run
     trainer_gpu: int = 0  # GPU for SFT and the GRPO trainer (with its colocated vLLM)
     server_gpu: int | None = 1  # GPU for locally started servers; None = share the trainer GPU
