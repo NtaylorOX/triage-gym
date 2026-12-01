@@ -28,6 +28,11 @@ class RunConfig(BaseModel):
     sft_mtmed_train: str = "sft-mtmed.train.jsonl"  # MTMedDialog-derived episodes (private)
     sft_mtmed_val: str = "sft-mtmed.val.jsonl"
     sft_synthetic: str = "sft-think.jsonl"  # synthetic teacher episodes
+    # Files still missing after the local search are fetched from this private Hub dataset (needs HF_TOKEN):
+    # {file name: path in the repo}. Empty = never download.
+    sft_hub_repo: str = "NTaylor/triage-gym-data"
+    sft_hub_revision: str = "v4-2026-12-01"
+    sft_hub_files: dict[str, str] = {}
     # where things run
     trainer_gpu: int = 0  # GPU for SFT and the GRPO trainer (with its colocated vLLM)
     server_gpu: int | None = 1  # GPU for locally started servers; None = share the trainer GPU
@@ -48,7 +53,15 @@ class RunConfig(BaseModel):
     steps: int = 60
     generations: int = 8
     prompts_per_step: int = 2
-    max_completion: int = 4096
+    max_completion: int = 4096  # tokens over the whole episode (TRL cannot cap a single turn)
+    turn_max_tokens: int = 3000  # per-reply cap in the dev evals; GRPO's own cap is max_completion
+    mask_truncated: bool = True  # True: episodes cut off by max_completion get no gradient at all
+    # Per-episode question limit, uniform in [lo, hi] (DoctorAgent-RL: 2 to 10); None = max_questions.
+    question_budget: list[int] | None = None
+    turn_reminder: bool = False  # append "[Questions left: n]" to each patient reply
+    rollout_log_every: int = (
+        0  # every n-th reward call, write a few training rollouts to transcripts/ (0 = off)
+    )
     learning_rate: float = 1e-5
     lora_r: int = 16
     vllm_gpu_memory: float = 0.35

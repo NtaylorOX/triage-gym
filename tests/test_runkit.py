@@ -182,6 +182,7 @@ class FakePolicy:
 
     def __init__(self) -> None:
         self.n = 0
+        self.finish = "tool_calls"
         self.chat = SimpleNamespace(completions=SimpleNamespace(create=self.create))
 
     def create(self, **kw: Any) -> Any:
@@ -194,7 +195,7 @@ class FakePolicy:
             model_dump=lambda: {"id": f"c{self.n}", "type": "function"},
         )  # fmt: skip
         msg = SimpleNamespace(content="", tool_calls=[call])
-        return SimpleNamespace(choices=[SimpleNamespace(message=msg)])
+        return SimpleNamespace(choices=[SimpleNamespace(message=msg, finish_reason=self.finish)])
 
 
 def test_run_episode_plays_ask_then_dispose() -> None:
@@ -218,6 +219,7 @@ def test_transcripts_are_kept_out_of_eval_json_and_saved_as_jsonl(tmp_path: Path
     case = dev_cases()[0]
     row = run_episode(FakePolicy(), "base", case, fake_complete)
     assert row["transcript"][0]["role"] == "user" and row["transcript"][-1]["role"] == "tool"
+    assert row["truncated"] is False
     assert "transcript" not in without_transcripts([row])[0]
     out = tmp_path / "t" / "x.jsonl"
     save_transcripts(out, [row, row, row], "step5", limit=2)
@@ -238,3 +240,32 @@ def test_load_adapter_replaces_one_of_the_same_name(tmp_path: Path, monkeypatch:
     monkeypatch.setattr(servers, "_post", fake_post)
     servers.load_adapter(make_cfg(tmp_path), "sft", str(tmp_path))
     assert calls == ["/unload_lora_adapter", "/load_lora_adapter"]
+
+
+def test_run_episode_flags_a_reply_cut_off_by_the_token_cap() -> None:
+    policy = FakePolicy()
+    policy.finish = "length"
+    case = dev_cases()[0]
+    row = run_episode(policy, "base", case, fake_complete, max_tokens=64)
+    assert row["truncated"] is True
+
+
+def test_missing_sft_file_comes_from_the_hub(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    import huggingface_hub
+
+    for name in ("sft-mtmed.train.jsonl", "sft-mtmed.val.jsonl"):
+        (tmp_path / "in").mkdir(exist_ok=True)
+        (tmp_path / "in" / name).write_text("{}\n")
+    (tmp_path / "hub.jsonl").write_text("{}\n")
+    asked: list[str] = []
+
+    def fake(repo: str, path: str, **kw: object) -> str:
+        asked.append(path)
+        return str(tmp_path / "hub.jsonl")
+
+    monkeypatch.setattr(huggingface_hub, "hf_hub_download", fake)
+    cfg = make_cfg(
+        tmp_path, sft_data_dirs=[str(tmp_path / "in")], sft_hub_files={"sft-think.jsonl": "current/x.jsonl"}
+    )
+    files = data.find_sft_files(cfg, tmp_path / "sft-data")
+    assert asked == ["current/x.jsonl"] and files["sft-think.jsonl"].exists()
