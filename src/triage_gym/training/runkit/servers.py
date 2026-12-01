@@ -270,6 +270,14 @@ def claude_complete(
                     ) from e
                 with lock:
                     CLAUDE_CALLS["retries"] += 1
+                    hint = CLAUDE_CALLS["retries"] == 20
+                if hint:
+                    print(
+                        "[claude] 20 rate-limit retries so far: the credential is being throttled. Lower "
+                        "sim_concurrency (try 2), use an API key instead of an OAuth token, or set "
+                        "sim_backend=vllm to use the local Qwen patient.",
+                        flush=True,
+                    )
                 sleep(retry_delay(attempt, headers.get("retry-after"), random.random()))
         with lock:
             CLAUDE_CALLS["calls"] += 1

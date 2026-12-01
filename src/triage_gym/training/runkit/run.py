@@ -145,7 +145,8 @@ class Run:
         )
         shutil.copytree(tmp / self.prefix, self.out, dirs_exist_ok=True)
         print(
-            f"resumed {self.run_id} | SFT checkpoint: {last_checkpoint(self.out / 'sft')}"
+            f"resumed {self.run_id} | finished SFT adapter: {(self.out / 'sft' / 'best' / 'DONE').exists()}"
+            f" | last SFT checkpoint folder: {last_checkpoint(self.out / 'sft')}"
             f" | GRPO checkpoint: {last_checkpoint(self.out / 'grpo')}",
             flush=True,
         )
