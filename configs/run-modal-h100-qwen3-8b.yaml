@@ -16,6 +16,10 @@ vllm_gpu_memory: 0.30   # 8B weights 16.4 GB + KV cache, inside the trainer proc
 sim_gpu_memory: 0.12    # 1.7B weights 3.4 GB + KV cache
 policy_gpu_memory: 0.45 # only used by scripts/eval.py, when the trainer has exited
 max_completion: 3072
+mask_truncated: false     # short-episode settings from run-kaggle-t4x2-grpo-short.yaml (PR #35)
+question_budget: [4, 10]
+turn_reminder: true
+rollout_log_every: 5
 generations: 8
 prompts_per_step: 2
 learning_rate: 1.0e-5
