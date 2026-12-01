@@ -305,3 +305,62 @@ def test_claude_complete_sends_no_sampling_params_and_joins_text_blocks(
     assert complete("Do you have a fever?", 0.7, 80) == "No fever."
     assert "temperature" not in seen and seen["max_tokens"] == 512 and seen["model"] == "claude-haiku-5-5"
     assert servers.CLAUDE_CALLS["calls"] == before["calls"] + 1
+
+
+def test_claude_retries_rate_limits_then_gives_up(
+    monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]
+) -> None:
+    import sys
+
+    class RateLimited(Exception):
+        status_code = 429
+        response = SimpleNamespace(
+            headers={"retry-after": "3", "anthropic-ratelimit-requests-remaining": "0"}
+        )
+
+    calls = {"n": 0, "fail_first": 2}
+
+    class FakeMessages:
+        def create(self, **kw: Any) -> Any:
+            calls["n"] += 1
+            if calls["n"] <= calls["fail_first"]:
+                raise RateLimited("slow down")
+            return SimpleNamespace(
+                content=[SimpleNamespace(type="text", text="ok")],
+                usage=SimpleNamespace(input_tokens=1, output_tokens=1),
+            )
+
+    fake = SimpleNamespace(Anthropic=lambda **kw: SimpleNamespace(messages=FakeMessages()))
+    monkeypatch.setitem(sys.modules, "anthropic", fake)
+    waits: list[float] = []
+    complete = servers.claude_complete("m", concurrency=1, max_retries=3, sleep=waits.append)
+    assert complete("q", 0.0, 10) == "ok" and calls["n"] == 3
+    assert len(waits) == 2 and all(3.0 <= w <= 3.75 for w in waits)  # retry-after honoured, plus jitter
+    assert capsys.readouterr().out.count("first rate-limit response") == 1  # headers are logged once
+    calls.update(n=0, fail_first=99)
+    with pytest.raises(servers.ClaudeUnavailable):
+        complete("q", 0.0, 10)
+
+
+def test_retry_delay_backs_off_and_caps() -> None:
+    assert servers.retry_delay(0, None, 0.0) == 2.0 and servers.retry_delay(3, None, 0.0) == 16.0
+    assert servers.retry_delay(10, None, 0.0) == 60.0
+    assert servers.retry_delay(0, "7", 1.0) == 8.75
+
+
+def test_evaluate_skips_unavailable_episodes_but_not_many(monkeypatch: pytest.MonkeyPatch) -> None:
+    from triage_gym.training.runkit import policy_eval
+
+    cases = [SimpleNamespace(id=f"c{i}") for i in range(10)]
+
+    def fake_run(policy: Any, model: str, c: Any, complete: Any, **kw: Any) -> dict[str, Any]:
+        if c.id in bad:
+            raise servers.ClaudeUnavailable("rate limited")
+        return {"reward": 1.0}
+
+    monkeypatch.setattr(policy_eval, "run_episode", fake_run)
+    bad = {"c0"}
+    assert len(policy_eval.evaluate(None, "m", cases, None, max_failed=0.1)) == 9  # type: ignore[arg-type]
+    bad = {"c0", "c1"}
+    with pytest.raises(RuntimeError):
+        policy_eval.evaluate(None, "m", cases, None, max_failed=0.1)  # type: ignore[arg-type]

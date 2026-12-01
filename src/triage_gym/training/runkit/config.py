@@ -21,7 +21,9 @@ class RunConfig(BaseModel):
     # Anthropic API; needs ANTHROPIC_API_KEY, or ANTHROPIC_AUTH_TOKEN for an OAuth token; see servers.py).
     sim_backend: str = "vllm"
     sim_claude_model: str = "claude-haiku-5-5"
-    sim_concurrency: int = 16  # most Claude calls in flight at once, to stay under rate limits
+    sim_concurrency: int = 4  # most Claude calls in flight at once, to stay under rate limits
+    sim_max_retries: int = 8  # retries of a 429/503/529 from the Claude API, with backoff
+    max_failed_episodes: float = 0.1  # dev evals: more failed episodes than this share stops the run
     agent_thinking: bool = True  # Qwen3 thinking mode for the agent (simulator is always non-thinking)
     precision: str = "fp16"  # "fp16" (T4 has no bf16) or "bf16"
     # data

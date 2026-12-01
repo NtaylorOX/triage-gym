@@ -144,14 +144,31 @@ def evaluate(
     thinking: bool = True,
     max_tokens: int = 3000,
     workers: int = 16,
+    max_failed: float = 0.1,
 ) -> list[dict[str, Any]]:
+    """Run the cases in parallel. An episode whose patient simulator stays unavailable (API rate limit) is
+    left out and counted; if more than `max_failed` of the cases fail, raise instead of reporting a number."""
+    from triage_gym.training.runkit.servers import ClaudeUnavailable
+
+    def one(c: Case) -> dict[str, Any] | None:
+        try:
+            return run_episode(policy, model, c, complete, thinking=thinking, max_tokens=max_tokens)
+        except ClaudeUnavailable as e:
+            print(f"[eval] episode {c.id} failed: {e}", flush=True)
+            return None
+
     with ThreadPoolExecutor(workers) as pool:
-        return list(
-            pool.map(
-                lambda c: run_episode(policy, model, c, complete, thinking=thinking, max_tokens=max_tokens),
-                cases,
-            )
+        results = list(pool.map(one, cases))
+    rows = [r for r in results if r is not None]
+    failed = len(results) - len(rows)
+    if failed:
+        print(
+            f"[eval] {failed} of {len(results)} episodes failed (simulator unavailable) and are not scored",
+            flush=True,
         )
+    if failed > max_failed * len(results) or not rows:
+        raise RuntimeError(f"{failed} of {len(results)} eval episodes failed; not reporting a partial result")
+    return rows
 
 
 def summarise(rows: Sequence[dict[str, Any]]) -> dict[str, float]:

@@ -201,7 +201,13 @@ def dev_check(run: Run) -> None:
     servers.load_adapter(cfg, "sft", str(run.out / "sft" / "best"))
     policy = OpenAI(base_url=cfg.policy_url, api_key="x", timeout=600, max_retries=2)
     rows = evaluate(
-        policy, "sft", early, complete, thinking=cfg.agent_thinking, max_tokens=cfg.turn_max_tokens
+        policy,
+        "sft",
+        early,
+        complete,
+        thinking=cfg.agent_thinking,
+        max_tokens=cfg.turn_max_tokens,
+        max_failed=cfg.max_failed_episodes,
     )
     s = summarise(rows)
     save_transcripts(run.out / "transcripts" / "sft-dev.jsonl", rows, "sft", limit=3)
