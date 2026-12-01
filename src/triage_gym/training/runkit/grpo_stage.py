@@ -147,6 +147,7 @@ def grpo_config(cfg: RunConfig, run: Run, report_to: list[str], from_sft: bool) 
         num_generations=cfg.generations,
         max_completion_length=cfg.max_completion,
         learning_rate=cfg.learning_rate,
+        scale_rewards=cfg.scale_rewards,
         beta=0.0,  # no KL penalty to the base model
         use_vllm=True,
         vllm_mode="colocate",  # vLLM inside this process, on the trainer GPU

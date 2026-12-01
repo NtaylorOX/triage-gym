@@ -20,6 +20,7 @@ mask_truncated: false
 question_budget: [4, 10]
 turn_reminder: true
 rollout_log_every: 5
+scale_rewards: none         # see docs/grpo-diagnosis-8b.md (PR #40): group std scaling lets a 0.03 question cost dominate
 trainer_gpu: 0
 server_gpu: 1
 steps: 20
