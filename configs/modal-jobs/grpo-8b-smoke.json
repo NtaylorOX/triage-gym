@@ -19,5 +19,5 @@
   ],
   "run_id": "grpo-8b-smoke",
   "expected_hours": 1.0,
-  "command": "python scripts/pipeline.py --config configs/run-modal-h100-qwen3-8b.yaml --smoke"
+  "command": "python scripts/pipeline.py --config configs/run-modal-h100-qwen3-8b.yaml --smoke --set eval_every=0"
 }

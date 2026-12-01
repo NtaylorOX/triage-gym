@@ -18,6 +18,6 @@
     "tensorboard"
   ],
   "run_id": "grpo-8b-full",
-  "expected_hours": 4.0,
+  "expected_hours": 3.0,
   "command": "python scripts/pipeline.py --config configs/run-modal-h100-qwen3-8b.yaml"
 }

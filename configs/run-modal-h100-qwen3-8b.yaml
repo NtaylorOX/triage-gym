@@ -21,13 +21,13 @@ question_budget: [4, 10]
 turn_reminder: true
 rollout_log_every: 5
 generations: 8
-prompts_per_step: 2
+prompts_per_step: 4
 learning_rate: 1.0e-5
 lora_r: 16
-steps: 40
+steps: 100
 save_every: 5
 eval_every: 0
 final_n: 60
-time_budget_h: 3.3      # graceful stop and backup, well inside the 4 h Modal timeout
+time_budget_h: 2.5      # graceful stop and backup, inside the 3 h Modal timeout
 hf_repo: NTaylor/triage-gym-checkpoints
 hf_prefix: modal-runs
