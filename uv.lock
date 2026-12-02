@@ -8795,6 +8795,9 @@ dependencies = [
 ]
 
 [package.optional-dependencies]
+claude = [
+    { name = "anthropic" },
+]
 data = [
     { name = "pandas" },
     { name = "pyarrow" },
@@ -8834,6 +8837,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "accelerate", marker = "extra == 'train'" },
+    { name = "anthropic", marker = "extra == 'claude'", specifier = ">=1.0" },
     { name = "bitsandbytes", marker = "extra == 'train'" },
     { name = "datasets", marker = "extra == 'sanity'" },
     { name = "flash-linear-attention", marker = "extra == 'sanity'" },
@@ -8854,7 +8858,7 @@ requires-dist = [
     { name = "trl", marker = "extra == 'train'" },
     { name = "vllm", marker = "extra == 'sanity'" },
 ]
-provides-extras = ["gpu", "train", "sanity", "data", "tracking"]
+provides-extras = ["gpu", "train", "sanity", "data", "claude", "tracking"]
 
 [package.metadata.requires-dev]
 dev = [

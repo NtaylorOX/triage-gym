@@ -342,6 +342,53 @@ def test_claude_retries_rate_limits_then_gives_up(
         complete("q", 0.0, 10)
 
 
+def test_openai_backend_skips_sim_server_needs_key_and_never_forces_tools(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    import sys
+
+    cfg = make_cfg(tmp_path, sim_backend="openai", sim_openai_key_env="FAKE_SIM_KEY")
+    assert servers.sim_roles(cfg, ["sim", "policy"]) == ["policy"]
+    monkeypatch.delenv("FAKE_SIM_KEY", raising=False)
+    with pytest.raises(SystemExit, match="FAKE_SIM_KEY"):
+        servers.make_complete(cfg)
+
+    class Busy(Exception):
+        status_code = 429
+        response = SimpleNamespace(headers={})
+
+    seen: list[dict[str, Any]] = []
+
+    class FakeCompletions:
+        def create(self, **kw: Any) -> Any:
+            seen.append(kw)
+            if len(seen) == 1:
+                raise Busy("slow down")
+            msg = SimpleNamespace(content="No fever.")
+            return SimpleNamespace(
+                choices=[SimpleNamespace(message=msg)],
+                usage=SimpleNamespace(prompt_tokens=5, completion_tokens=2),
+            )
+
+    fake = SimpleNamespace(
+        OpenAI=lambda **kw: SimpleNamespace(chat=SimpleNamespace(completions=FakeCompletions()))
+    )
+    monkeypatch.setitem(sys.modules, "openai", fake)
+    waits: list[float] = []
+    complete = servers.openai_complete("http://x/v1", "m", "k", max_retries=2, sleep=waits.append)
+    assert complete("Fever?", 0.7, 80) == "No fever." and len(seen) == 2 and len(waits) == 1
+    assert "tool_choice" not in seen[1] and seen[1]["extra_body"] == {
+        "chat_template_kwargs": {"enable_thinking": False}
+    }
+    paced: list[float] = []
+    complete = servers.openai_complete(
+        "http://x/v1", "m", "k", max_rpm=30, sleep=paced.append, clock=lambda: 0.0
+    )
+    complete("a", 0.7, 10)
+    complete("b", 0.7, 10)
+    assert paced == [2.0]  # second call waits one 60/30 s slot
+
+
 def test_retry_delay_backs_off_and_caps() -> None:
     assert servers.retry_delay(0, None, 0.0) == 2.0 and servers.retry_delay(3, None, 0.0) == 16.0
     assert servers.retry_delay(10, None, 0.0) == 60.0

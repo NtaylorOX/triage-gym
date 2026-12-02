@@ -288,6 +288,76 @@ def claude_complete(
     return complete
 
 
+def openai_complete(
+    base_url: str,
+    model: str,
+    api_key: str,
+    concurrency: int = 4,
+    max_retries: int = 8,
+    thinking: bool = False,
+    max_rpm: int = 0,
+    sleep: Callable[[float], None] = time.sleep,
+    clock: Callable[[], float] = time.monotonic,
+) -> Complete:
+    """A `Complete` over any OpenAI-compatible API (patient simulator and matcher prompts), with the same
+    retry-with-backoff as `claude_complete` on 429/503, plus an optional `max_rpm` pacer. `tool_choice` is
+    never sent. Unless `thinking`, `chat_template_kwargs.enable_thinking=false` is sent so reasoning models
+    do not spend the token budget before answering (an empty reply is returned as an empty string)."""
+    import random
+    import threading
+
+    from openai import OpenAI
+
+    client = OpenAI(base_url=base_url, api_key=api_key, timeout=120, max_retries=2)
+    gate = threading.BoundedSemaphore(concurrency)
+    lock = threading.Lock()
+    next_slot = [0.0]
+    extra = {} if thinking else {"chat_template_kwargs": {"enable_thinking": False}}
+
+    def pace() -> None:
+        if max_rpm <= 0:
+            return
+        with lock:
+            now = clock()
+            at = max(now, next_slot[0])
+            next_slot[0] = at + 60.0 / max_rpm
+        if at > now:
+            sleep(at - now)
+
+    def complete(prompt: str, temperature: float, max_tokens: int) -> str:
+        for attempt in range(max_retries + 1):
+            try:
+                pace()
+                with gate:
+                    r = client.chat.completions.create(
+                        model=model,
+                        messages=[{"role": "user", "content": prompt}],
+                        temperature=temperature,
+                        max_tokens=max_tokens,
+                        extra_body=extra,
+                    )
+                break
+            except Exception as e:
+                if getattr(e, "status_code", None) not in RETRY_STATUS:
+                    raise
+                headers = getattr(getattr(e, "response", None), "headers", {}) or {}
+                if attempt == max_retries:
+                    with lock:
+                        CLAUDE_CALLS["gave_up"] += 1
+                    raise ClaudeUnavailable(f"{model} still refusing after {max_retries} retries: {e}") from e
+                with lock:
+                    CLAUDE_CALLS["retries"] += 1
+                sleep(retry_delay(attempt, headers.get("retry-after"), random.random()))
+        with lock:
+            CLAUDE_CALLS["calls"] += 1
+            if r.usage is not None:
+                CLAUDE_CALLS["input_tokens"] += r.usage.prompt_tokens
+                CLAUDE_CALLS["output_tokens"] += r.usage.completion_tokens
+        return r.choices[0].message.content or ""
+
+    return complete
+
+
 def make_complete(cfg: RunConfig) -> Complete:
     """The patient simulator / matcher for this run, as chosen by `cfg.sim_backend`."""
     if cfg.sim_backend == "anthropic":
@@ -297,14 +367,29 @@ def make_complete(cfg: RunConfig) -> Complete:
                 "OAuth token) in the environment"
             )
         return claude_complete(cfg.sim_claude_model, cfg.sim_concurrency, cfg.sim_max_retries)
+    if cfg.sim_backend == "openai":
+        key = os.environ.get(cfg.sim_openai_key_env)
+        if not key:
+            raise SystemExit(
+                f"sim_backend=openai needs the secret {cfg.sim_openai_key_env} in the environment"
+            )
+        return openai_complete(
+            cfg.sim_openai_base_url,
+            cfg.sim_openai_model,
+            key,
+            cfg.sim_concurrency,
+            cfg.sim_max_retries,
+            cfg.sim_openai_thinking,
+            cfg.sim_max_rpm,
+        )
     if cfg.sim_backend != "vllm":
-        raise SystemExit(f"unknown sim_backend {cfg.sim_backend!r}; choose vllm or anthropic")
+        raise SystemExit(f"unknown sim_backend {cfg.sim_backend!r}; choose vllm, anthropic or openai")
     return remote_complete(cfg.sim_url)
 
 
 def sim_roles(cfg: RunConfig, roles: list[str]) -> list[str]:
-    """Drop the local simulator server from `roles` when Claude plays the patient."""
-    return [r for r in roles if not (r == "sim" and cfg.sim_backend == "anthropic")]
+    """Drop the local simulator server from `roles` when an API plays the patient."""
+    return [r for r in roles if not (r == "sim" and cfg.sim_backend in ("anthropic", "openai"))]
 
 
 def remote_complete(url: str, model: str = "sim", api_key: str | None = None) -> Complete:

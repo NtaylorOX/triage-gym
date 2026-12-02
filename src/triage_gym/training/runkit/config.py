@@ -19,8 +19,15 @@ class RunConfig(BaseModel):
     sim_model: str = "Qwen/Qwen3-1.7B"  # the frozen patient simulator and fact matcher
     # Patient simulator and matcher backend: "vllm" (sim_model on sim_url) or "anthropic" (Claude through the
     # Anthropic API; needs ANTHROPIC_API_KEY, or ANTHROPIC_AUTH_TOKEN for an OAuth token; see servers.py).
-    sim_backend: str = "vllm"
+    sim_backend: str = "vllm"  # or "openai": any OpenAI-compatible API (e.g. NVIDIA), see sim_openai_*
     sim_claude_model: str = "claude-haiku-5-5"
+    sim_openai_base_url: str = "https://integrate.api.nvidia.com/v1"
+    sim_openai_model: str = "nvidia/nemotron-3-ultra-550b-a55b"
+    sim_openai_key_env: str = "NVIDIA_API_KEY"  # name of the env var holding the key, never the key itself
+    sim_openai_thinking: bool = (
+        False  # False sends chat_template_kwargs enable_thinking=false (short replies)
+    )
+    sim_max_rpm: int = 0  # cap on requests per minute for the openai backend; 0 = no cap. NVIDIA free: ~15
     sim_concurrency: int = 4  # most Claude calls in flight at once, to stay under rate limits
     sim_max_retries: int = 8  # retries of a 429/503/529 from the Claude API, with backoff
     max_failed_episodes: float = 0.1  # dev evals: more failed episodes than this share stops the run
