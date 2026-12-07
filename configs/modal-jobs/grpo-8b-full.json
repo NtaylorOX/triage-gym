@@ -1,0 +1,23 @@
+{
+  "hub_repo": "NTaylor/triage-gym-checkpoints",
+  "repo_ref": "main",
+  "gpu": "H100",
+  "modal_secret": "triage-gym",
+  "pip_extras": [
+    "train"
+  ],
+  "build_pip": [
+    "vllm==0.32.0",
+    "trl==1.16.0",
+    "transformers==5.19.0",
+    "peft==0.21.2",
+    "accelerate==1.15.0",
+    "datasets==5.1.0",
+    "openai==3.37.0",
+    "mlflow==3.17.2",
+    "tensorboard"
+  ],
+  "run_id": "grpo-8b-full",
+  "expected_hours": 3.0,
+  "command": "python scripts/pipeline.py --config configs/run-modal-h100-qwen3-8b.yaml"
+}

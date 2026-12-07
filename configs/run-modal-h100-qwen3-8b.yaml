@@ -1,0 +1,33 @@
+# One 80 GB GPU on Modal (H100): Qwen3-8B policy (LoRA GRPO, vLLM colocated in the trainer process) and the Qwen3-1.7B
+# patient simulator as a second vLLM server on the same card. No SFT, thinking off (first-trial settings), no dev eval
+# during training (a third vLLM for the 8B policy does not fit next to the other two); scripts/eval.py scores base vs
+# tuned afterwards. Plan and cost estimate: docs/modal-7b-grpo.md. Not run on a GPU yet.
+model: Qwen/Qwen3-8B
+sim_model: Qwen/Qwen3-1.7B
+precision: bf16
+agent_thinking: false
+sft: false
+continue_from_sft: false
+trainer_gpu: 0
+server_gpu: null
+sim_url: http://localhost:8001/v1
+policy_url: http://localhost:8002/v1
+vllm_gpu_memory: 0.30   # 8B weights 16.4 GB + KV cache, inside the trainer process; slept during the optimiser step
+sim_gpu_memory: 0.12    # 1.7B weights 3.4 GB + KV cache
+policy_gpu_memory: 0.45 # only used by scripts/eval.py, when the trainer has exited
+max_completion: 3072
+mask_truncated: false     # short-episode settings from run-kaggle-t4x2-grpo-short.yaml (PR #35)
+question_budget: [4, 10]
+turn_reminder: true
+rollout_log_every: 5
+generations: 8
+prompts_per_step: 4
+learning_rate: 1.0e-5
+lora_r: 16
+steps: 100
+save_every: 5
+eval_every: 0
+final_n: 60
+time_budget_h: 2.5      # graceful stop and backup, inside the 3 h Modal timeout
+hf_repo: NTaylor/triage-gym-checkpoints
+hf_prefix: modal-runs

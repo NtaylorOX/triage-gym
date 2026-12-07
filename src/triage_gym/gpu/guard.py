@@ -22,6 +22,11 @@ MAX_JOB_HOURS = 6.0
 MAX_JOB_USD = 12.0
 MARGIN = 1.25
 ALLOWED_GPUS = frozenset({"T4", "L4", "A10", "L40S", "A100-40GB"})
+# 80 GB cards are for 7B-8B GRPO (policy + colocated vLLM + simulator on one GPU). They get their own, shorter
+# limits: at most BIG_MAX_JOB_HOURS and BIG_MAX_JOB_USD worst case per job, and the monthly cap still applies.
+BIG_GPUS = frozenset({"A100-80GB", "H100"})
+BIG_MAX_JOB_HOURS = 4.5
+BIG_MAX_JOB_USD = 22.0
 
 
 class SpendGuardError(RuntimeError):
@@ -35,15 +40,15 @@ def estimate(spec: JobSpec) -> float:
 
 def check(spec: JobSpec, month_to_date: float) -> float:
     """Return the job estimate, or raise SpendGuardError saying why the launch is refused."""
-    if spec.gpu not in ALLOWED_GPUS:
-        raise SpendGuardError(f"GPU {spec.gpu!r} is not in the allowlist {sorted(ALLOWED_GPUS)}")
-    if spec.expected_hours > MAX_JOB_HOURS:
-        raise SpendGuardError(
-            f"expected_hours {spec.expected_hours} exceeds the {MAX_JOB_HOURS} h per-job limit"
-        )
+    big = spec.gpu in BIG_GPUS
+    if spec.gpu not in ALLOWED_GPUS | BIG_GPUS:
+        raise SpendGuardError(f"GPU {spec.gpu!r} is not in the allowlist {sorted(ALLOWED_GPUS | BIG_GPUS)}")
+    max_hours, max_usd = (BIG_MAX_JOB_HOURS, BIG_MAX_JOB_USD) if big else (MAX_JOB_HOURS, MAX_JOB_USD)
+    if spec.expected_hours > max_hours:
+        raise SpendGuardError(f"expected_hours {spec.expected_hours} exceeds the {max_hours} h per-job limit")
     cost = estimate(spec)
-    if cost > MAX_JOB_USD:
-        raise SpendGuardError(f"estimated ${cost} exceeds the ${MAX_JOB_USD} per-job limit")
+    if cost > max_usd:
+        raise SpendGuardError(f"estimated ${cost} exceeds the ${max_usd} per-job limit")
     if month_to_date + cost > MONTHLY_CAP_USD:
         raise SpendGuardError(
             f"month-to-date ${month_to_date:.2f} + ${cost} would pass the ${MONTHLY_CAP_USD:.0f} cap"
