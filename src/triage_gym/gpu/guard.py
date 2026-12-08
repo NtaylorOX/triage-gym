@@ -21,7 +21,7 @@ MONTHLY_CAP_USD = 25.0
 MAX_JOB_HOURS = 6.0
 MAX_JOB_USD = 12.0
 MARGIN = 1.25
-ALLOWED_GPUS = frozenset({"T4", "L4", "A10", "L40S", "A100-40GB"})
+ALLOWED_GPUS = frozenset({"T4", "L4", "A10", "L40S", "A100-40GB", "A100-80GB"})
 
 
 class SpendGuardError(RuntimeError):
