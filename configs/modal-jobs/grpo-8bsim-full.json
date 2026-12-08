@@ -1,0 +1,23 @@
+{
+  "hub_repo": "NTaylor/triage-gym-checkpoints",
+  "repo_ref": "main",
+  "gpu": "L40S",
+  "modal_secret": "triage-gym",
+  "pip_extras": [
+    "train"
+  ],
+  "build_pip": [
+    "vllm==0.32.0",
+    "trl==1.16.0",
+    "transformers==5.19.0",
+    "peft==0.21.2",
+    "accelerate==1.15.0",
+    "datasets==5.1.0",
+    "openai==3.37.0",
+    "mlflow==3.17.2",
+    "tensorboard"
+  ],
+  "run_id": "grpo-8bsim-full",
+  "expected_hours": 3.2,
+  "command": "python -m triage_gym.training.rl --config configs/run-modal-l40s-8b-sim.yaml --set steps=40 --set prompts_per_step=4 --set eval_every=10 --set final_n=32 --set time_budget_h=2.6 --set vllm_gpu_memory=0.22"
+}
