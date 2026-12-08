@@ -18,6 +18,6 @@
     "tensorboard"
   ],
   "run_id": "grpo-4b-8bsim",
-  "expected_hours": 2.6,
-  "command": "python -m triage_gym.training.rl --config configs/run-modal-l40s-8b-sim.yaml --set model=Qwen/Qwen3-4B --set steps=40 --set prompts_per_step=4 --set eval_every=10 --set final_n=64 --set time_budget_h=2.0 --set sim_gpu_memory=0.20 --set policy_gpu_memory=0.18 --set vllm_gpu_memory=0.25 --set hf_prefix=modal-runs"
+  "expected_hours": 1.95,
+  "command": "python -m triage_gym.training.rl --config configs/run-modal-l40s-8b-sim.yaml --set model=Qwen/Qwen3-4B --set steps=30 --set prompts_per_step=4 --set eval_every=10 --set final_n=48 --set time_budget_h=1.15 --set sim_gpu_memory=0.20 --set policy_gpu_memory=0.18 --set vllm_gpu_memory=0.25 --set hf_prefix=modal-runs"
 }
