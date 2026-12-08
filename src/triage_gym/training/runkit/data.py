@@ -78,6 +78,20 @@ def in_validation(case_id: str) -> bool:
     return int(hashlib.sha1(case_id.encode()).hexdigest(), 16) % 100 < 5
 
 
+CLOSING_TURN = "Your triage decision has been recorded. Please follow the advice above."
+
+
+def add_closing_turn(row: dict[str, Any]) -> dict[str, Any]:
+    """The episode with a short sign-off after the final `dispose` reply, so the model learns to end its turn.
+
+    Episodes that already end in an assistant message, or do not end in a `dispose` reply, are left alone.
+    """
+    last = row["messages"][-1] if row["messages"] else {}
+    if last.get("role") != "tool" or last.get("name") != "dispose":
+        return row
+    return {**row, "messages": [*row["messages"], {"role": "assistant", "content": CLOSING_TURN}]}
+
+
 def sft_splits(
     cfg: RunConfig, files: dict[str, Path], smoke: bool
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
@@ -86,6 +100,8 @@ def sft_splits(
     )
     train = mtmed_train + [r for r in synthetic if not in_validation(r["case_id"])]
     val = mtmed_val + [r for r in synthetic if in_validation(r["case_id"])]
+    if cfg.sft_closing_turn:
+        train, val = [add_closing_turn(r) for r in train], [add_closing_turn(r) for r in val]
     random.Random(cfg.seed).shuffle(train)
     return (train[:48], val[:12]) if smoke else (train, val)
 

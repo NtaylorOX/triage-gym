@@ -35,6 +35,9 @@ class RunConfig(BaseModel):
     sft_mtmed_train: str = "sft-mtmed.train.jsonl"  # MTMedDialog-derived episodes (private)
     sft_mtmed_val: str = "sft-mtmed.val.jsonl"
     sft_synthetic: str = "sft-think.jsonl"  # synthetic teacher episodes
+    # Append a short assistant sign-off after the `dispose` reply in every SFT episode. Without it the model
+    # never learns to stop after deciding and calls `dispose` again or rambles until the token cap.
+    sft_closing_turn: bool = True
     # Files still missing after the local search are fetched from this private Hub dataset (needs HF_TOKEN):
     # {file name: path in the repo}. Empty = never download.
     sft_hub_repo: str = "NTaylor/triage-gym-data"
