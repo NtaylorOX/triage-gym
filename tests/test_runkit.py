@@ -388,3 +388,19 @@ def test_rl_entry_dispatches_to_shared_stages(monkeypatch: pytest.MonkeyPatch) -
     assert seen[0][0] == "all" and seen[0][1][-3:] == ["triage_gym.training.rl", "--stage", "grpo"]
     assert seen[0][2] == ["--config", "c.yaml", "--smoke"]
     assert seen[1] == ("sft", [], ["--config", "c.yaml"])
+
+
+def test_closing_turn_added_once_after_dispose() -> None:
+    ep: dict[str, Any] = {
+        "messages": [
+            {"role": "user", "content": "hi"},
+            {"role": "assistant", "content": "", "tool_calls": []},
+            {"role": "tool", "name": "dispose", "content": "Decision recorded."},
+        ]
+    }
+    done = data.add_closing_turn(ep)
+    assert done["messages"][-1] == {"role": "assistant", "content": data.CLOSING_TURN}
+    assert len(ep["messages"]) == 3  # the input is not changed
+    assert data.add_closing_turn(done) is done  # already ends in an assistant turn
+    ask = {"messages": [{"role": "tool", "name": "ask", "content": "x"}]}
+    assert data.add_closing_turn(ask) is ask
