@@ -1,6 +1,13 @@
 """GRPO on the triage environment, from the base model, with the simulator on a remote vLLM endpoint.
 
-    python -m triage_gym.training.rl configs/triage-grpo-qwen35-2b.yaml
+    python -m triage_gym.training.rl configs/triage-grpo-qwen35-2b.yaml            (older, GRPO only)
+    python -m triage_gym.training.rl --config configs/run-modal-l40s-8b-sim.yaml   (the shared recipe)
+
+With `--config` this is Modal's entry to the same recipe Kaggle runs: SFT warm start, GRPO with dev
+evaluation and early stopping, final evaluation. The stages are the `triage_gym.training.runkit` functions
+(one implementation of the recipe, one YAML schema, `RunConfig`); this module only chooses how they are
+launched here (`--stage sft|grpo|eval|all`, default all, each stage its own process). Everything below is
+the older GRPO-only path with a remote Qwen3-30B simulator, kept for its configs.
 
 The matcher and the patient simulator are one Qwen3-30B-A3B server (gpu/vllm_serve.py, deployed on Modal),
 reached with `MODAL_BASE_URL` and `MODAL_API_KEY`. TRL's tool loop is patched to run all `ask` calls of a
@@ -15,6 +22,7 @@ from __future__ import annotations
 import argparse
 import os
 import random
+import sys
 import time
 from collections.abc import Callable
 from pathlib import Path
@@ -132,10 +140,28 @@ def time_budget(minutes: float, clock: Callable[[], float] = time.monotonic) -> 
     return TimeBudget()
 
 
+def shared_main(argv: list[str]) -> int:
+    """The shared recipe (`runkit` stages) from a `RunConfig` YAML given with `--config`."""
+    from triage_gym.training.runkit import cli
+
+    ap = argparse.ArgumentParser(add_help=False)
+    ap.add_argument("--stage", choices=[*cli.STAGES, "all"], default="all")
+    a, rest = ap.parse_known_args(argv)
+    doc = __doc__ or ""
+    if a.stage == "all":
+        return cli.pipeline(
+            doc, lambda s: [sys.executable, "-m", "triage_gym.training.rl", "--stage", s], rest
+        )
+    return cli.run_stage(a.stage, doc, rest)
+
+
 def main(argv: list[str] | None = None) -> int:
+    args = sys.argv[1:] if argv is None else argv
+    if "--config" in args:
+        return shared_main(args)
     ap = argparse.ArgumentParser()
     ap.add_argument("config", type=Path)
-    cfg = RlConfig.model_validate(yaml.safe_load(ap.parse_args(argv).config.read_text()))
+    cfg = RlConfig.model_validate(yaml.safe_load(ap.parse_args(args).config.read_text()))
     if "heldout" in cfg.cases_dir:
         raise SystemExit("held-out cases must never be used for training")
     run_id, repo = os.environ.get("TRIAGE_RUN_ID"), os.environ.get("TRIAGE_HUB_REPO")

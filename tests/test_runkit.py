@@ -364,3 +364,27 @@ def test_evaluate_skips_unavailable_episodes_but_not_many(monkeypatch: pytest.Mo
     bad = {"c0", "c1"}
     with pytest.raises(RuntimeError):
         policy_eval.evaluate(None, "m", cases, None, max_failed=0.1)  # type: ignore[arg-type]
+
+
+def test_rl_entry_dispatches_to_shared_stages(monkeypatch: pytest.MonkeyPatch) -> None:
+    """`rl.py --config` runs the runkit stages (all, or one with --stage); a bare path is the old path."""
+    from triage_gym.training import rl
+    from triage_gym.training.runkit import cli
+
+    seen: list[tuple[str, list[str], list[str]]] = []
+
+    def fake_pipeline(doc: str, launch: object, argv: list[str]) -> int:
+        seen.append(("all", launch("grpo"), argv))  # type: ignore[operator]
+        return 0
+
+    def fake_stage(name: str, doc: str, argv: list[str]) -> int:
+        seen.append((name, [], argv))
+        return 0
+
+    monkeypatch.setattr(cli, "pipeline", fake_pipeline)
+    monkeypatch.setattr(cli, "run_stage", fake_stage)
+    assert rl.main(["--config", "c.yaml", "--smoke"]) == 0
+    assert rl.main(["--stage", "sft", "--config", "c.yaml"]) == 0
+    assert seen[0][0] == "all" and seen[0][1][-3:] == ["triage_gym.training.rl", "--stage", "grpo"]
+    assert seen[0][2] == ["--config", "c.yaml", "--smoke"]
+    assert seen[1] == ("sft", [], ["--config", "c.yaml"])

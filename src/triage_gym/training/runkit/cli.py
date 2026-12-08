@@ -4,6 +4,8 @@ run a stage."""
 from __future__ import annotations
 
 import argparse
+import importlib
+import subprocess
 import sys
 from collections.abc import Callable, Sequence
 from pathlib import Path
@@ -11,6 +13,9 @@ from pathlib import Path
 from triage_gym.training.runkit import env, servers
 from triage_gym.training.runkit.config import RunConfig, load_config
 from triage_gym.training.runkit.run import Run
+
+# stage name -> (module in runkit, whether it starts a new run)
+STAGES = {"sft": ("sft_stage", True), "grpo": ("grpo_stage", False), "eval": ("eval_stage", False)}
 
 
 def parser(description: str) -> argparse.ArgumentParser:
@@ -46,6 +51,42 @@ def stage(
         run.resume()
     run.check_backup()
     fn(run)
+    return 0
+
+
+def run_stage(name: str, description: str, argv: Sequence[str] | None = None) -> int:
+    """One stage by name (`sft`, `grpo`, `eval`); torch is imported only inside the stage module."""
+    module, new_run = STAGES[name]
+    fn = importlib.import_module(f"triage_gym.training.runkit.{module}").main
+    return stage(description, fn, argv, new_run=new_run)
+
+
+def pipeline(description: str, launch: Callable[[str], list[str]], argv: Sequence[str] | None = None) -> int:
+    """All stages of a run, each its own process (`launch(name)` is the command that runs one stage).
+
+    Finished stages are skipped on a rerun (SFT leaves `sft/best/DONE`), so this is also how a run resumes.
+    """
+    a = parser(description).parse_args(argv)
+    cfg = load_config(a.config, a.overrides, a.smoke)
+    env.load_secrets()
+    run = Run.open(cfg, a.run_id, smoke=a.smoke)  # a new run id unless one was given
+    common = [
+        "--run-id",
+        run.run_id,
+        *(["--config", str(a.config)] if a.config else []),
+        *(["--smoke"] if a.smoke else []),
+    ]
+    for o in a.overrides:
+        common += ["--set", o]
+    print("pipeline run", run.run_id, flush=True)
+    if a.resume:
+        run.resume()
+    stages = (["sft"] if cfg.sft else []) + ["grpo", "eval"]
+    try:
+        for s in stages:
+            subprocess.run([*launch(s), *common], check=True)
+    finally:
+        servers.stop(servers.folder(cfg))
     return 0
 
 
