@@ -1,0 +1,23 @@
+{
+  "hub_repo": "NTaylor/triage-gym-checkpoints",
+  "repo_ref": "main",
+  "gpu": "L40S",
+  "modal_secret": "triage-gym",
+  "pip_extras": [
+    "train"
+  ],
+  "build_pip": [
+    "vllm==0.32.0",
+    "trl==1.16.0",
+    "transformers==5.19.0",
+    "peft==0.21.2",
+    "accelerate==1.15.0",
+    "datasets==5.1.0",
+    "openai==3.37.0",
+    "mlflow==3.17.2",
+    "tensorboard"
+  ],
+  "run_id": "score-1p7b",
+  "expected_hours": 0.8,
+  "command": "python -m triage_gym.training.rl --config configs/run-modal-l40s-8b-sim.yaml --stage eval --run-id 20261208-090021 --resume --set model=Qwen/Qwen3-1.7B --set final_n=160 --set eval_seeds=2 --set eval_tag=full160 --set hf_prefix=modal-runs --set sim_gpu_memory=0.30 --set policy_gpu_memory=0.45"
+}
