@@ -85,6 +85,7 @@ class RunConfig(BaseModel):
     early_n: int = 40
     final_n: int = 80
     eval_seeds: int = 1  # final eval: play every case this many times (seeds 0..n-1) and pool
+    eval_only: list[str] | None = None  # final eval: just these of base, sft, tuned (default: all that exist)
     eval_tag: str = ""  # file names become eval-<tag>-<model>.json, so a rescoring keeps the earlier files
     patience: int = 3
     # run management

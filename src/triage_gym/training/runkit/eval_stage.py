@@ -31,14 +31,15 @@ def main(run: Run) -> dict[str, dict[str, float]]:
     _, final_cases = split_dev(data.load_split(cfg, "dev"), cfg.early_n, cfg.final_n)
     policy = OpenAI(base_url=cfg.policy_url, api_key="x", timeout=600, max_retries=2)
 
-    models: list[tuple[str, str]] = [("base", "base")]
-    if (run.out / "sft" / "best" / "DONE").exists():
+    want = set(cfg.eval_only) if cfg.eval_only else {"base", "sft", "tuned"}
+    models: list[tuple[str, str]] = [("base", "base")] if "base" in want else []
+    if "sft" in want and (run.out / "sft" / "best" / "DONE").exists():
         servers.load_adapter(cfg, "sft", str(run.out / "sft" / "best"))
         models.append(("sft", "sft"))
     best = run.out / "grpo" / "best"
     final = run.out / "grpo" / "final"
     grpo_dir = best if best.is_dir() else final if final.is_dir() else None
-    if grpo_dir is not None:
+    if "tuned" in want and grpo_dir is not None:
         print("evaluating GRPO adapter from", grpo_dir, flush=True)
         servers.load_adapter(cfg, "tuned", str(grpo_dir))
         models.append(("sft_grpo" if cfg.sft else "grpo", "tuned"))
