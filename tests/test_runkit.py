@@ -404,3 +404,11 @@ def test_closing_turn_added_once_after_dispose() -> None:
     assert data.add_closing_turn(done) is done  # already ends in an assistant turn
     ask = {"messages": [{"role": "tool", "name": "ask", "content": "x"}]}
     assert data.add_closing_turn(ask) is ask
+
+
+def test_case_se_counts_repeats_of_a_case_once() -> None:
+    from triage_gym.training.runkit.policy_eval import case_se
+
+    rows = [{"case": "a", "reward": 1.0}, {"case": "a", "reward": 1.0}, {"case": "b", "reward": -1.0}]
+    # case means are 1 and -1: mean 0, sample variance 2, se = sqrt(2 / 2) = 1 (not 0.58 from the three rows)
+    assert case_se(rows) == 1.0

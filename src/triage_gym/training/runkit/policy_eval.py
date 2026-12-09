@@ -145,6 +145,7 @@ def evaluate(
     max_tokens: int = 3000,
     workers: int = 16,
     max_failed: float = 0.1,
+    seed: int = 0,
 ) -> list[dict[str, Any]]:
     """Run the cases in parallel. An episode whose patient simulator stays unavailable (API rate limit) is
     left out and counted; if more than `max_failed` of the cases fail, raise instead of reporting a number."""
@@ -152,7 +153,9 @@ def evaluate(
 
     def one(c: Case) -> dict[str, Any] | None:
         try:
-            return run_episode(policy, model, c, complete, thinking=thinking, max_tokens=max_tokens)
+            return run_episode(
+                policy, model, c, complete, thinking=thinking, max_tokens=max_tokens, seed=seed
+            )
         except ClaudeUnavailable as e:
             print(f"[eval] episode {c.id} failed: {e}", flush=True)
             return None
@@ -169,6 +172,18 @@ def evaluate(
     if failed > max_failed * len(results) or not rows:
         raise RuntimeError(f"{failed} of {len(results)} eval episodes failed; not reporting a partial result")
     return rows
+
+
+def case_se(rows: Sequence[dict[str, Any]]) -> float:
+    """Standard error of the mean reward over cases (each case's reward averaged over its repeats), so
+    repeated episodes of one case are not counted as independent."""
+    by: dict[str, list[float]] = {}
+    for r in rows:
+        by.setdefault(r["case"], []).append(r["reward"])
+    means = [sum(v) / len(v) for v in by.values()]
+    n = len(means)
+    m = sum(means) / n
+    return round(math.sqrt(sum((x - m) ** 2 for x in means) / max(n - 1, 1) / n), 3)
 
 
 def summarise(rows: Sequence[dict[str, Any]]) -> dict[str, float]:

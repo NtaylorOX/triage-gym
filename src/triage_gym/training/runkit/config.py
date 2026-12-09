@@ -84,6 +84,8 @@ class RunConfig(BaseModel):
     eval_every: int = 5  # 0 = no dev eval during training (single-GPU machines)
     early_n: int = 40
     final_n: int = 80
+    eval_seeds: int = 1  # final eval: play every case this many times (seeds 0..n-1) and pool
+    eval_tag: str = ""  # file names become eval-<tag>-<model>.json, so a rescoring keeps the earlier files
     patience: int = 3
     # run management
     time_budget_h: float = 10.5
