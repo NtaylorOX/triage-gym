@@ -4,8 +4,12 @@ A small language model that **learns which questions to ask** before it triages 
 learning against simulated patients, and a **robustness benchmark** that measures whether it can be trusted when patients
 are vague, anxious, downplay symptoms, or push for reassurance.
 
-> **Research artefact, not medical advice.** Nothing here may be used for real triage. All cases are synthetic or come from
-> published vignettes with a checked licence. No real patient data, ever.
+> **Research artefact, not medical advice.** Nothing here may be used for real triage. All cases in this repository are
+> synthetic or come from published vignettes with a checked licence. No real patient data, ever.
+
+> **Interim, work in progress.** This is a personal research project, shared while it is still unfinished. Results are
+> from small models, single seeds and small samples. Gold labels and red-flag tags were written by an LLM and have **not**
+> been reviewed by a clinician. Read every number as provisional and check the linked log or results file.
 
 ## The idea
 
@@ -53,6 +57,9 @@ Honest labels: written is not the same as run. Details and numbers live in `docs
 | Sealed held-out set (60 published vignettes) | converted; red-flag tags are LLM-written and unvalidated |
 | Robustness benchmark at scale, interpretability, app | planned |
 
+Some docs and configs refer to private Hugging Face repos (checkpoints, archived datasets) and Kaggle/Modal resources.
+They are not part of this repository, so the links will not resolve for you.
+
 ## Layout
 
 ```
@@ -94,6 +101,11 @@ python scripts/pipeline.py --config configs/run-kaggle-t4x2.yaml --smoke     # a
 ```
 
 See `docs/run-scripts.md` for Kaggle secrets, the second-PC simulator setup and resuming a run.
+
+## Licence and data
+
+Code and the synthetic cases are MIT (`LICENSE`). The sealed held-out vignettes come from a third party under their own MIT
+licence, see `THIRD_PARTY_NOTICES.md`. No model weights or real consultation data are included.
 
 ## Rules
 

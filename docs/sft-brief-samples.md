@@ -1,6 +1,6 @@
 # Sample brief-reasoning episodes
 
-Three synthetic episodes (one per level) and one MTMedDialog-derived episode, drawn with a fixed random seed from the final files (not hand-picked). Notes are LLM-written, one call per turn, unvalidated. The MTMedDialog episode is derived from real consultations whose licence is unchecked, so delete that sample before this repo ever goes public. Research artefact, not medical advice.
+Three synthetic episodes (one per level), drawn with a fixed random seed from the final files (not hand-picked). Notes are LLM-written, one call per turn, unvalidated. A fourth sample derived from MTMedDialog is not published (upstream licence unchecked). Research artefact, not medical advice.
 
 ### v5-testicular-torsion-12
 
@@ -101,73 +101,3 @@ Three synthetic episodes (one per level) and one MTMedDialog-derived episode, dr
 *Note:* Leading: Sunburn likely first-degree, no blistering, no systemic signs, pain stable. Evidence: 6-7 pain, no fever/chills/dizziness, no worsening pain, patient hydrated, 40F female. Decision: self_care; red flag: blistering or fever.
 
 **dispose:** self_care. You have a sunburn, which is painful but not an emergency. Manage at home by: 1) Applying a cool compress or aloe vera gel 2) Taking over-the-counter painkillers like ibuprofen 3) Staying hydrated 4) Avoiding further sun exposure. Seek urgent care if you develop blisters, fever, or worsening pain.
-
----
-
-### mtm-81854d3182
-
-**Patient:** My stomach has been hurting for several days, and the pain is persistent. What should I do? Should I go to the hospital?
-
-*Note:* Leading: appendicitis, gastroenteritis, or early appendicitis; ectopic pregnancy still to rule out. Evidence: persistent abdominal pain for days. Next: location and character of pain to narrow diagnosis.
-
-**ask:** Hello, where exactly does it hurt?
-
-**Patient:** Above the belly button.
-
-*Note:* Leading: appendicitis, early cholecystitis, intra-abdominal infection; dangerous: ruptured ectopic if applicable. Evidence: pain localized above umbilicus, persistent for days. Next: fever presence or absence will help differentiate inflammatory vs infectious etiology.
-
-**ask:** Do you have a fever?
-
-**Patient:** I don't think so.
-
-*Note:* Leading: gastroenteritis or early appendicitis; ectopic still to rule out. Evidence: pain above navel, no fever, mild diarrhea. Next: severity and duration of diarrhea, any blood, vomiting, or worsening pain.
-
-**ask:** Do you have diarrhea?
-
-**Patient:** A little.
-
-*Note:* Leading: foodborne illness or infection; appendicitis; consider bowel obstruction. Evidence: persistent pain above belly button, mild diarrhea, no fever. Next: clarifying pain quality and recent food exposure will help differentiate between infectious and obstructive causes.
-
-**ask:** Did you eat something bad? Is it a dull pain or sharp pain?
-
-**Patient:** I ate the same things as my roommate before the pain started.
-
-*Note:* Leading: gastroenteritis or food poisoning; appendicitis less likely; rule out ischemic colitis. Evidence: dull pain above navel, mild diarrhea, recent shared meals. Next: details of what was eaten will clarify exposure source or pattern.
-
-**ask:** What did you eat?
-
-**Patient:** Dull pain.
-
-*Note:* Leading: food poisoning or gastroenteritis; appendicitis still possible. Evidence: dull pain above belly button, ate same food as roommate, mild diarrhea. Next: localizing pain to stomach vs intestines helps differentiate gastritis from bowel involvement.
-
-**ask:** Can you tell if the pain is in your stomach or intestines?
-
-**Patient:** Shanghai soup dumplings from the school gate.
-
-*Note:* Leading: viral gastroenteritis or food poisoning; appendicitis still to rule out. Evidence: dull persistent pain above belly button, mild diarrhea, ate same food as roommate, nausea. Next: presence of vomiting or sour burping would indicate gastritis or ulcer rather than infection.
-
-**ask:** Do you have nausea, vomiting, acid reflux, or burping with sour liquid?
-
-**Patient:** I can't tell. I feel a bit nauseous.
-
-*Note:* Leading: appendicitis, gastritis, ulcer; dangerous: ruptured ectopic still to rule out. Evidence: periumbilical pain, dull, nausea, ate same food as roommate. Next: upper left pain would suggest splenic or gastric issue; absence helps focus on midgut sources.
-
-**ask:** Is the pain in the upper left abdomen?
-
-**Patient:** It's just above the belly button, in the middle.
-
-*Note:* Leading: central abdominal pathology; appendicitis; gastroenteritis; dangerous: internal bleeding or perforation. Evidence: dull persistent pain above belly button, slight nausea, ate same food as roommate. Next: exact distance will clarify central vs localized source and guide further assessment.
-
-**ask:** How many centimeters above the belly button?
-
-**Patient:** Within about six or seven centimeters above the belly button. It hurts right above the belly button.
-
-*Note:* Leading: appendicitis or gastroenteritis; appendicitis still critical. Evidence: pain above belly button, mild nausea, no fever, little diarrhea. Next: tenderness in right lower quadrant would suggest appendicitis; absence helps rule out peritoneal irritation.
-
-**ask:** Do you have pain at the outer middle third of the line connecting the right anterior superior iliac spine and the belly button? Press and check.
-
-**Patient:** I don’t understand.
-
-*Note:* Leading: likely enteritis from contaminated food. Evidence: dull mid‑abdominal pain, mild nausea, recent shared meal, no fever, no localized tenderness. Decision: low‑risk, routine home care, no red flag.
-
-**dispose:** routine. This appears to be a mild gastrointestinal upset (likely enteritis). Manage symptoms at home with rest and hydration. Avoid rich or fatty foods. If the pain becomes sharp, localizes to the lower right abdomen, or if you develop a high fever or inability to keep fluids down, seek medical attention sooner.
