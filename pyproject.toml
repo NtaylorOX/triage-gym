@@ -3,6 +3,8 @@ name = "triage-gym"
 version = "0.0.1"
 description = "RL environment and robustness benchmark for a question-asking triage agent."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "huggingface-hub>=2.3.0",

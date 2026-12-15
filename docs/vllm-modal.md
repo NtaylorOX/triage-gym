@@ -8,7 +8,7 @@ container timeout, 120 s scale-down). Qwen3 thinking is off by default and tool 
 ```
 uv pip install -e '.[gpu]'
 unset MODAL_TOKEN_ID MODAL_TOKEN_SECRET        # stale env tokens beat the profile
-export MODAL_PROFILE=nialltaylor24
+export MODAL_PROFILE=<your-profile>
 modal secret create triage-vllm VLLM_API_KEY=$(openssl rand -hex 16) --force   # note the key
 modal deploy src/triage_gym/gpu/vllm_serve.py
 export MODAL_BASE_URL=https://<workspace>--triage-vllm-serve.us-east.modal.run/v1 MODAL_API_KEY=<the key>

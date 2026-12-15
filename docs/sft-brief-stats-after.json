@@ -1,5 +1,5 @@
 {
-  "/tmp/claude/work/pt/sft-brief.jsonl": {
+  "sft-brief.jsonl": {
     "episodes": 828,
     "turns_per_episode_median": 4.0,
     "reasoning_tokens_per_turn_median": 58.0,
@@ -13,7 +13,7 @@
     "ask_calls": 2143,
     "distinct_questions": 2038
   },
-  "/tmp/claude/work/pt/sft-brief-dev.jsonl": {
+  "sft-brief-dev.jsonl": {
     "episodes": 101,
     "turns_per_episode_median": 4,
     "reasoning_tokens_per_turn_median": 57.0,
@@ -27,7 +27,7 @@
     "ask_calls": 301,
     "distinct_questions": 293
   },
-  "/tmp/claude/work/pt/mtmed-brief.train.jsonl": {
+  "mtmed-brief.train.jsonl": {
     "episodes": 786,
     "turns_per_episode_median": 5.0,
     "reasoning_tokens_per_turn_median": 54.2,
@@ -41,7 +41,7 @@
     "ask_calls": 3311,
     "distinct_questions": 2862
   },
-  "/tmp/claude/work/pt/mtmed-brief.val.jsonl": {
+  "mtmed-brief.val.jsonl": {
     "episodes": 57,
     "turns_per_episode_median": 5,
     "reasoning_tokens_per_turn_median": 54.2,
